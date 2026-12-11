@@ -1,0 +1,1690 @@
+[
+  {
+    "title": "Nhận đặt bàn qua điện thoại",
+    "objectives_vi": "Nghe máy, nhận đặt bàn: hỏi ngày giờ, số người, tên và số điện thoại; báo hết chỗ, đề xuất giờ khác và xác nhận lại thông tin.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "book",
+        "reading": "/bʊk/",
+        "meaning_vi": "đặt trước (bàn, chỗ)",
+        "pos": "động từ",
+        "example": {
+          "text": "Would you like to book a table for tonight?",
+          "vi": "Quý khách có muốn đặt bàn cho tối nay không ạ?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "reservation",
+        "reading": "/ˌrezərˈveɪʃn/",
+        "meaning_vi": "việc đặt bàn trước",
+        "pos": "danh từ",
+        "example": {
+          "text": "Your reservation is for 7:30 tonight.",
+          "vi": "Bàn của quý khách được đặt lúc 7 giờ 30 tối nay."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "available",
+        "reading": "/əˈveɪləbl/",
+        "meaning_vi": "còn trống, còn chỗ",
+        "pos": "tính từ",
+        "example": {
+          "text": "We have a table available at eight.",
+          "vi": "Chúng tôi còn một bàn trống lúc tám giờ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "fully booked",
+        "reading": "/ˈfʊli bʊkt/",
+        "meaning_vi": "kín chỗ, hết bàn",
+        "pos": "cụm tính từ",
+        "example": {
+          "text": "I'm sorry, we're fully booked on Friday night.",
+          "vi": "Xin lỗi quý khách, tối thứ Sáu chúng tôi đã kín chỗ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "under the name",
+        "reading": "/ˈʌndər ðə neɪm/",
+        "meaning_vi": "đứng tên (ai đó)",
+        "pos": "cụm từ",
+        "example": {
+          "text": "The table is under the name Johnson.",
+          "vi": "Bàn được đặt dưới tên Johnson."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "confirm",
+        "reading": "/kənˈfɜːrm/",
+        "meaning_vi": "xác nhận",
+        "pos": "động từ",
+        "example": {
+          "text": "Let me confirm your booking: Saturday at 7 p.m., for four people.",
+          "vi": "Tôi xin xác nhận lại: thứ Bảy, 7 giờ tối, bốn người ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "available",
+        "reading": "/əˈveɪləbl/",
+        "vi": "còn trống, còn chỗ"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "book",
+            "right": "đặt trước"
+          },
+          {
+            "left": "reservation",
+            "right": "việc đặt bàn"
+          },
+          {
+            "left": "available",
+            "right": "còn trống"
+          },
+          {
+            "left": "fully booked",
+            "right": "kín chỗ"
+          },
+          {
+            "left": "under the name",
+            "right": "đứng tên"
+          },
+          {
+            "left": "confirm",
+            "right": "xác nhận"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "We're fully booked tonight.",
+        "options": [
+          "Tối nay chúng tôi còn bàn.",
+          "Tối nay chúng tôi đóng cửa.",
+          "Tối nay chúng tôi kín chỗ rồi.",
+          "Tối nay có món đặc biệt."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "Could I have your phone number, please?",
+        "options": [
+          "Cho tôi xin tên của quý khách được không ạ?",
+          "Cho tôi xin số điện thoại của quý khách được không ạ?",
+          "Quý khách đi mấy người ạ?",
+          "Quý khách muốn đặt lúc mấy giờ ạ?"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "eighth",
+        "options": [
+          "eighth",
+          "eight"
+        ],
+        "answer": 0,
+        "hint_vi": "eighth /eɪtθ/ (ngày mùng 8, thứ 8) có âm cuối θ: đặt đầu lưỡi giữa hai hàm răng và thổi hơi; eight /eɪt/ dừng gọn ở âm t. Khi nhận đặt bàn, nhầm ‘the eighth’ thành ‘eight’ là nhầm ngày thành giờ."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Would you like to + động từ? / What time would you like to …?",
+        "usage_vi": "Hỏi lịch sự về mong muốn của khách khi đặt bàn: ngày nào, mấy giờ, ngồi đâu.",
+        "examples": [
+          {
+            "text": "What time would you like to come?",
+            "vi": "Quý khách muốn đến lúc mấy giờ ạ?"
+          },
+          {
+            "text": "Which day would you like to book?",
+            "vi": "Quý khách muốn đặt bàn ngày nào ạ?"
+          },
+          {
+            "text": "Would you like to sit inside or on the terrace?",
+            "vi": "Quý khách muốn ngồi trong nhà hay ngoài hiên ạ?"
+          }
+        ],
+        "note_vi": "‘Would you like to + động từ’ (muốn làm gì) khác với ‘Would you like + danh từ’ (muốn dùng gì). Đừng bỏ ‘to’: ‘What time would you like come?’ là sai."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Could I have your …? / Could you spell …?",
+        "usage_vi": "Xin thông tin của khách qua điện thoại một cách lịch sự.",
+        "examples": [
+          {
+            "text": "Could I have your name, please?",
+            "vi": "Cho tôi xin tên của quý khách được không ạ?"
+          },
+          {
+            "text": "Could you spell that for me, please?",
+            "vi": "Quý khách đánh vần giúp tôi được không ạ?"
+          },
+          {
+            "text": "Could I have a contact number?",
+            "vi": "Cho tôi xin một số điện thoại liên lạc được không ạ?"
+          }
+        ],
+        "note_vi": "‘Could’ lịch sự hơn ‘Can’, rất hợp khi nói điện thoại vì khách không thấy nét mặt bạn. Khi khách đánh vần, đọc lại từng chữ để kiểm tra: ‘J-O-H-N-S-O-N, right?’"
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "What time would you like",
+        "after": "come?",
+        "vi": "Quý khách muốn đến lúc mấy giờ ạ?",
+        "options": [
+          "for",
+          "to",
+          "at"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "I have your name, please?",
+        "vi": "Cho tôi xin tên của quý khách được không ạ?",
+        "options": [
+          "Do",
+          "Am",
+          "Could",
+          "Did"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Quý khách đặt bàn cho mấy người ạ?",
+        "tokens": [
+          "is",
+          "How many",
+          "for?",
+          "the booking",
+          "people"
+        ],
+        "answer": [
+          1,
+          4,
+          0,
+          3,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Taking a booking by phone",
+        "lines": [
+          {
+            "speaker": "Host",
+            "text": "Good afternoon, Riverside Grill. How can I help you?",
+            "vi": "Xin chào, nhà hàng Riverside Grill xin nghe. Tôi có thể giúp gì cho quý khách?"
+          },
+          {
+            "speaker": "Mr. Johnson",
+            "text": "Hi, I'd like to book a table for Saturday evening.",
+            "vi": "Chào bạn, tôi muốn đặt bàn cho tối thứ Bảy."
+          },
+          {
+            "speaker": "Host",
+            "text": "Certainly. How many people is the booking for?",
+            "vi": "Vâng ạ. Quý khách đặt cho mấy người ạ?"
+          },
+          {
+            "speaker": "Mr. Johnson",
+            "text": "Six. Could we come at seven thirty?",
+            "vi": "Sáu người. Chúng tôi đến lúc bảy giờ rưỡi được không?"
+          },
+          {
+            "speaker": "Host",
+            "text": "I'm sorry, we're fully booked at seven thirty, but we have a table available at eight.",
+            "vi": "Xin lỗi quý khách, lúc bảy giờ rưỡi chúng tôi đã kín chỗ, nhưng còn một bàn trống lúc tám giờ."
+          },
+          {
+            "speaker": "Mr. Johnson",
+            "text": "OK, eight is fine.",
+            "vi": "Được, tám giờ cũng được."
+          },
+          {
+            "speaker": "Host",
+            "text": "Great. Could I have your name and phone number, please?",
+            "vi": "Dạ tốt quá. Cho tôi xin tên và số điện thoại của quý khách ạ?"
+          },
+          {
+            "speaker": "Mr. Johnson",
+            "text": "Paul Johnson. My number is five five five, oh one four two.",
+            "vi": "Paul Johnson. Số của tôi là 555 0142."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách đặt bàn cho mấy người?",
+            "options": [
+              "4 người",
+              "6 người",
+              "8 người"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Cuối cùng bàn được đặt lúc mấy giờ?",
+            "options": [
+              "7 giờ",
+              "7 giờ 30",
+              "8 giờ"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vì sao khách không đặt được lúc 7 giờ 30?",
+            "options": [
+              "Nhà hàng đã kín chỗ lúc đó",
+              "Nhà hàng đóng cửa sớm",
+              "Khách muốn đến muộn hơn"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách gọi điện muốn đặt bàn tối thứ Sáu, nhưng tối đó đã kín chỗ. Bạn nói:",
+        "options": [
+          "We're closed on Friday.",
+          "Yes, we have a table available.",
+          "Could you spell that, please?",
+          "I'm sorry, we're fully booked on Friday. Would you like to come on Saturday?"
+        ],
+        "answer": 3,
+        "explain_vi": "Báo hết chỗ kèm ‘I'm sorry’, rồi chủ động đề xuất ngày khác để giữ khách."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Trước khi kết thúc cuộc gọi, bạn nhắc lại thông tin đặt bàn để khách kiểm tra:",
+        "options": [
+          "Would you like to book a table?",
+          "How can I help you?",
+          "Let me confirm: a table for six on Saturday at 8 p.m.",
+          "Could you spell that, please?"
+        ],
+        "answer": 2,
+        "explain_vi": "Luôn xác nhận lại ngày, giờ, số người trước khi cúp máy để tránh nhầm lẫn."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A booking for tonight",
+        "role_vi": "Bạn là nhân viên nhận đặt bàn qua điện thoại",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Caller",
+              "text": "Hello, do you have a table for two tonight?",
+              "vi": "Xin chào, tối nay còn bàn cho hai người không?"
+            },
+            "options": [
+              "Here's the menu.",
+              "Let me check. What time would you like to come?",
+              "Please take a seat."
+            ],
+            "answer": 1,
+            "why_vi": "Qua điện thoại, bạn cần hỏi giờ khách muốn đến để kiểm tra bàn trống."
+          },
+          {
+            "partner": {
+              "speaker": "Caller",
+              "text": "Around eight o'clock.",
+              "vi": "Khoảng tám giờ."
+            },
+            "options": [
+              "Yes, we have a table available at eight. Could I have your name, please?",
+              "We're fully booked. Goodbye.",
+              "Eight dollars, please."
+            ],
+            "answer": 0,
+            "why_vi": "Báo còn bàn và xin tên khách để giữ chỗ."
+          },
+          {
+            "partner": {
+              "speaker": "Caller",
+              "text": "It's Chen. C-H-E-N.",
+              "vi": "Tên Chen. C-H-E-N."
+            },
+            "options": [
+              "Could you spell that, please?",
+              "Do you have a reservation?",
+              "C-H-E-N. Thank you, Ms. Chen. And your phone number?"
+            ],
+            "answer": 2,
+            "why_vi": "Khách đã đánh vần rồi, bạn đọc lại để kiểm tra và hỏi tiếp số điện thoại."
+          },
+          {
+            "partner": {
+              "speaker": "Caller",
+              "text": "It's five five five, oh one nine three.",
+              "vi": "Số là 555 0193."
+            },
+            "options": [
+              "Sorry, we're fully booked.",
+              "Thank you. So that's a table for two tonight at eight, under the name Chen.",
+              "Would you like a drink?"
+            ],
+            "answer": 1,
+            "why_vi": "Kết thúc bằng việc xác nhận đầy đủ: số người, ngày giờ, tên người đặt."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "fully booked",
+        "answers": [
+          "fully booked",
+          "fully-booked"
+        ],
+        "display": "fully booked",
+        "hint_vi": "fully có hai chữ l; booked đọc /bʊkt/ với âm t cuối."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Could I have your name and phone number, please?",
+        "vi": "Cho tôi xin tên và số điện thoại của quý khách được không ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Gọi món & ghi order",
+    "objectives_vi": "Hỏi khách đã sẵn sàng gọi món chưa, ghi order theo trình tự khai vị – món chính – tráng miệng, hỏi độ chín và món ăn kèm.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "order",
+        "reading": "/ˈɔːrdər/",
+        "meaning_vi": "gọi món; món đã gọi (order)",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "Are you ready to order?",
+          "vi": "Quý khách đã sẵn sàng gọi món chưa ạ?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "starter",
+        "reading": "/ˈstɑːrtər/",
+        "meaning_vi": "món khai vị (người Mỹ hay gọi là appetizer)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Would you like a starter?",
+          "vi": "Quý khách có dùng món khai vị không ạ?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "main course",
+        "reading": "/ˌmeɪn ˈkɔːrs/",
+        "meaning_vi": "món chính",
+        "pos": "danh từ",
+        "example": {
+          "text": "For your main course, the lamb is very good.",
+          "vi": "Về món chính, món cừu rất ngon ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "side dish",
+        "reading": "/ˈsaɪd dɪʃ/",
+        "meaning_vi": "món ăn kèm",
+        "pos": "danh từ",
+        "example": {
+          "text": "The steak comes with one side dish.",
+          "vi": "Bít tết có kèm một món ăn kèm."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "dessert",
+        "reading": "/dɪˈzɜːrt/",
+        "meaning_vi": "món tráng miệng",
+        "pos": "danh từ",
+        "example": {
+          "text": "Would you like to see the dessert menu?",
+          "vi": "Quý khách có muốn xem thực đơn tráng miệng không ạ?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "well-done",
+        "reading": "/ˌwel ˈdʌn/",
+        "meaning_vi": "chín kỹ (thịt, bít tết)",
+        "pos": "tính từ",
+        "example": {
+          "text": "Rare, medium or well-done?",
+          "vi": "Quý khách muốn tái, chín vừa hay chín kỹ ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "dessert",
+        "reading": "/dɪˈzɜːrt/",
+        "vi": "món tráng miệng"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "order",
+            "right": "gọi món"
+          },
+          {
+            "left": "starter",
+            "right": "món khai vị"
+          },
+          {
+            "left": "main course",
+            "right": "món chính"
+          },
+          {
+            "left": "side dish",
+            "right": "món ăn kèm"
+          },
+          {
+            "left": "dessert",
+            "right": "món tráng miệng"
+          },
+          {
+            "left": "well-done",
+            "right": "chín kỹ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Are you ready to order?",
+        "options": [
+          "Quý khách muốn uống gì ạ?",
+          "Quý khách đã sẵn sàng gọi món chưa ạ?",
+          "Quý khách đã đặt bàn chưa ạ?",
+          "Quý khách dùng thêm gì không ạ?"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "main course",
+        "options": [
+          "món khai vị",
+          "món tráng miệng",
+          "món ăn kèm",
+          "món chính"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "dessert",
+        "options": [
+          "desert",
+          "dessert"
+        ],
+        "answer": 1,
+        "hint_vi": "dessert /dɪˈzɜːrt/ (món tráng miệng) nhấn vào âm sau; desert /ˈdezərt/ (sa mạc) nhấn vào âm đầu. Mẹo nhớ: dessert có hai chữ s vì ai cũng muốn ăn thêm phần nữa."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "What would you like for + (your) starter / main course / dessert?",
+        "usage_vi": "Hỏi khách gọi món theo từng phần của bữa ăn.",
+        "examples": [
+          {
+            "text": "What would you like for your starter?",
+            "vi": "Quý khách dùng gì cho món khai vị ạ?"
+          },
+          {
+            "text": "And for your main course?",
+            "vi": "Còn món chính thì sao ạ?"
+          },
+          {
+            "text": "I'll have the soup, please.",
+            "vi": "Cho tôi món súp. (câu khách hay dùng để gọi món)"
+          }
+        ],
+        "note_vi": "Dùng giới từ ‘for’ trước tên phần ăn. Khách thường gọi món bằng ‘I'll have…’ hoặc ‘Can I get…?’ — nghe thấy thì ghi ngay vào order."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "How would you like your …?",
+        "usage_vi": "Hỏi khách muốn món được chế biến như thế nào (độ chín, cách nấu, cách pha).",
+        "examples": [
+          {
+            "text": "How would you like your steak? — Medium, please.",
+            "vi": "Quý khách muốn bít tết chín mức nào ạ? — Chín vừa nhé."
+          },
+          {
+            "text": "How would you like your eggs? — Scrambled, please.",
+            "vi": "Quý khách muốn trứng làm kiểu gì ạ? — Trứng bác nhé."
+          },
+          {
+            "text": "How would you like your coffee? — With milk, no sugar.",
+            "vi": "Quý khách muốn cà phê thế nào ạ? — Có sữa, không đường."
+          }
+        ],
+        "note_vi": "‘How would you like…?’ hỏi về cách chế biến; ‘What would you like?’ hỏi khách muốn món gì. Bít tết có các mức: rare (tái), medium-rare (tái vừa), medium (chín vừa), well-done (chín kỹ)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "What would you like",
+        "after": "your main course?",
+        "vi": "Quý khách dùng gì cho món chính ạ?",
+        "options": [
+          "with",
+          "on",
+          "for"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "would you like your steak?",
+        "vi": "Quý khách muốn bít tết chín mức nào ạ?",
+        "options": [
+          "What",
+          "How",
+          "Which",
+          "Where"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Quý khách đã sẵn sàng gọi món chưa ạ?",
+        "tokens": [
+          "ready",
+          "Are",
+          "order?",
+          "you",
+          "to"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Taking an order",
+        "lines": [
+          {
+            "speaker": "Waiter",
+            "text": "Are you ready to order?",
+            "vi": "Quý khách đã sẵn sàng gọi món chưa ạ?"
+          },
+          {
+            "speaker": "Lisa",
+            "text": "Yes. For my starter, I'll have the tomato soup.",
+            "vi": "Rồi. Món khai vị cho tôi súp cà chua."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "And for your main course?",
+            "vi": "Còn món chính thì sao ạ?"
+          },
+          {
+            "speaker": "Lisa",
+            "text": "The steak, please.",
+            "vi": "Cho tôi bít tết."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "How would you like your steak?",
+            "vi": "Quý khách muốn bít tết chín mức nào ạ?"
+          },
+          {
+            "speaker": "Lisa",
+            "text": "Well-done, please. What does it come with?",
+            "vi": "Chín kỹ nhé. Món đó ăn kèm gì vậy?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "It comes with fries or a green salad.",
+            "vi": "Có kèm khoai tây chiên hoặc salad rau xanh ạ."
+          },
+          {
+            "speaker": "Lisa",
+            "text": "A green salad, please.",
+            "vi": "Cho tôi salad rau xanh."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Lisa gọi món khai vị gì?",
+            "options": [
+              "Súp cà chua",
+              "Salad rau xanh",
+              "Súp gà"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Lisa muốn bít tết chín mức nào?",
+            "options": [
+              "Tái",
+              "Chín vừa",
+              "Chín kỹ"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Lisa chọn món ăn kèm nào?",
+            "options": [
+              "Khoai tây chiên",
+              "Salad rau xanh",
+              "Cơm"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn thấy khách đã gập thực đơn lại và nhìn quanh tìm nhân viên. Bạn đến bàn và hỏi:",
+        "options": [
+          "Are you ready to pay?",
+          "Do you have a reservation?",
+          "Would you like to book a table?",
+          "Are you ready to order?"
+        ],
+        "answer": 3,
+        "explain_vi": "Khách gập thực đơn thường là dấu hiệu đã chọn xong món, sẵn sàng gọi."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách gọi bít tết. Bạn cần hỏi khách muốn bít tết chín mức nào:",
+        "options": [
+          "How would you like your steak?",
+          "What would you like?",
+          "Would you like a steak?",
+          "How much is the steak?"
+        ],
+        "answer": 0,
+        "explain_vi": "Hỏi cách chế biến dùng ‘How would you like your…?’; bếp cần biết độ chín để nấu."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Taking a table's order",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "We're ready to order now.",
+              "vi": "Chúng tôi gọi món được rồi."
+            },
+            "options": [
+              "Great. What would you like for your starter?",
+              "Great. How many people?",
+              "Great. Here's your bill."
+            ],
+            "answer": 0,
+            "why_vi": "Bắt đầu ghi order theo thứ tự, từ món khai vị."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "The spring rolls, please. And the grilled chicken for my main course.",
+              "vi": "Cho tôi chả giò. Món chính là gà nướng."
+            },
+            "options": [
+              "Sorry, we don't have any tables.",
+              "Certainly. Would you like a side dish with the chicken?",
+              "How would you like your chicken? Rare?"
+            ],
+            "answer": 1,
+            "why_vi": "Gà không bao giờ phục vụ tái; câu đúng là hỏi món ăn kèm cho món gà."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Yes, rice, please.",
+              "vi": "Có, cho tôi cơm."
+            },
+            "options": [
+              "How would you like your rice?",
+              "Here's a clean fork.",
+              "Sure. Would you like to order dessert now or later?"
+            ],
+            "answer": 2,
+            "why_vi": "Hỏi khách muốn gọi tráng miệng ngay hay để sau."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Later, thanks.",
+              "vi": "Để sau nhé, cảm ơn."
+            },
+            "options": [
+              "Sorry, you need to order now.",
+              "No problem. So that's spring rolls, then grilled chicken with rice.",
+              "Do you have a reservation?"
+            ],
+            "answer": 1,
+            "why_vi": "Đọc lại order để khách kiểm tra trước khi chuyển vào bếp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "main course",
+        "answers": [
+          "main course"
+        ],
+        "display": "main course",
+        "hint_vi": "course viết là c-o-u-r-s-e, khác với coarse (thô)."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Are you ready to order, or do you need a few more minutes?",
+        "vi": "Quý khách đã sẵn sàng gọi món chưa, hay cần thêm vài phút ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Giới thiệu món & khẩu vị",
+    "objectives_vi": "Mô tả vị và cách chế biến của món (cay, ngọt, chua, mặn, nướng, chiên) và gợi ý món phù hợp với khẩu vị của khách.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "recommend",
+        "reading": "/ˌrekəˈmend/",
+        "meaning_vi": "gợi ý, giới thiệu (món)",
+        "pos": "động từ",
+        "example": {
+          "text": "I recommend the grilled pork.",
+          "vi": "Tôi gợi ý quý khách món thịt heo nướng."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "spicy",
+        "reading": "/ˈspaɪsi/",
+        "meaning_vi": "cay",
+        "pos": "tính từ",
+        "example": {
+          "text": "This curry is quite spicy.",
+          "vi": "Món cà ri này khá cay."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "sweet",
+        "reading": "/swiːt/",
+        "meaning_vi": "ngọt",
+        "pos": "tính từ",
+        "example": {
+          "text": "The sauce is a little sweet.",
+          "vi": "Nước sốt hơi ngọt một chút."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "sour",
+        "reading": "/ˈsaʊər/",
+        "meaning_vi": "chua",
+        "pos": "tính từ",
+        "example": {
+          "text": "This fish soup is sweet and sour.",
+          "vi": "Món canh cá này có vị chua ngọt."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "salty",
+        "reading": "/ˈsɔːlti/",
+        "meaning_vi": "mặn",
+        "pos": "tính từ",
+        "example": {
+          "text": "Is the soup too salty for you?",
+          "vi": "Súp có mặn quá với quý khách không ạ?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "grilled",
+        "reading": "/ɡrɪld/",
+        "meaning_vi": "nướng (trên vỉ, than)",
+        "pos": "tính từ",
+        "example": {
+          "text": "The grilled salmon is very popular.",
+          "vi": "Món cá hồi nướng được khách gọi nhiều."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "fried",
+        "reading": "/fraɪd/",
+        "meaning_vi": "chiên, rán",
+        "pos": "tính từ",
+        "example": {
+          "text": "The fried rice comes with egg.",
+          "vi": "Món cơm chiên có kèm trứng."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "spicy",
+        "reading": "/ˈspaɪsi/",
+        "vi": "cay"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "recommend",
+            "right": "gợi ý"
+          },
+          {
+            "left": "spicy",
+            "right": "cay"
+          },
+          {
+            "left": "sweet",
+            "right": "ngọt"
+          },
+          {
+            "left": "sour",
+            "right": "chua"
+          },
+          {
+            "left": "salty",
+            "right": "mặn"
+          },
+          {
+            "left": "fried",
+            "right": "chiên"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "It's a little spicy.",
+        "options": [
+          "Món này hơi ngọt.",
+          "Món này hơi chua.",
+          "Món này hơi cay.",
+          "Món này hơi mặn."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "fried",
+        "options": [
+          "fries",
+          "fry",
+          "fried"
+        ],
+        "answer": 2,
+        "hint_vi": "fried /fraɪd/ kết thúc bằng âm d nhẹ; fry /fraɪ/ không có âm cuối; fries /fraɪz/ kết thúc bằng âm z rung. Người Việt hay bỏ âm cuối nên ba từ dễ nghe giống nhau."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "It's + a little / quite / very / too + tính từ",
+        "usage_vi": "Mô tả mức độ của vị: hơi, khá, rất, quá.",
+        "examples": [
+          {
+            "text": "It's a little spicy.",
+            "vi": "Món này hơi cay."
+          },
+          {
+            "text": "The dressing is quite sour.",
+            "vi": "Nước trộn salad khá chua."
+          },
+          {
+            "text": "Is it too sweet for you?",
+            "vi": "Món này có ngọt quá với quý khách không ạ?"
+          }
+        ],
+        "note_vi": "‘too’ nghĩa là quá mức, mang ý tiêu cực (too spicy = cay quá, khó ăn). Muốn khen thì dùng ‘very’: ‘It's very good’, không nói ‘It's too good’."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "I recommend / I'd recommend + the + món",
+        "usage_vi": "Gợi ý món cho khách. ‘I'd recommend’ (= I would recommend) nghe mềm mỏng hơn.",
+        "examples": [
+          {
+            "text": "I recommend the grilled pork.",
+            "vi": "Tôi gợi ý món thịt heo nướng ạ."
+          },
+          {
+            "text": "I'd recommend the fish. It's very fresh today.",
+            "vi": "Tôi nghĩ quý khách nên thử món cá. Hôm nay cá rất tươi."
+          },
+          {
+            "text": "Our chef recommends the lamb.",
+            "vi": "Bếp trưởng của chúng tôi gợi ý món cừu."
+          }
+        ],
+        "note_vi": "Sau ‘recommend’ là món ăn: ‘I recommend the fish’. Không nói ‘I recommend you the fish’ — đây là lỗi người Việt rất hay mắc."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Is the soup",
+        "after": "salty for you?",
+        "vi": "Súp có mặn quá với quý khách không ạ?",
+        "options": [
+          "too",
+          "very much",
+          "a lot",
+          "so many"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "I",
+        "after": "the grilled salmon. It's very fresh today.",
+        "vi": "Tôi gợi ý món cá hồi nướng. Hôm nay cá rất tươi.",
+        "options": [
+          "recommends",
+          "recommending",
+          "recommend"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Món này hơi cay một chút.",
+        "tokens": [
+          "little",
+          "It's",
+          "spicy.",
+          "a"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "What do you recommend?",
+        "lines": [
+          {
+            "speaker": "Tom",
+            "text": "What do you recommend?",
+            "vi": "Bạn gợi ý món gì?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "I recommend the grilled pork with lemongrass. It's very popular.",
+            "vi": "Tôi gợi ý món thịt heo nướng sả. Món này được khách gọi nhiều lắm ạ."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Is it spicy?",
+            "vi": "Có cay không?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "No, it isn't. It's a little sweet and salty.",
+            "vi": "Dạ không cay ạ. Vị hơi ngọt và mặn."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Sounds good. And do you have anything spicy?",
+            "vi": "Nghe ngon đấy. Còn có món nào cay không?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Yes, the beef curry is quite spicy, but it's delicious.",
+            "vi": "Dạ có, cà ri bò khá cay nhưng rất ngon ạ."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Great. One grilled pork and one beef curry, please.",
+            "vi": "Tuyệt. Cho một thịt heo nướng và một cà ri bò nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nhân viên gợi ý món nào đầu tiên?",
+            "options": [
+              "Cà ri bò",
+              "Thịt heo nướng sả",
+              "Cá hồi nướng"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Thịt heo nướng sả có vị thế nào?",
+            "options": [
+              "Rất cay",
+              "Chua",
+              "Hơi ngọt và mặn"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Món nào khá cay?",
+            "options": [
+              "Cà ri bò",
+              "Thịt heo nướng sả",
+              "Súp cà chua"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi món gà xào sả ớt có cay không. Món này khá cay. Bạn trả lời:",
+        "options": [
+          "No, it's sweet.",
+          "Yes, it's too sour.",
+          "It's twelve dollars.",
+          "Yes, it's quite spicy."
+        ],
+        "answer": 3,
+        "explain_vi": "Trả lời đúng mức độ cay để khách quyết định; nói thật giúp tránh khách gọi rồi không ăn được."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách không biết chọn gì và hỏi ý kiến bạn. Hôm nay cá rất tươi. Bạn nói:",
+        "options": [
+          "I don't know. Sorry.",
+          "I recommend the fish. It's very fresh today.",
+          "Is the fish too salty?",
+          "Do you have fish?"
+        ],
+        "answer": 1,
+        "explain_vi": "Gợi ý một món cụ thể kèm lý do ngắn gọn khiến lời giới thiệu thuyết phục hơn."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Recommending dishes",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "It's our first time here. What's good?",
+              "vi": "Đây là lần đầu chúng tôi đến. Món nào ngon vậy?"
+            },
+            "options": [
+              "Welcome! I recommend the grilled chicken. It's very popular.",
+              "Everything. Just order anything.",
+              "Are you ready to pay?"
+            ],
+            "answer": 0,
+            "why_vi": "Chào đón khách lần đầu và gợi ý một món cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Is it spicy? I can't eat spicy food.",
+              "vi": "Có cay không? Tôi không ăn cay được."
+            },
+            "options": [
+              "Yes, it's very spicy. You'll love it.",
+              "No, it isn't. It's a little sweet.",
+              "Spicy food is good for you."
+            ],
+            "answer": 1,
+            "why_vi": "Tôn trọng khẩu vị của khách và mô tả đúng vị của món."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "And what's this sour soup?",
+              "vi": "Còn món canh chua này là gì?"
+            },
+            "options": [
+              "It's sour. That's all.",
+              "It's in the kitchen.",
+              "It's a sweet and sour fish soup, with pineapple and tomato."
+            ],
+            "answer": 2,
+            "why_vi": "Giải thích món gồm những gì giúp khách dễ hình dung."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Great, we'll try both.",
+              "vi": "Tuyệt, chúng tôi sẽ thử cả hai."
+            },
+            "options": [
+              "Good choice. Would you like rice with that?",
+              "Are you sure? It's sour.",
+              "Please follow me."
+            ],
+            "answer": 0,
+            "why_vi": "Khen lựa chọn của khách và hỏi thêm món ăn kèm."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "grilled",
+        "answers": [
+          "grilled"
+        ],
+        "display": "grilled",
+        "hint_vi": "grill + ed, có hai chữ l."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I recommend the grilled chicken. It's not spicy.",
+        "vi": "Tôi gợi ý món gà nướng. Món này không cay ạ."
+      }
+    ]
+  },
+  {
+    "title": "Thanh toán & chia hóa đơn",
+    "objectives_vi": "Hỏi khách về bữa ăn, mang hóa đơn, chia hóa đơn hoặc tính riêng, nhận tiền mặt hoặc thẻ, đưa tiền thối và biên lai.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "bill",
+        "reading": "/bɪl/",
+        "meaning_vi": "hóa đơn (người Mỹ thường nói ‘check’)",
+        "pos": "danh từ",
+        "example": {
+          "text": "I'll bring you the bill right away.",
+          "vi": "Tôi sẽ mang hóa đơn đến ngay ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "split the bill",
+        "reading": "/splɪt ðə bɪl/",
+        "meaning_vi": "chia hóa đơn",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Would you like to split the bill?",
+          "vi": "Quý khách có muốn chia hóa đơn không ạ?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "pay separately",
+        "reading": "/peɪ ˈsepərətli/",
+        "meaning_vi": "trả tiền riêng",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Are you paying together or separately?",
+          "vi": "Quý khách trả chung hay trả riêng ạ?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "cash",
+        "reading": "/kæʃ/",
+        "meaning_vi": "tiền mặt",
+        "pos": "danh từ",
+        "example": {
+          "text": "Are you paying in cash?",
+          "vi": "Quý khách trả bằng tiền mặt phải không ạ?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "receipt",
+        "reading": "/rɪˈsiːt/",
+        "meaning_vi": "biên lai",
+        "pos": "danh từ",
+        "example": {
+          "text": "Here's your receipt.",
+          "vi": "Biên lai của quý khách đây ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "change",
+        "reading": "/tʃeɪndʒ/",
+        "meaning_vi": "tiền thối, tiền trả lại",
+        "pos": "danh từ",
+        "example": {
+          "text": "Here's your change, eight dollars.",
+          "vi": "Tiền thối của quý khách đây, tám đô ạ."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "tip",
+        "reading": "/tɪp/",
+        "meaning_vi": "tiền boa",
+        "pos": "danh từ",
+        "example": {
+          "text": "Thank you so much for the tip!",
+          "vi": "Cảm ơn quý khách rất nhiều vì tiền boa!"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "receipt",
+        "reading": "/rɪˈsiːt/",
+        "vi": "biên lai"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "bill",
+            "right": "hóa đơn"
+          },
+          {
+            "left": "split the bill",
+            "right": "chia hóa đơn"
+          },
+          {
+            "left": "pay separately",
+            "right": "trả riêng"
+          },
+          {
+            "left": "cash",
+            "right": "tiền mặt"
+          },
+          {
+            "left": "receipt",
+            "right": "biên lai"
+          },
+          {
+            "left": "change",
+            "right": "tiền thối"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Would you like to pay separately?",
+        "options": [
+          "Quý khách muốn trả bằng thẻ không ạ?",
+          "Quý khách có cần biên lai không ạ?",
+          "Quý khách muốn gọi thêm món không ạ?",
+          "Quý khách muốn trả riêng không ạ?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "card",
+        "options": [
+          "card",
+          "cart"
+        ],
+        "answer": 0,
+        "hint_vi": "card /kɑːrd/ kết thúc bằng âm d rung nhẹ, nguyên âm trước nó kéo dài hơn; cart /kɑːrt/ kết thúc bằng âm t, ngắt gọn. Đừng nuốt âm cuối."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Did you enjoy …? / How was …? — It was …",
+        "usage_vi": "Dùng thì quá khứ đơn để hỏi khách về bữa ăn vừa xong.",
+        "examples": [
+          {
+            "text": "Did you enjoy your meal?",
+            "vi": "Quý khách dùng bữa có ngon miệng không ạ?"
+          },
+          {
+            "text": "How was everything?",
+            "vi": "Mọi thứ thế nào ạ?"
+          },
+          {
+            "text": "It was delicious, thank you.",
+            "vi": "Rất ngon, cảm ơn bạn."
+          }
+        ],
+        "note_vi": "Câu hỏi quá khứ: ‘Did + chủ ngữ + động từ nguyên mẫu’ — nói ‘Did you enjoy’, không nói ‘Did you enjoyed’. ‘How was everything?’ là câu hỏi rất tự nhiên khi mang hóa đơn đến."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "pay by card / pay in cash / pay together / pay separately",
+        "usage_vi": "Hỏi khách muốn thanh toán bằng cách nào.",
+        "examples": [
+          {
+            "text": "Would you like to pay by card or in cash?",
+            "vi": "Quý khách muốn trả bằng thẻ hay tiền mặt ạ?"
+          },
+          {
+            "text": "Are you paying together or separately?",
+            "vi": "Quý khách trả chung hay trả riêng ạ?"
+          },
+          {
+            "text": "You can pay by card at the table.",
+            "vi": "Quý khách có thể quẹt thẻ ngay tại bàn."
+          }
+        ],
+        "note_vi": "Nói ‘by card’ nhưng ‘in cash’ — người Việt hay nhầm thành ‘by cash’. Không thêm ‘the’: ‘by card’, không phải ‘by the card’."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Did you",
+        "after": "your meal?",
+        "vi": "Quý khách dùng bữa có ngon miệng không ạ?",
+        "options": [
+          "enjoy",
+          "enjoyed",
+          "enjoying",
+          "enjoys"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Would you like to pay by card or",
+        "after": "cash?",
+        "vi": "Quý khách muốn trả bằng thẻ hay tiền mặt ạ?",
+        "options": [
+          "by",
+          "with",
+          "in",
+          "on"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Quý khách dùng bữa có ngon miệng không ạ?",
+        "tokens": [
+          "enjoy",
+          "Did",
+          "meal?",
+          "you",
+          "your"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Paying the bill",
+        "lines": [
+          {
+            "speaker": "Anna",
+            "text": "Excuse me, could we have the bill, please?",
+            "vi": "Bạn ơi, cho chúng tôi xin hóa đơn nhé?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Of course. Did you enjoy your meal?",
+            "vi": "Dạ vâng. Quý khách dùng bữa có ngon miệng không ạ?"
+          },
+          {
+            "speaker": "Anna",
+            "text": "Yes, it was delicious. Can we split the bill? There are three of us.",
+            "vi": "Có, ngon lắm. Chúng tôi chia hóa đơn được không? Chúng tôi có ba người."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Sure. Would you like to split it equally?",
+            "vi": "Được ạ. Quý khách muốn chia đều phải không ạ?"
+          },
+          {
+            "speaker": "Anna",
+            "text": "Yes, please.",
+            "vi": "Đúng rồi."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "The total is ninety dollars, so that's thirty dollars each.",
+            "vi": "Tổng cộng là chín mươi đô, vậy mỗi người ba mươi đô ạ."
+          },
+          {
+            "speaker": "Anna",
+            "text": "Great. I'll pay in cash, and my friends will pay by card.",
+            "vi": "Được. Tôi trả tiền mặt, còn hai bạn tôi trả bằng thẻ."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "No problem. I'll bring the card machine.",
+            "vi": "Không vấn đề gì ạ. Tôi sẽ mang máy quẹt thẻ đến."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Có mấy người chia hóa đơn?",
+            "options": [
+              "Hai",
+              "Ba",
+              "Bốn"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Mỗi người trả bao nhiêu?",
+            "options": [
+              "$30",
+              "$45",
+              "$90"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Anna trả bằng gì?",
+            "options": [
+              "Thẻ",
+              "Chuyển khoản",
+              "Tiền mặt"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách đưa 50 đô cho hóa đơn 42 đô. Bạn mang tiền thối và biên lai lại:",
+        "options": [
+          "Here's your bill.",
+          "Would you like to split the bill?",
+          "Here's your change and your receipt.",
+          "Did you enjoy your meal?"
+        ],
+        "answer": 2,
+        "explain_vi": "Đưa lại 8 đô tiền thối kèm biên lai; dùng ‘Here's your…’ khi trao đồ cho khách."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách để lại tiền boa trên bàn khi ra về. Bạn nói:",
+        "options": [
+          "Thank you very much. Have a great evening!",
+          "Is that all?",
+          "Here's your change.",
+          "Are you ready to order?"
+        ],
+        "answer": 0,
+        "explain_vi": "Cảm ơn và chúc khách buổi tối vui vẻ; không bình luận về số tiền boa."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "At the end of the meal",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Can we get the check, please?",
+              "vi": "Cho chúng tôi xin hóa đơn nhé?"
+            },
+            "options": [
+              "Sure. Are you ready to order?",
+              "Sure. How was everything?",
+              "Sure. Do you have a reservation?"
+            ],
+            "answer": 1,
+            "why_vi": "‘check’ là cách người Mỹ gọi hóa đơn. Khi mang hóa đơn, hỏi thăm bữa ăn là thói quen tốt."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "It was great, thanks. Can we pay separately?",
+              "vi": "Rất ngon, cảm ơn. Chúng tôi trả riêng được không?"
+            },
+            "options": [
+              "Of course. What did each of you have?",
+              "No, you have to pay together.",
+              "Would you like a dessert?"
+            ],
+            "answer": 0,
+            "why_vi": "Đồng ý và hỏi mỗi người đã dùng món gì để tách hóa đơn."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "I had the steak, and she had the fish.",
+              "vi": "Tôi ăn bít tết, còn cô ấy ăn cá."
+            },
+            "options": [
+              "The steak is very spicy.",
+              "OK. The steak is twenty-six dollars, and the fish is twenty-two.",
+              "How would you like your steak?"
+            ],
+            "answer": 1,
+            "why_vi": "Báo số tiền riêng của từng người."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "I'll pay by card.",
+              "vi": "Tôi sẽ trả bằng thẻ."
+            },
+            "options": [
+              "Here's your change.",
+              "By card? Are you sure?",
+              "Sure. Here's the card machine."
+            ],
+            "answer": 2,
+            "why_vi": "Đưa máy quẹt thẻ cho khách; ‘change’ chỉ dùng khi khách trả tiền mặt."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "receipt",
+        "answers": [
+          "receipt"
+        ],
+        "display": "receipt",
+        "hint_vi": "Có chữ p câm: r-e-c-e-i-p-t, đọc /rɪˈsiːt/."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Would you like to pay by card or in cash?",
+        "vi": "Quý khách muốn trả bằng thẻ hay tiền mặt ạ?"
+      }
+    ]
+  }
+]

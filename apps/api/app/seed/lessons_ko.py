@@ -1,0 +1,91 @@
+HOTEL_CHECKIN = {
+    "title": "Đón khách & làm thủ tục nhận phòng",
+    "objectives_vi": "Chào khách, hỏi đặt phòng, xin hộ chiếu và giao thẻ phòng bằng tiếng Hàn.",
+    "steps": [
+        {"id": "v1", "type": "vocab_card", "term": "예약", "reading": "yeyak", "meaning_vi": "đặt trước", "pos": "danh từ",
+         "example": {"text": "예약하셨어요?", "reading": "Yeyakhasyeosseoyo?", "vi": "Quý khách đã đặt phòng trước chưa ạ?"}},
+        {"id": "v2", "type": "vocab_card", "term": "여권", "reading": "yeogwon", "meaning_vi": "hộ chiếu", "pos": "danh từ",
+         "example": {"text": "여권 좀 보여 주시겠어요?", "reading": "Yeogwon jom boyeo jusigesseoyo?", "vi": "Quý khách cho tôi xem hộ chiếu được không ạ?"}},
+        {"id": "v3", "type": "vocab_card", "term": "체크인", "reading": "chekeuin", "meaning_vi": "nhận phòng (check-in)", "pos": "danh từ",
+         "example": {"text": "체크인하고 싶어요.", "reading": "Chekeuinhago sipeoyo.", "vi": "Tôi muốn nhận phòng."}},
+        {"id": "v4", "type": "vocab_card", "term": "객실", "reading": "gaeksil", "meaning_vi": "phòng (khách sạn)", "pos": "danh từ",
+         "example": {"text": "객실은 8층에 있습니다.", "reading": "Gaeksireun palcheunge itseumnida.", "vi": "Phòng ở tầng 8."}},
+        {"id": "v5", "type": "vocab_card", "term": "조식", "reading": "josik", "meaning_vi": "bữa sáng", "pos": "danh từ",
+         "example": {"text": "조식은 7시부터입니다.", "reading": "Josigeun ilgopsibuteoimnida.", "vi": "Bữa sáng bắt đầu từ 7 giờ."}},
+        {"id": "p1", "type": "pron_word", "text": "여권", "reading": "yeogwon", "vi": "hộ chiếu"},
+        {"id": "m1", "type": "match_pairs", "pairs": [
+            {"left": "예약", "right": "đặt trước"}, {"left": "여권", "right": "hộ chiếu"}, {"left": "체크인", "right": "nhận phòng"},
+            {"left": "객실", "right": "phòng khách sạn"}, {"left": "조식", "right": "bữa sáng"}]},
+        {"id": "l1", "type": "listen_choose", "audio_text": "여권", "options": ["hộ chiếu", "đặt trước", "bữa sáng", "nhận phòng"], "answer": 0},
+        {"id": "t1", "type": "tone_pick", "display": "Nghe và chọn chữ bạn nghe được", "audio_text": "방", "options": ["방", "빵", "팡"], "answer": 0,
+         "hint_vi": "ㅂ thường (gần 'b'), ㅃ căng (không bật hơi, cổ họng căng), ㅍ bật hơi mạnh."},
+        {"id": "g1", "type": "grammar_card", "pattern": "V-아/어 주세요", "reading": "-a/eo juseyo",
+         "usage_vi": "Xin hãy làm … (cho tôi). Cách đề nghị lịch sự, dùng nhiều ở quầy lễ tân.",
+         "examples": [
+             {"text": "잠시만 기다려 주세요.", "reading": "Jamsiman gidaryeo juseyo.", "vi": "Xin vui lòng chờ một chút."},
+             {"text": "여기에 서명해 주세요.", "reading": "Yeogie seomyeonghae juseyo.", "vi": "Xin ký vào đây."},
+             {"text": "여권을 보여 주세요.", "reading": "Yeogwoneul boyeo juseyo.", "vi": "Xin cho xem hộ chiếu."}]},
+        {"id": "f1", "type": "fill_blank", "before": "잠시만 기다려", "after": ".", "vi": "Xin vui lòng chờ một chút.", "options": ["주세요", "있어요", "입니다"], "answer": 0},
+        {"id": "a1", "type": "arrange", "vi": "Xin cho xem hộ chiếu.", "tokens": ["보여", "여권을", "주세요."], "answer": [1, 0, 2], "joiner": " "},
+        {"id": "d1", "type": "listen_dialogue", "title": "Tại quầy lễ tân", "lines": [
+            {"speaker": "Lễ tân", "text": "안녕하세요. 예약하셨어요?", "reading": "Annyeonghaseyo. Yeyakhasyeosseoyo?", "vi": "Xin chào. Quý khách đã đặt phòng chưa ạ?"},
+            {"speaker": "Khách", "text": "네, 김민수로 예약했어요.", "reading": "Ne, Gim Minsu-ro yeyakhaesseoyo.", "vi": "Vâng, tôi đặt tên Kim Min-su."},
+            {"speaker": "Lễ tân", "text": "여권 좀 보여 주시겠어요?", "reading": "Yeogwon jom boyeo jusigesseoyo?", "vi": "Quý khách cho tôi xem hộ chiếu được không ạ?"},
+            {"speaker": "Khách", "text": "여기 있어요.", "reading": "Yeogi isseoyo.", "vi": "Đây ạ."},
+            {"speaker": "Lễ tân", "text": "객실은 8층입니다. 여기 카드 키입니다.", "reading": "Gaeksireun palcheungimnida. Yeogi kadeu kiimnida.", "vi": "Phòng ở tầng 8. Đây là thẻ phòng."}],
+         "questions": [
+             {"q": "Khách đặt phòng dưới tên gì?", "options": ["Kim Min-su", "Lee Min-su", "Kim Ji-eun"], "answer": 0},
+             {"q": "Phòng ở tầng mấy?", "options": ["Tầng 3", "Tầng 8", "Tầng 10"], "answer": 1}]},
+        {"id": "s1", "type": "situation_choice", "prompt_vi": "Khách hỏi ăn sáng ở đâu. Bạn trả lời:",
+         "options": ["조식은 2층 식당에서 드실 수 있습니다.", "여권을 보여 주세요.", "체크인하고 싶어요."], "answer": 0,
+         "explain_vi": "Quý khách có thể dùng bữa sáng tại nhà hàng tầng 2."},
+        {"id": "c1", "type": "convo_choice", "title": "Khách muốn đổi phòng", "role_vi": "Bạn là lễ tân", "turns": [
+            {"partner": {"speaker": "Khách", "text": "방을 바꾸고 싶어요.", "reading": "Bangeul bakkugo sipeoyo.", "vi": "Tôi muốn đổi phòng."},
+             "options": ["네, 무슨 문제가 있으세요?", "여기 카드 키입니다.", "조식은 7시부터입니다."], "answer": 0},
+            {"partner": {"speaker": "Khách", "text": "방이 너무 시끄러워요.", "reading": "Bangi neomu sikkeureowoyo.", "vi": "Phòng ồn quá."},
+             "options": ["죄송합니다. 조용한 방으로 바꿔 드릴게요.", "안녕하세요.", "여권 좀 보여 주시겠어요?"], "answer": 0},
+            {"partner": {"speaker": "Khách", "text": "감사합니다!", "reading": "Gamsahamnida!", "vi": "Cảm ơn!"},
+             "options": ["별말씀을요. 새 카드 키입니다.", "예약하셨어요?", "체크인하고 싶어요."], "answer": 0}]},
+        {"id": "dc1", "type": "dictation", "audio_text": "여권", "answers": ["여권", "yeogwon"], "display": "여권 (yeogwon)"},
+        {"id": "ps1", "type": "pron_sentence", "text": "여권 좀 보여 주시겠어요?", "reading": "Yeogwon jom boyeo jusigesseoyo?", "vi": "Quý khách cho tôi xem hộ chiếu được không ạ?"},
+    ],
+}
+
+GREETINGS = {
+    "title": "Chào hỏi & giới thiệu bản thân",
+    "objectives_vi": "Chào, cảm ơn, xin lỗi, tạm biệt và giới thiệu bản thân bằng tiếng Hàn.",
+    "steps": [
+        {"id": "v1", "type": "vocab_card", "term": "안녕하세요", "reading": "annyeonghaseyo", "meaning_vi": "xin chào", "pos": "câu chào",
+         "example": {"text": "안녕하세요, 저는 민수입니다.", "reading": "Annyeonghaseyo, jeoneun Minsuimnida.", "vi": "Xin chào, tôi là Min-su."}},
+        {"id": "v2", "type": "vocab_card", "term": "감사합니다", "reading": "gamsahamnida", "meaning_vi": "cảm ơn", "pos": "câu cảm ơn",
+         "example": {"text": "도와주셔서 감사합니다.", "reading": "Dowajusyeoseo gamsahamnida.", "vi": "Cảm ơn vì đã giúp đỡ."}},
+        {"id": "v3", "type": "vocab_card", "term": "죄송합니다", "reading": "joesonghamnida", "meaning_vi": "xin lỗi (trang trọng)", "pos": "câu xin lỗi",
+         "example": {"text": "늦어서 죄송합니다.", "reading": "Neujeoseo joesonghamnida.", "vi": "Xin lỗi vì tôi đến muộn."}},
+        {"id": "v4", "type": "vocab_card", "term": "안녕히 가세요", "reading": "annyeonghi gaseyo", "meaning_vi": "tạm biệt (nói với người ra về)", "pos": "câu chào",
+         "example": {"text": "안녕히 가세요. 내일 봬요.", "reading": "Annyeonghi gaseyo. Naeil bwaeyo.", "vi": "Tạm biệt. Hẹn gặp ngày mai."}},
+        {"id": "m1", "type": "match_pairs", "pairs": [
+            {"left": "안녕하세요", "right": "xin chào"}, {"left": "감사합니다", "right": "cảm ơn"}, {"left": "죄송합니다", "right": "xin lỗi"},
+            {"left": "안녕히 가세요", "right": "tạm biệt"}]},
+        {"id": "l1", "type": "listen_choose", "audio_text": "감사합니다", "options": ["xin lỗi", "cảm ơn", "tạm biệt"], "answer": 1},
+        {"id": "t1", "type": "tone_pick", "display": "Nghe và chọn chữ bạn nghe được", "audio_text": "달", "options": ["달", "딸", "탈"], "answer": 0,
+         "hint_vi": "ㄷ thường, ㄸ căng, ㅌ bật hơi."},
+        {"id": "p1", "type": "pron_word", "text": "감사합니다", "reading": "gamsahamnida", "vi": "cảm ơn"},
+        {"id": "g1", "type": "grammar_card", "pattern": "N입니다 / N이에요·예요", "reading": "imnida / ieyo·yeyo",
+         "usage_vi": "'Là N'. 입니다 trang trọng (công việc), 이에요/예요 thân mật lịch sự.",
+         "examples": [
+             {"text": "저는 민수입니다.", "reading": "Jeoneun Minsuimnida.", "vi": "Tôi là Min-su."},
+             {"text": "저는 베트남 사람이에요.", "reading": "Jeoneun beteunam saramieyo.", "vi": "Tôi là người Việt Nam."}]},
+        {"id": "f1", "type": "fill_blank", "before": "저는 민수", "after": ".", "vi": "Tôi là Min-su.", "options": ["입니다", "주세요", "있어요"], "answer": 0},
+        {"id": "a1", "type": "arrange", "vi": "Tôi là người Việt Nam.", "tokens": ["사람입니다.", "저는", "베트남"], "answer": [1, 2, 0], "joiner": " "},
+        {"id": "s1", "type": "situation_choice", "prompt_vi": "Bạn đến họp muộn. Bạn nói:", "options": ["늦어서 죄송합니다.", "감사합니다.", "안녕히 가세요."], "answer": 0},
+        {"id": "c1", "type": "convo_choice", "title": "Lần đầu gặp đồng nghiệp", "role_vi": "Bạn là Min-su", "turns": [
+            {"partner": {"speaker": "Ji-eun", "text": "처음 뵙겠습니다. 저는 이지은입니다.", "reading": "Cheoeum boepgetseumnida. Jeoneun Ijieunimnida.", "vi": "Rất hân hạnh được gặp. Tôi là Lee Ji-eun."},
+             "options": ["반갑습니다. 저는 민수입니다.", "죄송합니다.", "안녕히 가세요."], "answer": 0},
+            {"partner": {"speaker": "Ji-eun", "text": "어느 나라 사람이에요?", "reading": "Eoneu nara saramieyo?", "vi": "Bạn là người nước nào?"},
+             "options": ["베트남 사람이에요.", "감사합니다.", "여권을 보여 주세요."], "answer": 0}]},
+        {"id": "dc1", "type": "dictation", "audio_text": "감사합니다", "answers": ["감사합니다", "gamsahamnida"], "display": "감사합니다 (gamsahamnida)"},
+        {"id": "ps1", "type": "pron_sentence", "text": "저는 베트남 사람이에요.", "reading": "Jeoneun beteunam saramieyo.", "vi": "Tôi là người Việt Nam."},
+    ],
+}
+
+LESSONS = {"hotel": [HOTEL_CHECKIN], "comm": [GREETINGS]}

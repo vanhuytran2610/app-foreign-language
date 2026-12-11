@@ -1,0 +1,1730 @@
+[
+  {
+    "title": "Dị ứng & yêu cầu ăn kiêng",
+    "objectives_vi": "Hỏi khách về dị ứng thực phẩm, giải thích thành phần món, đề xuất thay đổi món cho người ăn chay, không ăn gluten hoặc dị ứng và báo cho bếp chính xác.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "allergic to",
+        "reading": "/əˈlɜːrdʒɪk tuː/",
+        "meaning_vi": "bị dị ứng với",
+        "pos": "cụm tính từ",
+        "example": {
+          "text": "Is anyone at the table allergic to nuts?",
+          "vi": "Có ai trong bàn bị dị ứng với các loại hạt không ạ?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "ingredient",
+        "reading": "/ɪnˈɡriːdiənt/",
+        "meaning_vi": "nguyên liệu, thành phần",
+        "pos": "danh từ",
+        "example": {
+          "text": "Let me check the ingredients with the chef.",
+          "vi": "Để tôi kiểm tra lại thành phần với bếp trưởng ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "contain",
+        "reading": "/kənˈteɪn/",
+        "meaning_vi": "chứa, có (thành phần)",
+        "pos": "động từ",
+        "example": {
+          "text": "I'm afraid this sauce contains peanuts.",
+          "vi": "Rất tiếc, nước sốt này có đậu phộng ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "vegetarian",
+        "reading": "/ˌvedʒəˈteriən/",
+        "meaning_vi": "người ăn chay; (món) chay",
+        "pos": "danh từ / tính từ",
+        "example": {
+          "text": "We have four vegetarian dishes on the menu.",
+          "vi": "Thực đơn của chúng tôi có bốn món chay."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "gluten-free",
+        "reading": "/ˈɡluːtn friː/",
+        "meaning_vi": "không chứa gluten (chất có trong lúa mì)",
+        "pos": "tính từ",
+        "example": {
+          "text": "Our pasta isn't gluten-free, but the rice noodles are.",
+          "vi": "Mì Ý của chúng tôi có gluten, nhưng bánh phở thì không."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "dairy",
+        "reading": "/ˈderi/",
+        "meaning_vi": "sữa và các sản phẩm từ sữa",
+        "pos": "danh từ",
+        "example": {
+          "text": "This dessert contains dairy: milk, butter and cream.",
+          "vi": "Món tráng miệng này có sữa: sữa tươi, bơ và kem."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "shellfish",
+        "reading": "/ˈʃelfɪʃ/",
+        "meaning_vi": "hải sản có vỏ (tôm, cua, sò…)",
+        "pos": "danh từ",
+        "example": {
+          "text": "The fried rice has shrimp in it, so it isn't safe for guests with a shellfish allergy.",
+          "vi": "Cơm chiên có tôm nên không an toàn cho khách dị ứng hải sản có vỏ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "allergic",
+        "reading": "/əˈlɜːrdʒɪk/",
+        "vi": "bị dị ứng"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "allergic to",
+            "right": "bị dị ứng với"
+          },
+          {
+            "left": "ingredient",
+            "right": "nguyên liệu"
+          },
+          {
+            "left": "contain",
+            "right": "chứa"
+          },
+          {
+            "left": "vegetarian",
+            "right": "người ăn chay"
+          },
+          {
+            "left": "gluten-free",
+            "right": "không chứa gluten"
+          },
+          {
+            "left": "dairy",
+            "right": "các sản phẩm từ sữa"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Does this dish contain nuts?",
+        "options": [
+          "Món này có chứa các loại hạt không?",
+          "Món này có cay không?",
+          "Món này có chứa sữa không?",
+          "Món này có hợp với người ăn chay không?"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "dairy",
+        "options": [
+          "diary",
+          "dairy",
+          "daily"
+        ],
+        "answer": 1,
+        "hint_vi": "dairy /ˈderi/ (sản phẩm từ sữa) có âm đầu ‘de’, 2 âm tiết; diary /ˈdaɪəri/ (nhật ký) có âm ‘ai’, 3 âm tiết; daily /ˈdeɪli/ (hằng ngày) có âm ‘ây’ và âm l."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "If + hiện tại đơn, … will / can + động từ",
+        "usage_vi": "Câu điều kiện loại 1: nói về điều sẽ xảy ra hoặc điều nhà hàng có thể làm nếu khách có nhu cầu.",
+        "examples": [
+          {
+            "text": "If you're allergic to peanuts, the chef will prepare your dish separately.",
+            "vi": "Nếu quý khách dị ứng đậu phộng, bếp sẽ chế biến món của quý khách riêng."
+          },
+          {
+            "text": "If you like, we can make it without cheese.",
+            "vi": "Nếu quý khách muốn, chúng tôi có thể làm món này không có phô mai."
+          },
+          {
+            "text": "If you have any allergies, please let us know.",
+            "vi": "Nếu quý khách có dị ứng gì, xin vui lòng báo cho chúng tôi."
+          }
+        ],
+        "note_vi": "Mệnh đề ‘If’ dùng hiện tại đơn, không dùng ‘will’: không nói ‘If you will be allergic…’. Với dị ứng, tuyệt đối không đoán; không chắc thì hỏi bếp."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "without + danh từ / with … instead of …",
+        "usage_vi": "Đề xuất bỏ bớt hoặc thay thế nguyên liệu trong món.",
+        "examples": [
+          {
+            "text": "We can make the salad without cheese.",
+            "vi": "Chúng tôi có thể làm salad không có phô mai."
+          },
+          {
+            "text": "We can use tofu instead of chicken.",
+            "vi": "Chúng tôi có thể dùng đậu phụ thay cho thịt gà."
+          },
+          {
+            "text": "Would you like it with rice instead of noodles?",
+            "vi": "Quý khách có muốn đổi sang cơm thay cho mì không ạ?"
+          }
+        ],
+        "note_vi": "Sau ‘without’ và ‘instead of’ là danh từ hoặc V-ing. Không nói ‘instead chicken’ — luôn cần ‘of’."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "If you",
+        "after": "allergic to nuts, please tell your server.",
+        "vi": "Nếu quý khách dị ứng với các loại hạt, vui lòng báo cho nhân viên phục vụ.",
+        "options": [
+          "will be",
+          "be",
+          "are"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "We can use tofu",
+        "after": "chicken.",
+        "vi": "Chúng tôi có thể dùng đậu phụ thay cho thịt gà.",
+        "options": [
+          "instead of",
+          "without",
+          "except",
+          "replace"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Nếu quý khách muốn, chúng tôi có thể làm món này không có phô mai.",
+        "tokens": [
+          "we can",
+          "If you like,",
+          "without cheese.",
+          "make it"
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "A guest with a peanut allergy",
+        "lines": [
+          {
+            "speaker": "Server",
+            "text": "Before you order, does anyone have any food allergies?",
+            "vi": "Trước khi gọi món, có ai trong bàn bị dị ứng thực phẩm không ạ?"
+          },
+          {
+            "speaker": "Rachel",
+            "text": "Yes, I'm allergic to peanuts. Does the chicken salad contain them?",
+            "vi": "Có, tôi dị ứng đậu phộng. Món salad gà có đậu phộng không?"
+          },
+          {
+            "speaker": "Server",
+            "text": "I'm afraid it does. It's topped with crushed peanuts.",
+            "vi": "Rất tiếc là có ạ. Món này rắc đậu phộng giã lên trên."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "Can the chef make it without them?",
+            "vi": "Bếp làm món đó không có đậu phộng được không?"
+          },
+          {
+            "speaker": "Server",
+            "text": "The dressing is also made with peanut oil, so I wouldn't recommend it.",
+            "vi": "Nước trộn cũng được làm từ dầu đậu phộng, nên tôi không khuyên quý khách dùng món này."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "OK. What do you suggest, then?",
+            "vi": "Vậy bạn gợi ý món gì?"
+          },
+          {
+            "speaker": "Server",
+            "text": "The grilled fish doesn't contain any nuts. If you like, the chef will cook it in a separate pan.",
+            "vi": "Món cá nướng không có loại hạt nào. Nếu quý khách muốn, bếp sẽ nấu riêng bằng chảo khác."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "Perfect. And my husband is vegetarian. What can he have?",
+            "vi": "Tuyệt. Còn chồng tôi ăn chay. Anh ấy dùng được món gì?"
+          },
+          {
+            "speaker": "Server",
+            "text": "I'd recommend the vegetable curry. It's made with tofu and coconut milk.",
+            "vi": "Tôi gợi ý món cà ri rau củ. Món này làm từ đậu phụ và nước cốt dừa."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Rachel bị dị ứng với gì?",
+            "options": [
+              "Hải sản có vỏ",
+              "Đậu phộng",
+              "Sữa"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vì sao nhân viên không khuyên Rachel dùng salad gà?",
+            "options": [
+              "Nước trộn làm từ dầu đậu phộng",
+              "Salad rất cay",
+              "Bếp đã hết nguyên liệu"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Chồng của Rachel có thể dùng món gì?",
+            "options": [
+              "Cá nướng",
+              "Salad gà",
+              "Cà ri rau củ"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi món tráng miệng có sữa không. Bạn không chắc chắn. Bạn nói:",
+        "options": [
+          "No, it doesn't. Don't worry.",
+          "I'm not sure. Let me check with the chef.",
+          "Yes, it's gluten-free.",
+          "It's very sweet."
+        ],
+        "answer": 1,
+        "explain_vi": "Với dị ứng, không bao giờ đoán. Thừa nhận chưa chắc và hỏi bếp là cách làm đúng và an toàn."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách ăn chay hỏi món mì xào rau có nêm dầu hào không. Bếp có dùng dầu hào. Bạn trả lời:",
+        "options": [
+          "Yes, it's completely vegetarian.",
+          "Oyster sauce is very healthy.",
+          "It's a little salty, but it's good.",
+          "I'm afraid it contains oyster sauce, but we can make it with soy sauce instead."
+        ],
+        "answer": 3,
+        "explain_vi": "Nói thật rằng món có dầu hào (không chay), rồi đưa ra giải pháp thay thế bằng nước tương."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A gluten-free request",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Hi, I have celiac disease, so I can't eat any gluten.",
+              "vi": "Chào bạn, tôi bị bệnh celiac nên không ăn được chút gluten nào."
+            },
+            "options": [
+              "No problem, a little gluten is OK.",
+              "Thank you for letting me know. I'll show you our gluten-free options.",
+              "Then you can't eat here."
+            ],
+            "answer": 1,
+            "why_vi": "Cảm ơn khách đã báo trước và chủ động giới thiệu các món phù hợp."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Is the fried chicken gluten-free?",
+              "vi": "Gà chiên có chứa gluten không?"
+            },
+            "options": [
+              "I'm afraid not. It's coated in wheat flour.",
+              "Yes, probably.",
+              "It's very popular."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời chính xác lý do: lớp bột chiên làm từ bột mì. ‘Probably’ là đoán — rất nguy hiểm."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "What about the beef pho?",
+              "vi": "Thế còn phở bò thì sao?"
+            },
+            "options": [
+              "Pho is a Vietnamese dish.",
+              "Yes, everything with beef is gluten-free.",
+              "The rice noodles are gluten-free, but I'll check whether the broth contains soy sauce."
+            ],
+            "answer": 2,
+            "why_vi": "Bánh phở làm từ gạo, nhưng nước tương thường có lúa mì nên cần kiểm tra lại với bếp."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Thank you. Please make sure the kitchen knows.",
+              "vi": "Cảm ơn bạn. Nhờ bạn báo kỹ cho bếp nhé."
+            },
+            "options": [
+              "Of course. I'll mark it as gluten-free on the ticket and tell the chef myself.",
+              "Don't worry, they always know.",
+              "Would you like to split the bill?"
+            ],
+            "answer": 0,
+            "why_vi": "Ghi rõ trên phiếu order và báo trực tiếp cho bếp là quy trình chuẩn."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "gluten-free",
+        "answers": [
+          "gluten-free",
+          "gluten free"
+        ],
+        "display": "gluten-free",
+        "hint_vi": "gluten (g-l-u-t-e-n) + free, nối bằng dấu gạch ngang."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Do you have any food allergies I should know about?",
+        "vi": "Quý khách có dị ứng thực phẩm nào tôi cần biết không ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Giới thiệu đồ uống & rượu vang",
+    "objectives_vi": "Giới thiệu danh sách rượu vang và đồ uống, so sánh các loại vang, gợi ý vang hợp với món ăn và nhận order đồ uống.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "wine list",
+        "reading": "/ˈwaɪn lɪst/",
+        "meaning_vi": "danh sách rượu vang",
+        "pos": "danh từ",
+        "example": {
+          "text": "Here's our wine list. The house wines are on the first page.",
+          "vi": "Đây là danh sách rượu vang. Vang của nhà hàng ở trang đầu ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "by the glass",
+        "reading": "/baɪ ðə ɡlæs/",
+        "meaning_vi": "bán theo ly",
+        "pos": "cụm từ",
+        "example": {
+          "text": "All our house wines are available by the glass.",
+          "vi": "Tất cả vang của nhà hàng đều có bán theo ly."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "dry",
+        "reading": "/draɪ/",
+        "meaning_vi": "(rượu vang) khô, không ngọt",
+        "pos": "tính từ",
+        "example": {
+          "text": "This white wine is dry and crisp.",
+          "vi": "Vang trắng này khô và có vị tươi mát."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "full-bodied",
+        "reading": "/ˌfʊl ˈbɑːdid/",
+        "meaning_vi": "(rượu vang) đậm đà, nhiều tầng vị",
+        "pos": "tính từ",
+        "example": {
+          "text": "The Cabernet is full-bodied, so it's perfect with red meat.",
+          "vi": "Vang Cabernet đậm đà nên rất hợp với thịt đỏ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "sparkling",
+        "reading": "/ˈspɑːrklɪŋ/",
+        "meaning_vi": "có ga, sủi bọt",
+        "pos": "tính từ",
+        "example": {
+          "text": "Would you like still or sparkling water?",
+          "vi": "Quý khách dùng nước suối không ga hay có ga ạ?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "go well with",
+        "reading": "/ɡoʊ wel wɪð/",
+        "meaning_vi": "hợp với (món ăn)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "This red goes well with the steak.",
+          "vi": "Vang đỏ này rất hợp với bít tết."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "house wine",
+        "reading": "/ˈhaʊs waɪn/",
+        "meaning_vi": "vang của nhà hàng (loại phổ thông, giá mềm)",
+        "pos": "danh từ",
+        "example": {
+          "text": "The house wine is nine dollars a glass.",
+          "vi": "Vang của nhà hàng giá chín đô một ly."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "sparkling",
+        "reading": "/ˈspɑːrklɪŋ/",
+        "vi": "có ga, sủi bọt"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "wine list",
+            "right": "danh sách rượu vang"
+          },
+          {
+            "left": "by the glass",
+            "right": "bán theo ly"
+          },
+          {
+            "left": "dry",
+            "right": "không ngọt (rượu)"
+          },
+          {
+            "left": "full-bodied",
+            "right": "đậm đà"
+          },
+          {
+            "left": "sparkling",
+            "right": "có ga"
+          },
+          {
+            "left": "go well with",
+            "right": "hợp với"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Would you like still or sparkling water?",
+        "options": [
+          "Quý khách dùng nước lọc hay nước ép ạ?",
+          "Quý khách dùng nước suối không ga hay có ga ạ?",
+          "Quý khách dùng vang đỏ hay vang trắng ạ?",
+          "Quý khách dùng nước nóng hay nước lạnh ạ?"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "wine",
+        "options": [
+          "vine",
+          "wine"
+        ],
+        "answer": 1,
+        "hint_vi": "wine /waɪn/: tròn môi như sắp nói ‘u’, răng không chạm môi; vine /vaɪn/: răng trên chạm nhẹ môi dưới và rung. Người Việt hay đọc wine thành ‘vai’."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Have you tried …? / We've just added … (hiện tại hoàn thành)",
+        "usage_vi": "Hỏi khách đã từng thử đồ uống nào chưa, hoặc giới thiệu thứ vừa mới có.",
+        "examples": [
+          {
+            "text": "Have you tried our house red?",
+            "vi": "Quý khách đã thử vang đỏ của nhà hàng chưa ạ?"
+          },
+          {
+            "text": "We've just added a new rosé to the list.",
+            "vi": "Chúng tôi vừa thêm một loại vang hồng mới vào danh sách."
+          },
+          {
+            "text": "Have you decided on your drinks?",
+            "vi": "Quý khách đã chọn được đồ uống chưa ạ?"
+          }
+        ],
+        "note_vi": "Dùng ‘Have you tried…?’ khi không nói đến thời điểm cụ thể; ‘Did you try…?’ chỉ dùng khi có mốc thời gian (last night…). ‘just’ đứng giữa ‘have’ và V3."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "So sánh hơn: lighter / drier / sweeter than …; not as … as …",
+        "usage_vi": "So sánh các loại rượu, đồ uống để khách dễ chọn.",
+        "examples": [
+          {
+            "text": "The Pinot Noir is lighter than the Cabernet.",
+            "vi": "Vang Pinot Noir nhẹ hơn vang Cabernet."
+          },
+          {
+            "text": "This one is a bit sweeter than the Chardonnay.",
+            "vi": "Loại này ngọt hơn Chardonnay một chút."
+          },
+          {
+            "text": "The rosé isn't as dry as the Sauvignon Blanc.",
+            "vi": "Vang hồng không khô bằng Sauvignon Blanc."
+          }
+        ],
+        "note_vi": "Tính từ một âm tiết thêm -er (dry → drier, light → lighter); tính từ dài dùng ‘more’ (more expensive). Không nói ‘more drier’."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "you tried our house red?",
+        "vi": "Quý khách đã thử vang đỏ của nhà hàng chưa ạ?",
+        "options": [
+          "Did",
+          "Have",
+          "Are",
+          "Do"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "The Pinot Noir is",
+        "after": "than the Cabernet.",
+        "vi": "Vang Pinot Noir nhẹ hơn vang Cabernet.",
+        "options": [
+          "lightest",
+          "more light",
+          "lighter"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi vừa thêm một loại vang hồng mới vào danh sách.",
+        "tokens": [
+          "just added",
+          "We've",
+          "to the list.",
+          "a new rosé"
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Recommending wine",
+        "lines": [
+          {
+            "speaker": "Server",
+            "text": "Have you had a chance to look at the wine list?",
+            "vi": "Quý khách đã xem qua danh sách rượu vang chưa ạ?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Yes, but we're not sure. We're having the steak and the salmon.",
+            "vi": "Rồi, nhưng chúng tôi chưa chắc. Chúng tôi gọi bít tết và cá hồi."
+          },
+          {
+            "speaker": "Server",
+            "text": "Would you prefer a bottle, or wine by the glass?",
+            "vi": "Quý khách muốn gọi cả chai hay gọi theo ly ạ?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "By the glass, I think. My wife prefers white.",
+            "vi": "Chắc là theo ly. Vợ tôi thích vang trắng."
+          },
+          {
+            "speaker": "Server",
+            "text": "For the salmon, I'd suggest the Sauvignon Blanc. It's dry and fresh, and it goes well with fish.",
+            "vi": "Với cá hồi, tôi gợi ý Sauvignon Blanc. Vang này khô, tươi mát và hợp với cá."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Sounds good. And for me, with the steak?",
+            "vi": "Nghe hay đấy. Còn tôi, ăn với bít tết thì sao?"
+          },
+          {
+            "speaker": "Server",
+            "text": "The Cabernet is full-bodied, so it's perfect with red meat. If you prefer something lighter, the Pinot Noir is a good choice.",
+            "vi": "Cabernet đậm đà nên rất hợp với thịt đỏ. Nếu quý khách thích loại nhẹ hơn thì Pinot Noir là lựa chọn tốt."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Have you tried the Pinot Noir?",
+            "vi": "Bạn đã uống thử Pinot Noir chưa?"
+          },
+          {
+            "speaker": "Server",
+            "text": "Yes, I have. It's smooth and fruity, and it's a little cheaper: eleven dollars a glass.",
+            "vi": "Dạ rồi ạ. Vang này êm, thơm mùi trái cây và rẻ hơn một chút: mười một đô một ly."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Great, I'll have that, then.",
+            "vi": "Tuyệt, vậy tôi lấy loại đó."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách chọn gọi vang theo chai hay theo ly?",
+            "options": [
+              "Theo chai",
+              "Theo ly",
+              "Chưa quyết định"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Loại vang nào được gợi ý cho món cá hồi?",
+            "options": [
+              "Sauvignon Blanc",
+              "Cabernet",
+              "Pinot Noir"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Cuối cùng Daniel chọn vang gì?",
+            "options": [
+              "Cabernet",
+              "Sauvignon Blanc",
+              "Pinot Noir"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Một ly Pinot Noir giá bao nhiêu?",
+            "options": [
+              "$9",
+              "$11",
+              "$13"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi nhà hàng có bán vang theo ly không. Nhà hàng có bốn loại vang bán theo ly. Bạn trả lời:",
+        "options": [
+          "Sorry, the glasses are all dirty.",
+          "Yes, it goes well with fish.",
+          "Yes, we have four wines by the glass. They're on the first page.",
+          "Have you tried the beer?"
+        ],
+        "answer": 2,
+        "explain_vi": "Trả lời đúng câu hỏi và chỉ cho khách chỗ xem trong danh sách."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách gọi bít tết và muốn một ly vang đỏ đậm đà. Bạn gợi ý:",
+        "options": [
+          "I'd recommend the Cabernet. It's full-bodied and goes well with steak.",
+          "The sparkling water is very good.",
+          "The rosé is sweeter than the Cabernet.",
+          "We've just added a new beer."
+        ],
+        "answer": 0,
+        "explain_vi": "Gợi ý cụ thể một loại vang và nêu lý do: đậm đà, hợp với bít tết."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Taking a drinks order",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Could we have some water, please?",
+              "vi": "Cho chúng tôi ít nước nhé?"
+            },
+            "options": [
+              "Water is free here.",
+              "Of course. Still or sparkling?",
+              "Have you tried the water?"
+            ],
+            "answer": 1,
+            "why_vi": "Hỏi rõ khách muốn nước không ga hay có ga."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Sparkling, please. And do you have any non-alcoholic drinks?",
+              "vi": "Có ga nhé. Ở đây có đồ uống không cồn không?"
+            },
+            "options": [
+              "Yes, we have fresh juices and a few mocktails. The passion fruit soda is very refreshing.",
+              "No, this is a wine bar.",
+              "Yes, the Cabernet is full-bodied."
+            ],
+            "answer": 0,
+            "why_vi": "Liệt kê lựa chọn không cồn và gợi ý một món cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Have you tried the passion fruit soda?",
+              "vi": "Bạn uống thử soda chanh dây chưa?"
+            },
+            "options": [
+              "No, it's sparkling.",
+              "Yes, I tried it last year.",
+              "Yes, I have. It's sweet and a little sour, and really refreshing."
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời đúng thì (‘Yes, I have’) và mô tả vị để khách dễ quyết định."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Great, one of those, and a glass of house white for my friend.",
+              "vi": "Tuyệt, cho một ly đó và một ly vang trắng của nhà hàng cho bạn tôi."
+            },
+            "options": [
+              "Sorry, we only sell wine by the bottle.",
+              "Certainly. One passion fruit soda, one house white and a bottle of sparkling water.",
+              "Would you like to split the bill?"
+            ],
+            "answer": 1,
+            "why_vi": "Nhắc lại toàn bộ order đồ uống để xác nhận."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "by the glass",
+        "answers": [
+          "by the glass"
+        ],
+        "display": "by the glass",
+        "hint_vi": "Ba từ: by + the + glass."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Have you tried our house red? It goes very well with the steak.",
+        "vi": "Quý khách đã thử vang đỏ của nhà hàng chưa ạ? Vang này rất hợp với bít tết."
+      }
+    ]
+  },
+  {
+    "title": "Phối hợp giữa bếp & phục vụ",
+    "objectives_vi": "Trao đổi nhanh và rõ với bếp: hỏi tiến độ món, báo dị ứng trên phiếu order, nhận thông báo hết món và bưng món đúng lúc.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "ticket",
+        "reading": "/ˈtɪkɪt/",
+        "meaning_vi": "phiếu order (chuyển vào bếp)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Write the allergy at the top of the ticket.",
+          "vi": "Ghi phần dị ứng lên đầu phiếu order nhé."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "fire",
+        "reading": "/ˈfaɪər/",
+        "meaning_vi": "(bếp) bắt đầu nấu món",
+        "pos": "động từ",
+        "example": {
+          "text": "Table 12 has finished their starters. Fire the mains, please.",
+          "vi": "Bàn 12 ăn xong khai vị rồi. Bếp lên món chính nhé."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "the pass",
+        "reading": "/ðə pæs/",
+        "meaning_vi": "quầy ra món (giữa bếp và khu phục vụ)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Table 9's food is waiting on the pass.",
+          "vi": "Món của bàn 9 đang chờ trên quầy ra món."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "sold out",
+        "reading": "/soʊld aʊt/",
+        "meaning_vi": "hết món (dân bếp hay gọi là ‘86’)",
+        "pos": "cụm tính từ",
+        "example": {
+          "text": "The salmon is sold out tonight.",
+          "vi": "Tối nay cá hồi hết rồi."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "run food",
+        "reading": "/rʌn fuːd/",
+        "meaning_vi": "bưng món ra bàn",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Can you run food for table 7? I'm with a guest.",
+          "vi": "Bạn bưng món ra bàn 7 giúp mình được không? Mình đang tiếp khách."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "on hold",
+        "reading": "/ɑːn hoʊld/",
+        "meaning_vi": "tạm giữ, chưa làm",
+        "pos": "cụm từ",
+        "example": {
+          "text": "Keep table 4's mains on hold. They're still on their starters.",
+          "vi": "Giữ món chính bàn 4 lại đã. Họ vẫn đang ăn khai vị."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "heads-up",
+        "reading": "/ˈhedz ʌp/",
+        "meaning_vi": "lời báo trước, lưu ý",
+        "pos": "danh từ",
+        "example": {
+          "text": "Just a heads-up: we have a party of twenty arriving at eight.",
+          "vi": "Báo trước nhé: tám giờ có đoàn hai mươi người đến."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "ticket",
+        "reading": "/ˈtɪkɪt/",
+        "vi": "phiếu order"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "ticket",
+            "right": "phiếu order"
+          },
+          {
+            "left": "fire",
+            "right": "bắt đầu nấu món"
+          },
+          {
+            "left": "the pass",
+            "right": "quầy ra món"
+          },
+          {
+            "left": "sold out",
+            "right": "hết món"
+          },
+          {
+            "left": "run food",
+            "right": "bưng món ra bàn"
+          },
+          {
+            "left": "on hold",
+            "right": "tạm giữ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "The salmon is sold out.",
+        "options": [
+          "Cá hồi đã chín.",
+          "Cá hồi đang được nấu.",
+          "Cá hồi bị khách trả lại.",
+          "Cá hồi đã hết."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "pass",
+        "options": [
+          "path",
+          "past",
+          "pass"
+        ],
+        "answer": 2,
+        "hint_vi": "pass /pæs/ kết thúc bằng âm s xì nhẹ; path /pæθ/ kết thúc bằng θ (đầu lưỡi giữa hai hàm răng); past /pæst/ có thêm âm t ở cuối."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Has … gone out yet? / I've already … / It's just come up.",
+        "usage_vi": "Hiện tại hoàn thành với yet, already, just: hỏi và báo tiến độ món giữa bếp và phục vụ.",
+        "examples": [
+          {
+            "text": "Has table 5's order gone out yet?",
+            "vi": "Món của bàn 5 đã ra chưa?"
+          },
+          {
+            "text": "I've already told the chef about the allergy.",
+            "vi": "Mình đã báo bếp trưởng về vụ dị ứng rồi."
+          },
+          {
+            "text": "Table 9's steak has just come up.",
+            "vi": "Bít tết của bàn 9 vừa lên quầy ra món."
+          }
+        ],
+        "note_vi": "‘yet’ dùng trong câu hỏi và câu phủ định, đứng cuối câu. ‘already’ và ‘just’ đứng giữa have/has và V3. ‘come up’ ở đây là món vừa được đưa ra quầy."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Bị động: is being + V3 / has been + V3",
+        "usage_vi": "Nói về món ăn đang được làm hoặc đã được xử lý, khi món quan trọng hơn người làm.",
+        "examples": [
+          {
+            "text": "Your steak is being cooked right now.",
+            "vi": "Bít tết của quý khách đang được nấu ạ."
+          },
+          {
+            "text": "Table 6's order has been fired.",
+            "vi": "Món của bàn 6 đã được lên bếp."
+          },
+          {
+            "text": "The soup is being reheated.",
+            "vi": "Súp đang được hâm nóng lại."
+          }
+        ],
+        "note_vi": "Với khách, ‘Your main course is being prepared’ nghe chuyên nghiệp hơn ‘The chef is cooking it’. Đừng quên ‘being’: ‘is cooked now’ mang nghĩa khác."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "I've",
+        "after": "told the chef about the allergy.",
+        "vi": "Mình đã báo bếp trưởng về vụ dị ứng rồi.",
+        "options": [
+          "yet",
+          "already",
+          "still",
+          "ever"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Your steak is being",
+        "after": "right now.",
+        "vi": "Bít tết của quý khách đang được nấu ạ.",
+        "options": [
+          "cooking",
+          "cook",
+          "cooks",
+          "cooked"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Món của bàn 5 đã ra chưa?",
+        "tokens": [
+          "gone out",
+          "Has",
+          "yet?",
+          "table 5's order"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "At the pass",
+        "lines": [
+          {
+            "speaker": "Jake (server)",
+            "text": "Chef, has table 8's order gone out yet?",
+            "vi": "Anh bếp ơi, món bàn 8 ra chưa?"
+          },
+          {
+            "speaker": "Chef",
+            "text": "Not yet. The steaks are still on the grill. Two minutes.",
+            "vi": "Chưa. Bít tết vẫn đang trên vỉ. Hai phút nữa."
+          },
+          {
+            "speaker": "Jake (server)",
+            "text": "OK. Just a heads-up: the woman at table 8 is allergic to shellfish. It's on the ticket.",
+            "vi": "Ok. Lưu ý giúp em: chị ở bàn 8 dị ứng hải sản có vỏ. Em ghi trên phiếu rồi."
+          },
+          {
+            "speaker": "Chef",
+            "text": "Got it. Her dish is being cooked in a clean pan.",
+            "vi": "Biết rồi. Món của chị ấy đang được nấu bằng chảo sạch riêng."
+          },
+          {
+            "speaker": "Jake (server)",
+            "text": "Thanks. Also, table 3 has just sent back their soup. They said it was cold.",
+            "vi": "Cảm ơn anh. Còn nữa, bàn 3 vừa trả lại súp. Khách nói súp bị nguội."
+          },
+          {
+            "speaker": "Chef",
+            "text": "Sorry about that. A new one is being heated now.",
+            "vi": "Xin lỗi vụ đó. Đang hâm phần mới rồi."
+          },
+          {
+            "speaker": "Chef",
+            "text": "And tell your section the salmon is sold out.",
+            "vi": "Báo khu của em là cá hồi hết rồi nhé."
+          },
+          {
+            "speaker": "Jake (server)",
+            "text": "Will do. Is the lamb still available?",
+            "vi": "Dạ. Món cừu còn không anh?"
+          },
+          {
+            "speaker": "Chef",
+            "text": "Yes, we've got six left. Table 8's steaks are on the pass now. Run them, please.",
+            "vi": "Còn, còn sáu phần. Bít tết bàn 8 lên quầy rồi đấy. Bưng ra đi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao món của bàn 8 chưa ra lúc đầu?",
+            "options": [
+              "Bít tết vẫn đang nướng",
+              "Bếp làm mất phiếu order",
+              "Khách đổi món"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Khách ở bàn 8 dị ứng với gì?",
+            "options": [
+              "Đậu phộng",
+              "Hải sản có vỏ",
+              "Sữa"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Món nào đã hết?",
+            "options": [
+              "Cừu",
+              "Súp",
+              "Cá hồi"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bếp báo hết cá hồi. Bạn quay lại báo cho khách vừa gọi món cá hồi:",
+        "options": [
+          "The salmon is 86, sorry.",
+          "The chef doesn't want to cook salmon.",
+          "I'm sorry, the salmon is sold out tonight. May I recommend the grilled sea bass instead?",
+          "Your salmon is being cooked."
+        ],
+        "answer": 2,
+        "explain_vi": "Xin lỗi, báo hết món bằng từ khách hiểu (‘sold out’, không dùng tiếng lóng ‘86’) và gợi ý ngay món thay thế."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn vừa nhận order của khách dị ứng đậu phộng ở bàn 4 và muốn bếp đặc biệt chú ý. Bạn nói với bếp:",
+        "options": [
+          "Heads-up, Chef: table 4 has a peanut allergy. I've written it on the ticket.",
+          "Chef, table 4 is ready to pay.",
+          "Fire table 4's dessert.",
+          "The peanuts are sold out."
+        ],
+        "answer": 0,
+        "explain_vi": "Báo miệng trực tiếp kèm ghi trên phiếu — dị ứng cần được nhắc hai lần để chắc chắn."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Talking to the chef",
+        "role_vi": "Bạn là nhân viên phục vụ; người nói là bếp trưởng",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Chef",
+              "text": "Table 10's mains are ready. Who's running them?",
+              "vi": "Món chính bàn 10 xong rồi. Ai bưng ra đây?"
+            },
+            "options": [
+              "Table 10 is fully booked.",
+              "I'll run them now, Chef.",
+              "Have you tried the mains?"
+            ],
+            "answer": 1,
+            "why_vi": "Nhận việc ngay để món không bị nguội trên quầy."
+          },
+          {
+            "partner": {
+              "speaker": "Chef",
+              "text": "Wait. Does anyone at table 10 have allergies?",
+              "vi": "Khoan. Bàn 10 có ai dị ứng gì không?"
+            },
+            "options": [
+              "Yes, the guest in seat 2 is gluten-free. It's on the ticket.",
+              "I don't know. I didn't ask.",
+              "They've already paid."
+            ],
+            "answer": 0,
+            "why_vi": "Nhân viên phải nắm rõ dị ứng của từng ghế và thông tin phải có trên phiếu."
+          },
+          {
+            "partner": {
+              "speaker": "Chef",
+              "text": "Good. The gluten-free pasta is the one with the green flag.",
+              "vi": "Tốt. Đĩa mì không gluten là đĩa cắm cờ xanh."
+            },
+            "options": [
+              "Why is it green?",
+              "Is it sold out?",
+              "Got it. Green flag for seat 2."
+            ],
+            "answer": 2,
+            "why_vi": "Nhắc lại thông tin để xác nhận đã hiểu, tránh đặt nhầm đĩa."
+          },
+          {
+            "partner": {
+              "speaker": "Chef",
+              "text": "Also, we're 86 on the lamb. Let your tables know.",
+              "vi": "À, món cừu hết rồi. Báo các bàn của em nhé."
+            },
+            "options": [
+              "Will do. I'll tell my section.",
+              "The lamb is being cooked.",
+              "Has the lamb gone out yet?"
+            ],
+            "answer": 0,
+            "why_vi": "‘86’ là tiếng lóng trong bếp nghĩa là hết món. Bạn xác nhận sẽ báo cho khách trong khu mình phụ trách."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "sold out",
+        "answers": [
+          "sold out",
+          "sold-out"
+        ],
+        "display": "sold out",
+        "hint_vi": "sold (quá khứ của sell) + out."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Heads-up, Chef: table four has a nut allergy. It's on the ticket.",
+        "vi": "Anh bếp lưu ý: bàn 4 có khách dị ứng các loại hạt. Em đã ghi trên phiếu."
+      }
+    ]
+  },
+  {
+    "title": "Giới thiệu món Việt cho khách nước ngoài",
+    "objectives_vi": "Giải thích thành phần và cách chế biến các món Việt quen thuộc (phở, bún chả, gỏi cuốn, chả giò) và hướng dẫn khách nước ngoài cách ăn.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "broth",
+        "reading": "/brɔːθ/",
+        "meaning_vi": "nước dùng",
+        "pos": "danh từ",
+        "example": {
+          "text": "The broth is simmered for twelve hours.",
+          "vi": "Nước dùng được ninh trong mười hai tiếng."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "rice noodles",
+        "reading": "/raɪs ˈnuːdlz/",
+        "meaning_vi": "bánh phở, bún (sợi làm từ gạo)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Pho is made with flat rice noodles.",
+          "vi": "Phở được làm bằng sợi bánh phở dẹt."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "fresh herbs",
+        "reading": "/freʃ ɜːrbz/",
+        "meaning_vi": "rau thơm",
+        "pos": "danh từ",
+        "example": {
+          "text": "The fresh herbs on the side are basil, mint and cilantro.",
+          "vi": "Rau thơm ăn kèm gồm húng quế, bạc hà và ngò."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "fish sauce",
+        "reading": "/ˈfɪʃ sɔːs/",
+        "meaning_vi": "nước mắm",
+        "pos": "danh từ",
+        "example": {
+          "text": "Fish sauce is used in almost every Vietnamese dish.",
+          "vi": "Nước mắm được dùng trong gần như mọi món Việt."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "spring rolls",
+        "reading": "/ˈsprɪŋ roʊlz/",
+        "meaning_vi": "chả giò (fried spring rolls) / gỏi cuốn (fresh spring rolls)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Fresh spring rolls are wrapped in rice paper and served cold.",
+          "vi": "Gỏi cuốn được cuốn bằng bánh tráng và ăn nguội."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "dipping sauce",
+        "reading": "/ˈdɪpɪŋ sɔːs/",
+        "meaning_vi": "nước chấm",
+        "pos": "danh từ",
+        "example": {
+          "text": "The fried spring rolls come with a sweet fish sauce dip.",
+          "vi": "Chả giò ăn kèm nước mắm chua ngọt."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "herbs",
+        "reading": "/ɜːrbz/",
+        "vi": "rau thơm, thảo mộc"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "broth",
+            "right": "nước dùng"
+          },
+          {
+            "left": "rice noodles",
+            "right": "bánh phở, bún"
+          },
+          {
+            "left": "fresh herbs",
+            "right": "rau thơm"
+          },
+          {
+            "left": "fish sauce",
+            "right": "nước mắm"
+          },
+          {
+            "left": "spring rolls",
+            "right": "chả giò, gỏi cuốn"
+          },
+          {
+            "left": "dipping sauce",
+            "right": "nước chấm"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "The broth is simmered for twelve hours.",
+        "options": [
+          "Nước dùng được nêm bằng nước mắm.",
+          "Nước dùng được ăn kèm rau thơm.",
+          "Nước dùng được ninh trong mười hai tiếng.",
+          "Nước dùng được nấu từ xương gà."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "dipping sauce",
+        "options": [
+          "nước dùng",
+          "nước chấm",
+          "nước mắm",
+          "nước cốt dừa"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "broth",
+        "options": [
+          "broth",
+          "brought"
+        ],
+        "answer": 0,
+        "hint_vi": "broth /brɔːθ/ kết thúc bằng θ: đưa đầu lưỡi ra giữa hai hàm răng và thổi hơi; brought /brɔːt/ kết thúc bằng t, đầu lưỡi chạm lợi trên rồi bật."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Bị động: is made with / is served with / is eaten with",
+        "usage_vi": "Giới thiệu món được làm từ gì, ăn kèm gì, ăn bằng cách nào.",
+        "examples": [
+          {
+            "text": "Pho is made with rice noodles and beef or chicken broth.",
+            "vi": "Phở được làm từ bánh phở và nước dùng bò hoặc gà."
+          },
+          {
+            "text": "Bun cha is served with grilled pork, rice noodles and herbs.",
+            "vi": "Bún chả được dọn kèm thịt heo nướng, bún và rau thơm."
+          },
+          {
+            "text": "Banh xeo is eaten with lettuce and dipping sauce.",
+            "vi": "Bánh xèo được ăn kèm xà lách và nước chấm."
+          }
+        ],
+        "note_vi": "Bị động = be + V3. Người Việt hay quên ‘is/are’: ‘Pho made with…’ là sai. Tên món Việt viết không dấu trong câu tiếng Anh và đọc gần giống tiếng Việt."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "First, … Then, … Finally, … (+ if you like)",
+        "usage_vi": "Hướng dẫn khách cách ăn món theo từng bước.",
+        "examples": [
+          {
+            "text": "First, add some herbs and bean sprouts to your bowl.",
+            "vi": "Đầu tiên, quý khách cho ít rau thơm và giá vào tô."
+          },
+          {
+            "text": "Then, squeeze in some lime.",
+            "vi": "Sau đó, vắt thêm chút chanh."
+          },
+          {
+            "text": "Finally, add some chili if you like it spicy.",
+            "vi": "Cuối cùng, thêm ớt nếu quý khách thích ăn cay."
+          }
+        ],
+        "note_vi": "Câu hướng dẫn dùng động từ nguyên mẫu ở đầu câu. Thêm ‘if you like’ hoặc ‘you can…’ để không áp đặt khách."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Bun cha",
+        "after": "served with grilled pork and rice noodles.",
+        "vi": "Bún chả được dọn kèm thịt heo nướng và bún.",
+        "options": [
+          "has",
+          "is",
+          "does"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Pho is made",
+        "after": "beef broth and flat rice noodles.",
+        "vi": "Phở được làm từ nước dùng bò và sợi bánh phở dẹt.",
+        "options": [
+          "by",
+          "for",
+          "with",
+          "of"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Gỏi cuốn được ăn kèm tương đậu phộng.",
+        "tokens": [
+          "are served",
+          "Fresh spring rolls",
+          "peanut dipping sauce.",
+          "with"
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Explaining pho",
+        "lines": [
+          {
+            "speaker": "Olivia",
+            "text": "It's my first time in Vietnam. What's pho, exactly?",
+            "vi": "Đây là lần đầu tôi đến Việt Nam. Phở chính xác là món gì vậy?"
+          },
+          {
+            "speaker": "Server",
+            "text": "It's a noodle soup. It's made with flat rice noodles and a beef or chicken broth.",
+            "vi": "Đó là món nước có sợi. Phở làm từ bánh phở dẹt và nước dùng bò hoặc gà."
+          },
+          {
+            "speaker": "Olivia",
+            "text": "How long is the broth cooked?",
+            "vi": "Nước dùng được nấu bao lâu?"
+          },
+          {
+            "speaker": "Server",
+            "text": "Our beef broth is simmered for about twelve hours with beef bones, star anise and cinnamon.",
+            "vi": "Nước dùng bò của chúng tôi được ninh khoảng mười hai tiếng với xương bò, hoa hồi và quế."
+          },
+          {
+            "speaker": "Olivia",
+            "text": "Wow. And what are all these greens?",
+            "vi": "Ồ. Còn đĩa rau này là gì vậy?"
+          },
+          {
+            "speaker": "Server",
+            "text": "That's basil, cilantro and bean sprouts. You can add as much as you like.",
+            "vi": "Đó là húng quế, ngò và giá. Quý khách thích bao nhiêu thì cho bấy nhiêu."
+          },
+          {
+            "speaker": "Olivia",
+            "text": "Is it spicy?",
+            "vi": "Có cay không?"
+          },
+          {
+            "speaker": "Server",
+            "text": "Not at all. But if you like it spicy, you can add fresh chili or chili sauce.",
+            "vi": "Không cay chút nào. Nhưng nếu thích cay, quý khách có thể thêm ớt tươi hoặc tương ớt."
+          },
+          {
+            "speaker": "Olivia",
+            "text": "And what's this dark sauce?",
+            "vi": "Còn lọ sốt màu sẫm này là gì?"
+          },
+          {
+            "speaker": "Server",
+            "text": "It's hoisin sauce. Some people add it to the broth, but I'd suggest tasting the broth first.",
+            "vi": "Đó là tương đen. Có người cho vào nước dùng, nhưng tôi gợi ý quý khách nếm nước dùng trước."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nước dùng bò được ninh khoảng bao lâu?",
+            "options": [
+              "Khoảng 2 tiếng",
+              "Khoảng 12 tiếng",
+              "Khoảng 20 tiếng"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Đĩa rau ăn kèm gồm những gì?",
+            "options": [
+              "Húng quế, ngò và giá",
+              "Xà lách và dưa leo",
+              "Bạc hà và tía tô"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nhân viên khuyên khách làm gì trước khi cho tương đen?",
+            "options": [
+              "Thêm ớt",
+              "Vắt chanh",
+              "Nếm nước dùng trước"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi gỏi cuốn và chả giò khác nhau thế nào. Bạn giải thích:",
+        "options": [
+          "They're both spring rolls, so they're exactly the same.",
+          "Fresh spring rolls are sold out today, I'm afraid.",
+          "Fried spring rolls are made with fish sauce and lime.",
+          "Fresh spring rolls are served cold, while fried spring rolls are deep-fried and crispy."
+        ],
+        "answer": 3,
+        "explain_vi": "Nêu đúng điểm khác biệt: gỏi cuốn tươi, ăn nguội; chả giò chiên giòn. ‘while’ dùng để đối chiếu hai món."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách thấy chén nước mắm pha có mùi lạ và hỏi đó là gì. Bạn trả lời:",
+        "options": [
+          "It's soy sauce, mixed with sugar and a little chili oil.",
+          "It's fish sauce mixed with lime, sugar and chili. It tastes much milder than it smells.",
+          "It's a sweet sauce for the dessert.",
+          "It's fish sauce. Please don't put it on your food."
+        ],
+        "answer": 1,
+        "explain_vi": "Giải thích đúng thành phần và trấn an khách: nước mắm pha có vị dịu hơn mùi rất nhiều."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Recommending Vietnamese dishes",
+        "role_vi": "Bạn là nhân viên phục vụ tại một nhà hàng Việt",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "We'd like to try some Vietnamese food, but nothing too spicy.",
+              "vi": "Chúng tôi muốn thử món Việt, nhưng đừng cay quá."
+            },
+            "options": [
+              "Vietnamese food is always spicy.",
+              "Then I'd recommend bun cha. It's grilled pork with rice noodles, and it isn't spicy at all.",
+              "Have you booked a table?"
+            ],
+            "answer": 1,
+            "why_vi": "Gợi ý món phù hợp khẩu vị và giải thích ngắn món đó là gì."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "How do we eat it?",
+              "vi": "Ăn món đó như thế nào?"
+            },
+            "options": [
+              "First, dip some noodles and herbs into the bowl with the pork, then eat them together.",
+              "Just eat it however you want.",
+              "It's eaten by the chef."
+            ],
+            "answer": 0,
+            "why_vi": "Hướng dẫn từng bước giúp khách lần đầu tự tin thưởng thức món."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "And something fresh to share?",
+              "vi": "Còn món gì tươi mát để ăn chung không?"
+            },
+            "options": [
+              "The fresh herbs are sold out.",
+              "The broth is simmered for twelve hours.",
+              "The fresh spring rolls are great for sharing. They're served with peanut dipping sauce."
+            ],
+            "answer": 2,
+            "why_vi": "Gỏi cuốn là món khai vị tươi, dễ chia sẻ."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Perfect. Is the dipping sauce made with peanuts? My son has a nut allergy.",
+              "vi": "Tuyệt. Nước chấm có làm từ đậu phộng không? Con trai tôi dị ứng các loại hạt."
+            },
+            "options": [
+              "Yes, it is, so I'll bring a fish sauce dip for him instead and let the kitchen know.",
+              "Just a little, so it's fine.",
+              "It's made with love."
+            ],
+            "answer": 0,
+            "why_vi": "Xác nhận có đậu phộng, đưa nước chấm thay thế và báo bếp — an toàn là trên hết."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "fish sauce",
+        "answers": [
+          "fish sauce"
+        ],
+        "display": "fish sauce",
+        "hint_vi": "sauce viết s-a-u-c-e."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Pho is made with rice noodles and a beef broth that is simmered for twelve hours.",
+        "vi": "Phở được làm từ bánh phở và nước dùng bò ninh suốt mười hai tiếng."
+      }
+    ]
+  }
+]

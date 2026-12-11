@@ -1,0 +1,1679 @@
+[
+  {
+    "title": "Máy tính & thiết bị",
+    "objectives_vi": "Gọi tên máy tính và các thiết bị văn phòng IT; nói mình có/không có thiết bị gì bằng 这是… và 有/没有.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "电脑",
+        "reading": "diànnǎo",
+        "meaning_vi": "máy tính",
+        "pos": "danh từ",
+        "example": {
+          "text": "这是你的电脑。",
+          "reading": "Zhè shì nǐ de diànnǎo.",
+          "vi": "Đây là máy tính của bạn."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "显示器",
+        "reading": "xiǎnshìqì",
+        "meaning_vi": "màn hình (máy tính)",
+        "pos": "danh từ",
+        "example": {
+          "text": "我有两个显示器。",
+          "reading": "Wǒ yǒu liǎng ge xiǎnshìqì.",
+          "vi": "Tôi có hai màn hình."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "键盘",
+        "reading": "jiànpán",
+        "meaning_vi": "bàn phím",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个键盘是新的。",
+          "reading": "Zhège jiànpán shì xīn de.",
+          "vi": "Bàn phím này là bàn phím mới."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "鼠标",
+        "reading": "shǔbiāo",
+        "meaning_vi": "chuột (máy tính)",
+        "pos": "danh từ",
+        "example": {
+          "text": "鼠标在桌子上。",
+          "reading": "Shǔbiāo zài zhuōzi shang.",
+          "vi": "Chuột ở trên bàn."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "耳机",
+        "reading": "ěrjī",
+        "meaning_vi": "tai nghe",
+        "pos": "danh từ",
+        "example": {
+          "text": "开会的时候请用耳机。",
+          "reading": "Kāihuì de shíhou qǐng yòng ěrjī.",
+          "vi": "Khi họp, xin hãy dùng tai nghe."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "充电器",
+        "reading": "chōngdiànqì",
+        "meaning_vi": "bộ sạc, cục sạc",
+        "pos": "danh từ",
+        "example": {
+          "text": "你有电脑充电器吗？",
+          "reading": "Nǐ yǒu diànnǎo chōngdiànqì ma?",
+          "vi": "Bạn có sạc máy tính không?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "显示器",
+        "reading": "xiǎnshìqì",
+        "vi": "màn hình (máy tính)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "电脑",
+            "right": "máy tính"
+          },
+          {
+            "left": "显示器",
+            "right": "màn hình (máy tính)"
+          },
+          {
+            "left": "键盘",
+            "right": "bàn phím"
+          },
+          {
+            "left": "鼠标",
+            "right": "chuột (máy tính)"
+          },
+          {
+            "left": "耳机",
+            "right": "tai nghe"
+          },
+          {
+            "left": "充电器",
+            "right": "bộ sạc, cục sạc"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "键盘",
+        "options": [
+          "chuột",
+          "bàn phím",
+          "màn hình",
+          "tai nghe"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "我有两个显示器。",
+        "options": [
+          "Tôi có hai bàn phím.",
+          "Tôi không có màn hình.",
+          "Màn hình ở trên bàn.",
+          "Tôi có hai màn hình."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "脑",
+        "audio_text": "脑",
+        "options": [
+          "nāo",
+          "náo",
+          "nǎo",
+          "nào"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3 (ˇ): hạ giọng xuống thấp rồi lên, gần dấu hỏi tiếng Việt. Trong 电脑, 脑 đứng cuối nên đọc đủ thanh 3."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "这是 / 那是 + danh từ",
+        "reading": "zhè shì / nà shì …",
+        "usage_vi": "Chỉ và giới thiệu đồ vật: \"Đây là… / Kia là…\". Thêm 吗 vào cuối câu để hỏi có phải không.",
+        "examples": [
+          {
+            "text": "这是你的电脑。",
+            "reading": "Zhè shì nǐ de diànnǎo.",
+            "vi": "Đây là máy tính của bạn."
+          },
+          {
+            "text": "那是我的鼠标。",
+            "reading": "Nà shì wǒ de shǔbiāo.",
+            "vi": "Kia là chuột của tôi."
+          },
+          {
+            "text": "这是新的键盘吗？",
+            "reading": "Zhè shì xīn de jiànpán ma?",
+            "vi": "Đây có phải bàn phím mới không?"
+          }
+        ],
+        "note_vi": "Phủ định của 是 là 不是, đọc bú shì vì 不 đứng trước thanh 4 thì đổi sang thanh 2. Không dùng 是 để nối với tính từ: nói 电脑很新, không nói 电脑是新."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "有 / 没有 + danh từ",
+        "reading": "yǒu / méiyǒu …",
+        "usage_vi": "Nói có hoặc không có thứ gì. Hỏi: 有…吗？",
+        "examples": [
+          {
+            "text": "我有两个显示器。",
+            "reading": "Wǒ yǒu liǎng ge xiǎnshìqì.",
+            "vi": "Tôi có hai màn hình."
+          },
+          {
+            "text": "他没有耳机。",
+            "reading": "Tā méiyǒu ěrjī.",
+            "vi": "Anh ấy không có tai nghe."
+          },
+          {
+            "text": "你有充电器吗？",
+            "reading": "Nǐ yǒu chōngdiànqì ma?",
+            "vi": "Bạn có bộ sạc không?"
+          }
+        ],
+        "note_vi": "Người Việt hay nói 不有 theo kiểu \"không có\" — sai. Phủ định của 有 luôn là 没有. Số 2 đứng trước lượng từ dùng 两 (liǎng): 两个显示器, không nói 二个."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "这",
+        "after": "我的电脑。",
+        "vi": "Đây là máy tính của tôi.",
+        "options": [
+          "是",
+          "有",
+          "在"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "耳机。",
+        "vi": "Tôi không có tai nghe.",
+        "options": [
+          "不有",
+          "不是",
+          "没有",
+          "不在"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Bạn có bộ sạc máy tính không?",
+        "tokens": [
+          "电脑",
+          "吗？",
+          "有",
+          "你",
+          "充电器"
+        ],
+        "answer": [
+          3,
+          2,
+          0,
+          4,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Nhận thiết bị ngày đầu đi làm",
+        "lines": [
+          {
+            "speaker": "Vương Phương",
+            "text": "李明，你好！这是你的电脑。",
+            "reading": "Lǐ Míng, nǐ hǎo! Zhè shì nǐ de diànnǎo.",
+            "vi": "Chào Lý Minh! Đây là máy tính của bạn."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "谢谢！有显示器吗？",
+            "reading": "Xièxie! Yǒu xiǎnshìqì ma?",
+            "vi": "Cảm ơn chị! Có màn hình không ạ?"
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "有，你有两个显示器。",
+            "reading": "Yǒu, nǐ yǒu liǎng ge xiǎnshìqì.",
+            "vi": "Có, bạn có hai màn hình."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "键盘和鼠标在哪里？",
+            "reading": "Jiànpán hé shǔbiāo zài nǎlǐ?",
+            "vi": "Bàn phím và chuột ở đâu ạ?"
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "在桌子上。这是你的耳机。",
+            "reading": "Zài zhuōzi shang. Zhè shì nǐ de ěrjī.",
+            "vi": "Ở trên bàn. Đây là tai nghe của bạn."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "太好了，谢谢你！",
+            "reading": "Tài hǎo le, xièxie nǐ!",
+            "vi": "Tốt quá, cảm ơn chị!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Lý Minh có mấy màn hình?",
+            "options": [
+              "Một",
+              "Ba",
+              "Hai"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Bàn phím và chuột ở đâu?",
+            "options": [
+              "Ở trên bàn",
+              "Ở trong tủ",
+              "Ở phòng IT"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp mới hỏi bàn phím của họ ở đâu. Bàn phím đang ở trên bàn. Bạn nói:",
+        "options": [
+          "你的键盘是新的吗？",
+          "我没有键盘。",
+          "这是你的耳机。",
+          "你的键盘在桌子上。"
+        ],
+        "answer": 3,
+        "explain_vi": "你的键盘在桌子上 = Bàn phím của bạn ở trên bàn. Dùng 在 để nói vị trí."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Phát thiết bị cho nhân viên mới",
+        "role_vi": "Bạn là nhân viên IT, phát thiết bị cho Trương Vĩ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "你好，我是新来的张伟。",
+              "reading": "Nǐ hǎo, wǒ shì xīn lái de Zhāng Wěi.",
+              "vi": "Chào anh, tôi là Trương Vĩ, nhân viên mới."
+            },
+            "options": [
+              "再见！明天见。",
+              "你好！这是你的电脑。",
+              "对不起，我很忙。"
+            ],
+            "answer": 1,
+            "why_vi": "Chào lại và giao máy ngay cho nhân viên mới."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "有充电器吗？",
+              "reading": "Yǒu chōngdiànqì ma?",
+              "vi": "Có bộ sạc không anh?"
+            },
+            "options": [
+              "有，充电器在这儿。",
+              "有，键盘是新的。",
+              "这是我的鼠标。"
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời đúng câu hỏi về bộ sạc."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "我没有耳机。",
+              "reading": "Wǒ méiyǒu ěrjī.",
+              "vi": "Tôi không có tai nghe."
+            },
+            "options": [
+              "我也没有显示器。",
+              "耳机不是电脑。",
+              "没问题，这是你的耳机。"
+            ],
+            "answer": 2,
+            "why_vi": "Đưa tai nghe để giải quyết luôn nhu cầu của đồng nghiệp."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "谢谢你！",
+              "reading": "Xièxie nǐ!",
+              "vi": "Cảm ơn anh!"
+            },
+            "options": [
+              "不客气！",
+              "没有。",
+              "是的。"
+            ],
+            "answer": 0,
+            "why_vi": "不客气 là cách đáp lại lời cảm ơn."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "鼠标",
+        "answers": [
+          "鼠标",
+          "shubiao",
+          "shu biao"
+        ],
+        "display": "鼠标 (shǔbiāo)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "这是你的电脑和两个显示器。",
+        "reading": "Zhè shì nǐ de diànnǎo hé liǎng ge xiǎnshìqì.",
+        "vi": "Đây là máy tính và hai màn hình của bạn."
+      }
+    ]
+  },
+  {
+    "title": "Thao tác phần mềm cơ bản",
+    "objectives_vi": "Nói và hiểu các thao tác cơ bản: mở, lưu, tải xuống, cài đặt; nhờ người khác thao tác và hỏi cách làm.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "打开",
+        "reading": "dǎkāi",
+        "meaning_vi": "mở (tệp, phần mềm)",
+        "pos": "động từ",
+        "example": {
+          "text": "请打开这个文件。",
+          "reading": "Qǐng dǎkāi zhège wénjiàn.",
+          "vi": "Hãy mở tệp này."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "保存",
+        "reading": "bǎocún",
+        "meaning_vi": "lưu (tệp)",
+        "pos": "động từ",
+        "example": {
+          "text": "请先保存一下。",
+          "reading": "Qǐng xiān bǎocún yíxià.",
+          "vi": "Bạn lưu lại trước đã nhé."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "文件",
+        "reading": "wénjiàn",
+        "meaning_vi": "tệp, file",
+        "pos": "danh từ",
+        "example": {
+          "text": "文件在桌面上。",
+          "reading": "Wénjiàn zài zhuōmiàn shang.",
+          "vi": "Tệp nằm ở ngoài màn hình desktop."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "软件",
+        "reading": "ruǎnjiàn",
+        "meaning_vi": "phần mềm",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个软件很好用。",
+          "reading": "Zhège ruǎnjiàn hěn hǎoyòng.",
+          "vi": "Phần mềm này rất dễ dùng."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "下载",
+        "reading": "xiàzài",
+        "meaning_vi": "tải xuống",
+        "pos": "động từ",
+        "example": {
+          "text": "请下载这个软件。",
+          "reading": "Qǐng xiàzài zhège ruǎnjiàn.",
+          "vi": "Hãy tải phần mềm này xuống."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "安装",
+        "reading": "ānzhuāng",
+        "meaning_vi": "cài đặt",
+        "pos": "động từ",
+        "example": {
+          "text": "你会安装吗？",
+          "reading": "Nǐ huì ānzhuāng ma?",
+          "vi": "Bạn có biết cài không?"
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "点击",
+        "reading": "diǎnjī",
+        "meaning_vi": "nhấp chuột, bấm vào",
+        "pos": "động từ",
+        "example": {
+          "text": "请点击这个按钮。",
+          "reading": "Qǐng diǎnjī zhège ànniǔ.",
+          "vi": "Hãy bấm vào nút này."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "软件",
+        "reading": "ruǎnjiàn",
+        "vi": "phần mềm"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "打开",
+            "right": "mở"
+          },
+          {
+            "left": "保存",
+            "right": "lưu"
+          },
+          {
+            "left": "文件",
+            "right": "tệp"
+          },
+          {
+            "left": "软件",
+            "right": "phần mềm"
+          },
+          {
+            "left": "下载",
+            "right": "tải xuống"
+          },
+          {
+            "left": "安装",
+            "right": "cài đặt"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "保存",
+        "options": [
+          "mở",
+          "lưu",
+          "tải xuống",
+          "cài đặt"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "请打开这个文件。",
+        "options": [
+          "Hãy lưu tệp này.",
+          "Hãy tải tệp này xuống.",
+          "Hãy cài phần mềm này.",
+          "Hãy mở tệp này."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "存",
+        "audio_text": "存",
+        "options": [
+          "cūn",
+          "cún",
+          "cǔn",
+          "cùn"
+        ],
+        "answer": 1,
+        "hint_vi": "Thanh 2 (´) đi lên như dấu sắc. Âm c đọc bật hơi như \"tsh\", không đọc như chữ c tiếng Việt."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "请 + động từ + 一下",
+        "reading": "qǐng … yíxià",
+        "usage_vi": "Nhờ người khác làm một việc nhỏ, ngắn, giọng nhẹ nhàng và lịch sự.",
+        "examples": [
+          {
+            "text": "请保存一下。",
+            "reading": "Qǐng bǎocún yíxià.",
+            "vi": "Bạn lưu lại giúp nhé."
+          },
+          {
+            "text": "请打开一下这个文件。",
+            "reading": "Qǐng dǎkāi yíxià zhège wénjiàn.",
+            "vi": "Bạn mở giúp tệp này nhé."
+          },
+          {
+            "text": "请等一下。",
+            "reading": "Qǐng děng yíxià.",
+            "vi": "Vui lòng đợi một chút."
+          }
+        ],
+        "note_vi": "一 trong 一下 đọc thanh 2 (yíxià) vì 下 là thanh 4. Thêm 一下 làm lời nhờ mềm hơn; đồng nghiệp Trung Quốc dùng rất thường xuyên."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "怎么 + động từ？",
+        "reading": "zěnme …?",
+        "usage_vi": "Hỏi cách làm: \"… thế nào? / làm sao để …?\"",
+        "examples": [
+          {
+            "text": "这个软件怎么安装？",
+            "reading": "Zhège ruǎnjiàn zěnme ānzhuāng?",
+            "vi": "Phần mềm này cài thế nào?"
+          },
+          {
+            "text": "文件怎么保存？",
+            "reading": "Wénjiàn zěnme bǎocún?",
+            "vi": "Tệp lưu thế nào?"
+          },
+          {
+            "text": "我怎么下载？",
+            "reading": "Wǒ zěnme xiàzài?",
+            "vi": "Tôi tải xuống thế nào?"
+          }
+        ],
+        "note_vi": "怎么 đứng ngay trước động từ. Đừng đặt cuối câu theo kiểu tiếng Việt \"cài thế nào\": không nói 安装怎么."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "请打开",
+        "after": "这个文件。",
+        "vi": "Bạn mở giúp tệp này nhé.",
+        "options": [
+          "一下",
+          "一个",
+          "一起"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "这个软件",
+        "after": "安装？",
+        "vi": "Phần mềm này cài thế nào?",
+        "options": [
+          "什么",
+          "哪儿",
+          "怎么",
+          "几"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi tải phần mềm này xuống thế nào?",
+        "tokens": [
+          "软件？",
+          "这个",
+          "我",
+          "怎么",
+          "下载"
+        ],
+        "answer": [
+          2,
+          3,
+          4,
+          1,
+          0
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Hướng dẫn cài phần mềm",
+        "lines": [
+          {
+            "speaker": "Lý Minh",
+            "text": "王芳，这个软件怎么安装？",
+            "reading": "Wáng Fāng, zhège ruǎnjiàn zěnme ānzhuāng?",
+            "vi": "Vương Phương ơi, phần mềm này cài thế nào?"
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "请先下载一下。",
+            "reading": "Qǐng xiān xiàzài yíxià.",
+            "vi": "Trước tiên bạn tải về đã."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "好的，文件在桌面上。",
+            "reading": "Hǎo de, wénjiàn zài zhuōmiàn shang.",
+            "vi": "Được rồi, tệp đang ở ngoài desktop."
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "请打开文件，点击“安装”。",
+            "reading": "Qǐng dǎkāi wénjiàn, diǎnjī “ānzhuāng”.",
+            "vi": "Bạn mở tệp ra, bấm vào \"Cài đặt\"."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "好，现在可以用吗？",
+            "reading": "Hǎo, xiànzài kěyǐ yòng ma?",
+            "vi": "Ừ, bây giờ dùng được chưa?"
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "可以，很简单。",
+            "reading": "Kěyǐ, hěn jiǎndān.",
+            "vi": "Được rồi, rất đơn giản."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Bước đầu tiên là gì?",
+            "options": [
+              "Mở tệp",
+              "Bấm nút cài đặt",
+              "Tải phần mềm xuống"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Tệp tải về nằm ở đâu?",
+            "options": [
+              "Ở ngoài desktop",
+              "Trong thư mục tài liệu",
+              "Trong email"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp đang sửa tài liệu và định tắt máy. Bạn nhắc họ lưu lại:",
+        "options": [
+          "请打开一下文件。",
+          "请下载一下文件。",
+          "请安装一下文件。",
+          "请保存一下文件。"
+        ],
+        "answer": 3,
+        "explain_vi": "保存 = lưu. Nhắc lưu trước khi tắt máy để không mất dữ liệu."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hướng dẫn đồng nghiệp dùng phần mềm",
+        "role_vi": "Bạn là nhân viên IT",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "你好，我不会用这个软件。",
+              "reading": "Nǐ hǎo, wǒ bú huì yòng zhège ruǎnjiàn.",
+              "vi": "Chào bạn, tôi không biết dùng phần mềm này."
+            },
+            "options": [
+              "这个软件很贵。",
+              "没问题，我帮你看一下。",
+              "我也不会，再见。"
+            ],
+            "answer": 1,
+            "why_vi": "Nhận hỗ trợ một cách thân thiện."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "怎么打开？",
+              "reading": "Zěnme dǎkāi?",
+              "vi": "Mở thế nào?"
+            },
+            "options": [
+              "请点击这个按钮。",
+              "请安装一下键盘。",
+              "打开文件很好。"
+            ],
+            "answer": 0,
+            "why_vi": "Hướng dẫn đúng thao tác: bấm vào nút."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "文件怎么保存？",
+              "reading": "Wénjiàn zěnme bǎocún?",
+              "vi": "Tệp lưu thế nào?"
+            },
+            "options": [
+              "文件在桌面上。",
+              "请下载一下。",
+              "点击“保存”就可以了。"
+            ],
+            "answer": 2,
+            "why_vi": "Đồng nghiệp hỏi cách lưu, nên chỉ nút \"Lưu\"."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "太好了，谢谢！",
+              "reading": "Tài hǎo le, xièxie!",
+              "vi": "Tốt quá, cảm ơn!"
+            },
+            "options": [
+              "不客气，有问题再找我。",
+              "不是，谢谢。",
+              "请等一下。"
+            ],
+            "answer": 0,
+            "why_vi": "Đáp lời cảm ơn và sẵn sàng hỗ trợ tiếp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "文件",
+        "answers": [
+          "文件",
+          "wenjian",
+          "wen jian"
+        ],
+        "display": "文件 (wénjiàn)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "这个软件怎么安装？",
+        "reading": "Zhège ruǎnjiàn zěnme ānzhuāng?",
+        "vi": "Phần mềm này cài thế nào?"
+      }
+    ]
+  },
+  {
+    "title": "Vị trí & công việc trong nhóm IT",
+    "objectives_vi": "Giới thiệu vị trí, công việc của mình và đồng nghiệp trong nhóm IT; nói mình làm ở bộ phận nào.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "程序员",
+        "reading": "chéngxùyuán",
+        "meaning_vi": "lập trình viên",
+        "pos": "danh từ",
+        "example": {
+          "text": "我是程序员。",
+          "reading": "Wǒ shì chéngxùyuán.",
+          "vi": "Tôi là lập trình viên."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "代码",
+        "reading": "dàimǎ",
+        "meaning_vi": "code, mã nguồn",
+        "pos": "danh từ",
+        "example": {
+          "text": "他每天写代码。",
+          "reading": "Tā měitiān xiě dàimǎ.",
+          "vi": "Anh ấy viết code mỗi ngày."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "产品经理",
+        "reading": "chǎnpǐn jīnglǐ",
+        "meaning_vi": "quản lý sản phẩm (PM)",
+        "pos": "danh từ",
+        "example": {
+          "text": "王芳是我们的产品经理。",
+          "reading": "Wáng Fāng shì wǒmen de chǎnpǐn jīnglǐ.",
+          "vi": "Vương Phương là quản lý sản phẩm của chúng tôi."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "测试",
+        "reading": "cèshì",
+        "meaning_vi": "kiểm thử (test); người làm kiểm thử",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "小陈做测试工作。",
+          "reading": "Xiǎo Chén zuò cèshì gōngzuò.",
+          "vi": "Tiểu Trần làm công việc kiểm thử."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "前端",
+        "reading": "qiánduān",
+        "meaning_vi": "front-end (giao diện)",
+        "pos": "danh từ",
+        "example": {
+          "text": "李明是前端工程师。",
+          "reading": "Lǐ Míng shì qiánduān gōngchéngshī.",
+          "vi": "Lý Minh là kỹ sư front-end."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "后端",
+        "reading": "hòuduān",
+        "meaning_vi": "back-end (phía máy chủ)",
+        "pos": "danh từ",
+        "example": {
+          "text": "后端团队在三楼。",
+          "reading": "Hòuduān tuánduì zài sān lóu.",
+          "vi": "Đội back-end ở tầng ba."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "程序员",
+        "reading": "chéngxùyuán",
+        "vi": "lập trình viên"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "程序员",
+            "right": "lập trình viên"
+          },
+          {
+            "left": "代码",
+            "right": "code, mã nguồn"
+          },
+          {
+            "left": "产品经理",
+            "right": "quản lý sản phẩm (PM)"
+          },
+          {
+            "left": "测试",
+            "right": "kiểm thử (test); người làm kiểm thử"
+          },
+          {
+            "left": "前端",
+            "right": "front-end (giao diện)"
+          },
+          {
+            "left": "后端",
+            "right": "back-end (phía máy chủ)"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "产品经理",
+        "options": [
+          "lập trình viên",
+          "quản lý sản phẩm",
+          "nhân viên kiểm thử",
+          "kỹ sư back-end"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "你做什么工作？",
+        "options": [
+          "Bạn làm việc ở đâu?",
+          "Bạn tên là gì?",
+          "Bạn ở đội nào?",
+          "Bạn làm công việc gì?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "端",
+        "audio_text": "端",
+        "options": [
+          "duān",
+          "duán",
+          "duǎn",
+          "duàn"
+        ],
+        "answer": 0,
+        "hint_vi": "Thanh 1 (ˉ): giọng cao và bằng, giữ đều từ đầu đến cuối, không lên không xuống."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "在 + nơi chốn + 工作",
+        "reading": "zài … gōngzuò",
+        "usage_vi": "Nói mình làm việc ở đâu, ở bộ phận nào. 在 đi với địa điểm và đứng TRƯỚC động từ. 在 cũng có thể đứng một mình làm động từ \"ở\".",
+        "examples": [
+          {
+            "text": "我在技术部工作。",
+            "reading": "Wǒ zài jìshùbù gōngzuò.",
+            "vi": "Tôi làm việc ở phòng kỹ thuật."
+          },
+          {
+            "text": "测试团队在五楼。",
+            "reading": "Cèshì tuánduì zài wǔ lóu.",
+            "vi": "Đội kiểm thử ở tầng năm."
+          },
+          {
+            "text": "你在哪个团队？",
+            "reading": "Nǐ zài nǎge tuánduì?",
+            "vi": "Bạn ở đội nào?"
+          }
+        ],
+        "note_vi": "Người Việt hay nói 我工作在技术部 theo trật tự tiếng Việt — sai. Đúng là 我在技术部工作."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "你做什么工作？ — 我是 + chức danh",
+        "reading": "nǐ zuò shénme gōngzuò? — wǒ shì …",
+        "usage_vi": "Hỏi và trả lời về công việc, chức danh. Có thể trả lời bằng 我做 + mảng việc (我做前端).",
+        "examples": [
+          {
+            "text": "你做什么工作？",
+            "reading": "Nǐ zuò shénme gōngzuò?",
+            "vi": "Bạn làm công việc gì?"
+          },
+          {
+            "text": "我是后端工程师。",
+            "reading": "Wǒ shì hòuduān gōngchéngshī.",
+            "vi": "Tôi là kỹ sư back-end."
+          },
+          {
+            "text": "她是测试，不是程序员。",
+            "reading": "Tā shì cèshì, bú shì chéngxùyuán.",
+            "vi": "Cô ấy làm kiểm thử, không phải lập trình viên."
+          }
+        ],
+        "note_vi": "Phủ định của 是 là 不是 (bú shì), không dùng 没是. Trong công ty, 测试 vừa là \"việc kiểm thử\" vừa dùng để gọi người làm kiểm thử."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "技术部工作。",
+        "vi": "Tôi làm việc ở phòng kỹ thuật.",
+        "options": [
+          "在",
+          "是",
+          "有"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "你做",
+        "after": "工作？",
+        "vi": "Bạn làm công việc gì?",
+        "options": [
+          "怎么",
+          "哪儿",
+          "什么"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi làm việc ở đội front-end.",
+        "tokens": [
+          "我",
+          "工作。",
+          "前端",
+          "团队",
+          "在"
+        ],
+        "answer": [
+          0,
+          4,
+          2,
+          3,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Làm quen với nhóm dự án",
+        "lines": [
+          {
+            "speaker": "Vương Phương",
+            "text": "大家好，这是新同事阮文南。",
+            "reading": "Dàjiā hǎo, zhè shì xīn tóngshì Ruǎn Wénnán.",
+            "vi": "Chào mọi người, đây là đồng nghiệp mới Nguyễn Văn Nam."
+          },
+          {
+            "speaker": "Nam",
+            "text": "大家好！我是后端程序员。",
+            "reading": "Dàjiā hǎo! Wǒ shì hòuduān chéngxùyuán.",
+            "vi": "Chào mọi người! Tôi là lập trình viên back-end."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "你好！我叫李明，我做前端。",
+            "reading": "Nǐ hǎo! Wǒ jiào Lǐ Míng, wǒ zuò qiánduān.",
+            "vi": "Chào bạn! Mình là Lý Minh, mình làm front-end."
+          },
+          {
+            "speaker": "Trần Tịnh",
+            "text": "我叫陈静，我是测试。",
+            "reading": "Wǒ jiào Chén Jìng, wǒ shì cèshì.",
+            "vi": "Mình là Trần Tịnh, mình làm kiểm thử."
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "我是产品经理。有问题可以问我。",
+            "reading": "Wǒ shì chǎnpǐn jīnglǐ. Yǒu wèntí kěyǐ wèn wǒ.",
+            "vi": "Tôi là quản lý sản phẩm. Có vấn đề gì cứ hỏi tôi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nam làm công việc gì?",
+            "options": [
+              "Lập trình front-end",
+              "Kiểm thử",
+              "Lập trình back-end",
+              "Quản lý sản phẩm"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Ai là quản lý sản phẩm?",
+            "options": [
+              "Vương Phương",
+              "Lý Minh",
+              "Trần Tịnh"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Trong buổi họp, một đồng nghiệp Trung Quốc hỏi bạn làm gì. Bạn là lập trình viên back-end. Bạn nói:",
+        "options": [
+          "我做前端。",
+          "我是产品经理。",
+          "我有后端。",
+          "我是后端程序员。"
+        ],
+        "answer": 3,
+        "explain_vi": "我是后端程序员 = Tôi là lập trình viên back-end. Câu 我有后端 sai nghĩa."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Giới thiệu bản thân với khách hàng",
+        "role_vi": "Bạn là Nam, lập trình viên back-end",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "你好！你在哪个团队？",
+              "reading": "Nǐ hǎo! Nǐ zài nǎge tuánduì?",
+              "vi": "Chào bạn! Bạn ở đội nào?"
+            },
+            "options": [
+              "你好！我在三楼吃饭。",
+              "你好！我在后端团队。",
+              "我不知道。"
+            ],
+            "answer": 1,
+            "why_vi": "Trả lời đúng câu hỏi \"ở đội nào\"."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "你做什么工作？",
+              "reading": "Nǐ zuò shénme gōngzuò?",
+              "vi": "Bạn làm công việc gì?"
+            },
+            "options": [
+              "我写后端代码。",
+              "我在越南。",
+              "我是你的产品经理。"
+            ],
+            "answer": 0,
+            "why_vi": "Nói công việc cụ thể của mình."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "你们的测试是谁？",
+              "reading": "Nǐmen de cèshì shì shéi?",
+              "vi": "Người kiểm thử bên bạn là ai?"
+            },
+            "options": [
+              "测试很好。",
+              "我没有测试。",
+              "是陈静，她在五楼。"
+            ],
+            "answer": 2,
+            "why_vi": "Giới thiệu đúng người và chỗ ngồi để khách liên hệ."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "代码",
+        "answers": [
+          "代码",
+          "daima",
+          "dai ma"
+        ],
+        "display": "代码 (dàimǎ)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我在技术部工作，我是后端程序员。",
+        "reading": "Wǒ zài jìshùbù gōngzuò, wǒ shì hòuduān chéngxùyuán.",
+        "vi": "Tôi làm việc ở phòng kỹ thuật, tôi là lập trình viên back-end."
+      }
+    ]
+  },
+  {
+    "title": "Báo sự cố đơn giản cho bộ phận IT",
+    "objectives_vi": "Mô tả ngắn gọn sự cố máy tính, mạng, máy in và nhờ bộ phận IT hỗ trợ một cách lịch sự.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "问题",
+        "reading": "wèntí",
+        "meaning_vi": "vấn đề, sự cố",
+        "pos": "danh từ",
+        "example": {
+          "text": "我的电脑有问题。",
+          "reading": "Wǒ de diànnǎo yǒu wèntí.",
+          "vi": "Máy tính của tôi có vấn đề."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "网络",
+        "reading": "wǎngluò",
+        "meaning_vi": "mạng",
+        "pos": "danh từ",
+        "example": {
+          "text": "今天网络很慢。",
+          "reading": "Jīntiān wǎngluò hěn màn.",
+          "vi": "Hôm nay mạng rất chậm."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "打印机",
+        "reading": "dǎyìnjī",
+        "meaning_vi": "máy in",
+        "pos": "danh từ",
+        "example": {
+          "text": "打印机在会议室旁边。",
+          "reading": "Dǎyìnjī zài huìyìshì pángbiān.",
+          "vi": "Máy in ở cạnh phòng họp."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "坏了",
+        "reading": "huài le",
+        "meaning_vi": "hỏng rồi",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "我的鼠标坏了。",
+          "reading": "Wǒ de shǔbiāo huài le.",
+          "vi": "Chuột của tôi hỏng rồi."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "重启",
+        "reading": "chóngqǐ",
+        "meaning_vi": "khởi động lại",
+        "pos": "động từ",
+        "example": {
+          "text": "请重启一下电脑。",
+          "reading": "Qǐng chóngqǐ yíxià diànnǎo.",
+          "vi": "Bạn khởi động lại máy tính nhé."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "帮忙",
+        "reading": "bāngmáng",
+        "meaning_vi": "giúp đỡ, giúp một tay",
+        "pos": "động từ",
+        "example": {
+          "text": "你能帮个忙吗？",
+          "reading": "Nǐ néng bāng ge máng ma?",
+          "vi": "Bạn giúp mình một tay được không?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "重启",
+        "reading": "chóngqǐ",
+        "vi": "khởi động lại"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "问题",
+            "right": "vấn đề, sự cố"
+          },
+          {
+            "left": "网络",
+            "right": "mạng"
+          },
+          {
+            "left": "打印机",
+            "right": "máy in"
+          },
+          {
+            "left": "坏了",
+            "right": "hỏng rồi"
+          },
+          {
+            "left": "重启",
+            "right": "khởi động lại"
+          },
+          {
+            "left": "帮忙",
+            "right": "giúp đỡ, giúp một tay"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "网络",
+        "options": [
+          "máy in",
+          "mạng",
+          "khởi động lại",
+          "bàn phím"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "打印机坏了。",
+        "options": [
+          "Máy in rất chậm.",
+          "Máy in ở phòng họp.",
+          "Máy in là máy mới.",
+          "Máy in hỏng rồi."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "网",
+        "audio_text": "网",
+        "options": [
+          "wāng",
+          "wáng",
+          "wǎng",
+          "wàng"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3: hạ giọng xuống thấp. Cẩn thận: 网 (wǎng, mạng) khác 忘 (wàng, quên) thanh 4 đi thẳng xuống."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "… 不能 + động từ + 了",
+        "reading": "… bù néng … le",
+        "usage_vi": "Báo thứ gì đó không còn hoạt động được nữa (trước dùng được, bây giờ thì không).",
+        "examples": [
+          {
+            "text": "电脑不能上网了。",
+            "reading": "Diànnǎo bù néng shàngwǎng le.",
+            "vi": "Máy tính không vào mạng được nữa."
+          },
+          {
+            "text": "打印机不能打印了。",
+            "reading": "Dǎyìnjī bù néng dǎyìn le.",
+            "vi": "Máy in không in được nữa."
+          },
+          {
+            "text": "我的耳机不能用了。",
+            "reading": "Wǒ de ěrjī bù néng yòng le.",
+            "vi": "Tai nghe của tôi không dùng được nữa."
+          }
+        ],
+        "note_vi": "了 ở cuối câu cho biết tình trạng đã thay đổi. Bỏ 了 thì câu chỉ có nghĩa chung chung \"không thể\", không còn ý \"bây giờ bị hỏng\"."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "能帮我 + động từ + 一下吗？",
+        "reading": "néng bāng wǒ … yíxià ma?",
+        "usage_vi": "Nhờ bộ phận IT hoặc đồng nghiệp giúp một cách lịch sự.",
+        "examples": [
+          {
+            "text": "你能帮我看一下吗？",
+            "reading": "Nǐ néng bāng wǒ kàn yíxià ma?",
+            "vi": "Bạn xem giúp tôi một chút được không?"
+          },
+          {
+            "text": "能帮我重启一下吗？",
+            "reading": "Néng bāng wǒ chóngqǐ yíxià ma?",
+            "vi": "Khởi động lại giúp tôi được không?"
+          },
+          {
+            "text": "王工，能帮我修一下打印机吗？",
+            "reading": "Wáng gōng, néng bāng wǒ xiū yíxià dǎyìnjī ma?",
+            "vi": "Anh Vương, sửa giúp tôi máy in được không?"
+          }
+        ],
+        "note_vi": "Ở công ty IT Trung Quốc hay gọi kỹ sư là họ + 工 (王工, 李工) cho lịch sự. Thêm 一下 để lời nhờ mềm hơn."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "电脑不能上网",
+        "after": "。",
+        "vi": "Máy tính không vào mạng được nữa.",
+        "options": [
+          "了",
+          "吗",
+          "的"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "你能",
+        "after": "我看一下吗？",
+        "vi": "Bạn xem giúp tôi được không?",
+        "options": [
+          "在",
+          "是",
+          "帮",
+          "有"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Bạn khởi động lại máy tính giúp tôi được không?",
+        "tokens": [
+          "重启",
+          "能",
+          "你",
+          "电脑",
+          "一下",
+          "吗？",
+          "帮我"
+        ],
+        "answer": [
+          2,
+          1,
+          6,
+          0,
+          4,
+          3,
+          5
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Gọi điện báo mất mạng",
+        "lines": [
+          {
+            "speaker": "Trần Tịnh",
+            "text": "你好，是技术部吗？",
+            "reading": "Nǐ hǎo, shì jìshùbù ma?",
+            "vi": "Alo, phòng kỹ thuật phải không ạ?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "是的，有什么问题？",
+            "reading": "Shì de, yǒu shénme wèntí?",
+            "vi": "Vâng, có vấn đề gì vậy chị?"
+          },
+          {
+            "speaker": "Trần Tịnh",
+            "text": "我的电脑不能上网了。",
+            "reading": "Wǒ de diànnǎo bù néng shàngwǎng le.",
+            "vi": "Máy tính của tôi không vào mạng được nữa."
+          },
+          {
+            "speaker": "Nam",
+            "text": "请重启一下电脑。",
+            "reading": "Qǐng chóngqǐ yíxià diànnǎo.",
+            "vi": "Chị khởi động lại máy tính thử nhé."
+          },
+          {
+            "speaker": "Trần Tịnh",
+            "text": "重启了，还是不行。",
+            "reading": "Chóngqǐ le, háishi bù xíng.",
+            "vi": "Khởi động lại rồi mà vẫn không được."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好，我现在过来看一下。",
+            "reading": "Hǎo, wǒ xiànzài guòlai kàn yíxià.",
+            "vi": "Vâng, tôi qua xem ngay bây giờ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Máy tính của Trần Tịnh bị sao?",
+            "options": [
+              "Không bật lên được",
+              "Không in được",
+              "Không vào mạng được",
+              "Chuột bị hỏng"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Cuối cùng nhân viên IT làm gì?",
+            "options": [
+              "Qua tận nơi để xem",
+              "Bảo chị ấy mua máy mới",
+              "Gửi email hướng dẫn"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Máy in ở văn phòng bị hỏng. Bạn gọi cho bộ phận IT:",
+        "options": [
+          "打印机在会议室旁边。",
+          "我有一个新的打印机。",
+          "请打开一下打印机。",
+          "打印机坏了，你能帮我看一下吗？"
+        ],
+        "answer": 3,
+        "explain_vi": "Nêu sự cố (打印机坏了) rồi nhờ giúp lịch sự (你能帮我看一下吗？)."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Nhận cuộc gọi báo sự cố",
+        "role_vi": "Bạn là nhân viên hỗ trợ IT",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "你好，我的电脑有问题。",
+              "reading": "Nǐ hǎo, wǒ de diànnǎo yǒu wèntí.",
+              "vi": "Chào anh, máy tính của tôi có vấn đề."
+            },
+            "options": [
+              "我的电脑很好。",
+              "你好，什么问题？",
+              "你在哪个团队工作？"
+            ],
+            "answer": 1,
+            "why_vi": "Hỏi rõ sự cố trước tiên."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "网络很慢，现在不能上网了。",
+              "reading": "Wǎngluò hěn màn, xiànzài bù néng shàngwǎng le.",
+              "vi": "Mạng rất chậm, bây giờ không vào mạng được nữa."
+            },
+            "options": [
+              "请先重启一下电脑。",
+              "请买一个新键盘。",
+              "网络很好啊。"
+            ],
+            "answer": 0,
+            "why_vi": "Khởi động lại là bước xử lý đầu tiên hợp lý."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "重启了，还是不行。",
+              "reading": "Chóngqǐ le, háishi bù xíng.",
+              "vi": "Khởi động lại rồi mà vẫn không được."
+            },
+            "options": [
+              "那你明天再上网吧。",
+              "这不是我的问题。",
+              "好，我现在过来帮你看一下。"
+            ],
+            "answer": 2,
+            "why_vi": "Chủ động đến hỗ trợ; hai câu kia thiếu trách nhiệm."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "谢谢！我在三楼。",
+              "reading": "Xièxie! Wǒ zài sān lóu.",
+              "vi": "Cảm ơn! Tôi ở tầng ba."
+            },
+            "options": [
+              "好的，我马上到。",
+              "三楼有打印机。",
+              "我不在三楼。"
+            ],
+            "answer": 0,
+            "why_vi": "Xác nhận sẽ đến ngay."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "网络",
+        "answers": [
+          "网络",
+          "wangluo",
+          "wang luo"
+        ],
+        "display": "网络 (wǎngluò)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我的电脑不能上网了，你能帮我看一下吗？",
+        "reading": "Wǒ de diànnǎo bù néng shàngwǎng le, nǐ néng bāng wǒ kàn yíxià ma?",
+        "vi": "Máy tính của tôi không vào mạng được nữa, bạn xem giúp tôi được không?"
+      }
+    ]
+  }
+]

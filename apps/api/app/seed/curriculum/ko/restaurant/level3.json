@@ -1,0 +1,1844 @@
+[
+  {
+    "title": "Dị ứng & yêu cầu ăn kiêng",
+    "objectives_vi": "Hỏi khách về dị ứng, giải thích nguyên liệu trong món và đề xuất món phù hợp cho khách ăn chay hoặc kiêng cữ.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "알레르기",
+        "reading": "allereugi",
+        "meaning_vi": "dị ứng",
+        "pos": "danh từ",
+        "example": {
+          "text": "알레르기가 있으세요?",
+          "reading": "Allereugiga isseuseyo?",
+          "vi": "Quý khách có bị dị ứng không ạ?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "땅콩",
+        "reading": "ttangkong",
+        "meaning_vi": "đậu phộng (lạc)",
+        "pos": "danh từ",
+        "example": {
+          "text": "이 소스에는 땅콩이 들어 있어요.",
+          "reading": "I soseueneun ttangkongi deureo isseoyo.",
+          "vi": "Nước sốt này có đậu phộng ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "갑각류",
+        "reading": "gapgangnyu",
+        "meaning_vi": "động vật giáp xác (tôm, cua)",
+        "pos": "danh từ",
+        "example": {
+          "text": "갑각류 알레르기가 있으시면 말씀해 주세요.",
+          "reading": "Gapgangnyu allereugiga isseusimyeon malsseumhae juseyo.",
+          "vi": "Nếu quý khách dị ứng giáp xác, xin cho tôi biết ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "채식",
+        "reading": "chaesik",
+        "meaning_vi": "ăn chay",
+        "pos": "danh từ",
+        "example": {
+          "text": "채식 메뉴도 준비되어 있습니다.",
+          "reading": "Chaesik menyudo junbidoeeo itseumnida.",
+          "vi": "Chúng tôi cũng có thực đơn chay ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "재료",
+        "reading": "jaeryo",
+        "meaning_vi": "nguyên liệu",
+        "pos": "danh từ",
+        "example": {
+          "text": "어떤 재료가 들어가는지 확인해 보겠습니다.",
+          "reading": "Eotteon jaeryoga deureoganeunji hwaginhae bogetseumnida.",
+          "vi": "Tôi xin kiểm tra xem có những nguyên liệu nào ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "주의",
+        "reading": "juui",
+        "meaning_vi": "chú ý, lưu ý",
+        "pos": "danh từ",
+        "example": {
+          "text": "알레르기는 특히 주의해야 해요.",
+          "reading": "Allereugineun teukhi juuihaeya haeyo.",
+          "vi": "Với dị ứng thì đặc biệt phải lưu ý."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "갑각류",
+        "reading": "gapgangnyu",
+        "vi": "giáp xác"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "알레르기",
+            "right": "dị ứng"
+          },
+          {
+            "left": "땅콩",
+            "right": "đậu phộng"
+          },
+          {
+            "left": "갑각류",
+            "right": "giáp xác"
+          },
+          {
+            "left": "채식",
+            "right": "ăn chay"
+          },
+          {
+            "left": "재료",
+            "right": "nguyên liệu"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "땅콩 알레르기가 있어요.",
+        "options": [
+          "Tôi rất thích đậu phộng.",
+          "Món này có đậu phộng.",
+          "Tôi đang ăn chay.",
+          "Tôi bị dị ứng đậu phộng."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "땅콩",
+        "options": [
+          "탕콩",
+          "땅콩",
+          "당콩"
+        ],
+        "answer": 1,
+        "hint_vi": "ㄸ căng (땅): siết cổ họng, âm cứng và ngắn; ㅌ bật hơi (탕): có luồng hơi mạnh; ㄷ thường (당): nhẹ, gần 'đ'."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V/A-(으)니까",
+        "reading": "-(eu)nikka",
+        "usage_vi": "'Vì ... nên ...' — nêu lý do trước lời đề nghị, lời nhắc hoặc lời khuyên.",
+        "examples": [
+          {
+            "text": "땅콩이 들어 있으니까 주의해 주세요.",
+            "reading": "Ttangkongi deureo isseunikka juuihae juseyo.",
+            "vi": "Vì có đậu phộng nên xin quý khách lưu ý."
+          },
+          {
+            "text": "채식이시니까 고기는 빼 드릴게요.",
+            "reading": "Chaesigisinikka gogineun ppae deurilgeyo.",
+            "vi": "Vì quý khách ăn chay nên tôi sẽ bỏ thịt ra."
+          },
+          {
+            "text": "이 소스에는 새우가 들어가니까 다른 소스로 드릴까요?",
+            "reading": "I soseueneun saeuga deureoganikka dareun soseuro deurilkkayo?",
+            "vi": "Nước sốt này có tôm, tôi đổi sang nước sốt khác nhé?"
+          }
+        ],
+        "note_vi": "Khác -아/어서: -(으)니까 đi được với câu đề nghị (-(으)세요, -(으)ㄹ까요?). Không nói '들어 있어서 주의해 주세요'. Với 이다 dùng -(이)니까, với kính ngữ dùng -(으)시니까."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-아/어야 하다",
+        "reading": "-a/eoya hada",
+        "usage_vi": "'Phải ...' — việc bắt buộc hoặc quy trình cần làm.",
+        "examples": [
+          {
+            "text": "알레르기 재료는 꼭 확인해야 해요.",
+            "reading": "Allereugi jaeryoneun kkok hwaginhaeya haeyo.",
+            "vi": "Nguyên liệu gây dị ứng nhất định phải kiểm tra."
+          },
+          {
+            "text": "주방에 먼저 말해야 합니다.",
+            "reading": "Jubange meonjeo malhaeya hamnida.",
+            "vi": "Phải báo bếp trước."
+          },
+          {
+            "text": "이 음식은 15분 정도 기다리셔야 해요.",
+            "reading": "I eumsigeun sibo bun jeongdo gidarisyeoya haeyo.",
+            "vi": "Món này quý khách phải đợi khoảng 15 phút ạ."
+          }
+        ],
+        "note_vi": "Nói với khách dùng dạng kính ngữ -(으)셔야 해요/합니다 và mềm hóa bằng 죄송하지만. Nói thẳng '-아/어야 해요' với khách nghe như ra lệnh."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "땅콩이 들어 있",
+        "after": " 주의해 주세요.",
+        "vi": "Vì có đậu phộng nên xin quý khách lưu ý.",
+        "options": [
+          "어서",
+          "지만",
+          "으니까"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "재료를 먼저 ",
+        "after": " 해요.",
+        "vi": "Phải kiểm tra nguyên liệu trước.",
+        "options": [
+          "확인해야",
+          "확인하고",
+          "확인할 수"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Vì quý khách ăn chay nên tôi sẽ bỏ thịt ra.",
+        "tokens": [
+          "드릴게요.",
+          "고기는",
+          "채식이시니까",
+          "빼"
+        ],
+        "answer": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Nếu quý khách bị dị ứng, xin cho tôi biết ạ.",
+        "tokens": [
+          "있으시면",
+          "말씀해",
+          "주세요.",
+          "알레르기가"
+        ],
+        "answer": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Khách có dị ứng đậu phộng",
+        "lines": [
+          {
+            "speaker": "Khách",
+            "text": "저는 땅콩 알레르기가 있어요. 이 볶음밥에 땅콩이 들어가요?",
+            "reading": "Jeoneun ttangkong allereugiga isseoyo. I bokkeumbabe ttangkongi deureogayo?",
+            "vi": "Tôi bị dị ứng đậu phộng. Món cơm chiên này có đậu phộng không?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "확인해 보겠습니다. 잠시만 기다려 주시겠어요?",
+            "reading": "Hwaginhae bogetseumnida. Jamsiman gidaryeo jusigesseoyo?",
+            "vi": "Tôi xin kiểm tra. Quý khách vui lòng đợi một lát nhé?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "주방에 확인했는데 볶음밥에는 땅콩이 들어가지 않습니다.",
+            "reading": "Jubange hwaginhaenneunde bokkeumbabeneun ttangkongi deureogaji anseumnida.",
+            "vi": "Tôi đã hỏi bếp, cơm chiên không có đậu phộng ạ."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "다만 함께 나오는 소스에는 땅콩이 들어 있습니다.",
+            "reading": "Daman hamkke naoneun soseueneun ttangkongi deureo itseumnida.",
+            "vi": "Có điều nước sốt đi kèm thì có đậu phộng."
+          },
+          {
+            "speaker": "Khách",
+            "text": "그럼 소스는 빼 주세요. 같은 기름으로 조리해요?",
+            "reading": "Geureom soseuneun ppae juseyo. Gateun gireumeuro jorihaeyo?",
+            "vi": "Vậy bỏ nước sốt giúp tôi. Có nấu chung dầu không?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "아니요, 알레르기 주문은 따로 조리하니까 걱정 안 하셔도 됩니다.",
+            "reading": "Aniyo, allereugi jumuneun ttaro jorihanikka geokjeong an hasyeodo doemnida.",
+            "vi": "Không ạ, đơn có dị ứng được nấu riêng nên quý khách không phải lo."
+          },
+          {
+            "speaker": "Khách",
+            "text": "아, 다행이네요. 그럼 볶음밥 하나 주세요.",
+            "reading": "A, dahaengineyo. Geureom bokkeumbap hana juseyo.",
+            "vi": "À, may quá. Vậy cho tôi một cơm chiên."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 메모해서 주방에 알려 드리겠습니다.",
+            "reading": "Ne, memohaeseo jubange allyeo deurigetseumnida.",
+            "vi": "Vâng, tôi sẽ ghi chú và báo lại với bếp ạ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách bị dị ứng thứ gì?",
+            "options": [
+              "Giáp xác",
+              "Sữa",
+              "Đậu phộng"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Thành phần nào chứa đậu phộng?",
+            "options": [
+              "Nước sốt đi kèm",
+              "Cơm chiên",
+              "Dầu chiên"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Cuối cùng nhân viên sẽ làm gì?",
+            "options": [
+              "Đổi sang món khác",
+              "Ghi chú và báo bếp",
+              "Giảm giá cho khách"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách nói mình ăn chay và hỏi canh có thịt không. Nước canh được hầm từ xương bò. Bạn nói:",
+        "options": [
+          "채식 메뉴는 없어요.",
+          "소고기는 안 들어가요.",
+          "그냥 드셔도 괜찮아요.",
+          "죄송하지만 국물에 소고기 육수가 들어가니까 다른 메뉴를 추천해 드릴게요."
+        ],
+        "answer": 3,
+        "explain_vi": "Nói thật về nguyên liệu (육수 nước hầm) rồi đưa giải pháp. Nói dối hoặc bảo 'cứ ăn đi' là nguy hiểm với khách kiêng ăn."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách dị ứng hỏi món có hải sản không nhưng bạn chưa chắc. Bạn nói:",
+        "options": [
+          "아마 안 들어갈 거예요.",
+          "괜찮을 거예요. 드셔 보세요.",
+          "정확히 확인해 보고 말씀드리겠습니다.",
+          "저는 잘 몰라요."
+        ],
+        "answer": 2,
+        "explain_vi": "Với dị ứng không được đoán. Hãy hứa kiểm tra với bếp rồi báo lại chính xác."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Khách dị ứng giáp xác",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "저는 갑각류 알레르기가 있어요.",
+              "reading": "Jeoneun gapgangnyu allereugiga isseoyo.",
+              "vi": "Tôi bị dị ứng giáp xác."
+            },
+            "options": [
+              "갑각류 메뉴가 인기가 많아요.",
+              "알겠습니다. 새우와 게가 들어가는 메뉴는 빼고 안내해 드릴게요.",
+              "알레르기가 있으면 드시면 안 돼요."
+            ],
+            "answer": 1,
+            "why_vi": "Ghi nhận và chủ động loại các món có tôm, cua khi tư vấn. Đừng chuyển sang quảng cáo món hoặc nói như ra lệnh."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "이 국수는 먹어도 돼요?",
+              "reading": "I guksuneun meogeodo dwaeyo?",
+              "vi": "Món mì này tôi ăn được không?"
+            },
+            "options": [
+              "국물에 새우가 들어가니까 권해 드리기 어렵습니다.",
+              "네, 드셔도 됩니다.",
+              "저는 먹어 봤어요."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời rõ lý do (nước dùng có tôm) và từ chối khéo bằng 권해 드리기 어렵습니다."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "그럼 뭐가 괜찮을까요?",
+              "reading": "Geureom mwoga gwaenchaneulkkayo?",
+              "vi": "Vậy món nào thì ổn?"
+            },
+            "options": [
+              "두부 샐러드와 야채 볶음밥은 해산물이 들어가지 않으니까 안전합니다.",
+              "다 맛있어요.",
+              "제가 먹어 보니까 괜찮았어요."
+            ],
+            "answer": 0,
+            "why_vi": "Đưa món cụ thể và nêu lý do an toàn. Kinh nghiệm cá nhân không phải cơ sở cho khách dị ứng."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "그럼 그걸로 주세요.",
+              "reading": "Geureom geugeollo juseyo.",
+              "vi": "Vậy cho tôi món đó."
+            },
+            "options": [
+              "음료도 주문하시겠어요?",
+              "네, 알레르기 내용도 주방에 꼭 알려 드리겠습니다.",
+              "알레르기는 걱정 안 하셔도 돼요."
+            ],
+            "answer": 1,
+            "why_vi": "Nhắc lại và cam kết báo bếp về dị ứng. Không được hứa suông 'đừng lo'."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "땅콩",
+        "answers": [
+          "땅콩",
+          "ttangkong"
+        ],
+        "display": "땅콩 (ttangkong)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "알레르기가 있으시면 말씀해 주세요.",
+        "reading": "Allereugiga isseusimyeon malsseumhae juseyo.",
+        "vi": "Nếu quý khách có dị ứng xin cho tôi biết ạ."
+      }
+    ]
+  },
+  {
+    "title": "Giới thiệu đồ uống & rượu vang",
+    "objectives_vi": "Gợi ý rượu vang hợp với món ăn, giải thích độ cồn, mời nếm thử và từ chối bán rượu cho khách chưa đủ tuổi một cách lịch sự.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "와인",
+        "reading": "wain",
+        "meaning_vi": "rượu vang",
+        "pos": "danh từ",
+        "example": {
+          "text": "와인 리스트를 가져다 드리겠습니다.",
+          "reading": "Wain riseuteureul gajyeoda deurigetseumnida.",
+          "vi": "Tôi xin mang danh sách rượu vang đến cho quý khách ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "어울리다",
+        "reading": "eoullida",
+        "meaning_vi": "hợp với, kết hợp tốt",
+        "pos": "động từ",
+        "example": {
+          "text": "이 와인은 스테이크와 잘 어울려요.",
+          "reading": "I waineun seuteikeuwa jal eoullyeoyo.",
+          "vi": "Loại vang này rất hợp với bít tết ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "도수",
+        "reading": "dosu",
+        "meaning_vi": "độ cồn",
+        "pos": "danh từ",
+        "example": {
+          "text": "도수가 낮아서 부담 없이 드실 수 있어요.",
+          "reading": "Dosuga najaseo budam eopsi deusil su isseoyo.",
+          "vi": "Độ cồn thấp nên quý khách có thể uống nhẹ nhàng ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "탄산",
+        "reading": "tansan",
+        "meaning_vi": "có ga (khí cacbonic)",
+        "pos": "danh từ",
+        "example": {
+          "text": "탄산이 들어간 음료예요.",
+          "reading": "Tansani deureogan eumnyoyeyo.",
+          "vi": "Đây là đồ uống có ga ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "무알코올",
+        "reading": "mualkool",
+        "meaning_vi": "không cồn",
+        "pos": "danh từ",
+        "example": {
+          "text": "무알코올 맥주도 있습니다.",
+          "reading": "Mualkool maekjudo itseumnida.",
+          "vi": "Chúng tôi cũng có bia không cồn ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "시음",
+        "reading": "sieum",
+        "meaning_vi": "uống thử, nếm thử",
+        "pos": "danh từ",
+        "example": {
+          "text": "먼저 시음해 보시겠어요?",
+          "reading": "Meonjeo sieumhae bosigesseoyo?",
+          "vi": "Quý khách muốn nếm thử trước không ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "어울려요",
+        "reading": "eoullyeoyo",
+        "vi": "hợp, hòa hợp"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "와인",
+            "right": "rượu vang"
+          },
+          {
+            "left": "어울리다",
+            "right": "hợp với"
+          },
+          {
+            "left": "도수",
+            "right": "độ cồn"
+          },
+          {
+            "left": "탄산",
+            "right": "có ga"
+          },
+          {
+            "left": "무알코올",
+            "right": "không cồn"
+          },
+          {
+            "left": "시음",
+            "right": "nếm thử"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "이 와인은 도수가 낮아요.",
+        "options": [
+          "Rượu vang này độ cồn cao.",
+          "Rượu vang này rất ngọt.",
+          "Đây là đồ uống không cồn.",
+          "Rượu vang này độ cồn thấp."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "찬",
+        "options": [
+          "잔",
+          "찬",
+          "짠"
+        ],
+        "answer": 1,
+        "hint_vi": "ㅊ bật hơi (찬 – lạnh): luồng hơi mạnh; ㅈ thường (잔 – ly): nhẹ; ㅉ căng (짠 – mặn): siết cổ họng, âm cứng."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "A-(으)ㄴ데 / V-는데",
+        "reading": "-(eu)nde / -neunde",
+        "usage_vi": "Nêu bối cảnh hoặc thông tin trước, rồi đề nghị, hỏi hoặc giải thích tiếp.",
+        "examples": [
+          {
+            "text": "스테이크를 주문하셨는데, 레드 와인은 어떠세요?",
+            "reading": "Seuteikeureul jumunhasyeonneunde, redeu waineun eotteoseyo?",
+            "vi": "Quý khách gọi bít tết rồi, quý khách dùng thử vang đỏ nhé?"
+          },
+          {
+            "text": "이 와인은 달지 않은데 향이 좋아요.",
+            "reading": "I waineun dalji aneunde hyangi joayo.",
+            "vi": "Loại vang này không ngọt nhưng hương rất thơm ạ."
+          },
+          {
+            "text": "도수가 높은데 괜찮으세요?",
+            "reading": "Dosuga nopeunde gwaenchaneuseyo?",
+            "vi": "Độ cồn khá cao, quý khách có ổn không ạ?"
+          }
+        ],
+        "note_vi": "Tính từ + -(으)ㄴ데, động từ + -는데, danh từ + -인데. Kết câu bằng -는데요 giúp lời nói mềm hơn: '지금 자리가 없는데요.'"
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㄹ 수 있다/없다",
+        "reading": "-(eu)l su itda/eopda",
+        "usage_vi": "'Có thể / không thể ...' — nói về khả năng hoặc điều được phép.",
+        "examples": [
+          {
+            "text": "반 잔씩 시음하실 수 있어요.",
+            "reading": "Ban jansik sieumhasil su isseoyo.",
+            "vi": "Quý khách có thể nếm thử mỗi loại nửa ly ạ."
+          },
+          {
+            "text": "잔으로도 주문하실 수 있습니다.",
+            "reading": "Janeurodo jumunhasil su itseumnida.",
+            "vi": "Quý khách cũng có thể gọi theo ly ạ."
+          },
+          {
+            "text": "미성년자에게는 술을 드릴 수 없습니다.",
+            "reading": "Miseongnyeonjaegeneun sureul deuril su eopseumnida.",
+            "vi": "Chúng tôi không thể phục vụ rượu cho người chưa đủ tuổi ạ."
+          }
+        ],
+        "note_vi": "Gốc có patchim ㄹ hoặc không có patchim dùng -ㄹ 수; có patchim khác dùng -을 수. Khi từ chối, thêm 죄송하지만 và đưa phương án thay thế."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "스테이크를 주문하셨",
+        "after": " 와인은 어떠세요?",
+        "vi": "Quý khách gọi bít tết rồi, quý khách dùng thử vang đỏ nhé?",
+        "options": [
+          "지만",
+          "어서",
+          "는데"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "잔으로도 주문하실 ",
+        "after": " 있어요.",
+        "vi": "Quý khách cũng có thể gọi theo ly ạ.",
+        "options": [
+          "수",
+          "것",
+          "때"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Độ cồn thấp nên quý khách có thể uống nhẹ nhàng ạ.",
+        "tokens": [
+          "수",
+          "있어요.",
+          "드실",
+          "도수가",
+          "없이",
+          "낮아서",
+          "부담"
+        ],
+        "answer": [
+          3,
+          5,
+          6,
+          4,
+          2,
+          0,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Loại vang này rất hợp với bít tết ạ.",
+        "tokens": [
+          "와인은",
+          "잘",
+          "어울려요.",
+          "이",
+          "스테이크와"
+        ],
+        "answer": [
+          3,
+          0,
+          4,
+          1,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Khách nhờ chọn rượu vang",
+        "lines": [
+          {
+            "speaker": "Khách",
+            "text": "스테이크에 어울리는 와인을 추천해 주세요.",
+            "reading": "Seuteikeue eoullineun waineul chucheonhae juseyo.",
+            "vi": "Hãy gợi ý giúp tôi loại vang hợp với bít tết."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "레드 와인은 어떠세요? 도수가 조금 높은데 스테이크와 정말 잘 어울려요.",
+            "reading": "Redeu waineun eotteoseyo? Dosuga jogeum nopeunde seuteikeuwa jeongmal jal eoullyeoyo.",
+            "vi": "Quý khách dùng vang đỏ nhé? Độ cồn hơi cao nhưng rất hợp với bít tết ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "너무 독한 건 싫은데 다른 건 없어요?",
+            "reading": "Neomu dokan geon sireunde dareun geon eopseoyo?",
+            "vi": "Tôi không thích loại quá nặng, có loại khác không?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "그럼 도수가 낮은 화이트 와인도 있습니다. 한번 시음해 보시겠어요?",
+            "reading": "Geureom dosuga najeun hwaiteu waindo itseumnida. Hanbeon sieumhae bosigesseoyo?",
+            "vi": "Vậy chúng tôi có vang trắng độ cồn thấp. Quý khách thử một chút nhé?"
+          },
+          {
+            "speaker": "Khách",
+            "text": "시음이 돼요? 그럼 두 가지 다 마셔 볼게요.",
+            "reading": "Sieumi dwaeyo? Geureom du gaji da masyeo bolgeyo.",
+            "vi": "Được nếm thử sao? Vậy tôi thử cả hai loại."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 반 잔씩 따라 드리겠습니다.",
+            "reading": "Ne, ban jansik ttara deurigetseumnida.",
+            "vi": "Vâng, tôi xin rót mỗi loại nửa ly ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "화이트 와인이 더 마음에 들어요. 한 병 주세요.",
+            "reading": "Hwaiteu waini deo maeume deureoyo. Han byeong juseyo.",
+            "vi": "Tôi thích vang trắng hơn. Cho tôi một chai."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "알겠습니다. 운전하실 분은 무알코올 음료도 있으니까 말씀해 주세요.",
+            "reading": "Algetseumnida. Unjeonhasil buneun mualkool eumnyodo isseunikka malsseumhae juseyo.",
+            "vi": "Vâng. Vị nào lái xe thì có đồ uống không cồn, xin cứ nói ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "아, 제 친구가 운전해서 무알코올 맥주 하나 주세요.",
+            "reading": "A, je chinguga unjeonhaeseo mualkool maekju hana juseyo.",
+            "vi": "À, bạn tôi lái xe nên cho một bia không cồn."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách muốn loại rượu như thế nào?",
+            "options": [
+              "Rất ngọt",
+              "Có ga",
+              "Nhẹ, độ cồn thấp"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Khách chọn loại nào sau khi nếm thử?",
+            "options": [
+              "Vang trắng",
+              "Vang đỏ",
+              "Bia"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao khách gọi bia không cồn?",
+            "options": [
+              "Khách bị dị ứng",
+              "Bạn của khách lái xe",
+              "Hết rượu vang"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách gọi cá hồi nướng và hỏi nên uống gì. Bạn muốn gợi ý vang trắng nhẹ. Bạn nói:",
+        "options": [
+          "연어는 정말 맛있어요.",
+          "와인은 비싸요.",
+          "레드 와인만 있어요.",
+          "연어에는 가벼운 화이트 와인이 잘 어울려요."
+        ],
+        "answer": 3,
+        "explain_vi": "Gợi ý dựa trên 어울리다 (hợp với món) là cách tư vấn rượu chuẩn; các câu còn lại không trả lời câu hỏi."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Một vị khách có vẻ còn là học sinh muốn gọi bia. Bạn từ chối lịch sự:",
+        "options": [
+          "안 돼요.",
+          "다음에 오세요.",
+          "죄송하지만 미성년자에게는 술을 드릴 수 없습니다. 탄산음료는 어떠세요?",
+          "부모님이 허락하시면 드릴게요."
+        ],
+        "answer": 2,
+        "explain_vi": "Từ chối rõ ràng, lịch sự (죄송하지만 ... 수 없습니다) và đưa phương án thay thế. Không được bán rượu cho người chưa đủ tuổi dù có phép của cha mẹ."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Tư vấn rượu vang",
+        "role_vi": "Bạn là nhân viên phục vụ rượu",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "와인 잘 몰라요. 뭐가 좋아요?",
+              "reading": "Wain jal mollayo. Mwoga joayo?",
+              "vi": "Tôi không rành về vang. Loại nào ngon?"
+            },
+            "options": [
+              "제일 비싼 와인이 제일 좋아요.",
+              "어떤 요리를 드실 건지 알려 주시면 잘 어울리는 와인을 추천해 드릴게요.",
+              "저도 와인은 잘 몰라요."
+            ],
+            "answer": 1,
+            "why_vi": "Hỏi món sẽ gọi để gợi ý vang phù hợp. Đừng ép chọn loại đắt nhất."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "너무 달지 않은 게 좋아요.",
+              "reading": "Neomu dalji aneun ge joayo.",
+              "vi": "Tôi thích loại không quá ngọt."
+            },
+            "options": [
+              "그럼 드라이한 화이트 와인으로 준비해 드릴게요.",
+              "달콤한 와인이 인기가 많아요.",
+              "드라이한 와인은 없어요."
+            ],
+            "answer": 0,
+            "why_vi": "Đáp ứng đúng sở thích của khách (드라이한 = vị khô, ít ngọt)."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "한 병은 좀 많은데요.",
+              "reading": "Han byeongeun jom maneundeyo.",
+              "vi": "Một chai thì hơi nhiều."
+            },
+            "options": [
+              "그럼 잔으로 주문하실 수도 있어요.",
+              "한 병이 더 저렴해요.",
+              "많이 드시면 돼요."
+            ],
+            "answer": 0,
+            "why_vi": "Đưa phương án gọi theo ly bằng -(으)ㄹ 수도 있어요."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "잔으로 두 잔 주세요.",
+              "reading": "Janeuro du jan juseyo.",
+              "vi": "Cho tôi hai ly."
+            },
+            "options": [
+              "한 병 가져다 드릴게요.",
+              "네, 화이트 와인 두 잔 주문 받았습니다.",
+              "다시 한번 말씀해 주세요."
+            ],
+            "answer": 1,
+            "why_vi": "Nhắc lại order để xác nhận; không tự đổi sang chai."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "와인",
+        "answers": [
+          "와인",
+          "wain"
+        ],
+        "display": "와인 (wain)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "이 와인은 스테이크와 잘 어울려요.",
+        "reading": "I waineun seuteikeuwa jal eoullyeoyo.",
+        "vi": "Loại vang này rất hợp với bít tết ạ."
+      }
+    ]
+  },
+  {
+    "title": "Phối hợp giữa bếp & phục vụ",
+    "objectives_vi": "Báo order, báo hết món và trao đổi tiến độ với bếp bằng cách nói rõ ràng, lịch sự giữa đồng nghiệp.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "주방",
+        "reading": "jubang",
+        "meaning_vi": "bếp",
+        "pos": "danh từ",
+        "example": {
+          "text": "주방에 주문 들어갔어요?",
+          "reading": "Jubange jumun deureogasseoyo?",
+          "vi": "Order đã vào bếp chưa?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "품절",
+        "reading": "pumjeol",
+        "meaning_vi": "hết hàng",
+        "pos": "danh từ",
+        "example": {
+          "text": "죄송합니다, 그 메뉴는 품절입니다.",
+          "reading": "Joesonghamnida, geu menyuneun pumjeorimnida.",
+          "vi": "Xin lỗi quý khách, món đó đã hết ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "조리",
+        "reading": "jori",
+        "meaning_vi": "nấu, chế biến",
+        "pos": "danh từ",
+        "example": {
+          "text": "조리하는 데 15분 정도 걸려요.",
+          "reading": "Jorihaneun de sibo bun jeongdo geollyeoyo.",
+          "vi": "Nấu món này mất khoảng 15 phút ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "전달하다",
+        "reading": "jeondalhada",
+        "meaning_vi": "chuyển lời, truyền đạt",
+        "pos": "động từ",
+        "example": {
+          "text": "손님 요청을 주방에 전달할게요.",
+          "reading": "Sonnim yocheongeul jubange jeondalhalgeyo.",
+          "vi": "Tôi sẽ chuyển yêu cầu của khách cho bếp."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "재고",
+        "reading": "jaego",
+        "meaning_vi": "hàng tồn kho",
+        "pos": "danh từ",
+        "example": {
+          "text": "재고를 확인하고 올게요.",
+          "reading": "Jaegoreul hwaginhago olgeyo.",
+          "vi": "Tôi đi kiểm tra tồn kho rồi quay lại."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "준비",
+        "reading": "junbi",
+        "meaning_vi": "chuẩn bị",
+        "pos": "danh từ",
+        "example": {
+          "text": "서빙 준비 됐어요.",
+          "reading": "Seobing junbi dwaesseoyo.",
+          "vi": "Món đã sẵn sàng để phục vụ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "품절",
+        "reading": "pumjeol",
+        "vi": "hết hàng"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "주방",
+            "right": "bếp"
+          },
+          {
+            "left": "품절",
+            "right": "hết hàng"
+          },
+          {
+            "left": "조리",
+            "right": "nấu, chế biến"
+          },
+          {
+            "left": "전달하다",
+            "right": "chuyển lời"
+          },
+          {
+            "left": "재고",
+            "right": "hàng tồn kho"
+          },
+          {
+            "left": "준비",
+            "right": "chuẩn bị"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "그 메뉴는 품절이에요.",
+        "options": [
+          "Món đó hơi chậm.",
+          "Món đó đang giảm giá.",
+          "Món đó rất cay.",
+          "Món đó đã hết rồi."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "달",
+        "options": [
+          "달",
+          "딸",
+          "탈"
+        ],
+        "answer": 1,
+        "hint_vi": "ㄸ căng (딸 – con gái): siết cổ họng; ㄷ thường (달 – mặt trăng): nhẹ; ㅌ bật hơi (탈 – mặt nạ): có luồng hơi mạnh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-는 중이다",
+        "reading": "-neun jungida",
+        "usage_vi": "'Đang ...' — nhấn mạnh việc đang diễn ra ngay lúc nói, rất hay dùng khi báo tiến độ công việc.",
+        "examples": [
+          {
+            "text": "지금 조리하는 중이에요.",
+            "reading": "Jigeum jorihaneun jungieyo.",
+            "vi": "Hiện đang nấu ạ."
+          },
+          {
+            "text": "손님이 주문하시는 중이에요.",
+            "reading": "Sonnimi jumunhasineun jungieyo.",
+            "vi": "Khách đang gọi món."
+          },
+          {
+            "text": "재고를 확인하는 중입니다.",
+            "reading": "Jaegoreul hwaginhaneun jungimnida.",
+            "vi": "Tôi đang kiểm tra tồn kho ạ."
+          }
+        ],
+        "note_vi": "Gần nghĩa với -고 있다 nhưng -는 중이다 mang sắc thái công việc, báo cáo rõ hơn. Với danh từ: 회의 중 (đang họp)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-기 전에 / V-(으)ㄴ 후에",
+        "reading": "-gi jeone / -(eu)n hue",
+        "usage_vi": "'Trước khi ...' / 'Sau khi ...' — sắp xếp thứ tự các thao tác trong quy trình.",
+        "examples": [
+          {
+            "text": "음식이 나가기 전에 접시를 확인해 주세요.",
+            "reading": "Eumsigi nagagi jeone jeopsireul hwaginhae juseyo.",
+            "vi": "Trước khi món ra, xin kiểm tra đĩa giúp."
+          },
+          {
+            "text": "주문을 받은 후에 바로 주방에 전달하세요.",
+            "reading": "Jumuneul badeun hue baro jubange jeondalhaseyo.",
+            "vi": "Sau khi nhận order, hãy báo bếp ngay."
+          },
+          {
+            "text": "서빙하기 전에 소스를 한 번 더 확인해요.",
+            "reading": "Seobinghagi jeone soseureul han beon deo hwaginhaeyo.",
+            "vi": "Trước khi phục vụ, kiểm tra lại nước sốt thêm một lần."
+          }
+        ],
+        "note_vi": "-기 전에 không chia thì (kể cả việc đã xảy ra). -(으)ㄴ 후에: gốc có patchim thêm -은 (먹은 후에), không patchim dùng -ㄴ (본 후에)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "지금 조리하",
+        "after": " 중이에요.",
+        "vi": "Hiện đang nấu ạ.",
+        "options": [
+          "은",
+          "고",
+          "는"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "음식이 나가",
+        "after": " 소스를 확인해 주세요.",
+        "vi": "Trước khi món ra, xin kiểm tra nước sốt giúp.",
+        "options": [
+          "기 전에",
+          "은 후에",
+          "는 중에"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hiện tôi đang kiểm tra tồn kho.",
+        "tokens": [
+          "중이에요.",
+          "재고를",
+          "지금",
+          "확인하는"
+        ],
+        "answer": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Sau khi nhận order, hãy báo bếp ngay.",
+        "tokens": [
+          "받은",
+          "바로",
+          "후에",
+          "주방에",
+          "주문을",
+          "전달하세요."
+        ],
+        "answer": [
+          4,
+          0,
+          2,
+          1,
+          3,
+          5
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Báo món hết với bếp",
+        "lines": [
+          {
+            "speaker": "Phục vụ",
+            "text": "4번 테이블 주문 들어갔어요?",
+            "reading": "Sa beon teibeul jumun deureogasseoyo?",
+            "vi": "Order bàn số 4 đã vào chưa?"
+          },
+          {
+            "speaker": "Bếp",
+            "text": "네, 지금 조리하는 중이에요. 5분 후에 나가요.",
+            "reading": "Ne, jigeum jorihaneun jungieyo. O bun hue nagayo.",
+            "vi": "Rồi, đang nấu. 5 phút nữa ra."
+          },
+          {
+            "speaker": "Phục vụ",
+            "text": "아, 그리고 7번 테이블 손님이 갈비탕을 시키셨는데 재고 있어요?",
+            "reading": "A, geurigo chil beon teibeul sonnimi galbitangeul sikisyeonneunde jaego isseoyo?",
+            "vi": "À, bàn số 7 gọi canh sườn, còn hàng không?"
+          },
+          {
+            "speaker": "Bếp",
+            "text": "잠깐만요. 재고 확인해 볼게요.",
+            "reading": "Jamkkanmanyo. Jaego hwaginhae bolgeyo.",
+            "vi": "Chờ chút, để tôi kiểm tra tồn kho."
+          },
+          {
+            "speaker": "Bếp",
+            "text": "죄송한데 갈비탕은 방금 품절됐어요.",
+            "reading": "Joesonghande galbitangeun banggeum pumjeoldwaesseoyo.",
+            "vi": "Xin lỗi, canh sườn vừa hết rồi."
+          },
+          {
+            "speaker": "Phục vụ",
+            "text": "알겠어요. 손님께 말씀드리고 다른 메뉴를 추천해 드릴게요.",
+            "reading": "Algesseoyo. Sonnimkke malsseumdeurigo dareun menyureul chucheonhae deurilgeyo.",
+            "vi": "Tôi hiểu rồi. Tôi sẽ nói với khách và gợi ý món khác."
+          },
+          {
+            "speaker": "Bếp",
+            "text": "육개장은 재고가 충분해요. 그걸 권해 보세요.",
+            "reading": "Yukgaejangeun jaegoga chungbunhaeyo. Geugeol gwonhae boseyo.",
+            "vi": "Canh bò cay còn đủ hàng. Anh/chị gợi ý món đó đi."
+          },
+          {
+            "speaker": "Phục vụ",
+            "text": "네, 손님께 전달하고 바로 다시 알려 줄게요.",
+            "reading": "Ne, sonnimkke jeondalhago baro dasi allyeo julgeyo.",
+            "vi": "Vâng, tôi báo khách xong sẽ báo lại ngay."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Bàn số 4 hiện như thế nào?",
+            "options": [
+              "Bếp chưa nhận order",
+              "Món đã được dọn ra",
+              "Bếp đang nấu, 5 phút nữa ra"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Món nào đã hết?",
+            "options": [
+              "Canh sườn (galbitang)",
+              "Canh bò cay (yukgaejang)",
+              "Cơm chiên"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nhân viên phục vụ sẽ gợi ý món nào cho khách bàn 7?",
+            "options": [
+              "Canh sườn",
+              "Canh bò cay",
+              "Cơm chiên"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách bàn 7 vừa gọi món mà bạn nghi ngờ đã sắp hết. Cách hỏi bếp đúng nhất:",
+        "options": [
+          "갈비탕 없죠?",
+          "손님이 갈비탕 시켰어요.",
+          "갈비탕 빨리 해 주세요.",
+          "7번 테이블에서 갈비탕 주문 들어왔는데 재고 있는지 확인 부탁드립니다."
+        ],
+        "answer": 3,
+        "explain_vi": "Nêu rõ bàn, món và việc cần bếp xác nhận bằng cách nhờ lịch sự (확인 부탁드립니다). Các câu khác thiếu thông tin hoặc ra lệnh."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách giục món ra chậm. Bạn vừa hỏi bếp và biết còn khoảng 5 phút. Bạn nói với khách:",
+        "options": [
+          "곧 나와요.",
+          "주방에서 바쁜가 봐요.",
+          "지금 조리하는 중이고 5분 정도 더 걸립니다. 조금만 기다려 주시겠어요?",
+          "원래 좀 오래 걸려요."
+        ],
+        "answer": 2,
+        "explain_vi": "Báo tiến độ cụ thể (đang nấu, thêm 5 phút) và xin khách đợi. Tránh các câu mơ hồ hoặc đổ lỗi."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trao đổi với bếp",
+        "role_vi": "Bạn là nhân viên phục vụ, đang nói chuyện với đầu bếp",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Bếp",
+              "text": "7번 주문 뭐였죠?",
+              "reading": "Chil beon jumun mwoyeotjyo?",
+              "vi": "Order bàn 7 là gì nhỉ?"
+            },
+            "options": [
+              "빨리 해 주세요.",
+              "7번 테이블, 육개장 하나랑 공깃밥 두 개요.",
+              "손님이 기다리세요."
+            ],
+            "answer": 1,
+            "why_vi": "Đọc lại đúng order theo thứ tự bàn, món, số lượng."
+          },
+          {
+            "partner": {
+              "speaker": "Bếp",
+              "text": "맵기는 어떻게 할까요?",
+              "reading": "Maepgineun eotteoke halkkayo?",
+              "vi": "Độ cay làm thế nào?"
+            },
+            "options": [
+              "덜 맵게 해 주세요. 고수는 빼고요.",
+              "맵게 해 주세요.",
+              "아무거나 괜찮아요."
+            ],
+            "answer": 0,
+            "why_vi": "Truyền đạt đúng yêu cầu đặc biệt của khách, không tự quyết thay khách."
+          },
+          {
+            "partner": {
+              "speaker": "Bếp",
+              "text": "육개장은 8분쯤 걸려요.",
+              "reading": "Yukgaejangeun pal bunjjeum geollyeoyo.",
+              "vi": "Canh bò cay mất khoảng 8 phút."
+            },
+            "options": [
+              "알겠어요. 손님께 그렇게 말씀드릴게요.",
+              "빨리 해 주세요.",
+              "그럼 다른 메뉴로 바꿀게요."
+            ],
+            "answer": 0,
+            "why_vi": "Xác nhận đã nghe và sẽ báo lại khách. Không tự đổi món khi chưa hỏi khách."
+          },
+          {
+            "partner": {
+              "speaker": "Bếp",
+              "text": "나가요! 가져가세요.",
+              "reading": "Nagayo! Gajyeogaseyo.",
+              "vi": "Món ra rồi! Mang đi nhé."
+            },
+            "options": [
+              "좀 천천히 주세요.",
+              "네, 가져갈게요. 감사합니다.",
+              "그건 제 일이 아니에요."
+            ],
+            "answer": 1,
+            "why_vi": "Đáp ngắn gọn, lịch sự giữa đồng nghiệp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "품절",
+        "answers": [
+          "품절",
+          "pumjeol"
+        ],
+        "display": "품절 (pumjeol)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "손님 요청을 주방에 전달할게요.",
+        "reading": "Sonnim yocheongeul jubange jeondalhalgeyo.",
+        "vi": "Tôi sẽ chuyển yêu cầu của khách cho bếp."
+      }
+    ]
+  },
+  {
+    "title": "Giới thiệu món Việt cho khách nước ngoài",
+    "objectives_vi": "Giới thiệu gỏi cuốn, bún chả và hướng dẫn cách ăn cho khách Hàn chưa quen món Việt.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "월남쌈",
+        "reading": "wollamssam",
+        "meaning_vi": "gỏi cuốn",
+        "pos": "danh từ",
+        "example": {
+          "text": "월남쌈은 쌀종이에 채소와 새우를 싸서 먹는 음식이에요.",
+          "reading": "Wollamssameun ssaljongie chaesowa saeureul ssaseo meongneun eumsigieyo.",
+          "vi": "Gỏi cuốn là món cuốn rau và tôm trong bánh tráng để ăn."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "쌀종이",
+        "reading": "ssaljongi",
+        "meaning_vi": "bánh tráng",
+        "pos": "danh từ",
+        "example": {
+          "text": "쌀종이를 물에 살짝 적셔 주세요.",
+          "reading": "Ssaljongireul mure saljjak jeoksyeo juseyo.",
+          "vi": "Xin nhúng bánh tráng qua nước một chút."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "분짜",
+        "reading": "bunjja",
+        "meaning_vi": "bún chả",
+        "pos": "danh từ",
+        "example": {
+          "text": "분짜는 구운 고기와 쌀국수를 함께 먹는 요리예요.",
+          "reading": "Bunjjaneun guun gogiwa ssalguksureul hamkke meongneun yoriyeyo.",
+          "vi": "Bún chả là món ăn thịt nướng cùng bún gạo."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "곁들이다",
+        "reading": "gyeotdeurida",
+        "meaning_vi": "ăn kèm, dùng kèm",
+        "pos": "động từ",
+        "example": {
+          "text": "허브를 곁들여 드시면 더 맛있어요.",
+          "reading": "Heobeureul gyeotdeuryeo deusimyeon deo masisseoyo.",
+          "vi": "Ăn kèm rau thơm sẽ ngon hơn ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "찍다",
+        "reading": "jjikda",
+        "meaning_vi": "chấm",
+        "pos": "động từ",
+        "example": {
+          "text": "느억맘 소스에 찍어 드세요.",
+          "reading": "Neueongmam soseue jjigeo deuseyo.",
+          "vi": "Quý khách hãy chấm vào nước mắm chua ngọt ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "허브",
+        "reading": "heobeu",
+        "meaning_vi": "rau thơm",
+        "pos": "danh từ",
+        "example": {
+          "text": "허브는 취향대로 넣어 드세요.",
+          "reading": "Heobeuneun chwihyangdaero neoeo deuseyo.",
+          "vi": "Rau thơm cứ cho tùy khẩu vị ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "월남쌈",
+        "reading": "wollamssam",
+        "vi": "gỏi cuốn"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "월남쌈",
+            "right": "gỏi cuốn"
+          },
+          {
+            "left": "쌀종이",
+            "right": "bánh tráng"
+          },
+          {
+            "left": "분짜",
+            "right": "bún chả"
+          },
+          {
+            "left": "곁들이다",
+            "right": "ăn kèm"
+          },
+          {
+            "left": "찍다",
+            "right": "chấm"
+          },
+          {
+            "left": "허브",
+            "right": "rau thơm"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "월남쌈은 쌀종이에 싸서 먹어요.",
+        "options": [
+          "Gỏi cuốn được chiên giòn.",
+          "Gỏi cuốn ăn kèm cơm.",
+          "Gỏi cuốn là món canh.",
+          "Gỏi cuốn được cuốn trong bánh tráng."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "불",
+        "options": [
+          "뿔",
+          "불",
+          "풀"
+        ],
+        "answer": 1,
+        "hint_vi": "ㅂ thường (불 – lửa): nhẹ, gần 'b'; ㅃ căng (뿔 – sừng): siết cổ họng, âm cứng; ㅍ bật hơi (풀 – cỏ): có luồng hơi mạnh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-아/어서",
+        "reading": "-a/eoseo",
+        "usage_vi": "'Làm ... rồi làm ...' — nối hai hành động liên tiếp có liên quan, cùng chủ ngữ. Rất hợp để hướng dẫn cách ăn.",
+        "examples": [
+          {
+            "text": "채소를 싸서 소스에 찍어 드세요.",
+            "reading": "Chaesoreul ssaseo soseue jjigeo deuseyo.",
+            "vi": "Hãy cuốn rau rồi chấm vào nước chấm ạ."
+          },
+          {
+            "text": "쌀종이를 적셔서 고기를 올려 주세요.",
+            "reading": "Ssaljongireul jeoksyeoseo gogireul ollyeo juseyo.",
+            "vi": "Nhúng bánh tráng rồi đặt thịt lên giúp tôi."
+          },
+          {
+            "text": "고기를 구워서 국수와 함께 드세요.",
+            "reading": "Gogireul guwoseo guksuwa hamkke deuseyo.",
+            "vi": "Thịt nướng xong hãy ăn cùng bún ạ."
+          }
+        ],
+        "note_vi": "Hai vế cùng chủ ngữ và không chia thì ở vế -아/어서 (không nói '싸었어서'). Chú ý bất quy tắc ㅂ: 굽다 → 구워서."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-(으)면 되다",
+        "reading": "-(eu)myeon doeda",
+        "usage_vi": "'Chỉ cần ... là được' — chỉ cách làm đơn giản cho khách.",
+        "examples": [
+          {
+            "text": "이렇게 싸서 드시면 돼요.",
+            "reading": "Ireoke ssaseo deusimyeon dwaeyo.",
+            "vi": "Quý khách chỉ cần cuốn lại như thế này rồi ăn là được ạ."
+          },
+          {
+            "text": "소스는 취향대로 찍으시면 됩니다.",
+            "reading": "Soseuneun chwihyangdaero jjigeusimyeon doemnida.",
+            "vi": "Nước chấm quý khách chấm tùy khẩu vị là được ạ."
+          },
+          {
+            "text": "젓가락으로 드시면 됩니다.",
+            "reading": "Jeotgarageuro deusimyeon doemnida.",
+            "vi": "Quý khách dùng đũa để ăn là được ạ."
+          }
+        ],
+        "note_vi": "Đừng nhầm với -아/어도 되다 (được phép làm). -(으)면 되다 là hướng dẫn 'chỉ cần làm thế này là đủ'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "쌀종이에 채소를",
+        "after": " 소스에 찍어 드세요.",
+        "vi": "Hãy cuốn rau trong bánh tráng rồi chấm nước chấm ạ.",
+        "options": [
+          "싸면",
+          "싸지만",
+          "싸서"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "이렇게 드시",
+        "after": " 돼요.",
+        "vi": "Quý khách chỉ cần ăn như thế này là được ạ.",
+        "options": [
+          "면",
+          "고",
+          "는데"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hãy cuốn trong bánh tráng rồi chấm vào nước chấm ạ.",
+        "tokens": [
+          "드세요.",
+          "쌀종이에",
+          "찍어",
+          "싸서",
+          "소스에"
+        ],
+        "answer": [
+          1,
+          3,
+          4,
+          2,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Quý khách chỉ cần ăn như thế này là được ạ.",
+        "tokens": [
+          "드시면",
+          "돼요.",
+          "이렇게"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Hướng dẫn cách ăn gỏi cuốn",
+        "lines": [
+          {
+            "speaker": "Khách",
+            "text": "이게 월남쌈이에요? 어떻게 먹어요?",
+            "reading": "Ige wollamssamieyo? Eotteoke meogeoyo?",
+            "vi": "Đây là gỏi cuốn à? Ăn như thế nào?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 월남쌈입니다. 먼저 쌀종이를 물에 살짝 적셔 주세요.",
+            "reading": "Ne, wollamssamimnida. Meonjeo ssaljongireul mure saljjak jeoksyeo juseyo.",
+            "vi": "Vâng, là gỏi cuốn ạ. Trước hết xin nhúng bánh tráng qua nước."
+          },
+          {
+            "speaker": "Khách",
+            "text": "그다음에는요?",
+            "reading": "Geudaeumeneunyo?",
+            "vi": "Sau đó thì sao?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "쌀종이 위에 고기와 채소, 허브를 올려서 말아 드시면 돼요.",
+            "reading": "Ssaljongi wie gogiwa chaeso, heobeureul ollyeoseo mara deusimyeon dwaeyo.",
+            "vi": "Đặt thịt, rau và rau thơm lên bánh tráng rồi cuốn lại là ăn được ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "소스는 어떻게 먹어요?",
+            "reading": "Soseuneun eotteoke meogeoyo?",
+            "vi": "Còn nước chấm thì ăn thế nào?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "이 느억맘 소스에 찍어 드세요. 조금 짤 수 있으니까 처음에는 살짝만 찍으세요.",
+            "reading": "I neueongmam soseue jjigeo deuseyo. Jogeum jjal su isseunikka cheoeumeneun saljjangman jjigeuseyo.",
+            "vi": "Quý khách chấm vào nước mắm này. Có thể hơi mặn nên lần đầu chỉ chấm nhẹ thôi ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "허브 중에 먹기 힘든 게 있으면 어떡해요?",
+            "reading": "Heobeu junge meokgi himdeun ge isseumyeon eotteokaeyo?",
+            "vi": "Nếu có loại rau thơm khó ăn thì sao?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "괜찮아요. 고수 같은 허브는 빼 드릴 수 있어요.",
+            "reading": "Gwaenchanayo. Gosu gateun heobeuneun ppae deuril su isseoyo.",
+            "vi": "Không sao ạ. Những loại như rau mùi tôi có thể bỏ ra."
+          },
+          {
+            "speaker": "Khách",
+            "text": "그럼 허브는 조금만 넣어 주세요.",
+            "reading": "Geureom heobeuneun jogeumman neoeo juseyo.",
+            "vi": "Vậy cho rau thơm ít thôi nhé."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 알겠습니다. 맛있게 드세요.",
+            "reading": "Ne, algetseumnida. Masitge deuseyo.",
+            "vi": "Vâng, tôi hiểu rồi. Chúc quý khách ngon miệng."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Bước đầu tiên khi ăn gỏi cuốn là gì?",
+            "options": [
+              "Chấm vào nước mắm",
+              "Cắt nhỏ rau",
+              "Nhúng bánh tráng vào nước"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vì sao nên chấm ít nước mắm lần đầu?",
+            "options": [
+              "Có thể hơi mặn",
+              "Rất cay",
+              "Nước mắm có đậu phộng"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nhân viên đề nghị gì với rau thơm khó ăn?",
+            "options": [
+              "Đổi sang món khác",
+              "Bỏ bớt ra",
+              "Thêm tiền"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi bún chả là món gì. Bạn giải thích:",
+        "options": [
+          "분짜는 베트남 국수예요.",
+          "분짜는 맛있어요. 드셔 보세요.",
+          "분짜는 쌀국수와 같은 음식이에요.",
+          "분짜는 구운 돼지고기와 쌀국수를 새콤달콤한 소스에 찍어 먹는 요리예요."
+        ],
+        "answer": 3,
+        "explain_vi": "Giải thích đủ nguyên liệu và cách ăn để khách hình dung được. Các câu còn lại quá chung chung hoặc sai (bún chả không giống phở)."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách e ngại vị lạ, hỏi món nào dễ ăn nhất. Bạn nói:",
+        "options": [
+          "다 똑같아요.",
+          "매운 것부터 드세요.",
+          "처음 드시는 분께는 월남쌈을 추천해 드려요. 소스를 따로 드리니까 취향대로 찍으시면 돼요.",
+          "저는 잘 모르겠어요."
+        ],
+        "answer": 2,
+        "explain_vi": "Gợi ý món nhẹ nhàng và nhấn mạnh khách tự điều chỉnh nước chấm theo khẩu vị."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Tư vấn món Việt",
+        "role_vi": "Bạn là nhân viên phục vụ nhà hàng Việt",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "월남쌈은 한 번에 입에 다 넣어요?",
+              "reading": "Wollamssameun han beone ibe da neoeoyo?",
+              "vi": "Gỏi cuốn có phải ăn trọn một lần không?"
+            },
+            "options": [
+              "아니요, 칼로 자르세요.",
+              "네, 한입에 드시면 돼요. 너무 크면 반으로 잘라 드릴 수 있어요.",
+              "네, 손으로 드시면 안 돼요."
+            ],
+            "answer": 1,
+            "why_vi": "Hướng dẫn đơn giản và đề nghị cắt đôi nếu khách thấy lớn."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "분짜 고기는 안 매워요?",
+              "reading": "Bunjja gogineun an maewoyo?",
+              "vi": "Thịt trong bún chả không cay chứ?"
+            },
+            "options": [
+              "안 매워요. 달콤하고 약간 새콤한 소스에 찍어 드시는 거예요.",
+              "아주 매워요.",
+              "그건 모르겠어요."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời đúng khẩu vị: ngọt, hơi chua, không cay."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "음료는 뭐가 어울려요?",
+              "reading": "Eumnyoneun mwoga eoullyeoyo?",
+              "vi": "Đồ uống nào hợp với món này?"
+            },
+            "options": [
+              "시원한 베트남 아이스 커피나 라임 주스가 잘 어울려요.",
+              "커피는 쓰니까 안 어울려요.",
+              "음료는 아무거나 괜찮아요."
+            ],
+            "answer": 0,
+            "why_vi": "Gợi ý cụ thể bằng 잘 어울려요."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "그럼 월남쌈이랑 분짜 하나씩 주세요.",
+              "reading": "Geureom wollamssamirang bunjja hanassik juseyo.",
+              "vi": "Vậy cho tôi mỗi món gỏi cuốn và bún chả một phần."
+            },
+            "options": [
+              "월남쌈이 더 맛있어요.",
+              "네, 월남쌈 하나, 분짜 하나 주문 받았습니다.",
+              "분짜는 품절이에요."
+            ],
+            "answer": 1,
+            "why_vi": "Nhắc lại order để xác nhận."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "월남쌈",
+        "answers": [
+          "월남쌈",
+          "wollamssam"
+        ],
+        "display": "월남쌈 (wollamssam)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "이렇게 싸서 소스에 찍어 드시면 돼요.",
+        "reading": "Ireoke ssaseo soseue jjigeo deusimyeon dwaeyo.",
+        "vi": "Quý khách cuốn như thế này rồi chấm nước chấm là được ạ."
+      }
+    ]
+  }
+]

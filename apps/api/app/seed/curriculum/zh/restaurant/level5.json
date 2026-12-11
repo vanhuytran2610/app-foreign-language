@@ -1,0 +1,1831 @@
+[
+ {
+  "title": "Phản hồi đánh giá trực tuyến",
+  "objectives_vi": "Đọc hiểu đánh giá của khách trên mạng, soạn phản hồi trang trọng cho đánh giá tốt và xấu, xin lỗi đúng mực và nêu biện pháp cải thiện.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "好评",
+    "reading": "hǎopíng",
+    "meaning_vi": "đánh giá tốt",
+    "pos": "danh từ",
+    "example": {
+     "text": "感谢您的好评，期待您再次光临。",
+     "reading": "Gǎnxiè nín de hǎopíng, qīdài nín zàicì guānglín.",
+     "vi": "Cảm ơn đánh giá tốt của quý khách, mong được đón tiếp quý khách lần sau."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "差评",
+    "reading": "chàpíng",
+    "meaning_vi": "đánh giá xấu",
+    "pos": "danh từ",
+    "example": {
+     "text": "每一条差评都要在二十四小时内回复。",
+     "reading": "Měi yì tiáo chàpíng dōu yào zài èrshísì xiǎoshí nèi huífù.",
+     "vi": "Mỗi đánh giá xấu đều phải được phản hồi trong vòng 24 giờ."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "回复",
+    "reading": "huífù",
+    "meaning_vi": "trả lời, phản hồi",
+    "pos": "động từ / danh từ",
+    "example": {
+     "text": "这条回复的语气要诚恳一些。",
+     "reading": "Zhè tiáo huífù de yǔqì yào chéngkěn yìxiē.",
+     "vi": "Giọng văn của phản hồi này cần chân thành hơn."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "反馈",
+    "reading": "fǎnkuì",
+    "meaning_vi": "phản ánh, ý kiến phản hồi",
+    "pos": "danh từ / động từ",
+    "example": {
+     "text": "顾客的反馈是我们改进的动力。",
+     "reading": "Gùkè de fǎnkuì shì wǒmen gǎijìn de dònglì.",
+     "vi": "Ý kiến phản hồi của khách là động lực để chúng tôi cải thiện."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "致歉",
+    "reading": "zhìqiàn",
+    "meaning_vi": "gửi lời xin lỗi (văn viết)",
+    "pos": "động từ",
+    "example": {
+     "text": "我们就此事向您诚挚致歉。",
+     "reading": "Wǒmen jiù cǐ shì xiàng nín chéngzhì zhìqiàn.",
+     "vi": "Về việc này, chúng tôi xin chân thành gửi lời xin lỗi đến quý khách."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "改进",
+    "reading": "gǎijìn",
+    "meaning_vi": "cải tiến, cải thiện",
+    "pos": "động từ",
+    "example": {
+     "text": "我们已针对出菜速度进行了改进。",
+     "reading": "Wǒmen yǐ zhēnduì chūcài sùdù jìnxíng le gǎijìn.",
+     "vi": "Chúng tôi đã cải thiện tốc độ ra món."
+    }
+   },
+   {
+    "id": "v7",
+    "type": "vocab_card",
+    "term": "诚挚",
+    "reading": "chéngzhì",
+    "meaning_vi": "chân thành, thành khẩn (trang trọng)",
+    "pos": "tính từ",
+    "example": {
+     "text": "诚挚邀请您再次光临。",
+     "reading": "Chéngzhì yāoqǐng nín zàicì guānglín.",
+     "vi": "Trân trọng kính mời quý khách quay lại."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "差评",
+    "reading": "chàpíng",
+    "vi": "đánh giá xấu"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "好评",
+      "right": "đánh giá tốt"
+     },
+     {
+      "left": "差评",
+      "right": "đánh giá xấu"
+     },
+     {
+      "left": "回复",
+      "right": "phản hồi, trả lời"
+     },
+     {
+      "left": "反馈",
+      "right": "ý kiến phản ánh"
+     },
+     {
+      "left": "致歉",
+      "right": "gửi lời xin lỗi"
+     },
+     {
+      "left": "改进",
+      "right": "cải thiện"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "致歉",
+    "options": [
+     "cải thiện",
+     "phản hồi",
+     "gửi lời xin lỗi",
+     "đánh giá tốt"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "评",
+    "audio_text": "评",
+    "options": [
+     "pīng",
+     "píng",
+     "pǐng",
+     "pìng"
+    ],
+    "answer": 1,
+    "hint_vi": "评 (đánh giá) là thanh 2, giọng đi lên. p bật hơi mạnh, khác 'p' gần như 'b' của tiếng Việt."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "鉴于 + tình hình / sự việc，…",
+    "reading": "jiànyú …",
+    "usage_vi": "'Xét thấy, căn cứ vào…' (văn viết trang trọng): nêu cơ sở rồi đến biện pháp. Rất hay dùng trong thư phản hồi, thông báo.",
+    "examples": [
+     {
+      "text": "鉴于您反映的问题，我们已对后厨进行全面检查。",
+      "reading": "Jiànyú nín fǎnyìng de wèntí, wǒmen yǐ duì hòuchú jìnxíng quánmiàn jiǎnchá.",
+      "vi": "Xét những vấn đề quý khách phản ánh, chúng tôi đã kiểm tra toàn diện khu bếp."
+     },
+     {
+      "text": "鉴于当晚客流量较大，部分菜品出菜较慢。",
+      "reading": "Jiànyú dàngwǎn kèliúliàng jiào dà, bùfen càipǐn chūcài jiào màn.",
+      "vi": "Do tối hôm đó lượng khách lớn, một số món ra chậm."
+     },
+     {
+      "text": "鉴于此，本店将增加周末的服务人员。",
+      "reading": "Jiànyú cǐ, běn diàn jiāng zēngjiā zhōumò de fúwù rényuán.",
+      "vi": "Vì vậy, nhà hàng sẽ tăng thêm nhân viên phục vụ cuối tuần."
+     }
+    ],
+    "note_vi": "鉴于 thuộc văn viết; nói chuyện trực tiếp với khách thì dùng 因为 / 考虑到. Khi giải thích nguyên nhân, tránh biến nó thành lời bào chữa — luôn kèm lời xin lỗi và biện pháp."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "(对 + đối tượng) + 予以 + động từ song âm tiết",
+    "reading": "(duì …) yǔyǐ …",
+    "usage_vi": "'Tiến hành, dành cho…' (văn viết hành chính): 予以改进, 予以退款, 予以重视, 予以表扬.",
+    "examples": [
+     {
+      "text": "对您提出的意见，我们高度重视并已予以改进。",
+      "reading": "Duì nín tíchū de yìjiàn, wǒmen gāodù zhòngshì bìng yǐ yǔyǐ gǎijìn.",
+      "vi": "Đối với ý kiến quý khách nêu, chúng tôi hết sức coi trọng và đã khắc phục."
+     },
+     {
+      "text": "当天的消费我们将予以全额退款。",
+      "reading": "Dàngtiān de xiāofèi wǒmen jiāng yǔyǐ quán'é tuìkuǎn.",
+      "vi": "Chi phí hôm đó chúng tôi sẽ hoàn tiền toàn bộ."
+     },
+     {
+      "text": "对服务热情的员工，公司将予以表扬。",
+      "reading": "Duì fúwù rèqíng de yuángōng, gōngsī jiāng yǔyǐ biǎoyáng.",
+      "vi": "Đối với nhân viên phục vụ nhiệt tình, công ty sẽ khen thưởng."
+     }
+    ],
+    "note_vi": "予以 đọc yǔyǐ, đi với động từ hai âm tiết (改进, 退款); không nói 予以改. Không dùng 予以 khi nói chuyện thường ngày vì nghe cứng và quan liêu."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "",
+    "after": "您反映的问题，我们已对后厨进行全面检查。",
+    "vi": "Xét những vấn đề quý khách phản ánh, chúng tôi đã kiểm tra toàn diện khu bếp.",
+    "options": [
+     "虽然",
+     "鉴于",
+     "一旦"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "当天的消费我们将",
+    "after": "全额退款。",
+    "vi": "Chi phí hôm đó chúng tôi sẽ hoàn tiền toàn bộ.",
+    "options": [
+     "以便",
+     "关于",
+     "予以",
+     "鉴于"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Chân thành cảm ơn những góp ý quý báu của quý khách.",
+    "tokens": [
+     "宝贵意见。",
+     "衷心感谢",
+     "您的"
+    ],
+    "answer": [
+     1,
+     2,
+     0
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Về việc này, chúng tôi xin chân thành gửi lời xin lỗi đến quý khách.",
+    "tokens": [
+     "向您诚挚致歉。",
+     "我们",
+     "就此事"
+    ],
+    "answer": [
+     1,
+     2,
+     0
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Họp bàn cách trả lời một đánh giá 1 sao",
+    "lines": [
+     {
+      "speaker": "Quản lý Trương",
+      "text": "小林，昨天网上有一条一星差评，你看过了吗？",
+      "reading": "Xiǎo Lín, zuótiān wǎngshàng yǒu yì tiáo yì xīng chàpíng, nǐ kàn guo le ma?",
+      "vi": "Tiểu Lâm, hôm qua trên mạng có một đánh giá xấu 1 sao, em xem chưa?"
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "看过了。客人说周六晚上等了一个小时才上菜，而且菜是凉的。",
+      "reading": "Kàn guo le. Kèrén shuō zhōuliù wǎnshang děng le yí ge xiǎoshí cái shàngcài, érqiě cài shì liáng de.",
+      "vi": "Em xem rồi ạ. Khách nói tối thứ Bảy chờ một tiếng mới lên món, mà món còn nguội."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "情况属实吗？",
+      "reading": "Qíngkuàng shǔshí ma?",
+      "vi": "Tình hình có đúng thật không?"
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "属实。那天有两场宴会，后厨人手不够，八号桌确实被耽误了。",
+      "reading": "Shǔshí. Nà tiān yǒu liǎng chǎng yànhuì, hòuchú rénshǒu bú gòu, bā hào zhuō quèshí bèi dānwu le.",
+      "vi": "Đúng ạ. Hôm đó có hai buổi tiệc, bếp thiếu người, bàn tám đúng là bị chậm trễ."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "那回复里不要找借口。先诚挚致歉，再说明我们的改进措施。",
+      "reading": "Nà huífù lǐ bú yào zhǎo jièkǒu. Xiān chéngzhì zhìqiàn, zài shuōmíng wǒmen de gǎijìn cuòshī.",
+      "vi": "Vậy trong phản hồi đừng viện cớ. Trước hết chân thành xin lỗi, sau đó nêu rõ biện pháp cải thiện."
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "我写了一个草稿：鉴于您反映的问题，我们已调整了宴会日的排菜流程。",
+      "reading": "Wǒ xiě le yí ge cǎogǎo: Jiànyú nín fǎnyìng de wèntí, wǒmen yǐ tiáozhěng le yànhuì rì de páicài liúchéng.",
+      "vi": "Em đã viết bản nháp: Xét vấn đề quý khách phản ánh, chúng tôi đã điều chỉnh quy trình sắp món vào những ngày có tiệc."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "不错。要不要提补偿？",
+      "reading": "Búcuò. Yào bu yào tí bǔcháng?",
+      "vi": "Được đấy. Có nên nhắc đến bồi thường không?"
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "我觉得可以写：欢迎您再次光临，届时我们将予以八折优惠。",
+      "reading": "Wǒ juéde kěyǐ xiě: Huānyíng nín zàicì guānglín, jièshí wǒmen jiāng yǔyǐ bā zhé yōuhuì.",
+      "vi": "Em nghĩ có thể viết: Hoan nghênh quý khách quay lại, khi đó chúng tôi sẽ ưu đãi giảm 20%."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "好。另外，公开回复不要写客人的姓名和电话。",
+      "reading": "Hǎo. Lìngwài, gōngkāi huífù bú yào xiě kèrén de xìngmíng hé diànhuà.",
+      "vi": "Được. Ngoài ra, phản hồi công khai không được ghi họ tên và số điện thoại của khách."
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "明白。我私下再给客人打个电话，表示歉意。",
+      "reading": "Míngbai. Wǒ sīxià zài gěi kèrén dǎ ge diànhuà, biǎoshì qiànyì.",
+      "vi": "Em hiểu ạ. Em sẽ gọi điện riêng cho khách để xin lỗi thêm."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "很好。二十四小时之内一定要回复。",
+      "reading": "Hěn hǎo. Èrshísì xiǎoshí zhīnèi yídìng yào huífù.",
+      "vi": "Tốt lắm. Nhất định phải phản hồi trong vòng 24 giờ."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách phàn nàn điều gì?",
+      "options": [
+       "Nhân viên thiếu lịch sự",
+       "Chờ một tiếng mới có món và món bị nguội",
+       "Hóa đơn tính sai"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Theo quản lý, phản hồi cần viết theo thứ tự nào?",
+      "options": [
+       "Giải thích lý do rồi mới xin lỗi",
+       "Chỉ cần cảm ơn khách",
+       "Chân thành xin lỗi trước, rồi nêu biện pháp cải thiện"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Điều gì KHÔNG được đưa vào phản hồi công khai?",
+      "options": [
+       "Họ tên và số điện thoại của khách",
+       "Lời xin lỗi",
+       "Ưu đãi lần sau"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Một khách để lại đánh giá 5 sao khen món vịt quay và nhân viên tên Tiểu Lâm. Bạn chọn câu phản hồi phù hợp nhất:",
+    "options": [
+     "谢谢。",
+     "感谢您的好评！您的认可是对我们最大的鼓励，我们会将您的表扬转达给小林，诚挚期待您再次光临。",
+     "我们的烤鸭本来就是最好的。",
+     "鉴于您的好评，我们予以退款。"
+    ],
+    "answer": 1,
+    "explain_vi": "Phản hồi đánh giá tốt cần cảm ơn, nhắc lại điểm khách khen, ghi nhận nhân viên và mời quay lại. Không trả lời cụt hay tự khen."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Gọi điện cho khách đã viết đánh giá xấu",
+    "role_vi": "Bạn là trợ lý quản lý nhà hàng",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "喂，你好，哪位？",
+       "reading": "Wèi, nǐ hǎo, nǎ wèi?",
+       "vi": "A lô, chào bạn, ai đấy?"
+      },
+      "options": [
+       "您好，我是福满楼餐厅的值班经理。关于您周六的用餐体验，想向您当面致歉，现在方便吗？",
+       "你为什么给我们差评？",
+       "您好，请您删掉差评。"
+      ],
+      "answer": 0,
+      "why_vi": "Giới thiệu rõ danh tính, mục đích xin lỗi và hỏi khách có tiện nghe không. Không chất vấn hay đòi xóa đánh giá."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "说实话，那天我真的很生气。",
+       "reading": "Shuō shíhuà, nà tiān wǒ zhēn de hěn shēngqì.",
+       "vi": "Nói thật, hôm đó tôi thật sự rất bực mình."
+      },
+      "options": [
+       "那天客人太多了，没办法。",
+       "完全理解。让您等了一个小时，菜还是凉的，这是我们的失误。",
+       "您也可以早点告诉服务员。"
+      ],
+      "answer": 1,
+      "why_vi": "Thấu hiểu cảm xúc và nhận lỗi cụ thể, không biện minh, không đẩy trách nhiệm cho khách."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "那你们以后打算怎么办？",
+       "reading": "Nà nǐmen yǐhòu dǎsuàn zěnme bàn?",
+       "vi": "Vậy sau này các anh định làm thế nào?"
+      },
+      "options": [
+       "以后会好一点的。",
+       "我们会尽量。",
+       "我们已经在宴会日增加了后厨人手，并调整了出菜顺序，保证每桌菜品热着上。"
+      ],
+      "answer": 2,
+      "why_vi": "Nêu biện pháp cải thiện cụ thể, có thể kiểm chứng, thay vì hứa chung chung."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "好吧，听起来你们是认真的。",
+       "reading": "Hǎo ba, tīng qǐlai nǐmen shì rènzhēn de.",
+       "vi": "Thôi được, nghe có vẻ các anh nghiêm túc đấy."
+      },
+      "options": [
+       "谢谢您的理解。我们给您准备了一张八折优惠券，诚挚邀请您再给我们一次机会。",
+       "那您改成好评吧。",
+       "好的，再见。"
+      ],
+      "answer": 0,
+      "why_vi": "Cảm ơn sự thông cảm, đưa ưu đãi và mời khách quay lại; tuyệt đối không đề nghị khách sửa đánh giá."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "好评",
+    "answers": [
+     "好评",
+     "haoping",
+     "hao ping"
+    ],
+    "display": "好评 (hǎopíng)",
+    "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "鉴于您反映的问题，我们已对后厨进行全面检查，并予以改进。",
+    "reading": "Jiànyú nín fǎnyìng de wèntí, wǒmen yǐ duì hòuchú jìnxíng quánmiàn jiǎnchá, bìng yǔyǐ gǎijìn.",
+    "vi": "Xét những vấn đề quý khách phản ánh, chúng tôi đã kiểm tra toàn diện khu bếp và tiến hành khắc phục."
+   }
+  ]
+ },
+ {
+  "title": "An toàn vệ sinh thực phẩm",
+  "objectives_vi": "Nắm thuật ngữ an toàn thực phẩm, nhắc nhở quy định trong bếp bằng văn phong chuẩn và trả lời câu hỏi của đoàn kiểm tra.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "食品安全",
+    "reading": "shípǐn ānquán",
+    "meaning_vi": "an toàn thực phẩm",
+    "pos": "danh từ",
+    "example": {
+     "text": "食品安全是餐厅的生命线。",
+     "reading": "Shípǐn ānquán shì cāntīng de shēngmìngxiàn.",
+     "vi": "An toàn thực phẩm là sinh mệnh của nhà hàng."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "保质期",
+    "reading": "bǎozhìqī",
+    "meaning_vi": "hạn sử dụng",
+    "pos": "danh từ",
+    "example": {
+     "text": "这箱牛奶的保质期到明天。",
+     "reading": "Zhè xiāng niúnǎi de bǎozhìqī dào míngtiān.",
+     "vi": "Thùng sữa này hạn sử dụng đến ngày mai."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "交叉污染",
+    "reading": "jiāochā wūrǎn",
+    "meaning_vi": "nhiễm chéo",
+    "pos": "danh từ",
+    "example": {
+     "text": "生熟分开是为了防止交叉污染。",
+     "reading": "Shēng shú fēnkāi shì wèile fángzhǐ jiāochā wūrǎn.",
+     "vi": "Để riêng đồ sống và đồ chín là để tránh nhiễm chéo."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "冷藏",
+    "reading": "lěngcáng",
+    "meaning_vi": "bảo quản lạnh (ngăn mát)",
+    "pos": "động từ",
+    "example": {
+     "text": "冷藏温度要保持在零到五度。",
+     "reading": "Lěngcáng wēndù yào bǎochí zài líng dào wǔ dù.",
+     "vi": "Nhiệt độ ngăn mát phải giữ ở 0 đến 5 độ."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "消毒",
+    "reading": "xiāodú",
+    "meaning_vi": "khử trùng",
+    "pos": "động từ",
+    "example": {
+     "text": "餐具每次用完都要高温消毒。",
+     "reading": "Cānjù měi cì yòng wán dōu yào gāowēn xiāodú.",
+     "vi": "Dụng cụ ăn mỗi lần dùng xong đều phải khử trùng nhiệt độ cao."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "健康证",
+    "reading": "jiànkāngzhèng",
+    "meaning_vi": "giấy chứng nhận sức khỏe",
+    "pos": "danh từ",
+    "example": {
+     "text": "所有员工必须持健康证上岗。",
+     "reading": "Suǒyǒu yuángōng bìxū chí jiànkāngzhèng shànggǎng.",
+     "vi": "Tất cả nhân viên phải có giấy chứng nhận sức khỏe mới được làm việc."
+    }
+   },
+   {
+    "id": "v7",
+    "type": "vocab_card",
+    "term": "过期",
+    "reading": "guòqī",
+    "meaning_vi": "quá hạn",
+    "pos": "động từ",
+    "example": {
+     "text": "过期的食材要马上登记并销毁。",
+     "reading": "Guòqī de shícái yào mǎshàng dēngjì bìng xiāohuǐ.",
+     "vi": "Nguyên liệu quá hạn phải ghi sổ và tiêu hủy ngay."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "冷藏",
+    "reading": "lěngcáng",
+    "vi": "bảo quản lạnh"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "食品安全",
+      "right": "an toàn thực phẩm"
+     },
+     {
+      "left": "保质期",
+      "right": "hạn sử dụng"
+     },
+     {
+      "left": "交叉污染",
+      "right": "nhiễm chéo"
+     },
+     {
+      "left": "冷藏",
+      "right": "bảo quản lạnh"
+     },
+     {
+      "left": "消毒",
+      "right": "khử trùng"
+     },
+     {
+      "left": "健康证",
+      "right": "giấy chứng nhận sức khỏe"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "交叉污染",
+    "options": [
+     "hạn sử dụng",
+     "khử trùng",
+     "quá hạn",
+     "nhiễm chéo"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "毒",
+    "audio_text": "毒",
+    "options": [
+     "dū",
+     "dú",
+     "dǔ",
+     "dù"
+    ],
+    "answer": 1,
+    "hint_vi": "毒 trong 消毒 là thanh 2, đi lên. Thanh 4 dù là 度 (độ) — cũng hay gặp khi nói nhiệt độ, cần phân biệt."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "务必 + động từ",
+    "reading": "wùbì …",
+    "usage_vi": "'Nhất thiết phải': yêu cầu bắt buộc trong quy định, thông báo nội bộ. Trang trọng hơn 一定要.",
+    "examples": [
+     {
+      "text": "进入后厨务必戴好帽子和口罩。",
+      "reading": "Jìnrù hòuchú wùbì dài hǎo màozi hé kǒuzhào.",
+      "vi": "Vào bếp nhất thiết phải đội mũ và đeo khẩu trang."
+     },
+     {
+      "text": "开封后的食材务必贴上日期标签。",
+      "reading": "Kāifēng hòu de shícái wùbì tiē shang rìqī biāoqiān.",
+      "vi": "Nguyên liệu đã mở nhất thiết phải dán nhãn ngày."
+     },
+     {
+      "text": "砧板用完以后务必消毒。",
+      "reading": "Zhēnbǎn yòng wán yǐhòu wùbì xiāodú.",
+      "vi": "Thớt dùng xong nhất thiết phải khử trùng."
+     }
+    ],
+    "note_vi": "务必 chỉ dùng cho việc PHẢI làm (khẳng định). Cấm làm gì thì dùng 严禁 / 不得, không nói 务必不."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "严禁 / 不得 + động từ",
+    "reading": "yánjìn / bùdé …",
+    "usage_vi": "'Nghiêm cấm / không được': điều cấm trong nội quy. 严禁 mạnh hơn 不得.",
+    "examples": [
+     {
+      "text": "严禁使用过期食材。",
+      "reading": "Yánjìn shǐyòng guòqī shícái.",
+      "vi": "Nghiêm cấm sử dụng nguyên liệu quá hạn."
+     },
+     {
+      "text": "生食和熟食不得混放。",
+      "reading": "Shēngshí hé shúshí bùdé hùnfàng.",
+      "vi": "Thực phẩm sống và chín không được để lẫn."
+     },
+     {
+      "text": "患病员工不得接触直接入口的食品。",
+      "reading": "Huànbìng yuángōng bùdé jiēchù zhíjiē rùkǒu de shípǐn.",
+      "vi": "Nhân viên đang bị bệnh không được tiếp xúc thực phẩm ăn liền."
+     }
+    ],
+    "note_vi": "不得 đọc bùdé (得 thanh 2), khác với 得 de trong bổ ngữ. Đây là văn phong nội quy; khi nhắc đồng nghiệp trực tiếp có thể nói mềm hơn: 别把生的和熟的放一起。"
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "进入后厨",
+    "after": "戴好帽子和口罩。",
+    "vi": "Vào bếp nhất thiết phải đội mũ và đeo khẩu trang.",
+    "options": [
+     "不得",
+     "严禁",
+     "务必"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "生食和熟食",
+    "after": "混放。",
+    "vi": "Thực phẩm sống và chín không được để lẫn.",
+    "options": [
+     "务必",
+     "不得",
+     "予以"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Nghiêm cấm sử dụng nguyên liệu quá hạn.",
+    "tokens": [
+     "过期食材。",
+     "使用",
+     "严禁"
+    ],
+    "answer": [
+     2,
+     1,
+     0
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Thớt dùng xong nhất thiết phải khử trùng.",
+    "tokens": [
+     "用完以后",
+     "务必消毒。",
+     "砧板"
+    ],
+    "answer": [
+     2,
+     0,
+     1
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Kiểm tra bếp trước đợt thanh tra",
+    "lines": [
+     {
+      "speaker": "Bếp trưởng",
+      "text": "下周卫生部门要来检查，今天我们先自查一遍。",
+      "reading": "Xià zhōu wèishēng bùmén yào lái jiǎnchá, jīntiān wǒmen xiān zìchá yí biàn.",
+      "vi": "Tuần sau cơ quan y tế đến kiểm tra, hôm nay chúng ta tự kiểm tra trước một lượt."
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "好的。冷藏柜现在是三度，冷冻柜是零下十八度。",
+      "reading": "Hǎo de. Lěngcángguì xiànzài shì sān dù, lěngdòngguì shì língxià shíbā dù.",
+      "vi": "Vâng ạ. Tủ mát hiện là 3 độ, tủ đông là âm 18 độ."
+     },
+     {
+      "speaker": "Bếp trưởng",
+      "text": "温度没问题。每天的温度记录都填了吗？",
+      "reading": "Wēndù méi wèntí. Měi tiān de wēndù jìlù dōu tián le ma?",
+      "vi": "Nhiệt độ ổn. Sổ ghi nhiệt độ hằng ngày đã điền đủ chưa?"
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "填了。不过我发现两盒奶油昨天已经过期了。",
+      "reading": "Tián le. Búguò wǒ fāxiàn liǎng hé nǎiyóu zuótiān yǐjīng guòqī le.",
+      "vi": "Điền rồi ạ. Nhưng em phát hiện hai hộp kem tươi đã quá hạn từ hôm qua."
+     },
+     {
+      "speaker": "Bếp trưởng",
+      "text": "马上拿出来，登记以后销毁。严禁使用过期食材，这是红线。",
+      "reading": "Mǎshàng ná chūlai, dēngjì yǐhòu xiāohuǐ. Yánjìn shǐyòng guòqī shícái, zhè shì hóngxiàn.",
+      "vi": "Lấy ra ngay, ghi sổ rồi tiêu hủy. Nghiêm cấm sử dụng nguyên liệu quá hạn, đây là lằn ranh đỏ."
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "明白。还有，冷藏柜里生肉放在了熟食上面。",
+      "reading": "Míngbai. Hái yǒu, lěngcángguì lǐ shēngròu fàng zài le shúshí shàngmian.",
+      "vi": "Em hiểu ạ. Còn nữa, trong tủ mát thịt sống đang để phía trên đồ chín."
+     },
+     {
+      "speaker": "Bếp trưởng",
+      "text": "这样容易造成交叉污染。熟食务必放在上层，生的放下层。",
+      "reading": "Zhèyàng róngyì zàochéng jiāochā wūrǎn. Shúshí wùbì fàng zài shàngcéng, shēng de fàng xiàcéng.",
+      "vi": "Như vậy dễ gây nhiễm chéo. Đồ chín nhất thiết phải để tầng trên, đồ sống để tầng dưới."
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "我现在就调整。砧板和刀具也按颜色分开了吗？",
+      "reading": "Wǒ xiànzài jiù tiáozhěng. Zhēnbǎn hé dāojù yě àn yánsè fēnkāi le ma?",
+      "vi": "Em điều chỉnh ngay ạ. Thớt và dao cũng đã phân theo màu chưa ạ?"
+     },
+     {
+      "speaker": "Bếp trưởng",
+      "text": "红色切生肉，绿色切蔬菜，白色切熟食，不得混用。",
+      "reading": "Hóngsè qiē shēngròu, lǜsè qiē shūcài, báisè qiē shúshí, bùdé hùnyòng.",
+      "vi": "Màu đỏ thái thịt sống, màu xanh thái rau, màu trắng thái đồ chín, không được dùng lẫn."
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "另外，新来的两位同事健康证还在办理中。",
+      "reading": "Lìngwài, xīn lái de liǎng wèi tóngshì jiànkāngzhèng hái zài bànlǐ zhōng.",
+      "vi": "Ngoài ra, hai đồng nghiệp mới vào vẫn đang làm giấy chứng nhận sức khỏe."
+     },
+     {
+      "speaker": "Bếp trưởng",
+      "text": "拿到健康证之前，他们不得进后厨工作。",
+      "reading": "Nádào jiànkāngzhèng zhīqián, tāmen bùdé jìn hòuchú gōngzuò.",
+      "vi": "Trước khi có giấy chứng nhận sức khỏe, họ không được vào làm trong bếp."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Tiểu Lâm phát hiện nguyên liệu nào quá hạn?",
+      "options": [
+       "Hai hộp kem tươi",
+       "Một thùng sữa",
+       "Thịt bò đông lạnh"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Vì sao phải để đồ chín ở tầng trên?",
+      "options": [
+       "Để dễ lấy",
+       "Để tránh nhiễm chéo",
+       "Vì tầng trên lạnh hơn"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Thớt màu xanh dùng để làm gì?",
+      "options": [
+       "Thái thịt sống",
+       "Thái đồ chín",
+       "Thái rau"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Hai nhân viên mới chưa có giấy chứng nhận sức khỏe thì sao?",
+      "options": [
+       "Vẫn làm bình thường",
+       "Chưa được vào làm trong bếp",
+       "Chỉ làm ca tối"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Trước giờ mở cửa, bạn thấy đồng nghiệp mới dùng thớt đỏ (thịt sống) để thái dưa chuột trộn. Bạn nhắc:",
+    "options": [
+     "没关系，洗一下就行。",
+     "你怎么这么笨！",
+     "红色砧板是切生肉的，这样容易交叉污染。凉菜务必用白色砧板，我帮你换一下。",
+     "不得切黄瓜。"
+    ],
+    "answer": 2,
+    "explain_vi": "Nhắc đúng quy định, giải thích lý do (nhiễm chéo) và hỗ trợ đồng nghiệp, không mắng mỏ."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Trả lời đoàn kiểm tra",
+    "role_vi": "Bạn là tổ trưởng bếp",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Cán bộ kiểm tra",
+       "text": "请出示员工的健康证。",
+       "reading": "Qǐng chūshì yuángōng de jiànkāngzhèng.",
+       "vi": "Xin xuất trình giấy chứng nhận sức khỏe của nhân viên."
+      },
+      "options": [
+       "好的，这是所有在岗员工的健康证，都在有效期内。",
+       "我们员工都很健康。",
+       "健康证在家里。"
+      ],
+      "answer": 0,
+      "why_vi": "Xuất trình đầy đủ và khẳng định còn hiệu lực."
+     },
+     {
+      "partner": {
+       "speaker": "Cán bộ kiểm tra",
+       "text": "这些开封的调料怎么没有标签？",
+       "reading": "Zhèxiē kāifēng de tiáoliào zěnme méiyǒu biāoqiān?",
+       "vi": "Mấy lọ gia vị đã mở này sao không có nhãn?"
+      },
+      "options": [
+       "这些调料不会坏的。",
+       "这是我们的疏忽，马上贴上开封日期，并对相关员工进行培训。",
+       "是别的员工放的。"
+      ],
+      "answer": 1,
+      "why_vi": "Nhận sai sót, khắc phục ngay và nêu biện pháp phòng ngừa; không đổ lỗi."
+     },
+     {
+      "partner": {
+       "speaker": "Cán bộ kiểm tra",
+       "text": "餐具是怎么消毒的？",
+       "reading": "Cānjù shì zěnme xiāodú de?",
+       "vi": "Dụng cụ ăn được khử trùng thế nào?"
+      },
+      "options": [
+       "用热水冲一下。",
+       "客人自己会擦。",
+       "先清洗，再放进消毒柜高温消毒，然后放在保洁柜里，每天都有记录。"
+      ],
+      "answer": 2,
+      "why_vi": "Mô tả đúng quy trình (rửa → khử trùng nhiệt → tủ bảo quản) và có sổ ghi chép."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "消毒",
+    "answers": [
+     "消毒",
+     "xiaodu",
+     "xiao du"
+    ],
+    "display": "消毒 (xiāodú)",
+    "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "严禁使用过期食材，生食和熟食不得混放。",
+    "reading": "Yánjìn shǐyòng guòqī shícái, shēngshí hé shúshí bùdé hùnfàng.",
+    "vi": "Nghiêm cấm sử dụng nguyên liệu quá hạn, thực phẩm sống và chín không được để lẫn."
+   }
+  ]
+ },
+ {
+  "title": "Quản lý ca & đào tạo nhân viên",
+  "objectives_vi": "Sắp xếp ca làm, bàn giao ca, phân công trách nhiệm, đào tạo và góp ý cho nhân viên mới bằng ngôn ngữ quản lý chuyên nghiệp.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "排班",
+    "reading": "páibān",
+    "meaning_vi": "xếp ca, lịch làm việc",
+    "pos": "động từ / danh từ",
+    "example": {
+     "text": "下周的排班表已经发到群里了。",
+     "reading": "Xià zhōu de páibānbiǎo yǐjīng fā dào qún lǐ le.",
+     "vi": "Lịch ca tuần sau đã gửi vào nhóm rồi."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "交接班",
+    "reading": "jiāojiēbān",
+    "meaning_vi": "bàn giao ca",
+    "pos": "động từ / danh từ",
+    "example": {
+     "text": "交接班的时候要把没处理完的事情说清楚。",
+     "reading": "Jiāojiēbān de shíhou yào bǎ méi chǔlǐ wán de shìqing shuō qīngchu.",
+     "vi": "Khi bàn giao ca phải nói rõ những việc chưa xử lý xong."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "领班",
+    "reading": "lǐngbān",
+    "meaning_vi": "trưởng ca, tổ trưởng phục vụ",
+    "pos": "danh từ",
+    "example": {
+     "text": "有问题先找当班领班。",
+     "reading": "Yǒu wèntí xiān zhǎo dāngbān lǐngbān.",
+     "vi": "Có vấn đề thì tìm trưởng ca đang trực trước."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "培训",
+    "reading": "péixùn",
+    "meaning_vi": "đào tạo",
+    "pos": "động từ / danh từ",
+    "example": {
+     "text": "新员工要接受一周的岗前培训。",
+     "reading": "Xīn yuángōng yào jiēshòu yì zhōu de gǎngqián péixùn.",
+     "vi": "Nhân viên mới phải qua một tuần đào tạo trước khi nhận việc."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "考核",
+    "reading": "kǎohé",
+    "meaning_vi": "đánh giá, sát hạch (năng lực nhân viên)",
+    "pos": "động từ / danh từ",
+    "example": {
+     "text": "培训结束以后有一次考核。",
+     "reading": "Péixùn jiéshù yǐhòu yǒu yí cì kǎohé.",
+     "vi": "Kết thúc đào tạo sẽ có một lần sát hạch."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "高峰期",
+    "reading": "gāofēngqī",
+    "meaning_vi": "giờ cao điểm",
+    "pos": "danh từ",
+    "example": {
+     "text": "高峰期每个人都要负责六张桌子。",
+     "reading": "Gāofēngqī měi ge rén dōu yào fùzé liù zhāng zhuōzi.",
+     "vi": "Giờ cao điểm mỗi người phải phụ trách sáu bàn."
+    }
+   },
+   {
+    "id": "v7",
+    "type": "vocab_card",
+    "term": "人手",
+    "reading": "rénshǒu",
+    "meaning_vi": "nhân lực, người làm",
+    "pos": "danh từ",
+    "example": {
+     "text": "周末人手不够，需要临时加班。",
+     "reading": "Zhōumò rénshǒu bú gòu, xūyào línshí jiābān.",
+     "vi": "Cuối tuần thiếu người, cần tăng ca đột xuất."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "交接班",
+    "reading": "jiāojiēbān",
+    "vi": "bàn giao ca"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "排班",
+      "right": "xếp ca"
+     },
+     {
+      "left": "交接班",
+      "right": "bàn giao ca"
+     },
+     {
+      "left": "领班",
+      "right": "trưởng ca"
+     },
+     {
+      "left": "培训",
+      "right": "đào tạo"
+     },
+     {
+      "left": "考核",
+      "right": "sát hạch"
+     },
+     {
+      "left": "高峰期",
+      "right": "giờ cao điểm"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "人手不够",
+    "options": [
+     "Thiếu người làm",
+     "Thiếu bàn ghế",
+     "Hết nguyên liệu",
+     "Quá giờ cao điểm"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "训",
+    "audio_text": "训",
+    "options": [
+     "xūn",
+     "xún",
+     "xǔn",
+     "xùn"
+    ],
+    "answer": 3,
+    "hint_vi": "训 trong 培训 là thanh 4. Đọc thành thanh 2 xún sẽ giống 寻 (tìm). x đọc như 'x' tiếng Việt nhưng lưỡi đặt sát răng dưới."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "就 + phương diện + 而言，…",
+    "reading": "jiù … éryán",
+    "usage_vi": "'Xét về mặt…': đánh giá, nhận xét theo từng khía cạnh — dùng trong họp, báo cáo, góp ý nhân viên.",
+    "examples": [
+     {
+      "text": "就服务态度而言，小王做得很好。",
+      "reading": "Jiù fúwù tàidu éryán, Xiǎo Wáng zuò de hěn hǎo.",
+      "vi": "Xét về thái độ phục vụ, Tiểu Vương làm rất tốt."
+     },
+     {
+      "text": "就上菜速度而言，新员工还需要提高。",
+      "reading": "Jiù shàngcài sùdù éryán, xīn yuángōng hái xūyào tígāo.",
+      "vi": "Xét về tốc độ lên món, nhân viên mới vẫn cần cải thiện."
+     },
+     {
+      "text": "就本月的情况而言，周末的人手明显不足。",
+      "reading": "Jiù běn yuè de qíngkuàng éryán, zhōumò de rénshǒu míngxiǎn bùzú.",
+      "vi": "Xét tình hình tháng này, nhân lực cuối tuần rõ ràng là không đủ."
+     }
+    ],
+    "note_vi": "Có thể thay 就 bằng 对 (对…而言) nhưng không bỏ 而言. Khi góp ý nhân viên, nên khen một mặt trước rồi mới nêu mặt cần cải thiện."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "Việc + 由 + người + 负责 / động từ",
+    "reading": "… yóu … fùzé",
+    "usage_vi": "'Do ai phụ trách': phân công rõ ràng trong ca làm việc.",
+    "examples": [
+     {
+      "text": "晚班由王领班负责。",
+      "reading": "Wǎnbān yóu Wáng lǐngbān fùzé.",
+      "vi": "Ca tối do trưởng ca Vương phụ trách."
+     },
+     {
+      "text": "新员工的培训由我来安排。",
+      "reading": "Xīn yuángōng de péixùn yóu wǒ lái ānpái.",
+      "vi": "Việc đào tạo nhân viên mới do tôi sắp xếp."
+     },
+     {
+      "text": "今晚的两个包间由小林和小陈负责。",
+      "reading": "Jīnwǎn de liǎng ge bāojiān yóu Xiǎo Lín hé Xiǎo Chén fùzé.",
+      "vi": "Hai phòng riêng tối nay do Tiểu Lâm và Tiểu Trần phụ trách."
+     }
+    ],
+    "note_vi": "由 nhấn mạnh người chịu trách nhiệm, không mang nghĩa bị động tiêu cực như 被. Sai: 晚班被王领班负责。"
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "",
+    "after": "上菜速度而言，新员工还需要提高。",
+    "vi": "Xét về tốc độ lên món, nhân viên mới vẫn cần cải thiện.",
+    "options": [
+     "把",
+     "就",
+     "被"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "今晚的两个包间",
+    "after": "小林和小陈负责。",
+    "vi": "Hai phòng riêng tối nay do Tiểu Lâm và Tiểu Trần phụ trách.",
+    "options": [
+     "被",
+     "把",
+     "由",
+     "对"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Ca tối do trưởng ca Vương phụ trách.",
+    "tokens": [
+     "负责。",
+     "晚班",
+     "由王领班"
+    ],
+    "answer": [
+     1,
+     2,
+     0
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Họp đầu ca chuẩn bị cuối tuần",
+    "lines": [
+     {
+      "speaker": "Quản lý Trương",
+      "text": "大家注意一下，这个周六有婚宴，是本月的高峰期。",
+      "reading": "Dàjiā zhùyì yíxià, zhège zhōuliù yǒu hūnyàn, shì běn yuè de gāofēngqī.",
+      "vi": "Mọi người chú ý, thứ Bảy này có một tiệc cưới, là cao điểm của tháng này."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "就目前的排班而言，晚班还缺两个人手。",
+      "reading": "Jiù mùqián de páibān éryán, wǎnbān hái quē liǎng ge rénshǒu.",
+      "vi": "Xét theo lịch ca hiện tại, ca tối còn thiếu hai người."
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "我周六本来休息，可以来加班。",
+      "reading": "Wǒ zhōuliù běnlái xiūxi, kěyǐ lái jiābān.",
+      "vi": "Thứ Bảy em vốn được nghỉ, em có thể đến tăng ca."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "谢谢小林。加班费按公司规定发，下周给你补休一天。",
+      "reading": "Xièxie Xiǎo Lín. Jiābānfèi àn gōngsī guīdìng fā, xià zhōu gěi nǐ bǔxiū yì tiān.",
+      "vi": "Cảm ơn Tiểu Lâm. Tiền tăng ca trả theo quy định công ty, tuần sau cho em nghỉ bù một ngày."
+     },
+     {
+      "speaker": "Trưởng ca Vương",
+      "text": "还有一个人，能不能让新来的小陈顶上？",
+      "reading": "Hái yǒu yí ge rén, néng bu néng ràng xīn lái de Xiǎo Chén dǐng shang?",
+      "vi": "Còn một người nữa, có thể cho bạn mới Tiểu Trần vào thay không?"
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "小陈的培训还没结束，婚宴压力太大。他可以负责传菜，不直接对客。",
+      "reading": "Xiǎo Chén de péixùn hái méi jiéshù, hūnyàn yālì tài dà. Tā kěyǐ fùzé chuáncài, bù zhíjiē duì kè.",
+      "vi": "Tiểu Trần chưa xong đào tạo, tiệc cưới áp lực quá lớn. Cậu ấy có thể phụ trách chuyển món, không trực tiếp phục vụ khách."
+     },
+     {
+      "speaker": "Trưởng ca Vương",
+      "text": "好。那婚宴的主桌由我亲自负责。",
+      "reading": "Hǎo. Nà hūnyàn de zhǔzhuō yóu wǒ qīnzì fùzé.",
+      "vi": "Được. Vậy bàn chính của tiệc cưới do tôi trực tiếp phụ trách."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "另外，最近交接班有点乱，昨天包间客人的生日蛋糕差点忘了。",
+      "reading": "Lìngwài, zuìjìn jiāojiēbān yǒudiǎn luàn, zuótiān bāojiān kèrén de shēngrì dàngāo chàdiǎn wàng le.",
+      "vi": "Ngoài ra, dạo này bàn giao ca hơi lộn xộn, hôm qua suýt quên bánh sinh nhật của khách phòng riêng."
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "从今天开始，交接班务必填写交接表，特殊要求要当面说明。",
+      "reading": "Cóng jīntiān kāishǐ, jiāojiēbān wùbì tiánxiě jiāojiēbiǎo, tèshū yāoqiú yào dāngmiàn shuōmíng.",
+      "vi": "Từ hôm nay, khi bàn giao ca nhất thiết phải điền phiếu bàn giao, yêu cầu đặc biệt phải nói trực tiếp."
+     },
+     {
+      "speaker": "Tiểu Lâm",
+      "text": "明白。月底的考核也包括交接班吗？",
+      "reading": "Míngbai. Yuèdǐ de kǎohé yě bāokuò jiāojiēbān ma?",
+      "vi": "Em hiểu ạ. Đợt sát hạch cuối tháng cũng có phần bàn giao ca ạ?"
+     },
+     {
+      "speaker": "Quản lý Trương",
+      "text": "包括。考核结果会和奖金挂钩，大家一起加油！",
+      "reading": "Bāokuò. Kǎohé jiéguǒ huì hé jiǎngjīn guàgōu, dàjiā yìqǐ jiāyóu!",
+      "vi": "Có. Kết quả sát hạch sẽ gắn với tiền thưởng, mọi người cùng cố gắng nhé!"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Ca tối thứ Bảy ban đầu thiếu mấy người?",
+      "options": [
+       "Một người",
+       "Hai người",
+       "Ba người"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Vì sao Tiểu Trần chỉ phụ trách chuyển món?",
+      "options": [
+       "Cậu ấy chưa xong đào tạo",
+       "Cậu ấy xin nghỉ",
+       "Cậu ấy làm ở bếp"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Quy định mới về bàn giao ca là gì?",
+      "options": [
+       "Bỏ bàn giao ca",
+       "Chỉ cần nhắn vào nhóm",
+       "Phải điền phiếu bàn giao và nói trực tiếp yêu cầu đặc biệt"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn là trưởng ca. Một nhân viên mới thân thiện với khách nhưng ba lần ghi sai order trong tuần. Bạn góp ý:",
+    "options": [
+     "你怎么老是出错？再错就别来了。",
+     "就服务态度而言，你做得很好，客人都很喜欢你。不过点菜以后务必跟客人复述一遍，我们一起练习一下。",
+     "没关系，下次注意。",
+     "我会告诉经理的。"
+    ],
+    "answer": 1,
+    "explain_vi": "Góp ý theo kiểu 'khen trước, nêu điểm cần cải thiện sau, kèm cách làm cụ thể và hỗ trợ'."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Nhân viên xin đổi ca",
+    "role_vi": "Bạn là trưởng ca",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Nhân viên",
+       "text": "领班，我下周五晚上有事，能不能换个班？",
+       "reading": "Lǐngbān, wǒ xià zhōuwǔ wǎnshang yǒu shì, néng bu néng huàn ge bān?",
+       "vi": "Anh trưởng ca, tối thứ Sáu tuần sau em có việc, có thể đổi ca được không?"
+      },
+      "options": [
+       "不行，排班表已经定了。",
+       "随便你。",
+       "可以考虑。周五是高峰期，你先看看谁能跟你换，确定以后我再调整排班表。"
+      ],
+      "answer": 2,
+      "why_vi": "Linh hoạt nhưng có nguyên tắc: nhân viên tự tìm người đổi, trưởng ca duyệt và cập nhật lịch."
+     },
+     {
+      "partner": {
+       "speaker": "Nhân viên",
+       "text": "小林说可以跟我换周日的早班。",
+       "reading": "Xiǎo Lín shuō kěyǐ gēn wǒ huàn zhōurì de zǎobān.",
+       "vi": "Tiểu Lâm nói có thể đổi với em ca sáng Chủ nhật."
+      },
+      "options": [
+       "好，那周五晚班由小林负责，周日早班由你负责。我现在就改排班表。",
+       "小林不行。",
+       "那你周日也别来了。"
+      ],
+      "answer": 0,
+      "why_vi": "Xác nhận phân công rõ ràng bằng mẫu 由…负责 và cập nhật ngay."
+     },
+     {
+      "partner": {
+       "speaker": "Nhân viên",
+       "text": "谢谢领班！",
+       "reading": "Xièxie lǐngbān!",
+       "vi": "Cảm ơn anh trưởng ca!"
+      },
+      "options": [
+       "不客气。周五之前记得跟小林做好交接，包间的预订情况要说清楚。",
+       "不用谢，下次别换了。",
+       "好的，再见。"
+      ],
+      "answer": 0,
+      "why_vi": "Nhắc nhân viên bàn giao công việc đầy đủ để ca làm không bị gián đoạn."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "排班",
+    "answers": [
+     "排班",
+     "paiban",
+     "pai ban"
+    ],
+    "display": "排班 (páibān)",
+    "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "就上菜速度而言，新员工还需要加强培训。",
+    "reading": "Jiù shàngcài sùdù éryán, xīn yuángōng hái xūyào jiāqiáng péixùn.",
+    "vi": "Xét về tốc độ lên món, nhân viên mới vẫn cần được tăng cường đào tạo."
+   }
+  ]
+ },
+ {
+  "title": "Upsell, set menu & khuyến mãi",
+  "objectives_vi": "Giới thiệu set menu, chương trình khuyến mãi và gợi ý nâng cấp món một cách tinh tế, trung thực, giúp tăng doanh thu mà khách vẫn hài lòng.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "套餐",
+    "reading": "tàocān",
+    "meaning_vi": "set menu, suất trọn gói",
+    "pos": "danh từ",
+    "example": {
+     "text": "双人套餐包括两道主菜、一道汤和两份甜品。",
+     "reading": "Shuāngrén tàocān bāokuò liǎng dào zhǔcài, yí dào tāng hé liǎng fèn tiánpǐn.",
+     "vi": "Set cho hai người gồm hai món chính, một món canh và hai phần tráng miệng."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "优惠",
+    "reading": "yōuhuì",
+    "meaning_vi": "ưu đãi",
+    "pos": "danh từ / tính từ",
+    "example": {
+     "text": "本周午餐有特别优惠。",
+     "reading": "Běn zhōu wǔcān yǒu tèbié yōuhuì.",
+     "vi": "Bữa trưa tuần này có ưu đãi đặc biệt."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "限时",
+    "reading": "xiànshí",
+    "meaning_vi": "có thời hạn, trong thời gian giới hạn",
+    "pos": "tính từ",
+    "example": {
+     "text": "这个活动是限时的，到本月底结束。",
+     "reading": "Zhège huódòng shì xiànshí de, dào běn yuèdǐ jiéshù.",
+     "vi": "Chương trình này có thời hạn, kết thúc vào cuối tháng."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "会员",
+    "reading": "huìyuán",
+    "meaning_vi": "thành viên, hội viên",
+    "pos": "danh từ",
+    "example": {
+     "text": "会员消费可以积分。",
+     "reading": "Huìyuán xiāofèi kěyǐ jīfēn.",
+     "vi": "Hội viên chi tiêu được tích điểm."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "升级",
+    "reading": "shēngjí",
+    "meaning_vi": "nâng cấp",
+    "pos": "động từ",
+    "example": {
+     "text": "加二十八元可以升级成大份。",
+     "reading": "Jiā èrshíbā yuán kěyǐ shēngjí chéng dà fèn.",
+     "vi": "Thêm 28 tệ có thể nâng cấp lên phần lớn."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "满减",
+    "reading": "mǎnjiǎn",
+    "meaning_vi": "giảm giá khi đạt mức chi tiêu (mua đủ… giảm…)",
+    "pos": "danh từ",
+    "example": {
+     "text": "今天满三百减五十。",
+     "reading": "Jīntiān mǎn sānbǎi jiǎn wǔshí.",
+     "vi": "Hôm nay hóa đơn từ 300 tệ được giảm 50 tệ."
+    }
+   },
+   {
+    "id": "v7",
+    "type": "vocab_card",
+    "term": "性价比",
+    "reading": "xìngjiàbǐ",
+    "meaning_vi": "tỉ lệ giá trị so với giá tiền (đáng đồng tiền)",
+    "pos": "danh từ",
+    "example": {
+     "text": "这个套餐的性价比非常高。",
+     "reading": "Zhège tàocān de xìngjiàbǐ fēicháng gāo.",
+     "vi": "Set menu này rất đáng đồng tiền."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "性价比",
+    "reading": "xìngjiàbǐ",
+    "vi": "giá trị so với giá tiền"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "套餐",
+      "right": "set menu"
+     },
+     {
+      "left": "优惠",
+      "right": "ưu đãi"
+     },
+     {
+      "left": "限时",
+      "right": "có thời hạn"
+     },
+     {
+      "left": "会员",
+      "right": "hội viên"
+     },
+     {
+      "left": "升级",
+      "right": "nâng cấp"
+     },
+     {
+      "left": "满减",
+      "right": "đủ mức thì giảm"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "满三百减五十",
+    "options": [
+     "Giảm 30% cho hóa đơn 500 tệ",
+     "Hóa đơn từ 300 tệ giảm 50 tệ",
+     "Mua 3 tặng 1",
+     "Giảm 50% món thứ ba"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "餐",
+    "audio_text": "餐",
+    "options": [
+     "cān",
+     "cán",
+     "cǎn",
+     "càn"
+    ],
+    "answer": 0,
+    "hint_vi": "餐 (bữa ăn) trong 套餐 là thanh 1, cao và bằng. c bật hơi như 'ts', không đọc thành 'can' tiếng Việt."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "您不妨 + động từ",
+    "reading": "nín bùfáng …",
+    "usage_vi": "'Quý khách thử… xem sao / không ngại…': gợi ý nhẹ nhàng, trang nhã, không ép khách.",
+    "examples": [
+     {
+      "text": "您不妨试试我们的主厨推荐套餐。",
+      "reading": "Nín bùfáng shìshi wǒmen de zhǔchú tuījiàn tàocān.",
+      "vi": "Quý khách thử dùng set menu bếp trưởng đề xuất xem sao."
+     },
+     {
+      "text": "两位不妨点一个双人套餐，比单点更划算。",
+      "reading": "Liǎng wèi bùfáng diǎn yí ge shuāngrén tàocān, bǐ dāndiǎn gèng huásuàn.",
+      "vi": "Hai vị có thể gọi một set đôi, lợi hơn gọi lẻ."
+     },
+     {
+      "text": "您不妨先注册会员，今天就可以使用优惠。",
+      "reading": "Nín bùfáng xiān zhùcè huìyuán, jīntiān jiù kěyǐ shǐyòng yōuhuì.",
+      "vi": "Quý khách có thể đăng ký hội viên trước, hôm nay là dùng được ưu đãi ngay."
+     }
+    ],
+    "note_vi": "不妨 lịch sự hơn 你应该 / 你要. Upsell tốt là gợi ý kèm lợi ích cho khách (更划算, 性价比高), không nài ép."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "只需 + điều kiện，即可 + kết quả",
+    "reading": "zhǐ xū …, jí kě …",
+    "usage_vi": "'Chỉ cần…, là có thể…' (văn phong quảng cáo, thông báo khuyến mãi).",
+    "examples": [
+     {
+      "text": "只需加三十八元，即可升级为大份。",
+      "reading": "Zhǐ xū jiā sānshíbā yuán, jí kě shēngjí wéi dà fèn.",
+      "vi": "Chỉ cần thêm 38 tệ là có thể nâng lên phần lớn."
+     },
+     {
+      "text": "只需扫码注册会员，即可享受九折优惠。",
+      "reading": "Zhǐ xū sǎomǎ zhùcè huìyuán, jí kě xiǎngshòu jiǔ zhé yōuhuì.",
+      "vi": "Chỉ cần quét mã đăng ký hội viên là được giảm 10%."
+     }
+    ],
+    "note_vi": "即 ở đây tương đương 就, mang sắc thái văn viết; không thay bằng 才 (才 nghĩa ngược lại: 'mới được'). Lưu ý 九折 = giảm 10%, không phải giảm 90%."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "您",
+    "after": "试试我们的主厨推荐套餐。",
+    "vi": "Quý khách thử dùng set menu bếp trưởng đề xuất xem sao.",
+    "options": [
+     "严禁",
+     "不妨",
+     "予以"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "只需加三十八元，",
+    "after": "可升级为大份。",
+    "vi": "Chỉ cần thêm 38 tệ là có thể nâng lên phần lớn.",
+    "options": [
+     "即",
+     "再",
+     "才"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Chỉ cần thêm 38 tệ là có thể nâng lên phần lớn.",
+    "tokens": [
+     "即可升级为大份。",
+     "只需",
+     "加三十八元，"
+    ],
+    "answer": [
+     1,
+     2,
+     0
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Quý khách thử dùng set menu bếp trưởng đề xuất xem sao.",
+    "tokens": [
+     "试试",
+     "您不妨",
+     "主厨推荐套餐。"
+    ],
+    "answer": [
+     1,
+     0,
+     2
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Gợi ý set đôi cho cặp đôi",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "我们要一份烤鸭、一份清蒸鲈鱼、一个汤，再要两份甜品。",
+      "reading": "Wǒmen yào yí fèn kǎoyā, yí fèn qīngzhēng lúyú, yí ge tāng, zài yào liǎng fèn tiánpǐn.",
+      "vi": "Chúng tôi lấy một vịt quay, một cá vược hấp, một món canh, thêm hai phần tráng miệng."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "好的。我提醒您一下，您点的这几道菜正好在我们的双人套餐里。",
+      "reading": "Hǎo de. Wǒ tíxǐng nín yíxià, nín diǎn de zhè jǐ dào cài zhènghǎo zài wǒmen de shuāngrén tàocān lǐ.",
+      "vi": "Vâng. Tôi xin lưu ý quý khách, mấy món quý khách gọi vừa hay nằm trong set đôi của chúng tôi."
+     },
+     {
+      "speaker": "Khách",
+      "text": "哦？套餐多少钱？",
+      "reading": "Ò? Tàocān duōshao qián?",
+      "vi": "Ồ? Set bao nhiêu tiền?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "单点一共四百二十八元，套餐只要三百五十八元，性价比更高。",
+      "reading": "Dāndiǎn yígòng sìbǎi èrshíbā yuán, tàocān zhǐ yào sānbǎi wǔshíbā yuán, xìngjiàbǐ gèng gāo.",
+      "vi": "Gọi lẻ tổng cộng 428 tệ, set chỉ 358 tệ, đáng đồng tiền hơn."
+     },
+     {
+      "speaker": "Khách",
+      "text": "那当然要套餐。",
+      "reading": "Nà dāngrán yào tàocān.",
+      "vi": "Thế thì tất nhiên lấy set rồi."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "另外，套餐里的饮料是柠檬茶，只需加三十元，即可升级为两杯红酒。",
+      "reading": "Lìngwài, tàocān lǐ de yǐnliào shì níngméng chá, zhǐ xū jiā sānshí yuán, jí kě shēngjí wéi liǎng bēi hóngjiǔ.",
+      "vi": "Ngoài ra, đồ uống trong set là trà chanh, chỉ cần thêm 30 tệ là có thể nâng lên hai ly vang đỏ."
+     },
+     {
+      "speaker": "Khách",
+      "text": "今天是我们的纪念日，那就升级吧。",
+      "reading": "Jīntiān shì wǒmen de jìniànrì, nà jiù shēngjí ba.",
+      "vi": "Hôm nay là ngày kỷ niệm của chúng tôi, vậy nâng cấp đi."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "好的。您是我们的会员吗？会员可以再打九折。",
+      "reading": "Hǎo de. Nín shì wǒmen de huìyuán ma? Huìyuán kěyǐ zài dǎ jiǔ zhé.",
+      "vi": "Vâng. Quý khách có phải hội viên của chúng tôi không? Hội viên được giảm thêm 10%."
+     },
+     {
+      "speaker": "Khách",
+      "text": "不是，注册麻烦吗？",
+      "reading": "Bú shì, zhùcè máfan ma?",
+      "vi": "Không, đăng ký có phiền không?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "不麻烦，您不妨扫一下桌上的二维码，一分钟就能注册好，今天就能用。",
+      "reading": "Bù máfan, nín bùfáng sǎo yíxià zhuō shang de èrwéimǎ, yì fēnzhōng jiù néng zhùcè hǎo, jīntiān jiù néng yòng.",
+      "vi": "Không phiền đâu ạ, quý khách quét mã QR trên bàn, một phút là đăng ký xong, dùng được ngay hôm nay."
+     },
+     {
+      "speaker": "Khách",
+      "text": "好，我现在就扫。",
+      "reading": "Hǎo, wǒ xiànzài jiù sǎo.",
+      "vi": "Được, tôi quét ngay."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Gọi lẻ và gọi set chênh nhau bao nhiêu?",
+      "options": [
+       "30 tệ",
+       "70 tệ",
+       "58 tệ"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Khách trả thêm 30 tệ để làm gì?",
+      "options": [
+       "Nâng đồ uống lên hai ly vang đỏ",
+       "Thêm một món tráng miệng",
+       "Đăng ký hội viên"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Hội viên được ưu đãi gì?",
+      "options": [
+       "Tặng món tráng miệng",
+       "Giảm 50 tệ",
+       "Giảm thêm 10%"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bàn bốn người gọi lẻ tổng 280 tệ. Nhà hàng đang có chương trình hóa đơn từ 300 tệ giảm 50 tệ. Bạn gợi ý:",
+    "options": [
+     "您点得太少了。",
+     "您必须再点一个菜。",
+     "满减活动只适用于会员。",
+     "我们现在有满三百减五十的活动，您再加一份二十八元的凉菜，就能减五十元，反而更划算。"
+    ],
+    "answer": 3,
+    "explain_vi": "Upsell trung thực: chỉ ra lợi ích thật cho khách (thêm 28 tệ nhưng được giảm 50 tệ), không ép buộc."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Khách hỏi về khuyến mãi",
+    "role_vi": "Bạn là nhân viên phục vụ",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "你们最近有什么优惠活动吗？",
+       "reading": "Nǐmen zuìjìn yǒu shénme yōuhuì huódòng ma?",
+       "vi": "Gần đây các bạn có chương trình ưu đãi gì không?"
+      },
+      "options": [
+       "没有，都是原价。",
+       "有的。本月有限时的海鲜套餐，四人份只要八百八十八元，比单点便宜两百多。",
+       "优惠很多，您自己看吧。"
+      ],
+      "answer": 1,
+      "why_vi": "Giới thiệu cụ thể chương trình, giá và lợi ích, nhấn mạnh tính có thời hạn."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "我们三个人，吃得完吗？",
+       "reading": "Wǒmen sān ge rén, chī de wán ma?",
+       "vi": "Chúng tôi ba người, ăn có hết không?"
+      },
+      "options": [
+       "吃得完，没问题。",
+       "吃不完可以打包。",
+       "分量对三位来说可能偏多，您不妨考虑双人套餐再加一道小菜，这样不浪费。"
+      ],
+      "answer": 2,
+      "why_vi": "Tư vấn trung thực theo nhu cầu thật của khách; khách tin tưởng sẽ quay lại."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "好主意，就这么点。",
+       "reading": "Hǎo zhǔyi, jiù zhème diǎn.",
+       "vi": "Ý hay, gọi như vậy đi."
+      },
+      "options": [
+       "好的，一个双人套餐加一道凉拌木耳。您是会员吗？只需扫码注册，即可再享九折。",
+       "好的，请先付钱。",
+       "您确定不要四人套餐吗？"
+      ],
+      "answer": 0,
+      "why_vi": "Nhắc lại order và giới thiệu thêm ưu đãi hội viên một cách tự nhiên."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "优惠",
+    "answers": [
+     "优惠",
+     "youhui",
+     "you hui"
+    ],
+    "display": "优惠 (yōuhuì)",
+    "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "您不妨试试我们的双人套餐，性价比更高。",
+    "reading": "Nín bùfáng shìshi wǒmen de shuāngrén tàocān, xìngjiàbǐ gèng gāo.",
+    "vi": "Quý khách thử dùng set đôi của chúng tôi xem sao, đáng đồng tiền hơn."
+   }
+  ]
+ }
+]

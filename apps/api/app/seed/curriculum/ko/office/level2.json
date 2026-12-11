@@ -1,0 +1,1820 @@
+[
+  {
+    "title": "Nghe & gọi điện thoại công việc",
+    "objectives_vi": "Nhận và chuyển máy, báo đồng nghiệp vắng mặt, nhận lời nhắn và hẹn gọi lại bằng -아/어 주세요 và -(으)ㄹ게요.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "전화를 받다",
+        "reading": "Jeonhwareul batda",
+        "meaning_vi": "nhận điện thoại, nghe máy",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "김 대리님은 지금 전화를 받고 있어요.",
+          "reading": "Gim daerinimeun jigeum jeonhwareul batgo isseoyo.",
+          "vi": "Trợ lý Kim bây giờ đang nghe điện thoại."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "바꿔 주다",
+        "reading": "Bakkwo juda",
+        "meaning_vi": "chuyển máy",
+        "pos": "động từ",
+        "example": {
+          "text": "김 팀장님 좀 바꿔 주세요.",
+          "reading": "Gim timjangnim jom bakkwo juseyo.",
+          "vi": "Xin chuyển máy cho trưởng nhóm Kim."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "자리에 없다",
+        "reading": "Jarie eopda",
+        "meaning_vi": "không có ở chỗ",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "팀장님은 지금 자리에 안 계십니다.",
+          "reading": "Timjangnimeun jigeum jarie an gyesimnida.",
+          "vi": "Trưởng nhóm hiện không có ở chỗ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "메시지를 남기다",
+        "reading": "Mesijireul namgida",
+        "meaning_vi": "để lại lời nhắn",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "메시지를 남기시겠어요?",
+          "reading": "Mesijireul namgisigesseoyo?",
+          "vi": "Anh/chị có muốn để lại lời nhắn không ạ?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "통화 중이다",
+        "reading": "Tonghwa jungida",
+        "meaning_vi": "đang có cuộc gọi, máy bận",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "지금 통화 중이세요.",
+          "reading": "Jigeum tonghwa jungiseyo.",
+          "vi": "Hiện giờ ngài ấy đang nghe điện thoại."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "내선 번호",
+        "reading": "Naeseon beonho",
+        "meaning_vi": "số máy lẻ",
+        "pos": "danh từ",
+        "example": {
+          "text": "영업팀 내선 번호가 몇 번이에요?",
+          "reading": "Yeongeoptim naeseon beonhoga myeot beonieyo?",
+          "vi": "Số máy lẻ của đội kinh doanh là số mấy ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "통화 중이다",
+        "reading": "Tonghwa jungida",
+        "vi": "đang có cuộc gọi, máy bận (ㅈ đọc nhẹ, không bật hơi như ㅊ; 중 đọc gần 'chung' nhưng môi thả lỏng)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "전화를 받다",
+            "right": "nhận điện thoại, nghe máy"
+          },
+          {
+            "left": "바꿔 주다",
+            "right": "chuyển máy"
+          },
+          {
+            "left": "자리에 없다",
+            "right": "không có ở chỗ"
+          },
+          {
+            "left": "메시지를 남기다",
+            "right": "để lại lời nhắn"
+          },
+          {
+            "left": "통화 중이다",
+            "right": "đang có cuộc gọi, máy bận"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "전화를 받다",
+        "options": [
+          "chuyển máy",
+          "không có ở chỗ",
+          "để lại lời nhắn",
+          "nhận điện thoại, nghe máy"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "자",
+        "options": [
+          "차",
+          "짜",
+          "자"
+        ],
+        "answer": 2,
+        "hint_vi": "5 âm tiết: đang có cuộc gọi, máy bận."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-아/어 주세요 / V-아/어 주시겠어요?",
+        "reading": "-a/eo juseyo / -a/eo jusigesseoyo?",
+        "usage_vi": "Nhờ người khác làm gì cho mình. '-아/어 주시겠어요?' là cách nhờ lịch sự hơn, thường dùng với khách hoặc cấp trên.",
+        "examples": [
+          {
+            "text": "잠시만 기다려 주세요.",
+            "reading": "Jamsiman gidaryeo juseyo.",
+            "vi": "Xin chờ một chút."
+          },
+          {
+            "text": "메시지를 남겨 주시겠어요?",
+            "reading": "Mesijireul namgyeo jusigesseoyo?",
+            "vi": "Anh/chị để lại lời nhắn giúp tôi được không ạ?"
+          },
+          {
+            "text": "천천히 말씀해 주세요.",
+            "reading": "Cheoncheonhi malsseumhae juseyo.",
+            "vi": "Xin nói chậm lại một chút."
+          }
+        ],
+        "note_vi": "Thân từ có ㅏ/ㅗ thêm -아 주세요, còn lại thêm -어 주세요; 하다 thành 해 주세요. Khi nhờ khách hoặc cấp trên, dùng 주시겠어요? thay vì chỉ 주세요."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㄹ게요",
+        "reading": "-(eu)lgeyo",
+        "usage_vi": "Người nói hứa hoặc tự nguyện làm việc gì ngay sau khi nói (chủ ngữ là 'tôi'). Có patchim dùng -을게요.",
+        "examples": [
+          {
+            "text": "제가 다시 전화할게요.",
+            "reading": "Jega dasi jeonhwahalgeyo.",
+            "vi": "Tôi sẽ gọi lại."
+          },
+          {
+            "text": "확인하고 연락드릴게요.",
+            "reading": "Hwaginhago yeollakdeurilgeyo.",
+            "vi": "Tôi kiểm tra rồi sẽ liên lạc lại với anh/chị."
+          },
+          {
+            "text": "잠시만요, 바꿔 드릴게요.",
+            "reading": "Jamsimanyo, bakkwo deurilgeyo.",
+            "vi": "Xin chờ chút, tôi chuyển máy ngay."
+          }
+        ],
+        "note_vi": "-(으)ㄹ게요 chỉ dùng với ngôi thứ nhất và không dùng để hỏi. Muốn nói về người khác, dùng -(으)ㄹ 거예요."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "vi": "Xin chờ một chút.",
+        "options": [
+          "기다려 주세요",
+          "기다렸어요",
+          "기다리고 싶어요"
+        ],
+        "answer": 0,
+        "before": "잠시만",
+        "after": "."
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "vi": "Ngày mai tôi sẽ gọi lại.",
+        "options": [
+          "하세요",
+          "할게요",
+          "해 주세요"
+        ],
+        "answer": 1,
+        "before": "제가 내일 다시 전화",
+        "after": "."
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Trưởng nhóm Kim hiện không có ở chỗ.",
+        "tokens": [
+          "안 계세요.",
+          "김 팀장님은",
+          "지금",
+          "자리에"
+        ],
+        "answer": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Anh/chị để lại lời nhắn giúp được không ạ?",
+        "tokens": [
+          "주시겠어요?",
+          "메시지를",
+          "남겨"
+        ],
+        "answer": [
+          1,
+          2,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Khách gọi tìm trưởng nhóm",
+        "lines": [
+          {
+            "speaker": "Ji-eun",
+            "text": "한빛무역 영업팀입니다. 무엇을 도와드릴까요?",
+            "reading": "Hanbinmuyeok yeongeoptimimnida. Mueoseul dowadeurilkkayo?",
+            "vi": "Công ty Hanbit, đội kinh doanh xin nghe. Tôi có thể giúp gì ạ?"
+          },
+          {
+            "speaker": "Khách",
+            "text": "안녕하세요. 저는 서울상사의 최민호입니다. 김 팀장님 좀 바꿔 주시겠어요?",
+            "reading": "Annyeonghaseyo. Jeoneun seoulsangsaui Choe Minhoimnida. Gim timjangnim jom bakkwo jusigesseoyo?",
+            "vi": "Xin chào. Tôi là Choi Minho ở Seoul Sangsa. Chị chuyển máy giúp tôi cho trưởng nhóm Kim được không?"
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "죄송합니다. 팀장님은 지금 회의 중이십니다.",
+            "reading": "Joesonghamnida. Timjangnimeun jigeum hoeui jungisimnida.",
+            "vi": "Xin lỗi anh. Trưởng nhóm hiện đang họp."
+          },
+          {
+            "speaker": "Khách",
+            "text": "그럼 몇 시에 끝나요?",
+            "reading": "Geureom myeot sie kkeunnayo?",
+            "vi": "Vậy mấy giờ thì họp xong?"
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "3시쯤 끝날 거예요. 메시지를 남겨 주시겠어요?",
+            "reading": "Sesijjeum kkeunnal geoyeyo. Mesijireul namgyeo jusigesseoyo?",
+            "vi": "Khoảng 3 giờ sẽ xong. Anh để lại lời nhắn giúp được không ạ?"
+          },
+          {
+            "speaker": "Khách",
+            "text": "네, 돌아오시면 저한테 전화해 주세요. 번호는 팀장님이 아세요.",
+            "reading": "Ne, doraosimyeon jeohante jeonhwahae juseyo. Beonhoneun timjangnimi aseyo.",
+            "vi": "Vâng, khi trưởng nhóm quay lại, nhờ gọi cho tôi. Số điện thoại thì trưởng nhóm biết ạ."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "알겠습니다. 팀장님께 꼭 전해 드리겠습니다.",
+            "reading": "Algetseumnida. Timjangnimkke kkok jeonhae deurigetseumnida.",
+            "vi": "Tôi hiểu rồi. Tôi nhất định chuyển lời đến trưởng nhóm."
+          },
+          {
+            "speaker": "Khách",
+            "text": "감사합니다. 수고하세요.",
+            "reading": "Gamsahamnida. Sugohaseyo.",
+            "vi": "Cảm ơn chị. Chúc chị làm việc tốt."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao trưởng nhóm Kim không nghe máy?",
+            "options": [
+              "Đang đi công tác",
+              "Đang nghe điện thoại khác",
+              "Đang họp",
+              "Đã nghỉ việc"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Khoảng mấy giờ trưởng nhóm họp xong?",
+            "options": [
+              "Khoảng 2 giờ",
+              "Khoảng 3 giờ",
+              "Khoảng 4 giờ"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ji-eun đề nghị khách làm gì?",
+            "options": [
+              "Gọi lại vào ngày mai",
+              "Gửi email",
+              "Để lại lời nhắn",
+              "Đợi trên máy"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Điện thoại reo, bạn nhấc máy ở đội kinh doanh. Bạn mở đầu bằng:",
+        "options": [
+          "여보세요, 누구세요?",
+          "네, 한빛무역 영업팀입니다.",
+          "안녕, 뭐 해?",
+          "저는 지금 바빠요."
+        ],
+        "answer": 1,
+        "explain_vi": "Nhân viên nghe máy nên nêu tên công ty và bộ phận: '네, 한빛무역 영업팀입니다.' Hỏi thẳng '누구세요?' nghe cộc, còn câu 3 và 4 không phù hợp."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách gọi tìm trưởng nhóm nhưng trưởng nhóm đang họp. Bạn nói:",
+        "options": [
+          "팀장님은 없어요.",
+          "나중에 전화하세요.",
+          "죄송합니다. 팀장님은 지금 회의 중이십니다.",
+          "팀장님한테 직접 물어보세요."
+        ],
+        "answer": 2,
+        "explain_vi": "Cần xin lỗi, nêu lý do cụ thể và dùng kính ngữ cho trưởng nhóm (-십니다). Các câu còn lại cụt lủn hoặc đẩy việc cho khách."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trưởng nhóm đang bận",
+        "role_vi": "Bạn là Ji-eun, nhân viên đang nhận điện thoại ở đội kinh doanh",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "여보세요. 한빛무역이죠? 김민수 팀장님 좀 부탁합니다.",
+              "reading": "Yeoboseyo. Hanbinmuyeogijyo? Gimminsu timjangnim jom butakamnida.",
+              "vi": "Alô, có phải Hanbit không ạ? Cho tôi gặp trưởng nhóm Kim Minsu."
+            },
+            "options": [
+              "죄송합니다. 팀장님은 지금 통화 중이십니다.",
+              "팀장님은 지금 통화 중이에요. 기다리세요.",
+              "네, 계세요. 바꿔 주세요."
+            ],
+            "answer": 0,
+            "why_vi": "Cần xin lỗi, dùng -십니다 với trưởng nhóm. Câu 2 ra lệnh cho khách, câu 3 nhầm vai: người nhờ chuyển máy là khách."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "그럼 메시지를 남길게요. 제 이름은 박준호입니다.",
+              "reading": "Geureom mesijireul namgilgeyo. Je ireumeun bakjunhoimnida.",
+              "vi": "Vậy tôi xin để lại lời nhắn. Tên tôi là Park Junho."
+            },
+            "options": [
+              "이름은 필요 없어요.",
+              "네, 알겠어요. 끊으세요.",
+              "네, 말씀하세요. 메모하겠습니다."
+            ],
+            "answer": 2,
+            "why_vi": "Nhận lời nhắn thì mời khách nói và báo sẽ ghi lại. Câu 1 và 2 thô lỗ."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "내일까지 견적서를 보내 주세요. 부탁드립니다.",
+              "reading": "Naeilkkaji gyeonjeokseoreul bonae juseyo. Butakdeurimnida.",
+              "vi": "Nhờ gửi báo giá cho tôi trước ngày mai. Xin cảm ơn."
+            },
+            "options": [
+              "알겠습니다. 견적서는 제가 내일 보낼게요.",
+              "알겠습니다. 팀장님께 꼭 전해 드리겠습니다.",
+              "알겠어요. 팀장님한테 말할게요."
+            ],
+            "answer": 1,
+            "why_vi": "Nhân viên trực máy không tự hứa thay trưởng nhóm; chỉ cam kết chuyển lời. Câu 3 quá thân mật."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "감사합니다. 그럼 수고하세요.",
+              "reading": "Gamsahamnida. Geureom sugohaseyo.",
+              "vi": "Cảm ơn chị. Vậy chúc chị làm việc tốt."
+            },
+            "options": [
+              "네, 끊어요.",
+              "네, 수고했어요.",
+              "전화 주셔서 감사합니다. 안녕히 계세요."
+            ],
+            "answer": 2,
+            "why_vi": "Kết thúc cuộc gọi với khách: cảm ơn vì đã gọi và chào lịch sự. '수고했어요' là câu cấp trên nói với cấp dưới."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "내선 번호",
+        "answers": [
+          "내선 번호",
+          "naeseonbeonho"
+        ],
+        "display": "내선 번호 (Naeseon beonho)",
+        "hint_vi": "4 âm tiết: số máy lẻ."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "김 팀장님은 지금 자리에 안 계십니다.",
+        "reading": "Gim timjangnimeun jigeum jarie an gyesimnida.",
+        "vi": "Trưởng nhóm Kim hiện không có ở chỗ."
+      }
+    ]
+  },
+  {
+    "title": "Nhờ việc & đề nghị giúp đỡ đồng nghiệp",
+    "objectives_vi": "Nhờ đồng nghiệp làm việc và đề nghị giúp đỡ bằng -(으)ㄹ까요? và -(으)ㄹ 수 있다/없다.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "부탁하다",
+        "reading": "Butakada",
+        "meaning_vi": "nhờ vả, nhờ cậy",
+        "pos": "động từ",
+        "example": {
+          "text": "죄송하지만 하나 부탁해도 될까요?",
+          "reading": "Joesonghajiman hana butakaedo doelkkayo?",
+          "vi": "Xin lỗi, tôi nhờ anh/chị một việc được không ạ?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "도와주다",
+        "reading": "Dowajuda",
+        "meaning_vi": "giúp đỡ",
+        "pos": "động từ",
+        "example": {
+          "text": "제가 도와 드릴까요?",
+          "reading": "Jega dowa deurilkkayo?",
+          "vi": "Để tôi giúp anh/chị nhé?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "확인하다",
+        "reading": "Hwaginhada",
+        "meaning_vi": "kiểm tra, xác nhận",
+        "pos": "động từ",
+        "example": {
+          "text": "이 숫자를 한번 확인해 주세요.",
+          "reading": "I sutjareul hanbeon hwaginhae juseyo.",
+          "vi": "Nhờ anh/chị kiểm tra lại con số này một lần."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "보내다",
+        "reading": "Bonaeda",
+        "meaning_vi": "gửi",
+        "pos": "động từ",
+        "example": {
+          "text": "파일을 메일로 보내 주세요.",
+          "reading": "Paireul meillo bonae juseyo.",
+          "vi": "Nhờ anh/chị gửi tệp qua email."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "출력하다",
+        "reading": "Chullyeokada",
+        "meaning_vi": "in ra",
+        "pos": "động từ",
+        "example": {
+          "text": "회의 자료를 10부 출력해 주세요.",
+          "reading": "Hoeui jaryoreul yeolbu chullyeokae juseyo.",
+          "vi": "Nhờ anh/chị in 10 bản tài liệu họp."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "마감",
+        "reading": "Magam",
+        "meaning_vi": "hạn chót",
+        "pos": "danh từ",
+        "example": {
+          "text": "보고서 마감이 내일이에요.",
+          "reading": "Bogoseo magami naeirieyo.",
+          "vi": "Hạn chót của báo cáo là ngày mai."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "출력하다",
+        "reading": "Chullyeokada",
+        "vi": "in ra (ㄹ cuối của 출 gặp ㄹ đầu của 력, đọc nối thành 'chul-lyeok' (hai âm ㄹ rõ ràng))"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "부탁하다",
+            "right": "nhờ vả, nhờ cậy"
+          },
+          {
+            "left": "도와주다",
+            "right": "giúp đỡ"
+          },
+          {
+            "left": "확인하다",
+            "right": "kiểm tra, xác nhận"
+          },
+          {
+            "left": "보내다",
+            "right": "gửi"
+          },
+          {
+            "left": "출력하다",
+            "right": "in ra"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "출력하다",
+        "options": [
+          "nhờ vả, nhờ cậy",
+          "in ra",
+          "giúp đỡ",
+          "kiểm tra, xác nhận"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "소",
+        "options": [
+          "서",
+          "수",
+          "소"
+        ],
+        "answer": 2,
+        "hint_vi": "4 âm tiết: in ra."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㄹ까요?",
+        "reading": "-(eu)lkkayo?",
+        "usage_vi": "Hỏi ý kiến hoặc đề nghị giúp. 'Tôi ... nhé?' khi chủ ngữ là 'tôi', 'Chúng ta ... nhé?' khi chủ ngữ là 'chúng ta'.",
+        "examples": [
+          {
+            "text": "제가 도와 드릴까요?",
+            "reading": "Jega dowa deurilkkayo?",
+            "vi": "Để tôi giúp nhé?"
+          },
+          {
+            "text": "우리 점심 같이 먹을까요?",
+            "reading": "Uri jeomsim gachi meogeulkkayo?",
+            "vi": "Chúng ta cùng ăn trưa nhé?"
+          },
+          {
+            "text": "회의 자료는 제가 출력할까요?",
+            "reading": "Hoeui jaryoneun jega chullyeokalkkayo?",
+            "vi": "Tài liệu họp để tôi in nhé?"
+          }
+        ],
+        "note_vi": "Có patchim dùng -을까요?. Trả lời đồng ý: '네, 그래요' hoặc '네, 부탁드려요'. Với cấp trên, thêm 드리다: '도와 드릴까요?'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㄹ 수 있다/없다",
+        "reading": "-(eu)l su itda/eopda",
+        "usage_vi": "Diễn tả khả năng hoặc điều kiện cho phép làm một việc.",
+        "examples": [
+          {
+            "text": "오늘 안에 보낼 수 있어요.",
+            "reading": "Oneul ane bonael su isseoyo.",
+            "vi": "Trong hôm nay tôi gửi được."
+          },
+          {
+            "text": "이 파일은 열 수 없어요.",
+            "reading": "I paireun yeol su eopseoyo.",
+            "vi": "Tệp này tôi không mở được."
+          },
+          {
+            "text": "지금 잠깐 도와주실 수 있어요?",
+            "reading": "Jigeum jamkkan dowajusil su isseoyo?",
+            "vi": "Bây giờ anh/chị giúp tôi một chút được không ạ?"
+          }
+        ],
+        "note_vi": "Có patchim dùng -을 수 있다; riêng ㄹ patchim bỏ ㄹ, ví dụ 만들 수 있다. Khi nhờ lịch sự, hỏi '-아/어 주실 수 있어요?' sẽ mềm hơn '-아/어 주세요'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "vi": "Để tôi in tài liệu này nhé?",
+        "options": [
+          "출력했어요",
+          "출력할까요",
+          "출력해요"
+        ],
+        "answer": 1,
+        "before": "제가 이 자료를",
+        "after": "?"
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "vi": "Chiều nay tôi không có thời gian nên không thể tham dự họp.",
+        "options": [
+          "없어요",
+          "없을까요",
+          "있을게요"
+        ],
+        "answer": 0,
+        "before": "오늘 오후에는 시간이 없어서 회의에 참석할 수",
+        "after": "."
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Để tôi giúp anh/chị nhé?",
+        "tokens": [
+          "도와",
+          "드릴까요?",
+          "제가"
+        ],
+        "answer": [
+          2,
+          0,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Trong hôm nay tôi gửi được.",
+        "tokens": [
+          "있어요.",
+          "오늘",
+          "수",
+          "보낼",
+          "안에"
+        ],
+        "answer": [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Nhờ in tài liệu họp",
+        "lines": [
+          {
+            "speaker": "Min-su",
+            "text": "지은 씨, 지금 바빠요?",
+            "reading": "Jieun ssi, jigeum bappayo?",
+            "vi": "Chị Ji-eun, bây giờ chị có bận không?"
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "아니요, 괜찮아요. 무슨 일이에요?",
+            "reading": "Aniyo, gwaenchanayo. Museun irieyo?",
+            "vi": "Không, ổn ạ. Có chuyện gì vậy anh?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "내일 회의 자료를 10부 출력해 주실 수 있어요?",
+            "reading": "Naeil hoeui jaryoreul yeolbu chullyeokae jusil su isseoyo?",
+            "vi": "Chị in giúp tôi 10 bản tài liệu họp ngày mai được không?"
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "네, 할 수 있어요. 그런데 프린터에 종이가 없어요.",
+            "reading": "Ne, hal su isseoyo. Geureonde peurinteoe jongiga eopseoyo.",
+            "vi": "Được ạ. Nhưng máy in hết giấy rồi."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "그래요? 그럼 제가 삼 층 프린터로 출력할까요?",
+            "reading": "Geuraeyo? Geureom jega sam cheung peurinteoro chullyeokalkkayo?",
+            "vi": "Vậy à? Thế để tôi in bằng máy in ở tầng 3 nhé?"
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "아니에요, 제가 할게요. 파일을 메일로 보내 주세요.",
+            "reading": "Anieyo, jega halgeyo. Paireul meillo bonae juseyo.",
+            "vi": "Không cần đâu, để tôi làm. Anh gửi tệp qua email cho tôi nhé."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "네, 지금 바로 보낼게요. 마감이 오후 3시예요.",
+            "reading": "Ne, jigeum baro bonaelgeyo. Magami ohu sesiyeyo.",
+            "vi": "Vâng, tôi gửi ngay. Hạn chót là 3 giờ chiều."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "알겠어요. 그리고 필요한 게 있으면 말씀해 주세요.",
+            "reading": "Algesseoyo. Geurigo piryohan ge isseumyeon malsseumhae juseyo.",
+            "vi": "Tôi hiểu rồi. Nếu anh cần gì khác cứ nói nhé."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "고마워요. 정말 도움이 됐어요.",
+            "reading": "Gomawoyo. Jeongmal doumi dwaesseoyo.",
+            "vi": "Cảm ơn chị. Chị giúp tôi nhiều lắm."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Min-su nhờ Ji-eun việc gì?",
+            "options": [
+              "In tài liệu họp",
+              "Đặt phòng họp",
+              "Gửi email cho khách",
+              "Kiểm tra số liệu"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vấn đề của máy in là gì?",
+            "options": [
+              "Bị kẹt giấy",
+              "Hết giấy",
+              "Hết mực"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Hạn chót là khi nào?",
+            "options": [
+              "10 giờ sáng",
+              "12 giờ trưa",
+              "3 giờ chiều",
+              "5 giờ chiều"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn thấy đồng nghiệp đang ôm một chồng hồ sơ nặng. Bạn nói:",
+        "options": [
+          "도와 드릴까요?",
+          "제가 해요.",
+          "무거워요?",
+          "그건 제 일이 아니에요."
+        ],
+        "answer": 0,
+        "explain_vi": "Đề nghị giúp dùng '-(으)ㄹ까요?'. Với đồng nghiệp hơn tuổi hoặc cấp trên, thêm 드리다: '도와 드릴까요?'."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn nhờ chị Park kiểm tra lại số liệu trước giờ họp. Bạn nói lịch sự:",
+        "options": [
+          "이 숫자 확인해.",
+          "이 숫자 확인할게요.",
+          "이 숫자 좀 확인해 주실 수 있어요?"
+        ],
+        "answer": 2,
+        "explain_vi": "Nhờ cấp trên hoặc người lớn hơn dùng '-아/어 주실 수 있어요?'. Câu 1 là lối nói trống không, câu 2 là lời hứa của chính bạn."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Đồng nghiệp nhờ việc",
+        "role_vi": "Bạn là Ji-eun, đang làm việc ở bàn",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Min-su",
+              "text": "지은 씨, 죄송하지만 하나 부탁해도 될까요?",
+              "reading": "Jieun ssi, joesonghajiman hana butakaedo doelkkayo?",
+              "vi": "Chị Ji-eun, xin lỗi, tôi nhờ chị một việc được không?"
+            },
+            "options": [
+              "네, 말씀하세요. 뭐예요?",
+              "아니요, 나중에 하세요.",
+              "저는 부탁할 수 없어요."
+            ],
+            "answer": 0,
+            "why_vi": "Khi đồng nghiệp xin nhờ, cách trả lời tự nhiên là mời họ nói. Hai câu còn lại từ chối hoặc nhầm nghĩa."
+          },
+          {
+            "partner": {
+              "speaker": "Min-su",
+              "text": "이 파일을 오늘 안에 확인해 주실 수 있어요?",
+              "reading": "I paireul oneul ane hwaginhae jusil su isseoyo?",
+              "vi": "Chị kiểm tra giúp tôi tệp này trong hôm nay được không?"
+            },
+            "options": [
+              "확인해요.",
+              "네, 오후 네 시까지 확인할게요.",
+              "오늘은 일이 많아요."
+            ],
+            "answer": 1,
+            "why_vi": "Câu 2 vừa đồng ý vừa nêu thời hạn cụ thể bằng -(으)ㄹ게요. Câu 3 nói việc nhiều nhưng không trả lời có làm hay không."
+          },
+          {
+            "partner": {
+              "speaker": "Min-su",
+              "text": "정말 고마워요. 그런데 마감이 내일이에요.",
+              "reading": "Jeongmal gomawoyo. Geureonde magami naeirieyo.",
+              "vi": "Cảm ơn chị nhiều. Nhưng hạn chót là ngày mai."
+            },
+            "options": [
+              "걱정하지 마세요. 오늘 끝낼 수 있어요.",
+              "마감은 제 문제예요.",
+              "내일은 휴일이에요."
+            ],
+            "answer": 0,
+            "why_vi": "Trấn an đồng nghiệp bằng khả năng cụ thể: '오늘 끝낼 수 있어요'. Hai câu còn lại không liên quan hoặc không phù hợp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "확인하다",
+        "answers": [
+          "확인하다",
+          "hwaginhada"
+        ],
+        "display": "확인하다 (Hwaginhada)",
+        "hint_vi": "4 âm tiết: kiểm tra, xác nhận."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "죄송하지만 하나 부탁해도 될까요?",
+        "reading": "Joesonghajiman hana butakaedo doelkkayo?",
+        "vi": "Xin lỗi, tôi nhờ anh/chị một việc được không ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Đặt lịch họp & phòng họp",
+    "objectives_vi": "Đặt, đổi và hủy phòng họp, hỏi số người tham dự và thiết bị bằng -(으)려고 하다, -기 전에, -(으)ㄴ 후에.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "예약하다",
+        "reading": "Yeyakada",
+        "meaning_vi": "đặt trước, đặt chỗ",
+        "pos": "động từ",
+        "example": {
+          "text": "내일 오후에 회의실을 예약하려고 해요.",
+          "reading": "Naeil ohue hoeuisireul yeyakaryeogo haeyo.",
+          "vi": "Chiều mai tôi định đặt phòng họp."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "참석하다",
+        "reading": "Chamseokada",
+        "meaning_vi": "tham dự",
+        "pos": "động từ",
+        "example": {
+          "text": "이번 회의에는 8명이 참석해요.",
+          "reading": "Ibeon hoeuieneun yeodeolmyeongi chamseokaeyo.",
+          "vi": "Cuộc họp lần này có 8 người tham dự."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "일정을 잡다",
+        "reading": "Iljeongeul japda",
+        "meaning_vi": "sắp xếp lịch, chốt lịch",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "다음 주에 회의 일정을 잡을까요?",
+          "reading": "Daeum jue hoeui iljeongeul jabeulkkayo?",
+          "vi": "Tuần sau chúng ta chốt lịch họp nhé?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "변경하다",
+        "reading": "Byeongyeonghada",
+        "meaning_vi": "thay đổi",
+        "pos": "động từ",
+        "example": {
+          "text": "회의 시간을 오후 4시로 변경해 주세요.",
+          "reading": "Hoeui siganeul ohu nesiro byeongyeonghae juseyo.",
+          "vi": "Xin đổi giờ họp sang 4 giờ chiều."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "취소하다",
+        "reading": "Chwisohada",
+        "meaning_vi": "hủy",
+        "pos": "động từ",
+        "example": {
+          "text": "갑자기 일이 생겨서 예약을 취소했어요.",
+          "reading": "Gapjagi iri saenggyeoseo yeyageul chwisohaesseoyo.",
+          "vi": "Vì đột xuất có việc nên tôi đã hủy đặt phòng."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "빔 프로젝터",
+        "reading": "Bim peurojekteo",
+        "meaning_vi": "máy chiếu",
+        "pos": "danh từ",
+        "example": {
+          "text": "회의실에 빔 프로젝터가 있어요?",
+          "reading": "Hoeuisire bim peurojekteoga isseoyo?",
+          "vi": "Phòng họp có máy chiếu không ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "예약하다",
+        "reading": "Yeyakada",
+        "vi": "đặt trước, đặt chỗ (ㄱ cuối của 약 gặp ㅎ nên đọc bật hơi thành [예야카다])"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "예약하다",
+            "right": "đặt trước, đặt chỗ"
+          },
+          {
+            "left": "참석하다",
+            "right": "tham dự"
+          },
+          {
+            "left": "일정을 잡다",
+            "right": "sắp xếp lịch, chốt lịch"
+          },
+          {
+            "left": "변경하다",
+            "right": "thay đổi"
+          },
+          {
+            "left": "취소하다",
+            "right": "hủy"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "일정을 잡다",
+        "options": [
+          "đặt trước, đặt chỗ",
+          "tham dự",
+          "thay đổi",
+          "sắp xếp lịch, chốt lịch"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "코",
+        "options": [
+          "고",
+          "꼬",
+          "코"
+        ],
+        "answer": 2,
+        "hint_vi": "4 âm tiết: đặt trước, đặt chỗ."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-(으)려고 하다",
+        "reading": "-(eu)ryeogo hada",
+        "usage_vi": "Nói về ý định, dự định làm gì. Có patchim dùng -으려고 하다.",
+        "examples": [
+          {
+            "text": "내일 회의실을 예약하려고 해요.",
+            "reading": "Naeil hoeuisireul yeyakaryeogo haeyo.",
+            "vi": "Ngày mai tôi định đặt phòng họp."
+          },
+          {
+            "text": "다음 주에 일정을 변경하려고 합니다.",
+            "reading": "Daeum jue iljeongeul byeongyeongharyeogo hamnida.",
+            "vi": "Tuần sau tôi định đổi lịch."
+          },
+          {
+            "text": "오늘 일찍 퇴근하려고 해요.",
+            "reading": "Oneul iljjik toegeunharyeogo haeyo.",
+            "vi": "Hôm nay tôi định tan làm sớm."
+          }
+        ],
+        "note_vi": "Dùng được cả để nói với cấp trên (-려고 합니다). Khác với -고 싶다(muốn), -려고 하다 gần với 'dự định sẽ'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-기 전에 / V-(으)ㄴ 후에",
+        "reading": "-gi jeone / -(eu)n hue",
+        "usage_vi": "-기 전에: trước khi làm gì. -(으)ㄴ 후에: sau khi làm gì. Hành động chính ở mệnh đề sau.",
+        "examples": [
+          {
+            "text": "회의 시작 전에 자료를 확인하세요.",
+            "reading": "Hoeui sijak jeone jaryoreul hwaginhaseyo.",
+            "vi": "Trước khi họp bắt đầu hãy kiểm tra tài liệu."
+          },
+          {
+            "text": "회의가 끝난 후에 메일을 보낼게요.",
+            "reading": "Hoeuiga kkeunnan hue meireul bonaelgeyo.",
+            "vi": "Sau khi họp xong tôi sẽ gửi email."
+          },
+          {
+            "text": "예약하기 전에 인원을 확인했어요.",
+            "reading": "Yeyakagi jeone inwoneul hwaginhaesseoyo.",
+            "vi": "Trước khi đặt, tôi đã xác nhận số người."
+          }
+        ],
+        "note_vi": "-기 전에 luôn dùng thân động từ nguyên dạng, không chia thì. -(으)ㄴ 후에 có thể chia thì ở mệnh đề cuối. Có patchim dùng -은 후에, ㄹ patchim bỏ ㄹ rồi thêm -ㄴ 후에."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "vi": "Tôi định đặt phòng họp.",
+        "options": [
+          "하려고 해요",
+          "하고 싶어요",
+          "하세요"
+        ],
+        "answer": 0,
+        "before": "회의실을 예약",
+        "after": "."
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "vi": "Hãy chuẩn bị tài liệu trước khi họp bắt đầu.",
+        "options": [
+          "시작되기 전에",
+          "시작된 후에",
+          "시작돼서"
+        ],
+        "answer": 0,
+        "before": "회의가",
+        "after": " 자료를 준비하세요."
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Ngày mai tôi định đặt phòng họp.",
+        "tokens": [
+          "내일",
+          "예약하려고",
+          "해요.",
+          "회의실을"
+        ],
+        "answer": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Sau khi họp xong tôi sẽ gửi email.",
+        "tokens": [
+          "끝난",
+          "보낼게요.",
+          "회의가",
+          "메일을",
+          "후에"
+        ],
+        "answer": [
+          2,
+          0,
+          4,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Đặt phòng họp qua tổng vụ",
+        "lines": [
+          {
+            "speaker": "Ji-eun",
+            "text": "총무팀입니다.",
+            "reading": "Chongmutimimnida.",
+            "vi": "Bộ phận Tổng vụ xin nghe."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "안녕하세요. 내일 오후에 회의실을 예약하려고 해요.",
+            "reading": "Annyeonghaseyo. Naeil ohue hoeuisireul yeyakaryeogo haeyo.",
+            "vi": "Xin chào. Chiều mai tôi định đặt phòng họp."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "몇 시부터 몇 시까지 쓰실 거예요?",
+            "reading": "Myeot sibuteo myeot sikkaji sseusil geoyeyo?",
+            "vi": "Anh dùng từ mấy giờ đến mấy giờ ạ?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "2시부터 4시까지요.",
+            "reading": "Dusibuteo nesikkajiyo.",
+            "vi": "Từ 2 giờ đến 4 giờ."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "몇 분이 참석하세요?",
+            "reading": "Myeot buni chamseokaseyo?",
+            "vi": "Có bao nhiêu người tham dự ạ?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "8명이에요.",
+            "reading": "Yeodeolmyeongieyo.",
+            "vi": "Tám người."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "그럼 3층 대회의실이 좋겠어요. 빔 프로젝터도 필요하세요?",
+            "reading": "Geureom samcheung daehoeuisiri jokesseoyo. Bim peurojekteodo piryohaseyo?",
+            "vi": "Vậy phòng họp lớn tầng 3 sẽ phù hợp. Anh có cần máy chiếu không ạ?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "네, 필요해요. 회의 시작 전에 설치해 주실 수 있어요?",
+            "reading": "Ne, piryohaeyo. Hoeui sijak jeone seolchihae jusil su isseoyo?",
+            "vi": "Có ạ. Chị có thể lắp đặt trước khi họp bắt đầu được không?"
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "네, 1시 반까지 준비하겠습니다. 성함과 내선 번호를 알려 주세요.",
+            "reading": "Ne, hansi bankkaji junbihagetseumnida. Seonghamgwa naeseon beonhoreul allyeo juseyo.",
+            "vi": "Được ạ, tôi sẽ chuẩn bị xong trước 1 rưỡi. Xin cho biết họ tên và số máy lẻ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Min-su muốn đặt phòng vào lúc nào?",
+            "options": [
+              "Sáng mai",
+              "Chiều mai",
+              "Chiều nay",
+              "Sáng thứ Hai"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Cuộc họp có bao nhiêu người?",
+            "options": [
+              "6 người",
+              "7 người",
+              "8 người"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Ji-eun gợi ý phòng nào?",
+            "options": [
+              "Phòng nhỏ tầng 2",
+              "Phòng họp lớn tầng 3",
+              "Phòng họp tầng 7",
+              "Phòng pantry"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Min-su cần thiết bị nào?",
+            "options": [
+              "Bảng trắng",
+              "Máy chiếu",
+              "Micro",
+              "Máy photo"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Giờ họp ngày mai bị dời từ 2 giờ sang 4 giờ. Bạn gọi tổng vụ và nói:",
+        "options": [
+          "회의 시간을 4시로 변경해 주실 수 있어요?",
+          "회의가 없어졌어요.",
+          "회의실이 어디에 있어요?",
+          "4시에 회의 안 해요."
+        ],
+        "answer": 0,
+        "explain_vi": "Muốn đổi lịch đã đặt, dùng 변경하다 kèm cách nhờ lịch sự '-아/어 주실 수 있어요?'. Các câu còn lại sai ý hoặc không nói rõ việc cần làm."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hàng đến họp sớm 30 phút trong khi phòng chưa chuẩn bị xong. Bạn nói với khách:",
+        "options": [
+          "지금은 들어갈 수 없어요.",
+          "잠시만 기다려 주시겠어요? 곧 준비하겠습니다.",
+          "왜 이렇게 일찍 오셨어요?",
+          "저는 모르겠어요."
+        ],
+        "answer": 1,
+        "explain_vi": "Nói với khách: xin họ chờ bằng '-아/어 주시겠어요?' và hứa chuẩn bị sớm. Các câu còn lại thiếu lịch sự."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Đổi lịch họp",
+        "role_vi": "Bạn là Min-su, đang gọi cho tổng vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Ji-eun",
+              "text": "총무팀입니다. 무엇을 도와드릴까요?",
+              "reading": "Chongmutimimnida. Mueoseul dowadeurilkkayo?",
+              "vi": "Tổng vụ xin nghe. Tôi giúp gì được ạ?"
+            },
+            "options": [
+              "내일 회의를 취소하려고 해요.",
+              "회의실에서 일해요.",
+              "회의 자료를 주세요."
+            ],
+            "answer": 0,
+            "why_vi": "Nêu thẳng mục đích gọi bằng -(으)려고 해요. Hai câu còn lại không nói rõ việc cần làm."
+          },
+          {
+            "partner": {
+              "speaker": "Ji-eun",
+              "text": "어느 회의실이에요? 예약자 이름을 알려 주세요.",
+              "reading": "Eoneu hoeuisirieyo? Yeyakja ireumeul allyeo juseyo.",
+              "vi": "Là phòng nào ạ? Xin cho biết tên người đặt."
+            },
+            "options": [
+              "김민수예요. 삼 층 대회의실이에요.",
+              "저는 영업팀이에요.",
+              "제 이름은 몰라요."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời đúng câu hỏi: tên người đặt và tên phòng. Câu 2 chỉ nêu bộ phận, câu 3 vô lý."
+          },
+          {
+            "partner": {
+              "speaker": "Ji-eun",
+              "text": "시간은 어떻게 변경하시겠어요?",
+              "reading": "Siganeun eotteoke byeongyeonghasigesseoyo?",
+              "vi": "Anh muốn đổi giờ thành mấy giờ ạ?"
+            },
+            "options": [
+              "오전 열 시요.",
+              "시간은 변경 안 해요.",
+              "네, 변경해 주세요."
+            ],
+            "answer": 0,
+            "why_vi": "Câu hỏi là 'đổi thành mấy giờ', nên trả lời bằng giờ cụ thể. Câu 3 trả lời kiểu có/không là sai kiểu câu hỏi."
+          },
+          {
+            "partner": {
+              "speaker": "Ji-eun",
+              "text": "네, 변경했습니다. 다른 필요한 건 없으세요?",
+              "reading": "Ne, byeongyeonghaetseumnida. Dareun piryohan geon eopseuseyo?",
+              "vi": "Vâng, đã đổi xong. Anh còn cần gì nữa không ạ?"
+            },
+            "options": [
+              "아니요, 괜찮습니다. 감사합니다.",
+              "네, 취소하세요.",
+              "회의가 끝난 후에 갈게요."
+            ],
+            "answer": 0,
+            "why_vi": "Kết thúc cuộc gọi: từ chối nhã nhặn và cảm ơn. Hai câu còn lại không đúng ngữ cảnh."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "예약하다",
+        "answers": [
+          "예약하다",
+          "yeyakada"
+        ],
+        "display": "예약하다 (Yeyakada)",
+        "hint_vi": "4 âm tiết: đặt trước, đặt chỗ."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "내일 오후에 회의실을 예약하려고 해요.",
+        "reading": "Naeil ohue hoeuisireul yeyakaryeogo haeyo.",
+        "vi": "Chiều mai tôi định đặt phòng họp."
+      }
+    ]
+  },
+  {
+    "title": "Viết email ngắn thường ngày",
+    "objectives_vi": "Viết email ngắn: tiêu đề, lời chào, nội dung, tệp đính kèm và lời kết bằng -아/어서 và -아/어 주시면 감사하겠습니다.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "제목",
+        "reading": "Jemok",
+        "meaning_vi": "tiêu đề",
+        "pos": "danh từ",
+        "example": {
+          "text": "메일 제목에 회의 날짜를 쓰세요.",
+          "reading": "Meil jemoge hoeui naljjareul sseuseyo.",
+          "vi": "Hãy ghi ngày họp vào tiêu đề email."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "첨부 파일",
+        "reading": "Cheombu pail",
+        "meaning_vi": "tệp đính kèm",
+        "pos": "danh từ",
+        "example": {
+          "text": "첨부 파일을 확인해 주세요.",
+          "reading": "Cheombu paireul hwaginhae juseyo.",
+          "vi": "Xin hãy xem tệp đính kèm."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "참조",
+        "reading": "Chamjo",
+        "meaning_vi": "đồng gửi (cc)",
+        "pos": "danh từ",
+        "example": {
+          "text": "팀장님을 참조에 넣었어요.",
+          "reading": "Timjangnimeul chamjoe neoeosseoyo.",
+          "vi": "Tôi đã cho trưởng nhóm vào mục đồng gửi."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "답장하다",
+        "reading": "Dapjanghada",
+        "meaning_vi": "trả lời (thư)",
+        "pos": "động từ",
+        "example": {
+          "text": "이 메일에는 오늘 안에 답장해야 해요.",
+          "reading": "I meireneun oneul ane dapjanghaeya haeyo.",
+          "vi": "Email này phải trả lời trong hôm nay."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "보내 주시다",
+        "reading": "Bonae jusida",
+        "meaning_vi": "gửi cho (kính ngữ)",
+        "pos": "động từ",
+        "example": {
+          "text": "자료를 보내 주셔서 감사합니다.",
+          "reading": "Jaryoreul bonae jusyeoseo gamsahamnida.",
+          "vi": "Cảm ơn anh/chị đã gửi tài liệu cho tôi."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "확인 부탁드립니다",
+        "reading": "Hwagin butakdeurimnida",
+        "meaning_vi": "nhờ anh/chị xem và xác nhận",
+        "pos": "cụm cố định",
+        "example": {
+          "text": "첨부한 견적서 확인 부탁드립니다.",
+          "reading": "Cheombuhan gyeonjeokseo hwagin butakdeurimnida.",
+          "vi": "Nhờ anh/chị xem báo giá đính kèm."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "첨부 파일",
+        "reading": "Cheombu pail",
+        "vi": "tệp đính kèm (ㅍ trong 파일 bật hơi mạnh, đừng đọc thành 'bail')"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "제목",
+            "right": "tiêu đề"
+          },
+          {
+            "left": "첨부 파일",
+            "right": "tệp đính kèm"
+          },
+          {
+            "left": "참조",
+            "right": "đồng gửi (cc)"
+          },
+          {
+            "left": "답장하다",
+            "right": "trả lời (thư)"
+          },
+          {
+            "left": "보내 주시다",
+            "right": "gửi cho (kính ngữ)"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "첨부 파일",
+        "options": [
+          "tiêu đề",
+          "đồng gửi (cc)",
+          "tệp đính kèm",
+          "trả lời (thư)"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "게",
+        "options": [
+          "개",
+          "기",
+          "게"
+        ],
+        "answer": 2,
+        "hint_vi": "4 âm tiết: tệp đính kèm."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V/A-아/어서",
+        "reading": "-a/eoseo",
+        "usage_vi": "Nối lý do hoặc trình tự: 'vì ... nên' hoặc 'rồi'. Mệnh đề sau không dùng được lời mời, mệnh lệnh khi đi với lý do.",
+        "examples": [
+          {
+            "text": "회의가 있어서 답장이 늦었습니다.",
+            "reading": "Hoeuiga isseoseo dapjangi neujeotseumnida.",
+            "vi": "Vì có họp nên tôi trả lời muộn."
+          },
+          {
+            "text": "메일을 받아서 바로 확인했어요.",
+            "reading": "Meireul badaseo baro hwaginhaesseoyo.",
+            "vi": "Nhận được email tôi đã xem ngay."
+          },
+          {
+            "text": "파일이 커서 메일로 못 보내요.",
+            "reading": "Pairi keoseo meillo mot bonaeyo.",
+            "vi": "Vì tệp nặng nên không gửi được qua email."
+          }
+        ],
+        "note_vi": "Không gắn -았/었 vào trước -아/어서; thì chỉ chia ở cuối câu. Trong email xin lỗi hay dùng: '답장이 늦어서 죄송합니다'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-아/어 주시면 감사하겠습니다",
+        "reading": "-a/eo jusimyeon gamsahagesseumnida",
+        "usage_vi": "Câu nhờ rất lịch sự trong email: 'Nếu anh/chị ... giúp thì tôi rất biết ơn.' Dùng với khách hàng, cấp trên.",
+        "examples": [
+          {
+            "text": "첨부 파일을 확인해 주시면 감사하겠습니다.",
+            "reading": "Cheombu paireul hwaginhae jusimyeon gamsahagetseumnida.",
+            "vi": "Nếu anh/chị xem giúp tệp đính kèm thì tôi rất biết ơn."
+          },
+          {
+            "text": "내일까지 답장해 주시면 감사하겠습니다.",
+            "reading": "Naeilkkaji dapjanghae jusimyeon gamsahagetseumnida.",
+            "vi": "Nếu anh/chị trả lời trước ngày mai thì tôi rất biết ơn."
+          },
+          {
+            "text": "시간이 되실 때 연락해 주시면 감사하겠습니다.",
+            "reading": "Sigani doesil ttae yeollakae jusimyeon gamsahagetseumnida.",
+            "vi": "Khi nào anh/chị tiện, xin liên hệ giúp tôi."
+          }
+        ],
+        "note_vi": "Mềm hơn '-아/어 주세요'. Đừng nói '확인해 주세요' với khách hàng trong email, vì nghe như ra lệnh."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "vi": "Vì có họp nên tôi trả lời muộn.",
+        "options": [
+          "어서",
+          "으면",
+          "지만"
+        ],
+        "answer": 0,
+        "before": "회의가 있",
+        "after": " 답장이 늦었습니다."
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "vi": "Nếu anh/chị gửi giúp tài liệu thì tôi rất biết ơn.",
+        "options": [
+          "주세요",
+          "드릴게요",
+          "주시면"
+        ],
+        "answer": 2,
+        "before": "자료를 보내",
+        "after": " 감사하겠습니다."
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Nếu anh/chị xem giúp tệp đính kèm thì tôi rất biết ơn.",
+        "tokens": [
+          "파일을",
+          "주시면",
+          "첨부",
+          "확인해",
+          "감사하겠습니다."
+        ],
+        "answer": [
+          2,
+          0,
+          3,
+          1,
+          4
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi xin lỗi vì trả lời muộn.",
+        "tokens": [
+          "답장이",
+          "죄송합니다.",
+          "늦어서"
+        ],
+        "answer": [
+          0,
+          2,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Chuẩn bị gửi email",
+        "lines": [
+          {
+            "speaker": "Ji-eun",
+            "text": "민수 씨, 메일 보냈어요?",
+            "reading": "Minsu ssi, meil bonaesseoyo?",
+            "vi": "Anh Min-su, anh gửi email chưa?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "아직 안 보냈어요. 제목을 어떻게 쓸까요?",
+            "reading": "Ajik an bonaesseoyo. Jemogeul eotteoke sseulkkayo?",
+            "vi": "Chưa ạ. Tôi nên viết tiêu đề thế nào?"
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "'다음 주 회의 일정 확인 부탁드립니다'라고 쓰세요.",
+            "reading": "'daeum ju hoeui iljeong hwagin butakdeurimnida'rago sseuseyo.",
+            "vi": "Anh hãy viết là 'Nhờ xác nhận lịch họp tuần sau'."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "네. 첨부 파일은 일정표 하나예요.",
+            "reading": "Ne. Cheombu paireun iljeongpyo hanayeyo.",
+            "vi": "Vâng. Tệp đính kèm chỉ có một bảng lịch."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "팀장님도 참조에 넣으세요. 그리고 인사말을 꼭 쓰세요.",
+            "reading": "Timjangnimdo chamjoe neoeuseyo. Geurigo insamareul kkok sseuseyo.",
+            "vi": "Anh cho cả trưởng nhóm vào mục đồng gửi. Và nhớ viết lời chào."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "'안녕하세요, 영업팀 김민수입니다'라고 시작할게요.",
+            "reading": "'annyeonghaseyo, yeongeoptim Gim Minsuimnida'rago sijakalgeyo.",
+            "vi": "Tôi sẽ mở đầu bằng 'Xin chào, tôi là Kim Minsu của đội kinh doanh'."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "좋아요. 마지막에는 '확인해 주시면 감사하겠습니다'라고 쓰세요.",
+            "reading": "Joayo. Majimageneun 'hwaginhae jusimyeon gamsahagetseumnida'rago sseuseyo.",
+            "vi": "Tốt. Cuối thư hãy viết 'Nếu anh/chị xem giúp thì tôi rất biết ơn'."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "알겠어요. 다 쓰고 나서 한번 봐 주세요.",
+            "reading": "Algesseoyo. Da sseugo naseo hanbeon bwa juseyo.",
+            "vi": "Tôi hiểu rồi. Viết xong nhờ chị xem giúp một lượt."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Email có tệp đính kèm gì?",
+            "options": [
+              "Báo giá",
+              "Bảng lịch",
+              "Biên bản họp",
+              "Hợp đồng"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ji-eun bảo Min-su cho ai vào mục đồng gửi?",
+            "options": [
+              "Khách hàng",
+              "Trưởng nhóm",
+              "Phòng nhân sự"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ji-eun dặn Min-su điều gì cuối thư?",
+            "options": [
+              "Viết số điện thoại",
+              "Viết lời cảm ơn và nhờ xác nhận",
+              "Viết lời xin lỗi",
+              "Không cần viết gì"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn viết email cho khách hàng nước ngoài, muốn nhờ họ xem tệp đính kèm. Câu phù hợp là:",
+        "options": [
+          "첨부 파일 확인해.",
+          "첨부 파일을 확인해 주시면 감사하겠습니다.",
+          "첨부 파일 봐요.",
+          "첨부 파일이 있어요."
+        ],
+        "answer": 1,
+        "explain_vi": "Email với khách phải dùng cấu trúc nhờ lịch sự '-아/어 주시면 감사하겠습니다'. Các câu còn lại cộc hoặc quá thân mật."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn trả lời email muộn một ngày. Mở đầu phần nội dung nên viết:",
+        "options": [
+          "늦어서 미안.",
+          "답장이 늦어서 죄송합니다.",
+          "왜 이렇게 빨리 보내요?",
+          "답장 안 해도 돼요."
+        ],
+        "answer": 1,
+        "explain_vi": "Xin lỗi trang trọng '죄송합니다' kèm lý do ngắn '-아/어서' là chuẩn trong email công việc."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Nhờ đồng nghiệp xem email",
+        "role_vi": "Bạn là Min-su, vừa soạn xong email",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Ji-eun",
+              "text": "메일 다 썼어요? 제목 한번 읽어 봐요.",
+              "reading": "Meil da sseosseoyo? Jemok hanbeon ilgeo bwayo.",
+              "vi": "Anh viết xong email chưa? Đọc thử tiêu đề cho tôi nghe xem."
+            },
+            "options": [
+              "제목은 '일정 확인 부탁드립니다'예요.",
+              "제목이 없어요.",
+              "제목은 참조예요."
+            ],
+            "answer": 0,
+            "why_vi": "Đọc đúng tiêu đề đã viết. Câu 2 và 3 không hợp lý."
+          },
+          {
+            "partner": {
+              "speaker": "Ji-eun",
+              "text": "좋아요. 마지막 문장은요?",
+              "reading": "Joayo. Majimak munjangeunyo?",
+              "vi": "Tốt. Còn câu cuối thì sao?"
+            },
+            "options": [
+              "답장해요.",
+              "확인해 주시면 감사하겠습니다.",
+              "수고하세요, 안녕."
+            ],
+            "answer": 1,
+            "why_vi": "Lời kết lịch sự dùng '-아/어 주시면 감사하겠습니다'. Hai câu còn lại cộc hoặc sai vai."
+          },
+          {
+            "partner": {
+              "speaker": "Ji-eun",
+              "text": "첨부 파일은 넣었어요?",
+              "reading": "Cheombu paireun neoeosseoyo?",
+              "vi": "Anh đã đính kèm tệp chưa?"
+            },
+            "options": [
+              "네, 일정표를 첨부했어요.",
+              "아니요, 참조에 넣었어요.",
+              "네, 제목에 썼어요."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời có/không và nêu rõ tệp đã đính kèm. Các câu còn lại lẫn lộn khái niệm."
+          },
+          {
+            "partner": {
+              "speaker": "Ji-eun",
+              "text": "그럼 보내요. 답장이 오면 저한테도 알려 주세요.",
+              "reading": "Geureom bonaeyo. Dapjangi omyeon jeohantedo allyeo juseyo.",
+              "vi": "Vậy gửi đi. Khi có hồi âm, báo cho tôi nữa nhé."
+            },
+            "options": [
+              "네, 답장이 오면 바로 알려 드릴게요.",
+              "네, 보내지 마세요.",
+              "아니요, 알려 줘요."
+            ],
+            "answer": 0,
+            "why_vi": "Dùng -(으)ㄹ게요 để hứa và dùng 드리다 khi nói với người lớn hơn. Câu 3 trống không."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "첨부 파일",
+        "answers": [
+          "첨부 파일",
+          "cheombupail"
+        ],
+        "display": "첨부 파일 (Cheombu pail)",
+        "hint_vi": "4 âm tiết: tệp đính kèm."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "첨부 파일을 확인해 주시면 감사하겠습니다.",
+        "reading": "Cheombu paireul hwaginhae jusimyeon gamsahagetseumnida.",
+        "vi": "Nếu anh/chị xem giúp tệp đính kèm thì tôi rất biết ơn."
+      }
+    ]
+  }
+]

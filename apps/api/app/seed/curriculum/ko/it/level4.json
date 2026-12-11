@@ -1,0 +1,1907 @@
+[
+ {
+  "title": "Làm rõ yêu cầu với khách hàng nước ngoài",
+  "objectives_vi": "Hỏi lại cho rõ yêu cầu mơ hồ, truyền đạt lại lời khách hàng và nói lo ngại một cách lịch sự bằng -(ㄴ/는)다고 하다 và -(으)ㄹ까 봐.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "요구 사항",
+    "reading": "yogu sahang",
+    "meaning_vi": "yêu cầu (của khách hàng)",
+    "pos": "danh từ",
+    "example": {
+     "text": "고객의 요구 사항을 문서로 정리했어요.",
+     "reading": "Gogaegui yogu sahangeul munseoro jeongnihaesseoyo.",
+     "vi": "Tôi đã tổng hợp yêu cầu của khách hàng thành tài liệu."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "의도",
+    "reading": "uido",
+    "meaning_vi": "ý định, mục đích",
+    "pos": "danh từ",
+    "example": {
+     "text": "요청하신 의도를 정확히 이해하고 싶습니다.",
+     "reading": "Yocheonghasin uidoreul jeonghwaki ihaehago sipseumnida.",
+     "vi": "Tôi muốn hiểu chính xác ý định của yêu cầu quý khách đưa ra."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "모호하다",
+    "reading": "mohohada",
+    "meaning_vi": "mơ hồ, không rõ ràng",
+    "pos": "tính từ",
+    "example": {
+     "text": "이 요구 사항은 조금 모호해서 확인이 필요해요.",
+     "reading": "I yogu sahangeun jogeum mohohaeseo hwagini piryohaeyo.",
+     "vi": "Yêu cầu này hơi mơ hồ nên cần xác nhận."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "우려",
+    "reading": "uryeo",
+    "meaning_vi": "mối lo ngại",
+    "pos": "danh từ",
+    "example": {
+     "text": "성능 문제에 대한 우려가 있습니다.",
+     "reading": "Seongneung munjee daehan uryeoga itseumnida.",
+     "vi": "Chúng tôi có lo ngại về vấn đề hiệu năng."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "고객사",
+    "reading": "gogaeksa",
+    "meaning_vi": "công ty khách hàng",
+    "pos": "danh từ",
+    "example": {
+     "text": "고객사 담당자와 화상 회의를 했어요.",
+     "reading": "Gogaeksa damdangjawa hwasang hoeuireul haesseoyo.",
+     "vi": "Tôi đã họp video với người phụ trách bên công ty khách hàng."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "이해관계자",
+    "reading": "ihaegwangyeja",
+    "meaning_vi": "bên liên quan (stakeholder)",
+    "pos": "danh từ",
+    "example": {
+     "text": "이해관계자가 많아서 의견을 모으기 어려워요.",
+     "reading": "Ihaegwangyejaga manaseo uigyeoneul moeugi eoryeowoyo.",
+     "vi": "Có nhiều bên liên quan nên khó tập hợp ý kiến."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "이해관계자",
+    "reading": "ihaegwangyeja",
+    "vi": "bên liên quan — 7 âm tiết, đọc rõ 'i-hae-gwan-gye-ja'; 계 đọc 'gye' (có thể 'ge'), không đọc 'kê'"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "요구 사항",
+      "right": "yêu cầu của khách"
+     },
+     {
+      "left": "의도",
+      "right": "ý định"
+     },
+     {
+      "left": "모호하다",
+      "right": "mơ hồ"
+     },
+     {
+      "left": "우려",
+      "right": "mối lo ngại"
+     },
+     {
+      "left": "고객사",
+      "right": "công ty khách hàng"
+     },
+     {
+      "left": "이해관계자",
+      "right": "bên liên quan"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "요구 사항이 조금 모호해서 확인이 필요해요.",
+    "options": [
+     "Yêu cầu hơi mơ hồ nên cần xác nhận.",
+     "Yêu cầu đã rõ nên có thể bắt đầu ngay.",
+     "Khách hàng đã xác nhận yêu cầu rồi.",
+     "Cần thêm nhân sự để làm yêu cầu này."
+    ],
+    "answer": 0
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "우려",
+    "options": [
+     "ý định",
+     "yêu cầu",
+     "mối lo ngại",
+     "tiến độ"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "싸요",
+    "options": [
+     "사요",
+     "싸요"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅅ thường (như 's' nhẹ), ㅆ căng (như 'ss', gió ra mạnh và kéo dài hơn). 사요 = mua, 싸요 = rẻ."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-(ㄴ/는)다고 하다",
+    "reading": "-(n/neun)dago hada",
+    "usage_vi": "(Ai đó) nói rằng… Dùng để truyền đạt lại lời của khách hàng, đồng nghiệp một cách chính xác.",
+    "examples": [
+     {
+      "text": "고객사에서 이번 달 말까지 출시한다고 했어요.",
+      "reading": "Gogaeksaeseo ibeon dal malkkaji chulsihandago haesseoyo.",
+      "vi": "Phía khách hàng nói sẽ phát hành trước cuối tháng này."
+     },
+     {
+      "text": "담당자가 요구 사항이 아직 바뀔 수 있다고 했어요.",
+      "reading": "Damdangjaga yogu sahangi ajik bakkwil su itdago haesseoyo.",
+      "vi": "Người phụ trách nói yêu cầu vẫn còn có thể thay đổi."
+     },
+     {
+      "text": "프로젝트 매니저는 디자인이 아직 확정되지 않았다고 했습니다.",
+      "reading": "Peurojekteu maenijeoneun dijaini ajik hwakjeongdoeji anatdago haetseumnida.",
+      "vi": "Project manager nói thiết kế vẫn chưa được chốt."
+     }
+    ],
+    "note_vi": "Động từ hiện tại: -ㄴ/는다고; quá khứ: -았/었다고; tương lai: -(으)ㄹ 거라고; tính từ: -다고; danh từ: -(이)라고. Thì chỉ chia ở 하다 cuối câu: 했어요/했습니다. Khẩu ngữ rút gọn: -ㄴ/는대요, -(이)래요."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄹ까 봐",
+    "reading": "-(eu)lkka bwa",
+    "usage_vi": "Vì sợ rằng… nên… Nêu nỗi lo điều xấu có thể xảy ra, rồi nói hành động đã/đang làm để phòng ngừa.",
+    "examples": [
+     {
+      "text": "요구 사항이 바뀔까 봐 미리 확인하고 싶어요.",
+      "reading": "Yogu sahangi bakkwilkka bwa miri hwaginhago sipeoyo.",
+      "vi": "Tôi sợ yêu cầu sẽ thay đổi nên muốn xác nhận trước."
+     },
+     {
+      "text": "오해가 생길까 봐 회의록을 보냈어요.",
+      "reading": "Ohaega saenggilkka bwa hoeuirogeul bonaesseoyo.",
+      "vi": "Sợ có hiểu lầm nên tôi đã gửi biên bản họp."
+     },
+     {
+      "text": "일정이 늦어질까 봐 걱정돼요.",
+      "reading": "Iljeongi neujeojilkka bwa geokjeongdwaeyo.",
+      "vi": "Tôi lo là lịch sẽ bị trễ."
+     }
+    ],
+    "note_vi": "Vế sau là hành động hoặc cảm xúc đã có (확인했어요, 걱정돼요), không dùng mệnh lệnh -세요 hay đề nghị -ㅂ시다. Đừng nhầm với -(으)ㄹ까요? (hỏi ý kiến)."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "담당자가 디자인이 아직 안 정해졌다",
+    "after": " 했어요.",
+    "vi": "Người phụ trách nói thiết kế vẫn chưa được chốt.",
+    "options": [
+     "서",
+     "면",
+     "고"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "요구 사항이 바뀔",
+    "after": " 봐 미리 확인했어요.",
+    "vi": "Sợ yêu cầu thay đổi nên tôi đã xác nhận trước.",
+    "options": [
+     "지",
+     "까",
+     "는",
+     "게"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Tôi sợ yêu cầu thay đổi nên đã xác nhận trước.",
+    "tokens": [
+     "미리",
+     "요구 사항이",
+     "확인했어요.",
+     "바뀔까 봐"
+    ],
+    "answer": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Khách hàng nói sẽ phát hành trước cuối tháng.",
+    "tokens": [
+     "이번 달 말까지",
+     "했어요.",
+     "고객사에서",
+     "출시한다고"
+    ],
+    "answer": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Họp làm rõ yêu cầu với khách hàng",
+    "lines": [
+     {
+      "speaker": "고객 최",
+      "text": "이번 프로젝트의 핵심 요구 사항을 다시 정리해 봅시다.",
+      "reading": "Ibeon peurojekteuui haeksim yogu sahangeul dasi jeongnihae bopsida.",
+      "vi": "Ta cùng tổng hợp lại các yêu cầu cốt lõi của dự án lần này nhé."
+     },
+     {
+      "speaker": "민",
+      "text": "네. 먼저 로그인 기능에 대해 확인하고 싶은 부분이 있습니다.",
+      "reading": "Ne. Meonjeo rogeuin gineunge daehae hwaginhago sipeun bubuni itseumnida.",
+      "vi": "Vâng. Trước hết tôi có phần muốn xác nhận về chức năng đăng nhập."
+     },
+     {
+      "speaker": "고객 최",
+      "text": "말씀하세요.",
+      "reading": "Malsseumhaseyo.",
+      "vi": "Anh cứ nói."
+     },
+     {
+      "speaker": "민",
+      "text": "소셜 로그인도 포함한다고 하셨는데, 어떤 서비스를 말씀하시는 건가요?",
+      "reading": "Sosyeol rogeuindo pohamhandago hasyeonneunde, eotteon seobiseureul malsseumhasineun geongayo?",
+      "vi": "Anh nói có cả đăng nhập qua mạng xã hội, vậy cụ thể là dịch vụ nào ạ?"
+     },
+     {
+      "speaker": "고객 최",
+      "text": "외부 계정으로 로그인하는 기능이에요. 두 곳 정도를 생각하고 있어요.",
+      "reading": "Oebu gyejeongeuro rogeuinhaneun gineungieyo. Du got jeongdoreul saenggakago isseoyo.",
+      "vi": "Là chức năng đăng nhập bằng tài khoản bên ngoài. Tôi đang nghĩ đến khoảng hai nơi."
+     },
+     {
+      "speaker": "민",
+      "text": "그렇군요. 정확한 서비스 이름을 알려 주시면 일정 산정에 반영하겠습니다.",
+      "reading": "Geureokunyo. Jeonghwakan seobiseu ireumeul allyeo jusimyeon iljeong sanjeonge banyeonghagetseumnida.",
+      "vi": "Ra vậy. Nếu anh cho biết tên dịch vụ chính xác, chúng tôi sẽ đưa vào ước tính lịch."
+     },
+     {
+      "speaker": "고객 최",
+      "text": "알겠어요. 내일까지 정리해서 보낼게요.",
+      "reading": "Algesseoyo. Naeilkkaji jeongnihaeseo bonaelgeyo.",
+      "vi": "Tôi hiểu rồi. Ngày mai tôi sẽ tổng hợp và gửi."
+     },
+     {
+      "speaker": "민",
+      "text": "감사합니다. 그리고 출시일이 변경될까 봐 걱정되는데요, 확정된 날짜가 있나요?",
+      "reading": "Gamsahamnida. Geurigo chulsiiri byeongyeongdoelkka bwa geokjeongdoeneundeyo, hwakjeongdoen naljjaga innayo?",
+      "vi": "Cảm ơn anh. Tôi lo ngày phát hành sẽ thay đổi, vậy đã có ngày chốt chưa ạ?"
+     },
+     {
+      "speaker": "고객 최",
+      "text": "본사에서는 다음 달 15일이라고 했어요.",
+      "reading": "Bonsaeseoneun daeum dal sibo irirago haesseoyo.",
+      "vi": "Trụ sở chính nói là ngày 15 tháng sau."
+     },
+     {
+      "speaker": "민",
+      "text": "알겠습니다. 그럼 그 날짜를 기준으로 계획을 세우겠습니다.",
+      "reading": "Algetseumnida. Geureom geu naljjareul gijuneuro gyehoegeul seugetseumnida.",
+      "vi": "Tôi hiểu rồi. Vậy chúng tôi sẽ lập kế hoạch dựa trên ngày đó."
+     },
+     {
+      "speaker": "고객 최",
+      "text": "네, 잘 부탁드립니다.",
+      "reading": "Ne, jal butakdeurimnida.",
+      "vi": "Vâng, nhờ anh nhé."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Minh muốn làm rõ điều gì về chức năng đăng nhập?",
+      "options": [
+       "Giao diện màn hình đăng nhập",
+       "Dịch vụ đăng nhập bên ngoài cụ thể là gì",
+       "Giá của chức năng"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Khách hàng hứa sẽ làm gì?",
+      "options": [
+       "Gửi thông tin tổng hợp vào ngày mai",
+       "Gửi hợp đồng tuần sau",
+       "Hủy chức năng đăng nhập"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Theo trụ sở chính, ngày phát hành là khi nào?",
+      "options": [
+       "Ngày 15 tháng này",
+       "Cuối năm",
+       "Ngày 15 tháng sau"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn truyền đạt lại với PM lời khách hàng: 'chức năng thanh toán có thể thay đổi'. Bạn nói:",
+    "options": [
+     "고객이 결제 기능을 바꾸세요.",
+     "고객이 결제 기능이 바뀔까요?",
+     "고객이 결제 기능을 바꾼 후에요.",
+     "고객이 결제 기능이 바뀔 수 있다고 했어요."
+    ],
+    "answer": 3,
+    "explain_vi": "-다고 했어요 là cách chuẩn để thuật lại lời người khác; các phương án còn lại là mệnh lệnh, câu hỏi hoặc sai cấu trúc."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Sợ khách hiểu lầm nên bạn đã gửi biên bản họp. Bạn giải thích:",
+    "options": [
+     "오해가 생길까 봐 회의록을 보냈습니다.",
+     "오해가 생겨서 회의록을 보내세요.",
+     "오해가 생긴 후에 회의록을 보낼까요?",
+     "오해가 생기면 회의록을 안 보냈습니다."
+    ],
+    "answer": 0,
+    "explain_vi": "-(으)ㄹ까 봐 nêu nỗi lo, vế sau là hành động đã làm để phòng ngừa."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Làm rõ yêu cầu mơ hồ",
+    "role_vi": "Bạn là Minh, kỹ sư phụ trách trao đổi với khách hàng Hàn Quốc",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "고객 최",
+       "text": "리포트 기능은 알아서 잘 만들어 주세요.",
+       "reading": "Ripoteu gineungeun araseo jal mandeureo juseyo.",
+       "vi": "Chức năng báo cáo anh cứ tự làm cho tốt nhé."
+      },
+      "options": [
+       "네, 알아서 만들겠습니다.",
+       "어떤 항목이 필요하신지 먼저 확인하고 싶습니다.",
+       "리포트는 필요 없다고 했어요."
+      ],
+      "answer": 1,
+      "why_vi": "Yêu cầu mơ hồ thì phải hỏi cụ thể, không tự đoán."
+     },
+     {
+      "partner": {
+       "speaker": "고객 최",
+       "text": "매출과 사용자 수 정도요.",
+       "reading": "Maechulgwa sayongja su jeongdoyo.",
+       "vi": "Doanh thu và số người dùng thôi."
+      },
+      "options": [
+       "알겠습니다. 기간별로도 볼 수 있어야 한다고 이해하면 될까요?",
+       "그럼 다른 항목은 추가하지 않겠습니다.",
+       "네, 내일 출시하겠습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Nhắc lại bằng lời của mình để xác nhận cả hai bên hiểu giống nhau."
+     },
+     {
+      "partner": {
+       "speaker": "고객 최",
+       "text": "맞아요. 그런데 일정이 늦어질까 봐 걱정이에요.",
+       "reading": "Majayo. Geureonde iljeongi neujeojilkka bwa geokjeongieyo.",
+       "vi": "Đúng vậy. Nhưng tôi lo lịch sẽ bị trễ."
+      },
+      "options": [
+       "일정은 걱정하지 마세요. 뭐든지 다 할 수 있어요.",
+       "일정이 늦어지면 어쩔 수 없어요.",
+       "요구 사항을 먼저 확정하면 일정을 지킬 수 있을 것 같습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Đáp lại nỗi lo bằng một điều kiện cụ thể, thay vì hứa suông hoặc thờ ơ."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "우려",
+    "answers": [
+     "우려",
+     "uryeo"
+    ],
+    "display": "우려 (uryeo)",
+    "hint_vi": "mối lo ngại"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "요구 사항이 바뀔까 봐 미리 확인하고 싶습니다.",
+    "reading": "Yogu sahangi bakkwilkka bwa miri hwaginhago sipseumnida.",
+    "vi": "Tôi sợ yêu cầu sẽ thay đổi nên muốn xác nhận trước."
+   }
+  ]
+ },
+ {
+  "title": "Xử lý sự cố production",
+  "objectives_vi": "Báo cáo sự cố, nêu nguyên nhân, mức ảnh hưởng và biện pháp phòng ngừa tái diễn bằng -는 바람에 và -도록.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "장애",
+    "reading": "jangae",
+    "meaning_vi": "sự cố (hệ thống ngừng/trục trặc)",
+    "pos": "danh từ",
+    "example": {
+     "text": "어젯밤에 결제 서비스 장애가 발생했어요.",
+     "reading": "Eojetbame gyeolje seobiseu jangaega balsaenghaesseoyo.",
+     "vi": "Đêm qua dịch vụ thanh toán xảy ra sự cố."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "복구하다",
+    "reading": "bokguhada",
+    "meaning_vi": "khôi phục",
+    "pos": "động từ",
+    "example": {
+     "text": "서버를 정상 상태로 복구했습니다.",
+     "reading": "Seobeoreul jeongsang sangtaero bokguhaetseumnida.",
+     "vi": "Chúng tôi đã khôi phục server về trạng thái bình thường."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "영향",
+    "reading": "yeonghyang",
+    "meaning_vi": "ảnh hưởng",
+    "pos": "danh từ",
+    "example": {
+     "text": "이번 장애는 전체 사용자에게 영향을 줬어요.",
+     "reading": "Ibeon jangaeneun jeonche sayongjaege yeonghyangeul jwosseoyo.",
+     "vi": "Sự cố lần này ảnh hưởng đến toàn bộ người dùng."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "임시 조치",
+    "reading": "imsi jochi",
+    "meaning_vi": "biện pháp tạm thời",
+    "pos": "danh từ",
+    "example": {
+     "text": "임시 조치로 트래픽을 다른 서버로 돌렸어요.",
+     "reading": "Imsi jochiro teuraepigeul dareun seobeoro dollyeosseoyo.",
+     "vi": "Là biện pháp tạm thời, chúng tôi đã chuyển traffic sang server khác."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "재발 방지",
+    "reading": "jaebal bangji",
+    "meaning_vi": "phòng ngừa tái diễn",
+    "pos": "danh từ",
+    "example": {
+     "text": "재발 방지 대책을 세워야 해요.",
+     "reading": "Jaebal bangji daechaegeul sewoya haeyo.",
+     "vi": "Phải lập biện pháp phòng ngừa tái diễn."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "긴급",
+    "reading": "gingeup",
+    "meaning_vi": "khẩn cấp",
+    "pos": "danh từ",
+    "example": {
+     "text": "긴급 상황이니까 바로 모여 주세요.",
+     "reading": "Gingeup sanghwanginikka baro moyeo juseyo.",
+     "vi": "Đây là tình huống khẩn cấp nên mọi người hãy tập trung ngay."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "복구하다",
+    "reading": "bokguhada",
+    "vi": "khôi phục — ㄱ cuối 'bok' gặp ㄱ đầu 'gu' thì 'gu' đọc căng: [복꾸하다]"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "장애",
+      "right": "sự cố"
+     },
+     {
+      "left": "복구하다",
+      "right": "khôi phục"
+     },
+     {
+      "left": "영향",
+      "right": "ảnh hưởng"
+     },
+     {
+      "left": "임시 조치",
+      "right": "biện pháp tạm thời"
+     },
+     {
+      "left": "재발 방지",
+      "right": "phòng ngừa tái diễn"
+     },
+     {
+      "left": "긴급",
+      "right": "khẩn cấp"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "어젯밤에 결제 서비스 장애가 발생했어요.",
+    "options": [
+     "Đêm qua dịch vụ thanh toán xảy ra sự cố.",
+     "Đêm qua dịch vụ thanh toán được nâng cấp.",
+     "Sáng nay đã khôi phục dịch vụ thanh toán.",
+     "Tối qua có buổi họp về dịch vụ thanh toán."
+    ],
+    "answer": 0
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "임시 조치",
+    "options": [
+     "biện pháp phòng ngừa tái diễn",
+     "tình huống khẩn cấp",
+     "biện pháp tạm thời",
+     "phạm vi ảnh hưởng"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "글",
+    "options": [
+     "골",
+     "글",
+     "굴"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅗ tròn môi (như 'ô'), ㅡ môi dẹt kéo ngang (như 'ư'), ㅜ tròn môi rất nhỏ (như 'u'). 글 = chữ, 굴 = hàu."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-는 바람에",
+    "reading": "-neun barame",
+    "usage_vi": "Vì… (một việc ngoài ý muốn) nên… (kết quả xấu). Dùng khi giải thích nguyên nhân sự cố.",
+    "examples": [
+     {
+      "text": "서버가 갑자기 다운되는 바람에 서비스가 중단됐어요.",
+      "reading": "Seobeoga gapjagi daundoeneun barame seobiseuga jungdandwaesseoyo.",
+      "vi": "Vì server đột ngột sập nên dịch vụ bị gián đoạn."
+     },
+     {
+      "text": "배포 중에 오류가 나는 바람에 롤백했어요.",
+      "reading": "Baepo junge oryuga naneun barame rolbaekaesseoyo.",
+      "vi": "Vì phát sinh lỗi giữa lúc deploy nên chúng tôi đã rollback."
+     },
+     {
+      "text": "디스크가 가득 차는 바람에 로그가 저장되지 않았어요.",
+      "reading": "Diseukeuga gadeuk chaneun barame rogeuga jeojangdoeji anasseoyo.",
+      "vi": "Vì ổ đĩa đầy nên log không được lưu."
+     }
+    ],
+    "note_vi": "Chỉ dùng với kết quả tiêu cực, không mong muốn. Không đi với mệnh lệnh/đề nghị ở vế sau. Trước 바람에 chỉ dùng -는 (không nói '했는 바람에'): quá khứ vẫn dùng -는 바람에, vế sau chia thì."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-도록",
+    "reading": "-dorok",
+    "usage_vi": "Để / sao cho… Nêu mục đích hoặc kết quả mong muốn, hay đi với -지 않도록 (để không…).",
+    "examples": [
+     {
+      "text": "같은 장애가 반복되지 않도록 원인을 분석했어요.",
+      "reading": "Gateun jangaega banbokdoeji antorok wonineul bunseokaesseoyo.",
+      "vi": "Chúng tôi đã phân tích nguyên nhân để sự cố giống vậy không lặp lại."
+     },
+     {
+      "text": "고객에게 장애 상황이 바로 전달되도록 알림을 설정했어요.",
+      "reading": "Gogaegege jangae sanghwangi baro jeondaldoedorok allimeul seoljeonghaesseoyo.",
+      "vi": "Chúng tôi đã cài thông báo để tình trạng sự cố được báo ngay cho khách hàng."
+     },
+     {
+      "text": "서버가 다시 다운되지 않도록 용량을 늘려 주세요.",
+      "reading": "Seobeoga dasi daundoeji antorok yongnyangeul neullyeo juseyo.",
+      "vi": "Hãy tăng dung lượng để server không sập lần nữa."
+     }
+    ],
+    "note_vi": "-도록 하겠습니다 là cách nói lịch sự khi cam kết với khách: '재발하지 않도록 하겠습니다' (chúng tôi sẽ làm sao cho không tái diễn). Hai vế thường có chủ ngữ khác nhau, khác với -기 위해(서)."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "배포 중에 오류가 나",
+    "after": " 바람에 롤백했어요.",
+    "vi": "Vì phát sinh lỗi giữa lúc deploy nên chúng tôi đã rollback.",
+    "options": [
+     "ㄴ",
+     "는",
+     "ㄹ"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "같은 장애가 반복되지 않",
+    "after": " 원인을 분석했어요.",
+    "vi": "Chúng tôi đã phân tích nguyên nhân để sự cố giống vậy không lặp lại.",
+    "options": [
+     "도록",
+     "으면",
+     "는데",
+     "아서"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Vì server đột ngột sập nên dịch vụ bị gián đoạn.",
+    "tokens": [
+     "서비스가",
+     "다운되는",
+     "서버가",
+     "중단됐어요.",
+     "갑자기",
+     "바람에"
+    ],
+    "answer": [
+     2,
+     4,
+     1,
+     5,
+     0,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Hãy tăng dung lượng để server không sập lần nữa.",
+    "tokens": [
+     "용량을",
+     "서버가",
+     "주세요.",
+     "다운되지",
+     "늘려",
+     "다시",
+     "않도록"
+    ],
+    "answer": [
+     1,
+     5,
+     3,
+     6,
+     0,
+     4,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Báo cáo sự cố sau khi xử lý",
+    "lines": [
+     {
+      "speaker": "팀장 김",
+      "text": "어젯밤 장애 상황을 정리해서 보고해 주세요.",
+      "reading": "Eojetbam jangae sanghwangeul jeongnihaeseo bogohae juseyo.",
+      "vi": "Hãy tổng hợp tình hình sự cố đêm qua rồi báo cáo."
+     },
+     {
+      "speaker": "민",
+      "text": "네. 밤 11시쯤 결제 서버가 갑자기 다운되는 바람에 결제가 안 됐습니다.",
+      "reading": "Ne. Bam yeolhansijjeum gyeolje seobeoga gapjagi daundoeneun barame gyeoljega an dwaetseumnida.",
+      "vi": "Vâng. Khoảng 11 giờ đêm server thanh toán đột ngột sập nên không thanh toán được."
+     },
+     {
+      "speaker": "팀장 김",
+      "text": "영향을 받은 사용자는 얼마나 돼요?",
+      "reading": "Yeonghyangeul badeun sayongjaneun eolmana dwaeyo?",
+      "vi": "Số người dùng bị ảnh hưởng là bao nhiêu?"
+     },
+     {
+      "speaker": "민",
+      "text": "약 2천 명 정도이고, 40분 동안 결제가 안 됐습니다.",
+      "reading": "Yak icheon myeong jeongdoigo, sasip bun dongan gyeoljega an dwaetseumnida.",
+      "vi": "Khoảng 2.000 người, và trong 40 phút không thanh toán được."
+     },
+     {
+      "speaker": "팀장 김",
+      "text": "원인은 뭐였어요?",
+      "reading": "Wonineun mwoyeosseoyo?",
+      "vi": "Nguyên nhân là gì?"
+     },
+     {
+      "speaker": "민",
+      "text": "디스크 용량이 가득 차는 바람에 서버가 멈췄습니다.",
+      "reading": "Diseukeu yongnyangi gadeuk chaneun barame seobeoga meomchwotseumnida.",
+      "vi": "Do ổ đĩa đầy nên server bị dừng."
+     },
+     {
+      "speaker": "준호",
+      "text": "저희가 임시 조치로 로그를 삭제해서 서비스를 복구했습니다.",
+      "reading": "Jeohuiga imsi jochiro rogeureul sakjehaeseo seobiseureul bokguhaetseumnida.",
+      "vi": "Chúng tôi đã xóa log như một biện pháp tạm thời để khôi phục dịch vụ."
+     },
+     {
+      "speaker": "팀장 김",
+      "text": "근본적인 해결책이 필요하겠네요. 재발 방지 대책은 있어요?",
+      "reading": "Geunbonjeogin haegyeolchaegi piryohagenneyo. Jaebal bangji daechaegeun isseoyo?",
+      "vi": "Cần có giải pháp tận gốc nhỉ. Đã có biện pháp chống tái diễn chưa?"
+     },
+     {
+      "speaker": "민",
+      "text": "디스크 사용량이 80%를 넘으면 알림이 가도록 설정하겠습니다.",
+      "reading": "Diseukeu sayongnyangi palsip peosenteureul neomeumyeon allimi gadorok seoljeonghagetseumnida.",
+      "vi": "Chúng tôi sẽ cài đặt để khi dung lượng ổ đĩa vượt 80% thì có cảnh báo."
+     },
+     {
+      "speaker": "준호",
+      "text": "로그도 자동으로 정리되도록 하겠습니다.",
+      "reading": "Rogeudo jadongeuro jeongnidoedorok hagetseumnida.",
+      "vi": "Chúng tôi cũng sẽ làm sao để log tự động được dọn."
+     },
+     {
+      "speaker": "팀장 김",
+      "text": "좋아요. 금요일까지 보고서로 정리해 주세요.",
+      "reading": "Joayo. Geumyoilkkaji bogoseoro jeongnihae juseyo.",
+      "vi": "Tốt. Hãy tổng hợp thành báo cáo trước thứ Sáu."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Nguyên nhân sự cố là gì?",
+      "options": [
+       "Ổ đĩa đầy nên server dừng",
+       "Bị tấn công từ bên ngoài",
+       "Deploy phiên bản lỗi"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Sự cố kéo dài bao lâu và ảnh hưởng bao nhiêu người?",
+      "options": [
+       "Khoảng 4 phút, 20 người",
+       "Khoảng 40 phút, khoảng 2.000 người dùng",
+       "Cả ngày, toàn bộ người dùng"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Biện pháp phòng ngừa tái diễn là gì?",
+      "options": [
+       "Mua thêm server",
+       "Tạm dừng chức năng thanh toán",
+       "Đặt cảnh báo và tự động dọn log"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn báo với trưởng nhóm: vì deploy bị lỗi nên đã rollback. Bạn nói:",
+    "options": [
+     "배포 중에 오류가 나는 바람에 롤백하세요.",
+     "배포 중에 오류가 나는 바람에 롤백했습니다.",
+     "배포 중에 오류가 나도록 롤백했습니다.",
+     "배포 중에 오류가 났는 바람에 롤백했습니다."
+    ],
+    "answer": 1,
+    "explain_vi": "-는 바람에 + kết quả tiêu cực ở thì quá khứ; không dùng mệnh lệnh, không nói '났는 바람에'."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn xin lỗi khách hàng và cam kết không để sự cố lặp lại. Bạn nói:",
+    "options": [
+     "같은 문제가 재발하는 바람에 하겠습니다.",
+     "같은 문제가 재발하도록 하겠습니다.",
+     "같은 문제가 재발했으면 좋겠습니다.",
+     "같은 문제가 재발하지 않도록 하겠습니다."
+    ],
+    "answer": 3,
+    "explain_vi": "-지 않도록 하겠습니다 là mẫu cam kết chuẩn khi xin lỗi khách; phương án còn lại có nghĩa ngược lại hoặc sai cấu trúc."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Báo cáo trong lúc xử lý sự cố",
+    "role_vi": "Bạn là Minh, kỹ sư trực (on-call)",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "팀장 김",
+       "text": "지금 상황이 어때요?",
+       "reading": "Jigeum sanghwangi eottaeyo?",
+       "vi": "Tình hình hiện giờ thế nào?"
+      },
+      "options": [
+       "결제 서버가 다운되어 현재 복구 중입니다.",
+       "어제 이미 복구했습니다.",
+       "아직 장애가 발생하지 않았습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Báo cáo ngắn gọn: hiện trạng và đang làm gì."
+     },
+     {
+      "partner": {
+       "speaker": "팀장 김",
+       "text": "고객 영향은 어느 정도예요?",
+       "reading": "Gogaek yeonghyangeun eoneu jeongdoyeyo?",
+       "vi": "Mức ảnh hưởng đến khách hàng thế nào?"
+      },
+      "options": [
+       "영향은 전혀 없습니다. 걱정하지 마세요.",
+       "아직 확인하지 않았지만 괜찮을 것 같아요.",
+       "결제가 필요한 사용자 전체가 영향을 받고 있습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Nêu mức ảnh hưởng thật, không giảm nhẹ hay đoán mò."
+     },
+     {
+      "partner": {
+       "speaker": "팀장 김",
+       "text": "복구 후엔 뭘 해야 할까요?",
+       "reading": "Bokgu huen mwol haeya halkkayo?",
+       "vi": "Sau khi khôi phục thì ta nên làm gì?"
+      },
+      "options": [
+       "복구했으니까 더 할 일은 없습니다.",
+       "원인을 분석해서 재발하지 않도록 대책을 세우겠습니다.",
+       "다음 장애가 나는 바람에 분석하겠습니다."
+      ],
+      "answer": 1,
+      "why_vi": "Sau sự cố phải phân tích nguyên nhân và lập biện pháp phòng ngừa tái diễn."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "장애",
+    "answers": [
+     "장애",
+     "jangae"
+    ],
+    "display": "장애 (jangae)",
+    "hint_vi": "sự cố"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "같은 장애가 반복되지 않도록 대책을 세우겠습니다.",
+    "reading": "Gateun jangaega banbokdoeji antorok daechaegeul seugetseumnida.",
+    "vi": "Chúng tôi sẽ lập biện pháp để sự cố giống vậy không lặp lại."
+   }
+  ]
+ },
+ {
+  "title": "Đàm phán phạm vi & deadline",
+  "objectives_vi": "Thương lượng với khách hàng về phạm vi, chi phí và hạn chót, giải thích điều kiện và giới hạn bằng -(으)ㄹ 경우, -(으)ㄹ 수밖에 없다.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "범위",
+    "reading": "beomwi",
+    "meaning_vi": "phạm vi (scope)",
+    "pos": "danh từ",
+    "example": {
+     "text": "이번 프로젝트의 범위를 다시 확인할게요.",
+     "reading": "Ibeon peurojekteuui beomwireul dasi hwaginhalgeyo.",
+     "vi": "Tôi sẽ xác nhận lại phạm vi của dự án lần này."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "마감일",
+    "reading": "magamil",
+    "meaning_vi": "ngày hết hạn, deadline",
+    "pos": "danh từ",
+    "example": {
+     "text": "마감일을 일주일 연장할 수 있을까요?",
+     "reading": "Magamireul iljuil yeonjanghal su isseulkkayo?",
+     "vi": "Có thể gia hạn deadline thêm một tuần không ạ?"
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "조율하다",
+    "reading": "joyulhada",
+    "meaning_vi": "điều phối, thống nhất (lịch, ý kiến)",
+    "pos": "động từ",
+    "example": {
+     "text": "일정은 양쪽 팀이 함께 조율해야 해요.",
+     "reading": "Iljeongeun yangjjok timi hamkke joyulhaeya haeyo.",
+     "vi": "Lịch trình hai bên cần cùng thống nhất."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "추가 비용",
+    "reading": "chuga biyong",
+    "meaning_vi": "chi phí phát sinh",
+    "pos": "danh từ",
+    "example": {
+     "text": "범위가 늘어나면 추가 비용이 발생합니다.",
+     "reading": "Beomwiga neureonamyeon chuga biyongi balsaenghamnida.",
+     "vi": "Nếu phạm vi tăng thì sẽ phát sinh chi phí thêm."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "인력",
+    "reading": "illyeok",
+    "meaning_vi": "nhân lực",
+    "pos": "danh từ",
+    "example": {
+     "text": "인력이 부족해서 마감을 맞추기 어렵습니다.",
+     "reading": "Illyeogi bujokaeseo magameul matchugi eoryeopseumnida.",
+     "vi": "Thiếu nhân lực nên khó kịp deadline."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "협의하다",
+    "reading": "hyeobuihada",
+    "meaning_vi": "bàn bạc, thỏa thuận",
+    "pos": "động từ",
+    "example": {
+     "text": "세부 내용은 담당자와 협의하겠습니다.",
+     "reading": "Sebu naeyongeun damdangjawa hyeobuihagetseumnida.",
+     "vi": "Chi tiết tôi sẽ bàn bạc với người phụ trách."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "마감일",
+    "reading": "magamil",
+    "vi": "deadline — nối âm 감일 thành [가밀]: ma-ga-mil, không đọc 'gam-il' rời nhau"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "범위",
+      "right": "phạm vi"
+     },
+     {
+      "left": "마감일",
+      "right": "deadline"
+     },
+     {
+      "left": "조율하다",
+      "right": "điều phối, thống nhất"
+     },
+     {
+      "left": "추가 비용",
+      "right": "chi phí phát sinh"
+     },
+     {
+      "left": "인력",
+      "right": "nhân lực"
+     },
+     {
+      "left": "협의하다",
+      "right": "bàn bạc, thỏa thuận"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "범위가 늘어나면 추가 비용이 발생합니다.",
+    "options": [
+     "Nếu phạm vi giảm thì chi phí giảm.",
+     "Chi phí thêm đã được khách hàng thanh toán.",
+     "Phạm vi sẽ được xác nhận vào tuần sau.",
+     "Nếu phạm vi tăng thì sẽ phát sinh chi phí thêm."
+    ],
+    "answer": 3
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "마감일",
+    "options": [
+     "ngày khởi động dự án",
+     "ngày hết hạn (deadline)",
+     "ngày họp",
+     "ngày nghỉ"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "또",
+    "options": [
+     "도",
+     "또",
+     "토"
+    ],
+    "answer": 1,
+    "hint_vi": "ㄷ thường (giữa đ và t), ㄸ căng (như t không hơi), ㅌ bật hơi mạnh (như th). 또 = lại, một lần nữa."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄹ 경우(에)",
+    "reading": "-(eu)l gyeongu(e)",
+    "usage_vi": "Trong trường hợp… Giống -(으)면 nhưng trang trọng, dùng khi nêu điều kiện trong công việc, hợp đồng.",
+    "examples": [
+     {
+      "text": "범위가 변경될 경우 추가 비용이 발생할 수 있습니다.",
+      "reading": "Beomwiga byeongyeongdoel gyeongu chuga biyongi balsaenghal su itseumnida.",
+      "vi": "Trong trường hợp phạm vi thay đổi thì có thể phát sinh chi phí thêm."
+     },
+     {
+      "text": "마감일을 맞추지 못할 경우에는 미리 알려 주세요.",
+      "reading": "Magamireul matchuji motal gyeongueneun miri allyeo juseyo.",
+      "vi": "Nếu không kịp deadline thì hãy báo trước."
+     },
+     {
+      "text": "인력이 추가될 경우 일정을 앞당길 수 있어요.",
+      "reading": "Illyeogi chugadoel gyeongu iljeongeul apdanggil su isseoyo.",
+      "vi": "Nếu bổ sung nhân lực thì có thể đẩy lịch sớm hơn."
+     }
+    ],
+    "note_vi": "Dùng cho giả định có thể xảy ra, không dùng cho việc đã xảy ra hay hiển nhiên. Thêm 에는 để nhấn mạnh điều kiện. Gốc có patchim thêm -을: 늘어날 경우, 추가될 경우."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄹ 수밖에 없다",
+    "reading": "-(eu)l subakke eopda",
+    "usage_vi": "Chỉ còn cách… / không thể không… Nói một kết quả tất yếu, giúp giải thích khách quan rằng mình không có lựa chọn khác.",
+    "examples": [
+     {
+      "text": "인력이 부족해서 일정이 늦어질 수밖에 없습니다.",
+      "reading": "Illyeogi bujokaeseo iljeongi neujeojil subakke eopseumnida.",
+      "vi": "Thiếu nhân lực nên lịch buộc phải trễ."
+     },
+     {
+      "text": "요구 사항이 계속 바뀌면 비용이 늘어날 수밖에 없어요.",
+      "reading": "Yogu sahangi gyesok bakkwimyeon biyongi neureonal subakke eopseoyo.",
+      "vi": "Nếu yêu cầu cứ thay đổi thì chi phí tất yếu sẽ tăng."
+     },
+     {
+      "text": "마감일이 그대로라면 범위를 줄일 수밖에 없어요.",
+      "reading": "Magamiri geudaeroramyeon beomwireul juril subakke eopseoyo.",
+      "vi": "Nếu deadline giữ nguyên thì chỉ còn cách giảm phạm vi."
+     }
+    ],
+    "note_vi": "Luôn kết thúc bằng 없다. Khi thương lượng, dùng mẫu này để trình bày ràng buộc một cách trung lập, không đổ lỗi. Với danh từ: N밖에 없다 (chỉ có N)."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "범위가 변경될",
+    "after": " 추가 비용이 발생합니다.",
+    "vi": "Trong trường hợp phạm vi thay đổi thì sẽ phát sinh chi phí thêm.",
+    "options": [
+     "동안",
+     "때문",
+     "경우"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "인력이 부족해서 일정이 늦어질 수",
+    "after": " 없습니다.",
+    "vi": "Thiếu nhân lực nên lịch buộc phải trễ.",
+    "options": [
+     "만",
+     "밖에",
+     "까지"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Nếu không kịp deadline, xin hãy báo trước.",
+    "tokens": [
+     "경우에는",
+     "알려",
+     "마감일을",
+     "주세요.",
+     "못할",
+     "미리",
+     "맞추지"
+    ],
+    "answer": [
+     2,
+     6,
+     4,
+     0,
+     5,
+     1,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Thiếu nhân lực nên lịch buộc phải trễ.",
+    "tokens": [
+     "일정이",
+     "수밖에",
+     "인력이",
+     "없습니다.",
+     "늦어질",
+     "부족해서"
+    ],
+    "answer": [
+     2,
+     5,
+     0,
+     4,
+     1,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Đàm phán deadline với khách hàng",
+    "lines": [
+     {
+      "speaker": "고객 최",
+      "text": "추가 기능을 넣고도 마감일은 그대로였으면 해요.",
+      "reading": "Chuga gineungeul neokodo magamireun geudaeroyeosseumyeon haeyo.",
+      "vi": "Tôi muốn thêm chức năng mà deadline vẫn giữ nguyên."
+     },
+     {
+      "speaker": "민",
+      "text": "말씀하신 내용은 이해합니다. 다만 현재 인력으로는 어려울 수밖에 없습니다.",
+      "reading": "Malsseumhasin naeyongeun ihaehamnida. Daman hyeonjae illyeogeuroneun eoryeoul subakke eopseumnida.",
+      "vi": "Tôi hiểu điều anh nói. Có điều với nhân lực hiện tại thì khó tránh khỏi việc không làm được."
+     },
+     {
+      "speaker": "고객 최",
+      "text": "그럼 어떻게 하면 좋을까요?",
+      "reading": "Geureom eotteoke hamyeon joeulkkayo?",
+      "vi": "Vậy làm thế nào thì tốt?"
+     },
+     {
+      "speaker": "민",
+      "text": "두 가지 방법이 있습니다. 첫째, 추가 기능을 다음 단계로 미루는 것입니다.",
+      "reading": "Du gaji bangbeobi itseumnida. Cheotjjae, chuga gineungeul daeum dangyero miruneun geosimnida.",
+      "vi": "Có hai cách. Thứ nhất, dời chức năng thêm sang giai đoạn sau."
+     },
+     {
+      "speaker": "고객 최",
+      "text": "둘째는요?",
+      "reading": "Duljjaeneunyo?",
+      "vi": "Còn cách thứ hai?"
+     },
+     {
+      "speaker": "민",
+      "text": "둘째, 인력을 두 명 더 투입하는 건데, 이 경우에는 추가 비용이 발생합니다.",
+      "reading": "Duljjae, illyeogeul du myeong deo tuipaneun geonde, i gyeongueneun chuga biyongi balsaenghamnida.",
+      "vi": "Thứ hai, đưa thêm hai nhân sự vào, nhưng trường hợp này sẽ phát sinh chi phí thêm."
+     },
+     {
+      "speaker": "고객 최",
+      "text": "비용은 얼마나 늘어나요?",
+      "reading": "Biyongeun eolmana neureonayo?",
+      "vi": "Chi phí tăng bao nhiêu?"
+     },
+     {
+      "speaker": "민",
+      "text": "한 달 기준으로 약 1,500만 원 정도입니다.",
+      "reading": "Han dal gijuneuro yak cheon obaengman won jeongdoimnida.",
+      "vi": "Tính theo một tháng thì khoảng 15 triệu won."
+     },
+     {
+      "speaker": "고객 최",
+      "text": "음, 본사와 협의해 보고 연락드릴게요.",
+      "reading": "Eum, bonsawa hyeobuihae bogo yeollakdeurilgeyo.",
+      "vi": "Ừm, tôi sẽ bàn với trụ sở chính rồi liên lạc lại."
+     },
+     {
+      "speaker": "민",
+      "text": "네, 수요일까지 답변 주시면 일정을 다시 조율하겠습니다.",
+      "reading": "Ne, suyoilkkaji dapbyeon jusimyeon iljeongeul dasi joyulhagetseumnida.",
+      "vi": "Vâng, nếu anh trả lời trước thứ Tư, chúng tôi sẽ điều chỉnh lại lịch."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách hàng muốn gì?",
+      "options": [
+       "Thêm chức năng nhưng giữ nguyên deadline",
+       "Giảm chi phí dự án",
+       "Kéo dài deadline"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Hai phương án Minh đưa ra là gì?",
+      "options": [
+       "Hủy dự án hoặc đổi nhà cung cấp",
+       "Làm thêm giờ hoặc giảm chất lượng",
+       "Dời chức năng thêm sang giai đoạn sau, hoặc bổ sung nhân lực có chi phí"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Khách hàng sẽ làm gì tiếp theo?",
+      "options": [
+       "Chấp nhận ngay lập tức",
+       "Bàn với trụ sở chính rồi liên lạc lại",
+       "Từ chối cả hai phương án"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách muốn thêm chức năng mà không đổi deadline. Bạn giải thích lịch sự rằng với nhân lực hiện tại thì tất yếu sẽ trễ. Bạn nói:",
+    "options": [
+     "현재 인력으로는 일정이 늦어질 수 있을까요?",
+     "현재 인력이 부족해서 일정을 맞추세요.",
+     "현재 인력으로는 일정이 늦어질 수밖에 없습니다.",
+     "현재 인력으로는 일정이 늦어지도록 하겠습니다."
+    ],
+    "answer": 2,
+    "explain_vi": "-(으)ㄹ 수밖에 없다 trình bày ràng buộc khách quan; '늦어지도록 하겠습니다' nghĩa là cố tình làm cho trễ."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn cảnh báo khách rằng nếu phạm vi thay đổi sẽ phát sinh chi phí. Bạn nói:",
+    "options": [
+     "범위가 변경되는 바람에 추가 비용이 발생합니다.",
+     "범위가 변경될 경우 추가 비용이 발생합니다.",
+     "범위가 변경되도록 추가 비용이 발생합니다.",
+     "범위가 변경될까 봐 추가 비용이 발생합니다."
+    ],
+    "answer": 1,
+    "explain_vi": "-(으)ㄹ 경우 nêu điều kiện giả định; 바람에 chỉ dùng cho sự việc đã xảy ra ngoài ý muốn."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Thương lượng phạm vi và chi phí",
+    "role_vi": "Bạn là Minh, PM của nhà thầu",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "고객 최",
+       "text": "마감일을 앞당길 수는 없을까요?",
+       "reading": "Magamireul apdanggil suneun eopseulkkayo?",
+       "vi": "Không thể đẩy deadline sớm hơn sao?"
+      },
+      "options": [
+       "범위를 줄이면 앞당길 수 있습니다.",
+       "네, 바로 앞당기겠습니다.",
+       "마감일은 이미 지났습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Đưa điều kiện cụ thể thay vì hứa vô điều kiện."
+     },
+     {
+      "partner": {
+       "speaker": "고객 최",
+       "text": "범위는 그대로 하고 싶은데요.",
+       "reading": "Beomwineun geudaero hago sipeundeyo.",
+       "vi": "Tôi muốn giữ nguyên phạm vi."
+      },
+      "options": [
+       "문제없습니다. 범위도 비용도 그대로 가능합니다.",
+       "그럼 저희는 프로젝트를 중단하겠습니다.",
+       "그렇다면 인력을 추가해야 하고, 추가 비용이 발생할 수밖에 없습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Không hứa quá khả năng; giải thích hệ quả chi phí một cách khách quan."
+     },
+     {
+      "partner": {
+       "speaker": "고객 최",
+       "text": "알겠어요. 비용을 보고 결정할게요.",
+       "reading": "Algesseoyo. Biyongeul bogo gyeoljeonghalgeyo.",
+       "vi": "Tôi hiểu rồi. Xem chi phí rồi tôi sẽ quyết định."
+      },
+      "options": [
+       "견적서는 필요 없지 않을까요?",
+       "견적서를 오늘 중으로 보내 드리겠습니다.",
+       "결정은 저희가 이미 했습니다."
+      ],
+      "answer": 1,
+      "why_vi": "Hứa gửi báo giá đúng thời hạn để khách có thể quyết định."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "범위",
+    "answers": [
+     "범위",
+     "beomwi"
+    ],
+    "display": "범위 (beomwi)",
+    "hint_vi": "phạm vi"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "범위가 변경될 경우 추가 비용이 발생할 수밖에 없습니다.",
+    "reading": "Beomwiga byeongyeongdoel gyeongu chuga biyongi balsaenghal subakke eopseumnida.",
+    "vi": "Trong trường hợp phạm vi thay đổi thì tất yếu sẽ phát sinh chi phí thêm."
+   }
+  ]
+ },
+ {
+  "title": "Bảo mật & sự cố an ninh",
+  "objectives_vi": "Báo cáo phát hiện, mức độ nghiêm trọng của sự cố an ninh và hướng xử lý, dùng -더라고요 và -(으)ㄹ 뿐만 아니라.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "보안",
+    "reading": "boan",
+    "meaning_vi": "bảo mật",
+    "pos": "danh từ",
+    "example": {
+     "text": "보안 점검은 한 달에 한 번 해요.",
+     "reading": "Boan jeomgeomeun han dare han beon haeyo.",
+     "vi": "Kiểm tra bảo mật được làm mỗi tháng một lần."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "침해 사고",
+    "reading": "chimhae sago",
+    "meaning_vi": "sự cố xâm nhập (an ninh)",
+    "pos": "danh từ",
+    "example": {
+     "text": "침해 사고가 발생하면 즉시 보고해야 합니다.",
+     "reading": "Chimhae sagoga balsaenghamyeon jeuksi bogohaeya hamnida.",
+     "vi": "Khi xảy ra sự cố xâm nhập thì phải báo cáo ngay."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "유출되다",
+    "reading": "yuchuldoeda",
+    "meaning_vi": "bị rò rỉ",
+    "pos": "động từ",
+    "example": {
+     "text": "개인정보가 유출된 것으로 확인됐습니다.",
+     "reading": "Gaeinjeongboga yuchuldoen geoseuro hwagindwaetseumnida.",
+     "vi": "Đã xác nhận thông tin cá nhân bị rò rỉ."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "취약점",
+    "reading": "chwiyakjeom",
+    "meaning_vi": "lỗ hổng (bảo mật)",
+    "pos": "danh từ",
+    "example": {
+     "text": "외부 점검에서 새로운 취약점이 발견됐어요.",
+     "reading": "Oebu jeomgeomeseo saeroun chwiyakjeomi balgyeondwaesseoyo.",
+     "vi": "Qua kiểm tra bên ngoài, một lỗ hổng mới đã được phát hiện."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "접근 권한",
+    "reading": "jeopgeun gwonhan",
+    "meaning_vi": "quyền truy cập",
+    "pos": "danh từ",
+    "example": {
+     "text": "퇴사자의 접근 권한을 바로 삭제해야 해요.",
+     "reading": "Toesajaui jeopgeun gwonhaneul baro sakjehaeya haeyo.",
+     "vi": "Phải xóa ngay quyền truy cập của người đã nghỉ việc."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "패치",
+    "reading": "paechi",
+    "meaning_vi": "bản vá (patch)",
+    "pos": "danh từ",
+    "example": {
+     "text": "보안 패치를 오늘 밤에 적용할 예정이에요.",
+     "reading": "Boan paechireul oneul bame jeogyonghal yejeongieyo.",
+     "vi": "Tối nay chúng tôi dự định áp dụng bản vá bảo mật."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "취약점",
+    "reading": "chwiyakjeom",
+    "vi": "lỗ hổng — 취 đọc liền 'chwi'; 점 sau patchim ㄱ đọc căng: [취약쩜]"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "보안",
+      "right": "bảo mật"
+     },
+     {
+      "left": "침해 사고",
+      "right": "sự cố xâm nhập"
+     },
+     {
+      "left": "유출되다",
+      "right": "bị rò rỉ"
+     },
+     {
+      "left": "취약점",
+      "right": "lỗ hổng"
+     },
+     {
+      "left": "접근 권한",
+      "right": "quyền truy cập"
+     },
+     {
+      "left": "패치",
+      "right": "bản vá"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "개인정보가 유출된 것으로 확인됐습니다.",
+    "options": [
+     "Thông tin cá nhân đã được xóa an toàn.",
+     "Thông tin cá nhân đã được bảo mật.",
+     "Đã xác nhận thông tin cá nhân bị rò rỉ.",
+     "Thông tin cá nhân sẽ được sao lưu."
+    ],
+    "answer": 2
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "패치",
+    "options": [
+     "bản sao lưu",
+     "quyền truy cập",
+     "lỗ hổng",
+     "bản vá"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "풀",
+    "options": [
+     "불",
+     "뿔",
+     "풀"
+    ],
+    "answer": 2,
+    "hint_vi": "ㅂ thường (giữa b và p), ㅃ căng (như p không hơi), ㅍ bật hơi mạnh. 불 = lửa, 뿔 = sừng, 풀 = cỏ."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-더라고요",
+    "reading": "-deoragoyo",
+    "usage_vi": "(Tôi) thấy là / hóa ra là… Kể lại điều chính mình đã trực tiếp thấy, nghe hoặc trải nghiệm. Rất hợp khi báo cáo phát hiện.",
+    "examples": [
+     {
+      "text": "로그를 확인해 보니까 비정상적인 접속이 많더라고요.",
+      "reading": "Rogeureul hwaginhae bonikka bijeongsangjeogin jeopsogi manteoragoyo.",
+      "vi": "Kiểm tra log thì tôi thấy có nhiều truy cập bất thường."
+     },
+     {
+      "text": "점검해 보니까 오래된 계정이 그대로 있더라고요.",
+      "reading": "Jeomgeomhae bonikka oraedoen gyejeongi geudaero itdeoragoyo.",
+      "vi": "Kiểm tra thử thì tôi thấy tài khoản cũ vẫn còn nguyên."
+     },
+     {
+      "text": "패치를 적용했는데도 같은 취약점이 보이더라고요.",
+      "reading": "Paechireul jeogyonghaenneundedo gateun chwiyakjeomi boideoragoyo.",
+      "vi": "Dù đã áp dụng bản vá, tôi vẫn thấy lỗ hổng đó."
+     }
+    ],
+    "note_vi": "Chỉ dùng cho điều mình tự chứng kiến trong quá khứ; không dùng cho việc chưa thấy hoặc việc của chính mình đang làm. Hay đi với -아/어 보니까. Trang trọng hơn: -더군요 / -던데요."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄹ 뿐만 아니라",
+    "reading": "-(eu)l ppunman anira",
+    "usage_vi": "Không chỉ… mà còn… Dùng để nêu mức độ nghiêm trọng hoặc bổ sung thông tin.",
+    "examples": [
+     {
+      "text": "이 취약점은 데이터를 유출할 뿐만 아니라 서비스도 중단시킬 수 있어요.",
+      "reading": "I chwiyakjeomeun deiteoreul yuchulhal ppunman anira seobiseudo jungdansikil su isseoyo.",
+      "vi": "Lỗ hổng này không chỉ làm lộ dữ liệu mà còn có thể làm dịch vụ ngừng hoạt động."
+     },
+     {
+      "text": "비밀번호가 짧을 뿐만 아니라 암호화도 되어 있지 않아요.",
+      "reading": "Bimilbeonhoga jjalbeul ppunman anira amhohwado doeeo itji anayo.",
+      "vi": "Mật khẩu không chỉ ngắn mà còn không được mã hóa."
+     },
+     {
+      "text": "이 사고는 개인정보뿐만 아니라 결제 정보도 유출됐어요.",
+      "reading": "I sagoneun gaeinjeongbo ppunman anira gyeolje jeongbodo yuchuldwaesseoyo.",
+      "vi": "Sự cố này làm lộ không chỉ thông tin cá nhân mà cả thông tin thanh toán."
+     }
+    ],
+    "note_vi": "Động từ/tính từ: -(으)ㄹ 뿐만 아니라; danh từ: N뿐만 아니라. Vế sau thường có -도 để nhấn 'còn'. Khác với -(으)ㄴ/는 데다가: 뿐만 아니라 trang trọng hơn, hợp văn bản báo cáo."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "로그를 확인해 보니까 비정상적인 접속이 많",
+    "after": "라고요.",
+    "vi": "Kiểm tra log thì tôi thấy có nhiều truy cập bất thường.",
+    "options": [
+     "는",
+     "더",
+     "았"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "이 취약점은 데이터를 유출할 ",
+    "after": " 아니라 서비스도 중단시킬 수 있어요.",
+    "vi": "Lỗ hổng này không chỉ làm lộ dữ liệu mà còn có thể làm dịch vụ ngừng hoạt động.",
+    "options": [
+     "수만",
+     "때만",
+     "뿐만"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Kiểm tra thử thì tôi thấy tài khoản cũ vẫn còn nguyên.",
+    "tokens": [
+     "계정이",
+     "있더라고요.",
+     "점검해",
+     "오래된",
+     "그대로",
+     "보니까"
+    ],
+    "answer": [
+     2,
+     5,
+     3,
+     0,
+     4,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Lỗ hổng này không chỉ làm lộ dữ liệu mà còn làm dịch vụ ngừng.",
+    "tokens": [
+     "서비스도",
+     "데이터를",
+     "수 있어요.",
+     "이 취약점은",
+     "뿐만 아니라",
+     "중단시킬",
+     "유출할"
+    ],
+    "answer": [
+     3,
+     1,
+     6,
+     4,
+     0,
+     5,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Báo cáo sự cố an ninh",
+    "lines": [
+     {
+      "speaker": "보안팀장 오",
+      "text": "방금 침해 사고 의심 알림이 들어왔어요. 상황을 확인해 주세요.",
+      "reading": "Banggeum chimhae sago uisim allimi deureowasseoyo. Sanghwangeul hwaginhae juseyo.",
+      "vi": "Vừa có cảnh báo nghi ngờ sự cố xâm nhập. Hãy kiểm tra tình hình."
+     },
+     {
+      "speaker": "민",
+      "text": "로그를 확인해 보니까 새벽 3시부터 비정상적인 접속이 많더라고요.",
+      "reading": "Rogeureul hwaginhae bonikka saebyeok se sibuteo bijeongsangjeogin jeopsogi manteoragoyo.",
+      "vi": "Kiểm tra log thì thấy từ 3 giờ sáng có nhiều truy cập bất thường."
+     },
+     {
+      "speaker": "준호",
+      "text": "접속한 계정이 퇴사한 직원 계정이더라고요.",
+      "reading": "Jeopsokan gyejeongi toesahan jigwon gyejeongideoragoyo.",
+      "vi": "Tài khoản truy cập hóa ra là của nhân viên đã nghỉ việc."
+     },
+     {
+      "speaker": "보안팀장 오",
+      "text": "접근 권한이 그대로 남아 있었네요. 데이터 유출은 확인됐어요?",
+      "reading": "Jeopgeun gwonhani geudaero nama isseonneyo. Deiteo yuchureun hwagindwaesseoyo?",
+      "vi": "Quyền truy cập vẫn còn nguyên nhỉ. Đã xác nhận có rò rỉ dữ liệu chưa?"
+     },
+     {
+      "speaker": "민",
+      "text": "고객 개인정보 약 3천 건이 유출된 것으로 확인됐습니다.",
+      "reading": "Gogaek gaeinjeongbo yak samcheon geoni yuchuldoen geoseuro hwagindwaetseumnida.",
+      "vi": "Đã xác nhận khoảng 3.000 bản ghi thông tin cá nhân khách hàng bị rò rỉ."
+     },
+     {
+      "speaker": "보안팀장 오",
+      "text": "먼저 해당 계정을 차단하고 모든 비밀번호를 초기화하세요.",
+      "reading": "Meonjeo haedang gyejeongeul chadanhago modeun bimilbeonhoreul chogihwahaseyo.",
+      "vi": "Trước hết hãy chặn tài khoản đó và đặt lại toàn bộ mật khẩu."
+     },
+     {
+      "speaker": "준호",
+      "text": "취약점 패치도 오늘 안에 적용하겠습니다.",
+      "reading": "Chwiyakjeom paechido oneul ane jeogyonghagetseumnida.",
+      "vi": "Bản vá lỗ hổng cũng sẽ được áp dụng trong hôm nay."
+     },
+     {
+      "speaker": "민",
+      "text": "이번 사고는 개인정보뿐만 아니라 결제 정보까지 영향이 있을 수 있습니다.",
+      "reading": "Ibeon sagoneun gaeinjeongbo ppunman anira gyeolje jeongbokkaji yeonghyangi isseul su itseumnida.",
+      "vi": "Sự cố lần này không chỉ thông tin cá nhân mà cả thông tin thanh toán cũng có thể bị ảnh hưởng."
+     },
+     {
+      "speaker": "보안팀장 오",
+      "text": "고객 통지와 관계 기관 신고를 준비해야 해요.",
+      "reading": "Gogaek tongjiwa gwangye gigwan singoreul junbihaeya haeyo.",
+      "vi": "Phải chuẩn bị thông báo cho khách hàng và báo cáo cơ quan liên quan."
+     },
+     {
+      "speaker": "준호",
+      "text": "신고 기한은 72시간이라서 내일까지 초안을 작성하겠습니다.",
+      "reading": "Singo gihaneun chilsibi siganiraseo naeilkkaji choaneul jakseonghagetseumnida.",
+      "vi": "Hạn báo cáo là 72 giờ nên ngày mai tôi sẽ soạn xong bản nháp."
+     },
+     {
+      "speaker": "보안팀장 오",
+      "text": "좋아요. 진행 상황은 한 시간마다 공유해 주세요.",
+      "reading": "Joayo. Jinhaeng sanghwangeun han siganmada gongyuhae juseyo.",
+      "vi": "Tốt. Hãy chia sẻ tiến độ mỗi giờ một lần."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Trong log phát hiện điều gì?",
+      "options": [
+       "Server bị quá tải",
+       "Nhiều truy cập bất thường từ 3 giờ sáng",
+       "Mật khẩu hết hạn hàng loạt"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Tài khoản bị dùng để truy cập là tài khoản nào?",
+      "options": [
+       "Tài khoản của nhân viên đã nghỉ việc",
+       "Tài khoản quản trị mới tạo",
+       "Tài khoản của khách hàng"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mức độ rò rỉ đã xác nhận là gì?",
+      "options": [
+       "Toàn bộ mã nguồn",
+       "Chưa xác nhận có rò rỉ",
+       "Khoảng 3.000 bản ghi thông tin cá nhân khách hàng"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn báo cáo rằng khi tự xem log bạn thấy có nhiều truy cập bất thường. Bạn nói:",
+    "options": [
+     "로그를 확인해 보니까 비정상 접속이 많더라고요.",
+     "로그를 확인해 보면 비정상 접속이 많았을 거예요.",
+     "로그에는 비정상 접속이 많으세요.",
+     "로그를 확인해 보니까 비정상 접속이 많을 때 합니다."
+    ],
+    "answer": 0,
+    "explain_vi": "-더라고요 dùng để kể điều mình trực tiếp thấy; -아/어 보니까 đi kèm rất tự nhiên."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn giải thích mức độ nghiêm trọng: không chỉ lộ dữ liệu mà dịch vụ cũng có thể ngừng. Bạn nói:",
+    "options": [
+     "데이터가 유출될 때문에 서비스도 멈출 수 있습니다.",
+     "데이터가 유출되는 바람에 서비스도 멈추세요.",
+     "데이터가 유출될 뿐만 아니라 서비스도 멈출 수 있습니다.",
+     "데이터가 유출된 후에만 서비스도 멈출 수 있습니다."
+    ],
+    "answer": 2,
+    "explain_vi": "-(으)ㄹ 뿐만 아니라 … -도 là mẫu 'không chỉ… mà còn…'."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Báo cáo cho trưởng nhóm bảo mật",
+    "role_vi": "Bạn là Minh, kỹ sư phụ trách xử lý sự cố",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "보안팀장 오",
+       "text": "어떻게 알게 됐어요?",
+       "reading": "Eotteoke alge dwaesseoyo?",
+       "vi": "Làm sao em biết được?"
+      },
+      "options": [
+       "알림이 와서 로그를 확인해 보니까 비정상 접속이 많더라고요.",
+       "누군가 말해 줘서 알게 됐지만 확인은 안 했습니다.",
+       "저는 로그를 확인한 적이 없어요."
+      ],
+      "answer": 0,
+      "why_vi": "Nêu rõ cách phát hiện: có cảnh báo, rồi tự kiểm tra log và thấy bất thường."
+     },
+     {
+      "partner": {
+       "speaker": "보안팀장 오",
+       "text": "지금 가장 먼저 해야 할 일이 뭐죠?",
+       "reading": "Jigeum gajang meonjeo haeya hal iri mwojyo?",
+       "vi": "Việc cần làm trước tiên lúc này là gì?"
+      },
+      "options": [
+       "고객에게 아무 말도 하지 않는 것입니다.",
+       "서버를 새로 구입하는 것입니다.",
+       "해당 계정 차단과 접근 권한 점검입니다."
+      ],
+      "answer": 2,
+      "why_vi": "Việc đầu tiên là chặn đường xâm nhập và rà soát quyền truy cập."
+     },
+     {
+      "partner": {
+       "speaker": "보안팀장 오",
+       "text": "재발 방지는 어떻게 할 거예요?",
+       "reading": "Jaebal bangjineun eotteoke hal geoyeyo?",
+       "vi": "Em sẽ phòng ngừa tái diễn thế nào?"
+      },
+      "options": [
+       "퇴사자 계정은 그대로 두겠습니다.",
+       "퇴사자 계정은 자동으로 삭제되도록 하겠습니다.",
+       "취약점은 다음 분기에 확인하겠습니다."
+      ],
+      "answer": 1,
+      "why_vi": "Biện pháp cụ thể và tự động hóa giúp không tái diễn."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "보안",
+    "answers": [
+     "보안",
+     "boan"
+    ],
+    "display": "보안 (boan)",
+    "hint_vi": "bảo mật"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "취약점을 패치하고 접근 권한을 다시 점검하겠습니다.",
+    "reading": "Chwiyakjeomeul paechihago jeopgeun gwonhaneul dasi jeomgeomhagetseumnida.",
+    "vi": "Chúng tôi sẽ vá lỗ hổng và kiểm tra lại quyền truy cập."
+   }
+  ]
+ }
+]

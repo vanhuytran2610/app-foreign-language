@@ -1,0 +1,1777 @@
+[
+  {
+    "title": "Nghe & gọi điện thoại công việc",
+    "objectives_vi": "Nghe máy đúng nghi thức công ty, hỏi người gọi cần gặp ai, nhận lời nhắn, ghi số điện thoại và hứa gọi lại.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "打电话",
+        "reading": "dǎ diànhuà",
+        "meaning_vi": "gọi điện thoại",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "我下午给客户打电话。",
+          "reading": "Wǒ xiàwǔ gěi kèhù dǎ diànhuà.",
+          "vi": "Chiều nay tôi gọi điện cho khách hàng."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "找",
+        "reading": "zhǎo",
+        "meaning_vi": "tìm; cần gặp (ai)",
+        "pos": "động từ",
+        "example": {
+          "text": "请问您找哪位？",
+          "reading": "Qǐngwèn nín zhǎo nǎ wèi?",
+          "vi": "Xin hỏi anh/chị cần gặp ai ạ?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "留言",
+        "reading": "liúyán",
+        "meaning_vi": "để lại lời nhắn",
+        "pos": "động từ",
+        "example": {
+          "text": "他不在，您要留言吗？",
+          "reading": "Tā bú zài, nín yào liúyán ma?",
+          "vi": "Anh ấy không có ở đây, anh/chị có muốn để lại lời nhắn không?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "回电话",
+        "reading": "huí diànhuà",
+        "meaning_vi": "gọi lại",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "他回来以后给您回电话。",
+          "reading": "Tā huílai yǐhòu gěi nín huí diànhuà.",
+          "vi": "Anh ấy về sẽ gọi lại cho anh/chị."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "号码",
+        "reading": "hàomǎ",
+        "meaning_vi": "số (điện thoại, phòng…)",
+        "pos": "danh từ",
+        "example": {
+          "text": "请问您的电话号码是多少？",
+          "reading": "Qǐngwèn nín de diànhuà hàomǎ shì duōshao?",
+          "vi": "Xin hỏi số điện thoại của anh/chị là bao nhiêu?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "稍等",
+        "reading": "shāo děng",
+        "meaning_vi": "đợi một chút",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "请稍等，我帮您转一下。",
+          "reading": "Qǐng shāo děng, wǒ bāng nín zhuǎn yíxià.",
+          "vi": "Xin đợi một chút, tôi chuyển máy cho anh/chị."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "留言",
+        "reading": "liúyán",
+        "vi": "để lại lời nhắn — liú đọc “liêu” lên giọng; yán đọc gần “dén”, không đọc “dan”."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "打电话",
+            "right": "gọi điện thoại"
+          },
+          {
+            "left": "找",
+            "right": "cần gặp (ai)"
+          },
+          {
+            "left": "留言",
+            "right": "để lại lời nhắn"
+          },
+          {
+            "left": "回电话",
+            "right": "gọi lại"
+          },
+          {
+            "left": "号码",
+            "right": "số điện thoại"
+          },
+          {
+            "left": "稍等",
+            "right": "đợi một chút"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "留言",
+        "options": [
+          "gọi lại",
+          "chuyển máy",
+          "số điện thoại",
+          "để lại lời nhắn"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "他现在不在，您要留言吗？",
+        "options": [
+          "Anh ấy sẽ gọi lại cho anh/chị sau.",
+          "Xin hỏi số điện thoại của anh/chị là bao nhiêu?",
+          "Anh ấy đang họp, xin anh/chị đợi một chút.",
+          "Anh ấy hiện không có ở đây, anh/chị có muốn để lại lời nhắn không?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "码",
+        "audio_text": "码",
+        "options": [
+          "mā",
+          "má",
+          "mǎ",
+          "mà"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3 (ˇ) hạ thấp rồi lên — 号码 hàomǎ: thanh 4 rồi thanh 3."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "给 + người + 打电话 / 回电话",
+        "reading": "gěi … dǎ diànhuà / huí diànhuà",
+        "usage_vi": "给 (cho) + người nhận đứng TRƯỚC động từ: gọi điện cho ai, gọi lại cho ai.",
+        "examples": [
+          {
+            "text": "我给王经理打电话。",
+            "reading": "Wǒ gěi Wáng jīnglǐ dǎ diànhuà.",
+            "vi": "Tôi gọi điện cho trưởng phòng Vương."
+          },
+          {
+            "text": "请他给我回电话。",
+            "reading": "Qǐng tā gěi wǒ huí diànhuà.",
+            "vi": "Nhờ anh ấy gọi lại cho tôi."
+          },
+          {
+            "text": "我明天给您回电话。",
+            "reading": "Wǒ míngtiān gěi nín huí diànhuà.",
+            "vi": "Ngày mai tôi sẽ gọi lại cho anh/chị."
+          }
+        ],
+        "note_vi": "Đừng nói “我打电话王经理” theo tiếng Việt. Người nhận phải đi với 给 và đứng trước động từ."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Động từ + 一下 (làm nhẹ lời đề nghị)",
+        "reading": "… yíxià",
+        "usage_vi": "Thêm 一下 sau động từ để lời đề nghị, lời hứa nghe nhẹ nhàng, lịch sự — rất hay dùng khi nghe điện thoại.",
+        "examples": [
+          {
+            "text": "我帮您转一下。",
+            "reading": "Wǒ bāng nín zhuǎn yíxià.",
+            "vi": "Tôi chuyển máy giúp anh/chị."
+          },
+          {
+            "text": "请您说一下您的号码。",
+            "reading": "Qǐng nín shuō yíxià nín de hàomǎ.",
+            "vi": "Anh/chị vui lòng đọc số điện thoại."
+          },
+          {
+            "text": "我问一下张经理。",
+            "reading": "Wǒ wèn yíxià Zhāng jīnglǐ.",
+            "vi": "Để tôi hỏi trưởng phòng Trương một chút."
+          }
+        ],
+        "note_vi": "Khi nghe máy ở công ty, mở đầu bằng 您好，这里是…（tên công ty/phòng）. 喂 (wéi) chỉ dùng khi gọi thân mật. 一下 đọc yíxià."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "请他给我",
+        "after": "电话。",
+        "vi": "Nhờ anh ấy gọi lại cho tôi.",
+        "options": [
+          "找",
+          "留",
+          "回"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "请稍等，我帮您转",
+        "after": "。",
+        "vi": "Xin đợi một chút, tôi chuyển máy cho anh/chị.",
+        "options": [
+          "一下",
+          "一个",
+          "一点"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Ngày mai tôi sẽ gọi lại cho anh/chị.",
+        "tokens": [
+          "给",
+          "明天",
+          "我",
+          "回电话。",
+          "您"
+        ],
+        "answer": [
+          2,
+          1,
+          0,
+          4,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Khách gọi tìm trưởng phòng",
+        "lines": [
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "您好，这里是销售部，请问您找哪位？",
+            "reading": "Nín hǎo, zhèlǐ shì xiāoshòubù, qǐngwèn nín zhǎo nǎ wèi?",
+            "vi": "Xin chào, phòng kinh doanh xin nghe, anh/chị cần gặp ai ạ?"
+          },
+          {
+            "speaker": "Ông Lý",
+            "text": "你好，我找张经理。我是大华公司的李明。",
+            "reading": "Nǐ hǎo, wǒ zhǎo Zhāng jīnglǐ. Wǒ shì Dàhuá gōngsī de Lǐ Míng.",
+            "vi": "Chào cô, tôi muốn gặp trưởng phòng Trương. Tôi là Lý Minh ở công ty Đại Hoa."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "对不起，张经理现在在开会。您要留言吗？",
+            "reading": "Duìbuqǐ, Zhāng jīnglǐ xiànzài zài kāihuì. Nín yào liúyán ma?",
+            "vi": "Xin lỗi, trưởng phòng Trương đang họp. Anh có muốn để lại lời nhắn không ạ?"
+          },
+          {
+            "speaker": "Ông Lý",
+            "text": "好的，请他给我回电话。",
+            "reading": "Hǎo de, qǐng tā gěi wǒ huí diànhuà.",
+            "vi": "Được, nhờ anh ấy gọi lại cho tôi."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的。请问您的电话号码是多少？",
+            "reading": "Hǎo de. Qǐngwèn nín de diànhuà hàomǎ shì duōshao?",
+            "vi": "Vâng. Xin hỏi số điện thoại của anh là bao nhiêu ạ?"
+          },
+          {
+            "speaker": "Ông Lý",
+            "text": "八六五二，三零七九。",
+            "reading": "Bā liù wǔ èr, sān líng qī jiǔ.",
+            "vi": "Tám sáu năm hai, ba không bảy chín."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的，李先生。张经理开完会给您回电话。",
+            "reading": "Hǎo de, Lǐ xiānsheng. Zhāng jīnglǐ kāi wán huì gěi nín huí diànhuà.",
+            "vi": "Vâng, anh Lý. Trưởng phòng Trương họp xong sẽ gọi lại cho anh."
+          },
+          {
+            "speaker": "Ông Lý",
+            "text": "谢谢，再见！",
+            "reading": "Xièxie, zàijiàn!",
+            "vi": "Cảm ơn, chào cô!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Ông Lý gọi để gặp ai?",
+            "options": [
+              "Tổng giám đốc Vương",
+              "Nguyễn Lan",
+              "Trưởng phòng Trương"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vì sao ông Lý không nói chuyện được với người cần gặp?",
+            "options": [
+              "Người đó đi công tác",
+              "Người đó đang họp",
+              "Người đó đã tan làm"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ông Lý nhờ nhắn lại điều gì?",
+            "options": [
+              "Hẹn gặp ở công ty",
+              "Gọi lại cho ông ấy",
+              "Gửi email cho ông ấy"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Điện thoại bàn ở phòng kinh doanh reo. Bạn nhấc máy và nói:",
+        "options": [
+          "您好，请给我回电话。",
+          "喂，你是谁？",
+          "你好，你找我吗？",
+          "您好，这里是销售部，请问您找哪位？"
+        ],
+        "answer": 3,
+        "explain_vi": "Nghe máy ở công ty: chào 您好, xưng tên bộ phận (这里是…), rồi hỏi người gọi cần gặp ai."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Nhận lời nhắn qua điện thoại",
+        "role_vi": "Bạn là nhân viên phòng kinh doanh, nghe máy thay đồng nghiệp Lưu Dương",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "您好，请问刘洋在吗？",
+              "reading": "Nín hǎo, qǐngwèn Liú Yáng zài ma?",
+              "vi": "Chào anh/chị, cho hỏi Lưu Dương có ở đó không?"
+            },
+            "options": [
+              "在，你等吧。",
+              "刘洋？他是我们部门的。",
+              "您好，请问您是哪位？"
+            ],
+            "answer": 2,
+            "why_vi": "Trước khi chuyển máy hay nhận lời nhắn, hỏi lịch sự người gọi là ai."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "我是大华公司的王芳。",
+              "reading": "Wǒ shì Dàhuá gōngsī de Wáng Fāng.",
+              "vi": "Tôi là Vương Phương ở công ty Đại Hoa."
+            },
+            "options": [
+              "王芳，刘洋不在，再见。",
+              "王女士，您好！刘洋现在不在办公室，您要留言吗？",
+              "您好，我不认识王芳。"
+            ],
+            "answer": 1,
+            "why_vi": "Gọi khách là 王女士, báo người cần gặp vắng mặt và đề nghị nhận lời nhắn."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "好，请他给我回电话。",
+              "reading": "Hǎo, qǐng tā gěi wǒ huí diànhuà.",
+              "vi": "Được, nhờ anh ấy gọi lại cho tôi."
+            },
+            "options": [
+              "好的，请您给他回电话。",
+              "好的，他回来以后我马上告诉他。",
+              "不用了，他很忙。"
+            ],
+            "answer": 1,
+            "why_vi": "Xác nhận sẽ chuyển lời ngay khi đồng nghiệp quay lại."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "谢谢你！",
+              "reading": "Xièxie nǐ!",
+              "vi": "Cảm ơn bạn!"
+            },
+            "options": [
+              "对不起，王女士，再见！",
+              "不客气，王女士，再见！",
+              "没关系，王女士，再见！"
+            ],
+            "answer": 1,
+            "why_vi": "Đáp lời cảm ơn bằng 不客气."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "号码",
+        "answers": [
+          "号码",
+          "haoma",
+          "hao ma"
+        ],
+        "display": "号码 (hàomǎ)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "您好，这里是销售部，请问您找哪位？",
+        "reading": "Nín hǎo, zhèlǐ shì xiāoshòubù, qǐngwèn nín zhǎo nǎ wèi?",
+        "vi": "Xin chào, phòng kinh doanh xin nghe, anh/chị cần gặp ai ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Nhờ việc & đề nghị giúp đỡ đồng nghiệp",
+    "objectives_vi": "Mở lời nhờ đồng nghiệp lịch sự bằng 能/可以…吗 và 麻烦你…; nhận lời, cảm ơn và đáp lại lời cảm ơn.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "帮",
+        "reading": "bāng",
+        "meaning_vi": "giúp",
+        "pos": "động từ",
+        "example": {
+          "text": "你能帮我一下吗？",
+          "reading": "Nǐ néng bāng wǒ yíxià ma?",
+          "vi": "Bạn giúp mình một chút được không?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "麻烦",
+        "reading": "máfan",
+        "meaning_vi": "làm phiền; phiền (nhờ ai)",
+        "pos": "động từ / tính từ",
+        "example": {
+          "text": "麻烦你帮我看一下这份文件。",
+          "reading": "Máfan nǐ bāng wǒ kàn yíxià zhè fèn wénjiàn.",
+          "vi": "Phiền bạn xem giúp mình tài liệu này."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "复印",
+        "reading": "fùyìn",
+        "meaning_vi": "photo, sao chụp",
+        "pos": "động từ",
+        "example": {
+          "text": "请帮我复印三份。",
+          "reading": "Qǐng bāng wǒ fùyìn sān fèn.",
+          "vi": "Bạn photo giúp mình ba bản nhé."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "忙",
+        "reading": "máng",
+        "meaning_vi": "bận",
+        "pos": "tính từ",
+        "example": {
+          "text": "你现在忙吗？",
+          "reading": "Nǐ xiànzài máng ma?",
+          "vi": "Bây giờ bạn có bận không?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "没问题",
+        "reading": "méi wèntí",
+        "meaning_vi": "không vấn đề gì, được thôi",
+        "pos": "cụm từ",
+        "example": {
+          "text": "没问题，我马上去。",
+          "reading": "Méi wèntí, wǒ mǎshàng qù.",
+          "vi": "Không vấn đề gì, mình đi ngay."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "客户",
+        "reading": "kèhù",
+        "meaning_vi": "khách hàng",
+        "pos": "danh từ",
+        "example": {
+          "text": "这是客户的资料。",
+          "reading": "Zhè shì kèhù de zīliào.",
+          "vi": "Đây là hồ sơ của khách hàng."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "麻烦",
+        "reading": "máfan",
+        "vi": "làm phiền — má lên giọng, fan đọc nhẹ, ngắn (thanh nhẹ)."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "帮",
+            "right": "giúp"
+          },
+          {
+            "left": "麻烦",
+            "right": "làm phiền"
+          },
+          {
+            "left": "复印",
+            "right": "photo"
+          },
+          {
+            "left": "忙",
+            "right": "bận"
+          },
+          {
+            "left": "没问题",
+            "right": "không vấn đề gì"
+          },
+          {
+            "left": "客户",
+            "right": "khách hàng"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "复印",
+        "options": [
+          "gửi đi",
+          "photo, sao chụp",
+          "in ấn",
+          "ký tên"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "你现在忙吗？",
+        "options": [
+          "Bây giờ bạn có bận không?",
+          "Bạn có thể giúp mình không?",
+          "Chiều nay bạn có rảnh không?",
+          "Bây giờ bạn đang ở đâu?"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "帮",
+        "audio_text": "帮",
+        "options": [
+          "bāng",
+          "báng",
+          "bǎng",
+          "bàng"
+        ],
+        "answer": 0,
+        "hint_vi": "Thanh 1 (¯) cao và ngang, giữ giọng đều không lên không xuống."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "你能 / 我可以 + động từ (+ 一下) + 吗？",
+        "reading": "néng / kěyǐ … ma?",
+        "usage_vi": "Nhờ vả và xin phép lịch sự. 能 hỏi người kia có giúp được không; 可以 xin phép được làm gì. Hỏi thân mật hơn: 能不能…？",
+        "examples": [
+          {
+            "text": "你能帮我复印一下吗？",
+            "reading": "Nǐ néng bāng wǒ fùyìn yíxià ma?",
+            "vi": "Bạn photo giúp mình được không?"
+          },
+          {
+            "text": "我可以用一下你的电脑吗？",
+            "reading": "Wǒ kěyǐ yòng yíxià nǐ de diànnǎo ma?",
+            "vi": "Mình dùng nhờ máy tính của bạn một chút được không?"
+          },
+          {
+            "text": "你能不能帮我看一下这份资料？",
+            "reading": "Nǐ néng bu néng bāng wǒ kàn yíxià zhè fèn zīliào?",
+            "vi": "Bạn xem giúp mình tài liệu này được không?"
+          }
+        ],
+        "note_vi": "Câu hỏi 能不能 / 可不可以 đã là câu hỏi, không thêm 吗 nữa. Từ chối khéo: 对不起，我现在有点忙。"
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "麻烦你 + việc cần nhờ / 麻烦你了",
+        "reading": "máfan nǐ … / máfan nǐ le",
+        "usage_vi": "麻烦你 đặt đầu câu để mở lời nhờ (lịch sự hơn 请 khi nói với đồng nghiệp). Sau khi được giúp nói 麻烦你了 hoặc 辛苦了.",
+        "examples": [
+          {
+            "text": "麻烦你帮我复印三份。",
+            "reading": "Máfan nǐ bāng wǒ fùyìn sān fèn.",
+            "vi": "Phiền bạn photo giúp mình ba bản."
+          },
+          {
+            "text": "麻烦您告诉张经理一下。",
+            "reading": "Máfan nín gàosu Zhāng jīnglǐ yíxià.",
+            "vi": "Phiền anh/chị báo giúp trưởng phòng Trương."
+          },
+          {
+            "text": "太麻烦你了，谢谢！",
+            "reading": "Tài máfan nǐ le, xièxie!",
+            "vi": "Làm phiền bạn quá, cảm ơn nhé!"
+          }
+        ],
+        "note_vi": "Đáp lại 麻烦你了 bằng 不麻烦 / 没事 / 不客气. Đừng đáp “对，很麻烦” — nghe rất khó chịu."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "你",
+        "after": "帮我一下吗？",
+        "vi": "Bạn giúp mình một chút được không?",
+        "options": [
+          "能",
+          "在",
+          "是"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Bạn xem giúp mình tài liệu này được không?",
+        "tokens": [
+          "看一下",
+          "吗？",
+          "文件",
+          "这份",
+          "能",
+          "帮我",
+          "你"
+        ],
+        "answer": [
+          6,
+          4,
+          5,
+          0,
+          3,
+          2,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Phiền bạn photo giúp mình ba bản.",
+        "tokens": [
+          "复印",
+          "帮我",
+          "麻烦你",
+          "三份。"
+        ],
+        "answer": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Nhờ đồng nghiệp photo tài liệu",
+        "lines": [
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "刘洋，你现在忙吗？",
+            "reading": "Liú Yáng, nǐ xiànzài máng ma?",
+            "vi": "Dương ơi, giờ bạn có bận không?"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "不太忙，什么事？",
+            "reading": "Bú tài máng, shénme shì?",
+            "vi": "Không bận lắm, có việc gì thế?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "下午我要见客户，你能帮我复印一下这份资料吗？",
+            "reading": "Xiàwǔ wǒ yào jiàn kèhù, nǐ néng bāng wǒ fùyìn yíxià zhè fèn zīliào ma?",
+            "vi": "Chiều nay mình phải gặp khách, bạn photo giúp mình tài liệu này được không?"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "没问题。复印几份？",
+            "reading": "Méi wèntí. Fùyìn jǐ fèn?",
+            "vi": "Không vấn đề gì. Photo mấy bản?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "五份。麻烦你了！",
+            "reading": "Wǔ fèn. Máfan nǐ le!",
+            "vi": "Năm bản. Phiền bạn nhé!"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "不麻烦，我马上去复印。",
+            "reading": "Bù máfan, wǒ mǎshàng qù fùyìn.",
+            "vi": "Không phiền gì đâu, mình đi photo ngay."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "太谢谢你了！",
+            "reading": "Tài xièxie nǐ le!",
+            "vi": "Cảm ơn bạn nhiều lắm!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao Nguyễn Lan cần tài liệu?",
+            "options": [
+              "Sáng mai cô ấy có cuộc họp",
+              "Trưởng phòng yêu cầu gửi email",
+              "Chiều nay cô ấy gặp khách hàng"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Lan cần photo mấy bản?",
+            "options": [
+              "Năm bản",
+              "Ba bản",
+              "Tám bản"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Lưu Dương phản ứng thế nào?",
+            "options": [
+              "Từ chối vì đang bận",
+              "Đồng ý và đi photo ngay",
+              "Hẹn chiều mới làm"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp đang làm việc. Bạn muốn nhờ cô ấy giúp một việc nhỏ. Câu phù hợp nhất là:",
+        "options": [
+          "你现在忙吗？你很忙，再见。",
+          "我很忙，你帮我吧。",
+          "你帮我复印！",
+          "你现在忙吗？能不能帮我一下？"
+        ],
+        "answer": 3,
+        "explain_vi": "Hỏi xem đồng nghiệp có bận không rồi mới nhờ, dùng 能不能 cho mềm mỏng."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Đồng nghiệp nhờ bạn",
+        "role_vi": "Bạn là nhân viên phòng kinh doanh; đồng nghiệp Trần Tĩnh nhờ bạn giúp",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "你现在忙吗？",
+              "reading": "Nǐ xiànzài máng ma?",
+              "vi": "Giờ bạn có bận không?"
+            },
+            "options": [
+              "不忙，有什么事？",
+              "忙，你帮我吧。",
+              "我不认识你。"
+            ],
+            "answer": 0,
+            "why_vi": "Sẵn lòng nghe đồng nghiệp nói."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "我的电脑坏了，可以用一下你的电脑吗？",
+              "reading": "Wǒ de diànnǎo huài le, kěyǐ yòng yíxià nǐ de diànnǎo ma?",
+              "vi": "Máy tính của mình hỏng rồi, cho mình dùng nhờ máy của bạn một chút được không?"
+            },
+            "options": [
+              "不可以，这是我的电脑。",
+              "可以，你用吧。",
+              "可以，你的电脑在这里。"
+            ],
+            "answer": 1,
+            "why_vi": "Đồng ý cho dùng nhờ: 可以，你用吧."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "麻烦你了！",
+              "reading": "Máfan nǐ le!",
+              "vi": "Phiền bạn quá!"
+            },
+            "options": [
+              "对，很麻烦。",
+              "欢迎你！",
+              "不麻烦，没事。"
+            ],
+            "answer": 2,
+            "why_vi": "Đáp lại 麻烦你了 bằng 不麻烦 / 没事."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "我打印好了，谢谢！",
+              "reading": "Wǒ dǎyìn hǎo le, xièxie!",
+              "vi": "Mình in xong rồi, cảm ơn nhé!"
+            },
+            "options": [
+              "没问题，你打印吧。",
+              "不客气，有事再找我。",
+              "好的，请稍等。"
+            ],
+            "answer": 1,
+            "why_vi": "Đáp lời cảm ơn và sẵn lòng giúp lần sau."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "复印",
+        "answers": [
+          "复印",
+          "fuyin",
+          "fu yin"
+        ],
+        "display": "复印 (fùyìn)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "麻烦你帮我复印一下这份资料。",
+        "reading": "Máfan nǐ bāng wǒ fùyìn yíxià zhè fèn zīliào.",
+        "vi": "Phiền bạn photo giúp mình tài liệu này."
+      }
+    ]
+  },
+  {
+    "title": "Đặt lịch họp & phòng họp",
+    "objectives_vi": "Đặt phòng họp, nói thời gian họp từ…đến…, thông báo dời hoặc hủy họp bằng câu có 了.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "会议",
+        "reading": "huìyì",
+        "meaning_vi": "cuộc họp, hội nghị",
+        "pos": "danh từ",
+        "example": {
+          "text": "会议下午两点开始。",
+          "reading": "Huìyì xiàwǔ liǎng diǎn kāishǐ.",
+          "vi": "Cuộc họp bắt đầu lúc hai giờ chiều."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "订",
+        "reading": "dìng",
+        "meaning_vi": "đặt (trước)",
+        "pos": "động từ",
+        "example": {
+          "text": "我订了明天上午的会议室。",
+          "reading": "Wǒ dìng le míngtiān shàngwǔ de huìyìshì.",
+          "vi": "Tôi đã đặt phòng họp sáng mai."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "参加",
+        "reading": "cānjiā",
+        "meaning_vi": "tham gia, dự",
+        "pos": "động từ",
+        "example": {
+          "text": "明天的会议你参加吗？",
+          "reading": "Míngtiān de huìyì nǐ cānjiā ma?",
+          "vi": "Cuộc họp ngày mai bạn có dự không?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "通知",
+        "reading": "tōngzhī",
+        "meaning_vi": "thông báo",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "我已经通知大家了。",
+          "reading": "Wǒ yǐjīng tōngzhī dàjiā le.",
+          "vi": "Tôi đã thông báo cho mọi người rồi."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "改",
+        "reading": "gǎi",
+        "meaning_vi": "đổi, dời (thời gian)",
+        "pos": "động từ",
+        "example": {
+          "text": "会议改到星期五了。",
+          "reading": "Huìyì gǎi dào xīngqīwǔ le.",
+          "vi": "Cuộc họp dời sang thứ Sáu rồi."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "取消",
+        "reading": "qǔxiāo",
+        "meaning_vi": "hủy",
+        "pos": "động từ",
+        "example": {
+          "text": "今天的会议取消了。",
+          "reading": "Jīntiān de huìyì qǔxiāo le.",
+          "vi": "Cuộc họp hôm nay bị hủy rồi."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "参加",
+        "reading": "cānjiā",
+        "vi": "tham gia — c đọc như “tx” bật hơi (không phải “c” tiếng Việt); jiā đọc gần “chia”."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "会议",
+            "right": "cuộc họp"
+          },
+          {
+            "left": "订",
+            "right": "đặt trước"
+          },
+          {
+            "left": "参加",
+            "right": "tham gia"
+          },
+          {
+            "left": "通知",
+            "right": "thông báo"
+          },
+          {
+            "left": "改",
+            "right": "dời, đổi"
+          },
+          {
+            "left": "取消",
+            "right": "hủy"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "取消",
+        "options": [
+          "tham gia",
+          "hủy",
+          "thông báo",
+          "dời lại"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "会议改到星期五下午了。",
+        "options": [
+          "Chiều thứ Năm có một cuộc họp.",
+          "Cuộc họp bắt đầu lúc năm giờ chiều.",
+          "Cuộc họp đã dời sang chiều thứ Sáu.",
+          "Cuộc họp chiều thứ Sáu bị hủy rồi."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "会",
+        "audio_text": "会",
+        "options": [
+          "huī",
+          "huí",
+          "huǐ",
+          "huì"
+        ],
+        "answer": 3,
+        "hint_vi": "Thanh 4 (`) rơi mạnh từ cao xuống thấp — 会议 huìyì là hai thanh 4 liền nhau."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "(已经) + động từ … + 了",
+        "reading": "(yǐjīng) … le",
+        "usage_vi": "了 cuối câu báo một việc đã xảy ra hoặc tình hình đã thay đổi: đã đặt, đã dời, đã hủy.",
+        "examples": [
+          {
+            "text": "会议改到星期五了。",
+            "reading": "Huìyì gǎi dào xīngqīwǔ le.",
+            "vi": "Cuộc họp dời sang thứ Sáu rồi."
+          },
+          {
+            "text": "今天的会议取消了。",
+            "reading": "Jīntiān de huìyì qǔxiāo le.",
+            "vi": "Cuộc họp hôm nay hủy rồi."
+          },
+          {
+            "text": "我已经通知大家了。",
+            "reading": "Wǒ yǐjīng tōngzhī dàjiā le.",
+            "vi": "Tôi đã thông báo cho mọi người rồi."
+          },
+          {
+            "text": "我还没订会议室。",
+            "reading": "Wǒ hái méi dìng huìyìshì.",
+            "vi": "Tôi vẫn chưa đặt phòng họp."
+          }
+        ],
+        "note_vi": "Phủ định dùng 没 (还没) + động từ và BỎ 了: 我还没订, không nói 我没订了 hay 我不订了 (不订了 = không đặt nữa)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "从 + thời gian A + 到 + thời gian B",
+        "reading": "cóng … dào …",
+        "usage_vi": "Diễn tả khoảng thời gian “từ … đến …”, đặt trước động từ hoặc làm vị ngữ.",
+        "examples": [
+          {
+            "text": "会议从两点到四点。",
+            "reading": "Huìyì cóng liǎng diǎn dào sì diǎn.",
+            "vi": "Cuộc họp từ hai giờ đến bốn giờ."
+          },
+          {
+            "text": "三号会议室从九点到十一点有人用。",
+            "reading": "Sān hào huìyìshì cóng jiǔ diǎn dào shíyī diǎn yǒu rén yòng.",
+            "vi": "Phòng họp số ba có người dùng từ chín đến mười một giờ."
+          },
+          {
+            "text": "我们从星期一到星期三都很忙。",
+            "reading": "Wǒmen cóng xīngqīyī dào xīngqīsān dōu hěn máng.",
+            "vi": "Từ thứ Hai đến thứ Tư chúng tôi đều rất bận."
+          }
+        ],
+        "note_vi": "Phòng họp đánh số dùng 号: 三号会议室 (phòng họp số 3)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "今天的会议取消",
+        "after": "。",
+        "vi": "Cuộc họp hôm nay hủy rồi.",
+        "options": [
+          "的",
+          "吗",
+          "了"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "会议",
+        "after": "两点到四点。",
+        "vi": "Cuộc họp từ hai giờ đến bốn giờ.",
+        "options": [
+          "从",
+          "是",
+          "在"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Cuộc họp dời sang thứ Sáu rồi.",
+        "tokens": [
+          "星期五",
+          "了。",
+          "改到",
+          "会议"
+        ],
+        "answer": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi đã đặt phòng họp sáng mai.",
+        "tokens": [
+          "我",
+          "订了",
+          "会议室。",
+          "的",
+          "明天上午"
+        ],
+        "answer": [
+          0,
+          1,
+          4,
+          3,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Chuẩn bị cuộc họp phòng",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "阮兰，明天下午我们部门开会，你订一下会议室。",
+            "reading": "Ruǎn Lán, míngtiān xiàwǔ wǒmen bùmén kāihuì, nǐ dìng yíxià huìyìshì.",
+            "vi": "Lan này, chiều mai phòng mình họp, em đặt phòng họp nhé."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的。会议几点开始？有几位同事参加？",
+            "reading": "Hǎo de. Huìyì jǐ diǎn kāishǐ? Yǒu jǐ wèi tóngshì cānjiā?",
+            "vi": "Vâng. Cuộc họp mấy giờ bắt đầu ạ? Có mấy người tham gia?"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "两点开始，八个人参加。",
+            "reading": "Liǎng diǎn kāishǐ, bā ge rén cānjiā.",
+            "vi": "Hai giờ bắt đầu, tám người tham gia."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "二号会议室已经有人订了，三号会议室可以吗？",
+            "reading": "Èr hào huìyìshì yǐjīng yǒu rén dìng le, sān hào huìyìshì kěyǐ ma?",
+            "vi": "Phòng họp số hai có người đặt rồi, phòng số ba được không ạ?"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "可以。订好以后通知一下大家。",
+            "reading": "Kěyǐ. Dìng hǎo yǐhòu tōngzhī yíxià dàjiā.",
+            "vi": "Được. Đặt xong thì báo cho mọi người nhé."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的，我马上订。",
+            "reading": "Hǎo de, wǒ mǎshàng dìng.",
+            "vi": "Vâng, em đặt ngay ạ."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "对了，王总也参加。",
+            "reading": "Duì le, Wáng zǒng yě cānjiā.",
+            "vi": "À phải rồi, giám đốc Vương cũng dự."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "明白了，我也通知王总的助理。",
+            "reading": "Míngbai le, wǒ yě tōngzhī Wáng zǒng de zhùlǐ.",
+            "vi": "Em hiểu rồi, em sẽ báo cả trợ lý của giám đốc Vương."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Cuộc họp bắt đầu lúc nào?",
+            "options": [
+              "Tám giờ sáng mai",
+              "Hai giờ chiều nay",
+              "Hai giờ chiều mai"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vì sao Lan đề xuất phòng họp số ba?",
+            "options": [
+              "Giám đốc Vương thích phòng số ba",
+              "Phòng số ba rộng hơn",
+              "Phòng số hai đã có người đặt"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Ai cũng sẽ tham gia cuộc họp?",
+            "options": [
+              "Khách hàng Lý Minh",
+              "Phòng nhân sự",
+              "Giám đốc Vương"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Cuộc họp chiều nay đã bị hủy. Bạn báo cho đồng nghiệp:",
+        "options": [
+          "今天下午的会议改到会议室了。",
+          "今天下午的会议取消了。",
+          "今天下午的会议没取消了。",
+          "今天下午我们取消开会吗？"
+        ],
+        "answer": 1,
+        "explain_vi": "Báo tin đã thay đổi: … 取消了. Phủ định với 没 thì không dùng 了."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Gọi lễ tân đặt phòng họp",
+        "role_vi": "Bạn là trợ lý phòng kinh doanh, gọi cho quầy lễ tân để đặt phòng họp",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Lễ tân",
+              "text": "您好，前台。请问有什么事？",
+              "reading": "Nín hǎo, qiántái. Qǐngwèn yǒu shénme shì?",
+              "vi": "Xin chào, lễ tân xin nghe. Anh/chị cần gì ạ?"
+            },
+            "options": [
+              "你好，我想订明天下午的会议室。",
+              "你好，明天下午我有空。",
+              "你好，我想参加明天的会议。"
+            ],
+            "answer": 0,
+            "why_vi": "Nói rõ mục đích: đặt phòng họp chiều mai."
+          },
+          {
+            "partner": {
+              "speaker": "Lễ tân",
+              "text": "几点到几点？几个人？",
+              "reading": "Jǐ diǎn dào jǐ diǎn? Jǐ ge rén?",
+              "vi": "Từ mấy giờ đến mấy giờ? Mấy người ạ?"
+            },
+            "options": [
+              "两点开始，开会很好。",
+              "从两点到四点，八个人。",
+              "明天是星期三。"
+            ],
+            "answer": 1,
+            "why_vi": "Trả lời đủ hai thông tin: khoảng thời gian và số người."
+          },
+          {
+            "partner": {
+              "speaker": "Lễ tân",
+              "text": "三号会议室可以，我给您订好了。",
+              "reading": "Sān hào huìyìshì kěyǐ, wǒ gěi nín dìng hǎo le.",
+              "vi": "Phòng họp số ba được ạ, tôi đã đặt cho anh/chị rồi."
+            },
+            "options": [
+              "好的，那我明天不开会了。",
+              "太好了，谢谢！",
+              "没关系，我不要会议室。"
+            ],
+            "answer": 1,
+            "why_vi": "Cảm ơn khi đã được đặt phòng."
+          },
+          {
+            "partner": {
+              "speaker": "Lễ tân",
+              "text": "会议改时间的话，请您通知我们。",
+              "reading": "Huìyì gǎi shíjiān de huà, qǐng nín tōngzhī wǒmen.",
+              "vi": "Nếu cuộc họp đổi giờ, xin anh/chị báo cho chúng tôi."
+            },
+            "options": [
+              "好的，没问题。",
+              "好的，会议改到明天了。",
+              "不用了，谢谢。"
+            ],
+            "answer": 0,
+            "why_vi": "Đồng ý với yêu cầu của lễ tân."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "会议",
+        "answers": [
+          "会议",
+          "huiyi",
+          "hui yi"
+        ],
+        "display": "会议 (huìyì)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我订了明天下午两点的会议室。",
+        "reading": "Wǒ dìng le míngtiān xiàwǔ liǎng diǎn de huìyìshì.",
+        "vi": "Tôi đã đặt phòng họp lúc hai giờ chiều mai."
+      }
+    ]
+  },
+  {
+    "title": "Viết email ngắn thường ngày",
+    "objectives_vi": "Gửi, nhận, trả lời, CC email; nói đã gửi / chưa nhận được bằng 了 và 没; dùng câu mở – kết email công việc.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "邮件",
+        "reading": "yóujiàn",
+        "meaning_vi": "email, thư điện tử",
+        "pos": "danh từ",
+        "example": {
+          "text": "我给你发了一封邮件。",
+          "reading": "Wǒ gěi nǐ fā le yì fēng yóujiàn.",
+          "vi": "Tôi đã gửi cho bạn một email."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "发",
+        "reading": "fā",
+        "meaning_vi": "gửi (email, tin nhắn, tài liệu)",
+        "pos": "động từ",
+        "example": {
+          "text": "我下午发给你。",
+          "reading": "Wǒ xiàwǔ fā gěi nǐ.",
+          "vi": "Chiều nay tôi gửi cho bạn."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "收到",
+        "reading": "shōudào",
+        "meaning_vi": "nhận được",
+        "pos": "động từ",
+        "example": {
+          "text": "你收到我的邮件了吗？",
+          "reading": "Nǐ shōudào wǒ de yóujiàn le ma?",
+          "vi": "Bạn đã nhận được email của tôi chưa?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "附件",
+        "reading": "fùjiàn",
+        "meaning_vi": "tệp đính kèm",
+        "pos": "danh từ",
+        "example": {
+          "text": "资料在附件里，请查收。",
+          "reading": "Zīliào zài fùjiàn lǐ, qǐng cháshōu.",
+          "vi": "Tài liệu ở trong tệp đính kèm, vui lòng kiểm tra."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "回复",
+        "reading": "huífù",
+        "meaning_vi": "trả lời, phản hồi (email, tin nhắn)",
+        "pos": "động từ",
+        "example": {
+          "text": "我会尽快回复您。",
+          "reading": "Wǒ huì jǐnkuài huífù nín.",
+          "vi": "Tôi sẽ trả lời anh/chị sớm nhất có thể."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "抄送",
+        "reading": "chāosòng",
+        "meaning_vi": "CC, gửi đồng thời",
+        "pos": "động từ",
+        "example": {
+          "text": "请抄送给张经理。",
+          "reading": "Qǐng chāosòng gěi Zhāng jīnglǐ.",
+          "vi": "Vui lòng CC cho trưởng phòng Trương."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "抄送",
+        "reading": "chāosòng",
+        "vi": "CC — chāo uốn lưỡi, bật hơi; sòng là s đầu lưỡi thẳng, không uốn."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "邮件",
+            "right": "email"
+          },
+          {
+            "left": "发",
+            "right": "gửi"
+          },
+          {
+            "left": "收到",
+            "right": "nhận được"
+          },
+          {
+            "left": "附件",
+            "right": "tệp đính kèm"
+          },
+          {
+            "left": "回复",
+            "right": "trả lời"
+          },
+          {
+            "left": "抄送",
+            "right": "CC"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "附件",
+        "options": [
+          "tệp đính kèm",
+          "CC",
+          "trả lời",
+          "email"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "你收到我的邮件了吗？",
+        "options": [
+          "Bạn đã nhận được email của tôi chưa?",
+          "Bạn đã trả lời email của khách chưa?",
+          "Tệp đính kèm ở trong email nào?",
+          "Bạn đã gửi email cho tôi chưa?"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "邮",
+        "audio_text": "邮",
+        "options": [
+          "yōu",
+          "yóu",
+          "yǒu",
+          "yòu"
+        ],
+        "answer": 1,
+        "hint_vi": "Thanh 2 (´) đi lên như dấu sắc; đừng đọc thành thanh 1 ngang."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Động từ + 了 / 没 + động từ",
+        "reading": "… le / méi …",
+        "usage_vi": "Động từ + 了: việc đã làm xong. 没 (还没) + động từ: chưa làm, chưa xảy ra. Hỏi: …了吗？ hoặc …了没有？",
+        "examples": [
+          {
+            "text": "我已经发了。",
+            "reading": "Wǒ yǐjīng fā le.",
+            "vi": "Tôi gửi rồi."
+          },
+          {
+            "text": "我昨天回复了客户的邮件。",
+            "reading": "Wǒ zuótiān huífù le kèhù de yóujiàn.",
+            "vi": "Hôm qua tôi đã trả lời email của khách hàng."
+          },
+          {
+            "text": "我还没有收到。",
+            "reading": "Wǒ hái méiyǒu shōudào.",
+            "vi": "Tôi vẫn chưa nhận được."
+          },
+          {
+            "text": "你回复了没有？",
+            "reading": "Nǐ huífù le méiyǒu?",
+            "vi": "Bạn trả lời chưa?"
+          }
+        ],
+        "note_vi": "Phủ định bỏ 了: 没收到, không nói 没收到了 hay 不收到. Lượng từ của email là 封: 一封邮件 (yì fēng)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Câu mở – kết email công việc",
+        "reading": "…您好 / 请查收 / 谢谢 / 祝好",
+        "usage_vi": "Email công việc tiếng Trung ngắn gọn: chào bằng tên + chức danh, nói mục đích, nhắc tệp đính kèm, kết bằng 谢谢 hoặc 祝好 rồi ký tên.",
+        "examples": [
+          {
+            "text": "王经理，您好！",
+            "reading": "Wáng jīnglǐ, nín hǎo!",
+            "vi": "Chào trưởng phòng Vương!"
+          },
+          {
+            "text": "附件是会议资料，请查收。",
+            "reading": "Fùjiàn shì huìyì zīliào, qǐng cháshōu.",
+            "vi": "Tài liệu cuộc họp ở tệp đính kèm, anh/chị vui lòng kiểm tra."
+          },
+          {
+            "text": "有问题请随时联系我。",
+            "reading": "Yǒu wèntí qǐng suíshí liánxì wǒ.",
+            "vi": "Có vấn đề gì xin cứ liên hệ với tôi bất cứ lúc nào."
+          },
+          {
+            "text": "谢谢！祝好！",
+            "reading": "Xièxie! Zhù hǎo!",
+            "vi": "Cảm ơn! Chúc mọi điều tốt đẹp!"
+          }
+        ],
+        "note_vi": "请查收 (vui lòng kiểm tra và nhận) là câu rất hay dùng khi gửi tài liệu; đừng viết 请收到."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我还没",
+        "after": "你的邮件。",
+        "vi": "Tôi vẫn chưa nhận được email của bạn.",
+        "options": [
+          "收到了",
+          "收到",
+          "回复了"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "资料在附件里，请",
+        "after": "。",
+        "vi": "Tài liệu ở trong tệp đính kèm, vui lòng kiểm tra.",
+        "options": [
+          "查收",
+          "收到",
+          "发"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi đã gửi email cho trưởng phòng rồi.",
+        "tokens": [
+          "给经理",
+          "了。",
+          "发邮件",
+          "我",
+          "已经"
+        ],
+        "answer": [
+          3,
+          4,
+          0,
+          2,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Quên CC cho trưởng phòng",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "阮兰，大华公司的邮件你回复了吗？",
+            "reading": "Ruǎn Lán, Dàhuá gōngsī de yóujiàn nǐ huífù le ma?",
+            "vi": "Lan, email của công ty Đại Hoa em trả lời chưa?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "回复了，我上午就回复了。",
+            "reading": "Huífù le, wǒ shàngwǔ jiù huífù le.",
+            "vi": "Em trả lời rồi ạ, ngay buổi sáng."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "抄送给我了吗？我没有收到。",
+            "reading": "Chāosòng gěi wǒ le ma? Wǒ méiyǒu shōudào.",
+            "vi": "Có CC cho anh không? Anh không nhận được."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "对不起，我忘了抄送给您。我现在转发给您。",
+            "reading": "Duìbuqǐ, wǒ wàng le chāosòng gěi nín. Wǒ xiànzài zhuǎnfā gěi nín.",
+            "vi": "Em xin lỗi, em quên CC cho anh. Em chuyển tiếp cho anh ngay bây giờ."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "好。附件里的资料也发了吗？",
+            "reading": "Hǎo. Fùjiàn lǐ de zīliào yě fā le ma?",
+            "vi": "Được. Tài liệu đính kèm cũng gửi rồi chứ?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "发了，客户说已经收到了。",
+            "reading": "Fā le, kèhù shuō yǐjīng shōudào le.",
+            "vi": "Gửi rồi ạ, khách nói đã nhận được."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "很好。以后客户的邮件都抄送给我。",
+            "reading": "Hěn hǎo. Yǐhòu kèhù de yóujiàn dōu chāosòng gěi wǒ.",
+            "vi": "Tốt. Từ nay email gửi khách hàng đều CC cho anh nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Lan trả lời email của công ty Đại Hoa khi nào?",
+            "options": [
+              "Buổi sáng",
+              "Chưa trả lời",
+              "Hôm qua"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao trưởng phòng không nhận được email?",
+            "options": [
+              "Email bị gửi nhầm cho khách",
+              "Tệp đính kèm quá lớn",
+              "Lan quên CC cho anh ấy"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Từ nay trưởng phòng yêu cầu điều gì?",
+            "options": [
+              "Không gửi tệp đính kèm",
+              "Gọi điện cho khách thay vì gửi email",
+              "CC cho anh mọi email gửi khách hàng"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn gửi tài liệu cho khách qua email. Câu phù hợp để viết trong email là:",
+        "options": [
+          "资料在附件里，请查收。",
+          "附件在资料里，请抄送。",
+          "资料在附件里，我没收到。",
+          "资料在附件里，你收到吧。"
+        ],
+        "answer": 0,
+        "explain_vi": "请查收 = vui lòng kiểm tra và nhận — câu chuẩn khi gửi tệp đính kèm."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Khách chưa nhận được tài liệu",
+        "role_vi": "Bạn là nhân viên kinh doanh; khách hàng gọi điện hỏi về email",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "你好，我是大华公司的王芳。我还没有收到你们的资料。",
+              "reading": "Nǐ hǎo, wǒ shì Dàhuá gōngsī de Wáng Fāng. Wǒ hái méiyǒu shōudào nǐmen de zīliào.",
+              "vi": "Chào bạn, tôi là Vương Phương ở công ty Đại Hoa. Tôi vẫn chưa nhận được tài liệu của các bạn."
+            },
+            "options": [
+              "王女士您好！资料不在附件里。",
+              "王女士您好！我上午已经发了，请您看一下邮箱。",
+              "王女士您好！我也没收到您的资料。"
+            ],
+            "answer": 1,
+            "why_vi": "Báo đã gửi và nhờ khách kiểm tra hộp thư một cách lịch sự."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "我看了，没有。",
+              "reading": "Wǒ kàn le, méiyǒu.",
+              "vi": "Tôi xem rồi, không có."
+            },
+            "options": [
+              "对不起，我现在再发一次。",
+              "好的，请您回复我。",
+              "没关系，我明天不发了。"
+            ],
+            "answer": 0,
+            "why_vi": "Xin lỗi và gửi lại ngay."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "好的，收到了，附件也有。",
+              "reading": "Hǎo de, shōudào le, fùjiàn yě yǒu.",
+              "vi": "Được rồi, nhận được rồi, có cả tệp đính kèm."
+            },
+            "options": [
+              "太好了！有问题请随时联系我。",
+              "好的，请抄送给我。",
+              "不客气，我还没发。"
+            ],
+            "answer": 0,
+            "why_vi": "Xác nhận và mời khách liên hệ khi cần."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "邮件",
+        "answers": [
+          "邮件",
+          "youjian",
+          "you jian"
+        ],
+        "display": "邮件 (yóujiàn)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "资料在附件里，请查收。",
+        "reading": "Zīliào zài fùjiàn lǐ, qǐng cháshōu.",
+        "vi": "Tài liệu ở trong tệp đính kèm, vui lòng kiểm tra."
+      }
+    ]
+  }
+]

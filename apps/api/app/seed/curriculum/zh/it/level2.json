@@ -1,0 +1,1767 @@
+[
+  {
+    "title": "Họp daily stand-up",
+    "objectives_vi": "Báo cáo ngắn trong buổi họp đứng: hôm qua đã làm gì (了), hôm nay đang làm gì (正在), có gặp vướng mắc gì không.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "站会",
+        "reading": "zhànhuì",
+        "meaning_vi": "họp đứng (daily stand-up)",
+        "pos": "danh từ",
+        "example": {
+          "text": "我们每天早上九点开站会。",
+          "reading": "Wǒmen měitiān zǎoshang jiǔ diǎn kāi zhànhuì.",
+          "vi": "Chúng tôi họp đứng lúc chín giờ sáng mỗi ngày."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "任务",
+        "reading": "rènwu",
+        "meaning_vi": "nhiệm vụ, task",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个任务很急。",
+          "reading": "Zhège rènwu hěn jí.",
+          "vi": "Task này rất gấp."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "完成",
+        "reading": "wánchéng",
+        "meaning_vi": "hoàn thành",
+        "pos": "động từ",
+        "example": {
+          "text": "我昨天完成了两个任务。",
+          "reading": "Wǒ zuótiān wánchéng le liǎng ge rènwu.",
+          "vi": "Hôm qua tôi đã hoàn thành hai task."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "功能",
+        "reading": "gōngnéng",
+        "meaning_vi": "chức năng, tính năng",
+        "pos": "danh từ",
+        "example": {
+          "text": "搜索功能已经做好了。",
+          "reading": "Sōusuǒ gōngnéng yǐjīng zuò hǎo le.",
+          "vi": "Chức năng tìm kiếm đã làm xong rồi."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "进度",
+        "reading": "jìndù",
+        "meaning_vi": "tiến độ",
+        "pos": "danh từ",
+        "example": {
+          "text": "请说一下你的进度。",
+          "reading": "Qǐng shuō yíxià nǐ de jìndù.",
+          "vi": "Bạn nói qua tiến độ của mình nhé."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "遇到",
+        "reading": "yùdào",
+        "meaning_vi": "gặp phải (vấn đề, khó khăn)",
+        "pos": "động từ",
+        "example": {
+          "text": "你遇到什么问题了吗？",
+          "reading": "Nǐ yùdào shénme wèntí le ma?",
+          "vi": "Bạn có gặp vấn đề gì không?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "任务",
+        "reading": "rènwu",
+        "vi": "nhiệm vụ, task"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "站会",
+            "right": "họp đứng (daily stand-up)"
+          },
+          {
+            "left": "任务",
+            "right": "nhiệm vụ, task"
+          },
+          {
+            "left": "完成",
+            "right": "hoàn thành"
+          },
+          {
+            "left": "功能",
+            "right": "chức năng, tính năng"
+          },
+          {
+            "left": "进度",
+            "right": "tiến độ"
+          },
+          {
+            "left": "遇到",
+            "right": "gặp phải (vấn đề, khó khăn)"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "进度",
+        "options": [
+          "nhiệm vụ",
+          "tiến độ",
+          "chức năng",
+          "hoàn thành"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "我昨天完成了两个任务。",
+        "options": [
+          "Hôm nay tôi sẽ làm hai task.",
+          "Tôi vẫn chưa xong hai task.",
+          "Hôm qua tôi gặp hai vấn đề.",
+          "Hôm qua tôi đã hoàn thành hai task."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "站",
+        "audio_text": "站",
+        "options": [
+          "zhān",
+          "zhán",
+          "zhǎn",
+          "zhàn"
+        ],
+        "answer": 3,
+        "hint_vi": "Thanh 4 (`): đi thẳng từ cao xuống thấp, dứt khoát như ra lệnh. zh uốn đầu lưỡi lên, không đọc thành \"tr\" hay \"gi\"."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Động từ + 了 (+ tân ngữ)",
+        "reading": "… le …",
+        "usage_vi": "Nói việc đã làm xong — phần \"hôm qua tôi đã làm gì\" trong stand-up.",
+        "examples": [
+          {
+            "text": "我昨天完成了支付功能。",
+            "reading": "Wǒ zuótiān wánchéng le zhīfù gōngnéng.",
+            "vi": "Hôm qua tôi đã hoàn thành chức năng thanh toán."
+          },
+          {
+            "text": "我修了三个问题。",
+            "reading": "Wǒ xiū le sān ge wèntí.",
+            "vi": "Tôi đã sửa ba lỗi."
+          },
+          {
+            "text": "他还没完成这个任务。",
+            "reading": "Tā hái méi wánchéng zhège rènwu.",
+            "vi": "Anh ấy vẫn chưa hoàn thành task này."
+          }
+        ],
+        "note_vi": "Phủ định dùng 没(有) và BỎ 了: 还没完成, không nói 没完成了. 了 không phải dấu hiệu \"thì quá khứ\": việc lặp lại thường xuyên trong quá khứ không dùng 了."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "正在 + động từ (+ 呢)",
+        "reading": "zhèngzài … (ne)",
+        "usage_vi": "Nói việc đang làm ở thời điểm hiện tại — phần \"hiện tôi đang làm gì\".",
+        "examples": [
+          {
+            "text": "我正在做登录功能。",
+            "reading": "Wǒ zhèngzài zuò dēnglù gōngnéng.",
+            "vi": "Tôi đang làm chức năng đăng nhập."
+          },
+          {
+            "text": "小陈正在测试新功能呢。",
+            "reading": "Xiǎo Chén zhèngzài cèshì xīn gōngnéng ne.",
+            "vi": "Tiểu Trần đang kiểm thử tính năng mới."
+          },
+          {
+            "text": "你正在做哪个任务？",
+            "reading": "Nǐ zhèngzài zuò nǎge rènwu?",
+            "vi": "Bạn đang làm task nào?"
+          }
+        ],
+        "note_vi": "正在 đứng ngay trước động từ, giống \"đang\" trong tiếng Việt. Có thể nói gọn là 在, hoặc thêm 呢 cuối câu cho tự nhiên."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我昨天完成",
+        "after": "两个任务。",
+        "vi": "Hôm qua tôi đã hoàn thành hai task.",
+        "options": [
+          "了",
+          "过",
+          "着"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "做登录功能。",
+        "vi": "Tôi đang làm chức năng đăng nhập.",
+        "options": [
+          "了",
+          "过",
+          "正在"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hôm qua tôi đã hoàn thành chức năng thanh toán.",
+        "tokens": [
+          "功能。",
+          "我",
+          "完成了",
+          "昨天",
+          "支付"
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Buổi stand-up sáng thứ Hai",
+        "lines": [
+          {
+            "speaker": "Trương Vĩ",
+            "text": "早上好，我们开始站会吧。阮文南，你先说。",
+            "reading": "Zǎoshang hǎo, wǒmen kāishǐ zhànhuì ba. Ruǎn Wénnán, nǐ xiān shuō.",
+            "vi": "Chào buổi sáng, chúng ta bắt đầu stand-up nhé. Nam, em nói trước."
+          },
+          {
+            "speaker": "Nam",
+            "text": "我昨天完成了支付功能，今天做登录页面。",
+            "reading": "Wǒ zuótiān wánchéng le zhīfù gōngnéng, jīntiān zuò dēnglù yèmiàn.",
+            "vi": "Hôm qua em đã xong chức năng thanh toán, hôm nay em làm trang đăng nhập."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "遇到什么问题了吗？",
+            "reading": "Yùdào shénme wèntí le ma?",
+            "vi": "Có gặp vấn đề gì không?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "有一个问题，测试服务器很慢。",
+            "reading": "Yǒu yí ge wèntí, cèshì fúwùqì hěn màn.",
+            "vi": "Có một vấn đề: máy chủ test rất chậm."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "好，会后我们一起看一下。李明，你呢？",
+            "reading": "Hǎo, huìhòu wǒmen yìqǐ kàn yíxià. Lǐ Míng, nǐ ne?",
+            "vi": "Được, họp xong chúng ta cùng xem. Lý Minh, còn em?"
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "我正在做搜索功能，进度百分之八十。",
+            "reading": "Wǒ zhèngzài zuò sōusuǒ gōngnéng, jìndù bǎi fēn zhī bāshí.",
+            "vi": "Em đang làm chức năng tìm kiếm, tiến độ được 80%."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "很好。今天的站会就到这里。",
+            "reading": "Hěn hǎo. Jīntiān de zhànhuì jiù dào zhèlǐ.",
+            "vi": "Tốt lắm. Stand-up hôm nay đến đây thôi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Hôm qua Nam đã làm xong việc gì?",
+            "options": [
+              "Trang đăng nhập",
+              "Chức năng tìm kiếm",
+              "Chức năng thanh toán",
+              "Máy chủ test"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Nam đang gặp vấn đề gì?",
+            "options": [
+              "Máy chủ test rất chậm",
+              "Chưa có tài khoản",
+              "Mạng văn phòng bị hỏng"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Tiến độ của Lý Minh là bao nhiêu?",
+            "options": [
+              "80%",
+              "50%",
+              "100%"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Trong buổi stand-up, trưởng nhóm hỏi tiến độ. Hôm qua bạn đã sửa xong ba lỗi. Bạn nói:",
+        "options": [
+          "我昨天修三个问题。",
+          "我昨天修了三个问题。",
+          "我明天修了三个问题。",
+          "我昨天没修了三个问题。"
+        ],
+        "answer": 1,
+        "explain_vi": "Việc đã hoàn thành dùng động từ + 了. Không dùng 了 cho việc tương lai, và không dùng 没 cùng 了."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn đang bị kẹt vì thiếu dữ liệu test và cần trưởng nhóm hỗ trợ. Trong stand-up bạn nói:",
+        "options": [
+          "我遇到了一个问题，需要你帮忙。",
+          "我没有遇到问题。",
+          "我正在开站会。",
+          "我完成了所有任务。"
+        ],
+        "answer": 0,
+        "explain_vi": "遇到了一个问题 = gặp phải một vấn đề; nói rõ để cả nhóm biết bạn đang bị chặn."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Báo cáo trong buổi stand-up",
+        "role_vi": "Bạn là Nam, lập trình viên back-end",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "阮文南，昨天你做了什么？",
+              "reading": "Ruǎn Wénnán, zuótiān nǐ zuò le shénme?",
+              "vi": "Nam, hôm qua em đã làm gì?"
+            },
+            "options": [
+              "我明天做注册功能。",
+              "我在三楼工作。",
+              "我完成了用户注册功能。"
+            ],
+            "answer": 2,
+            "why_vi": "Câu hỏi về hôm qua → trả lời việc đã xong với 了."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "今天呢？",
+              "reading": "Jīntiān ne?",
+              "vi": "Còn hôm nay?"
+            },
+            "options": [
+              "今天我要修两个问题。",
+              "昨天我很忙。",
+              "今天是星期一。"
+            ],
+            "answer": 0,
+            "why_vi": "Nói kế hoạch công việc trong ngày."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "遇到什么问题了吗？",
+              "reading": "Yùdào shénme wèntí le ma?",
+              "vi": "Có gặp vấn đề gì không?"
+            },
+            "options": [
+              "我遇到了李明。",
+              "没有，进度很正常。",
+              "问题是什么？"
+            ],
+            "answer": 1,
+            "why_vi": "遇到 + vấn đề. 我遇到了李明 = tình cờ gặp Lý Minh, lạc đề."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "任务",
+        "answers": [
+          "任务",
+          "renwu",
+          "ren wu"
+        ],
+        "display": "任务 (rènwu)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我昨天完成了支付功能，今天正在做登录页面。",
+        "reading": "Wǒ zuótiān wánchéng le zhīfù gōngnéng, jīntiān zhèngzài zuò dēnglù yèmiàn.",
+        "vi": "Hôm qua tôi đã hoàn thành chức năng thanh toán, hôm nay đang làm trang đăng nhập."
+      }
+    ]
+  },
+  {
+    "title": "Mô tả lỗi (bug report)",
+    "objectives_vi": "Mô tả một lỗi phần mềm: hiện tượng, điều kiện xảy ra (一…就…), đã từng xảy ra chưa (过), các bước tái hiện và ảnh chụp màn hình.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "报错",
+        "reading": "bàocuò",
+        "meaning_vi": "báo lỗi (hệ thống hiện thông báo lỗi)",
+        "pos": "động từ",
+        "example": {
+          "text": "一打开这个页面就报错。",
+          "reading": "Yì dǎkāi zhège yèmiàn jiù bàocuò.",
+          "vi": "Cứ mở trang này là báo lỗi."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "复现",
+        "reading": "fùxiàn",
+        "meaning_vi": "tái hiện (lỗi)",
+        "pos": "động từ",
+        "example": {
+          "text": "这个问题能复现吗？",
+          "reading": "Zhège wèntí néng fùxiàn ma?",
+          "vi": "Lỗi này có tái hiện được không?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "步骤",
+        "reading": "bùzhòu",
+        "meaning_vi": "các bước",
+        "pos": "danh từ",
+        "example": {
+          "text": "请写清楚复现步骤。",
+          "reading": "Qǐng xiě qīngchu fùxiàn bùzhòu.",
+          "vi": "Hãy ghi rõ các bước tái hiện lỗi."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "页面",
+        "reading": "yèmiàn",
+        "meaning_vi": "trang (web, ứng dụng)",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个页面显示不对。",
+          "reading": "Zhège yèmiàn xiǎnshì bú duì.",
+          "vi": "Trang này hiển thị không đúng."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "截图",
+        "reading": "jiétú",
+        "meaning_vi": "ảnh chụp màn hình; chụp màn hình",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "请发一张截图给我。",
+          "reading": "Qǐng fā yì zhāng jiétú gěi wǒ.",
+          "vi": "Gửi cho tôi một ảnh chụp màn hình nhé."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "浏览器",
+        "reading": "liúlǎnqì",
+        "meaning_vi": "trình duyệt",
+        "pos": "danh từ",
+        "example": {
+          "text": "你用的是什么浏览器？",
+          "reading": "Nǐ yòng de shì shénme liúlǎnqì?",
+          "vi": "Bạn đang dùng trình duyệt gì?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "浏览器",
+        "reading": "liúlǎnqì",
+        "vi": "trình duyệt"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "报错",
+            "right": "báo lỗi (hệ thống hiện thông báo lỗi)"
+          },
+          {
+            "left": "复现",
+            "right": "tái hiện (lỗi)"
+          },
+          {
+            "left": "步骤",
+            "right": "các bước"
+          },
+          {
+            "left": "页面",
+            "right": "trang (web, ứng dụng)"
+          },
+          {
+            "left": "截图",
+            "right": "ảnh chụp màn hình; chụp màn hình"
+          },
+          {
+            "left": "浏览器",
+            "right": "trình duyệt"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "复现",
+        "options": [
+          "báo lỗi",
+          "tái hiện (lỗi)",
+          "chụp màn hình",
+          "các bước"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "一点击按钮就报错。",
+        "options": [
+          "Bấm nút rồi mà không có gì xảy ra.",
+          "Bấm nút thì trang tải chậm.",
+          "Chưa bấm nút đã báo lỗi.",
+          "Cứ bấm nút là báo lỗi."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "截",
+        "audio_text": "截",
+        "options": [
+          "jiē",
+          "jié",
+          "jiě",
+          "jiè"
+        ],
+        "answer": 1,
+        "hint_vi": "Thanh 2 (´): giọng đi lên từ giữa lên cao như dấu sắc. j đọc gần \"ch\" nhẹ, mặt lưỡi chạm vòm."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "一 + A + 就 + B",
+        "reading": "yī … jiù …",
+        "usage_vi": "Hễ A xảy ra là B xảy ra ngay — rất hay dùng khi mô tả điều kiện gây lỗi.",
+        "examples": [
+          {
+            "text": "一点击按钮就报错。",
+            "reading": "Yì diǎnjī ànniǔ jiù bàocuò.",
+            "vi": "Cứ bấm nút là báo lỗi."
+          },
+          {
+            "text": "一上传图片，页面就卡住了。",
+            "reading": "Yí shàngchuán túpiàn, yèmiàn jiù kǎzhù le.",
+            "vi": "Cứ tải ảnh lên là trang bị treo."
+          },
+          {
+            "text": "一换浏览器就好了。",
+            "reading": "Yí huàn liúlǎnqì jiù hǎo le.",
+            "vi": "Đổi trình duyệt là hết lỗi ngay."
+          }
+        ],
+        "note_vi": "一 đọc yì trước thanh 1, 2, 3 và đọc yí trước thanh 4. Nếu vế sau có chủ ngữ thì 就 đứng SAU chủ ngữ: 页面就卡住了, không nói 就页面卡住了."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Động từ + 过",
+        "reading": "… guo",
+        "usage_vi": "Nói đã từng xảy ra / đã từng làm — dùng để hỏi lỗi đã từng xuất hiện chưa, đã thử cách nào chưa.",
+        "examples": [
+          {
+            "text": "以前出现过这个问题吗？",
+            "reading": "Yǐqián chūxiàn guo zhège wèntí ma?",
+            "vi": "Trước đây đã từng xuất hiện lỗi này chưa?"
+          },
+          {
+            "text": "我试过两个浏览器，都报错。",
+            "reading": "Wǒ shì guo liǎng ge liúlǎnqì, dōu bàocuò.",
+            "vi": "Tôi đã thử hai trình duyệt, đều báo lỗi."
+          },
+          {
+            "text": "这个错误我没见过。",
+            "reading": "Zhège cuòwù wǒ méi jiàn guo.",
+            "vi": "Lỗi này tôi chưa gặp bao giờ."
+          }
+        ],
+        "note_vi": "过 nói về trải nghiệm \"đã từng\", 了 nói về việc đã xong. Phủ định là 没 + động từ + 过 (vẫn giữ 过), khác với 了 phải bỏ đi."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "一点击按钮",
+        "after": "报错。",
+        "vi": "Cứ bấm nút là báo lỗi.",
+        "options": [
+          "就",
+          "才",
+          "也"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "我试",
+        "after": "两个浏览器，都报错。",
+        "vi": "Tôi đã thử hai trình duyệt, đều báo lỗi.",
+        "options": [
+          "着",
+          "在",
+          "过"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Cứ bấm nút là báo lỗi.",
+        "tokens": [
+          "点击",
+          "报错。",
+          "一",
+          "就",
+          "按钮"
+        ],
+        "answer": [
+          2,
+          0,
+          4,
+          3,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Trước đây đã từng xuất hiện lỗi này chưa?",
+        "tokens": [
+          "出现",
+          "以前",
+          "问题",
+          "这个",
+          "吗？",
+          "过"
+        ],
+        "answer": [
+          1,
+          0,
+          5,
+          3,
+          2,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Tester báo lỗi trang thanh toán",
+        "lines": [
+          {
+            "speaker": "Trần Tịnh",
+            "text": "阮文南，支付页面有一个问题。",
+            "reading": "Ruǎn Wénnán, zhīfù yèmiàn yǒu yí ge wèntí.",
+            "vi": "Nam ơi, trang thanh toán có một lỗi."
+          },
+          {
+            "speaker": "Nam",
+            "text": "什么问题？能复现吗？",
+            "reading": "Shénme wèntí? Néng fùxiàn ma?",
+            "vi": "Lỗi gì vậy? Có tái hiện được không?"
+          },
+          {
+            "speaker": "Trần Tịnh",
+            "text": "能。一点击“付款”按钮就报错。",
+            "reading": "Néng. Yì diǎnjī “fùkuǎn” ànniǔ jiù bàocuò.",
+            "vi": "Được. Cứ bấm nút \"Thanh toán\" là báo lỗi."
+          },
+          {
+            "speaker": "Nam",
+            "text": "你用的是什么浏览器？",
+            "reading": "Nǐ yòng de shì shénme liúlǎnqì?",
+            "vi": "Chị dùng trình duyệt gì?"
+          },
+          {
+            "speaker": "Trần Tịnh",
+            "text": "我试过两个浏览器，都有这个问题。",
+            "reading": "Wǒ shì guo liǎng ge liúlǎnqì, dōu yǒu zhège wèntí.",
+            "vi": "Tôi đã thử hai trình duyệt, đều bị lỗi này."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好的，请发给我截图和复现步骤。",
+            "reading": "Hǎo de, qǐng fā gěi wǒ jiétú hé fùxiàn bùzhòu.",
+            "vi": "Được, chị gửi cho tôi ảnh chụp màn hình và các bước tái hiện nhé."
+          },
+          {
+            "speaker": "Trần Tịnh",
+            "text": "没问题，我现在就发。",
+            "reading": "Méi wèntí, wǒ xiànzài jiù fā.",
+            "vi": "Không vấn đề, tôi gửi ngay bây giờ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Lỗi xảy ra khi nào?",
+            "options": [
+              "Khi mở trang đăng nhập",
+              "Khi tải ảnh lên",
+              "Khi bấm nút \"Thanh toán\""
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Nam đề nghị Trần Tịnh gửi gì?",
+            "options": [
+              "Ảnh chụp màn hình và các bước tái hiện",
+              "Tên trình duyệt",
+              "Mật khẩu tài khoản test"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Lỗi có phụ thuộc vào trình duyệt không?",
+            "options": [
+              "Không, thử hai trình duyệt đều lỗi",
+              "Có, chỉ lỗi trên một trình duyệt",
+              "Chưa biết, chưa thử trình duyệt khác"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn là tester, phát hiện cứ mở trang báo cáo là bị lỗi. Bạn báo cho lập trình viên:",
+        "options": [
+          "报表页面很好看。",
+          "一打开报表页面就报错。",
+          "我没打开过报表页面。",
+          "报表页面正在打开。"
+        ],
+        "answer": 1,
+        "explain_vi": "一…就… mô tả điều kiện gây lỗi: cứ mở là báo lỗi."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hỏi chi tiết khi nhận báo lỗi",
+        "role_vi": "Bạn là lập trình viên, nhận báo lỗi từ tester",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trần Tịnh",
+              "text": "登录页面报错了。",
+              "reading": "Dēnglù yèmiàn bàocuò le.",
+              "vi": "Trang đăng nhập báo lỗi rồi."
+            },
+            "options": [
+              "能复现吗？请说一下步骤。",
+              "登录页面是我写的。",
+              "那你明天再登录吧。"
+            ],
+            "answer": 0,
+            "why_vi": "Hỏi khả năng tái hiện và các bước — thông tin quan trọng nhất của bug report."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tịnh",
+              "text": "一输入密码，点击“登录”，就报错。",
+              "reading": "Yì shūrù mìmǎ, diǎnjī “dēnglù”, jiù bàocuò.",
+              "vi": "Cứ nhập mật khẩu rồi bấm \"Đăng nhập\" là báo lỗi."
+            },
+            "options": [
+              "你的密码是多少？",
+              "我不知道密码。",
+              "以前出现过这个问题吗？"
+            ],
+            "answer": 2,
+            "why_vi": "Hỏi lỗi đã từng có chưa. Không bao giờ hỏi mật khẩu của người khác."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tịnh",
+              "text": "没出现过，今天才有。",
+              "reading": "Méi chūxiàn guo, jīntiān cái yǒu.",
+              "vi": "Chưa từng xuất hiện, hôm nay mới bị."
+            },
+            "options": [
+              "好，请发我一张截图。",
+              "那就没问题了。",
+              "今天我很忙。"
+            ],
+            "answer": 0,
+            "why_vi": "Xin ảnh chụp màn hình để có thêm thông tin."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tịnh",
+              "text": "好，我马上发给你。",
+              "reading": "Hǎo, wǒ mǎshàng fā gěi nǐ.",
+              "vi": "Được, tôi gửi bạn ngay."
+            },
+            "options": [
+              "不用发了。",
+              "谢谢，我看一下就回复你。",
+              "你发过了吗？"
+            ],
+            "answer": 1,
+            "why_vi": "Cảm ơn và hẹn phản hồi."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "截图",
+        "answers": [
+          "截图",
+          "jietu",
+          "jie tu"
+        ],
+        "display": "截图 (jiétú)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "一点击“付款”按钮，页面就报错。",
+        "reading": "Yì diǎnjī “fùkuǎn” ànniǔ, yèmiàn jiù bàocuò.",
+        "vi": "Cứ bấm nút \"Thanh toán\" là trang báo lỗi."
+      }
+    ]
+  },
+  {
+    "title": "Tài khoản, mật khẩu & bảo mật cơ bản",
+    "objectives_vi": "Nói về tài khoản, đăng nhập, mã xác minh, quyền truy cập; nhắc quy định bảo mật bằng 别/不要 và 要.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "账号",
+        "reading": "zhànghào",
+        "meaning_vi": "tài khoản",
+        "pos": "danh từ",
+        "example": {
+          "text": "你的账号已经开好了。",
+          "reading": "Nǐ de zhànghào yǐjīng kāi hǎo le.",
+          "vi": "Tài khoản của bạn đã được mở xong rồi."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "密码",
+        "reading": "mìmǎ",
+        "meaning_vi": "mật khẩu",
+        "pos": "danh từ",
+        "example": {
+          "text": "密码要有八位以上。",
+          "reading": "Mìmǎ yào yǒu bā wèi yǐshàng.",
+          "vi": "Mật khẩu phải có từ tám ký tự trở lên."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "登录",
+        "reading": "dēnglù",
+        "meaning_vi": "đăng nhập",
+        "pos": "động từ",
+        "example": {
+          "text": "请用新账号登录系统。",
+          "reading": "Qǐng yòng xīn zhànghào dēnglù xìtǒng.",
+          "vi": "Hãy dùng tài khoản mới để đăng nhập hệ thống."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "验证码",
+        "reading": "yànzhèngmǎ",
+        "meaning_vi": "mã xác minh (mã OTP)",
+        "pos": "danh từ",
+        "example": {
+          "text": "手机收到验证码了吗？",
+          "reading": "Shǒujī shōudào yànzhèngmǎ le ma?",
+          "vi": "Điện thoại đã nhận được mã xác minh chưa?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "权限",
+        "reading": "quánxiàn",
+        "meaning_vi": "quyền (truy cập)",
+        "pos": "danh từ",
+        "example": {
+          "text": "我没有这个文件夹的权限。",
+          "reading": "Wǒ méiyǒu zhège wénjiànjiā de quánxiàn.",
+          "vi": "Tôi không có quyền vào thư mục này."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "修改",
+        "reading": "xiūgǎi",
+        "meaning_vi": "sửa, thay đổi",
+        "pos": "động từ",
+        "example": {
+          "text": "第一次登录以后，请修改密码。",
+          "reading": "Dì-yī cì dēnglù yǐhòu, qǐng xiūgǎi mìmǎ.",
+          "vi": "Sau lần đăng nhập đầu tiên, hãy đổi mật khẩu."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "验证码",
+        "reading": "yànzhèngmǎ",
+        "vi": "mã xác minh"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "账号",
+            "right": "tài khoản"
+          },
+          {
+            "left": "密码",
+            "right": "mật khẩu"
+          },
+          {
+            "left": "登录",
+            "right": "đăng nhập"
+          },
+          {
+            "left": "验证码",
+            "right": "mã xác minh (mã OTP)"
+          },
+          {
+            "left": "权限",
+            "right": "quyền (truy cập)"
+          },
+          {
+            "left": "修改",
+            "right": "sửa, thay đổi"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "权限",
+        "options": [
+          "tài khoản",
+          "quyền truy cập",
+          "mật khẩu",
+          "mã xác minh"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "别告诉别人你的密码。",
+        "options": [
+          "Hãy đổi mật khẩu của bạn.",
+          "Đừng quên mật khẩu.",
+          "Mật khẩu của bạn quá ngắn.",
+          "Đừng nói mật khẩu cho người khác."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "码",
+        "audio_text": "码",
+        "options": [
+          "mā",
+          "má",
+          "mǎ",
+          "mà"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3: hạ giọng thấp rồi hơi lên. Nhớ bộ 妈 mā – 麻 má – 码/马 mǎ – 骂 mà để luyện đủ bốn thanh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "别 / 不要 + động từ",
+        "reading": "bié / búyào …",
+        "usage_vi": "Khuyên hoặc cấm không làm gì — dùng nhiều khi nhắc quy định bảo mật.",
+        "examples": [
+          {
+            "text": "别告诉别人你的密码。",
+            "reading": "Bié gàosu biérén nǐ de mìmǎ.",
+            "vi": "Đừng nói mật khẩu cho người khác."
+          },
+          {
+            "text": "不要点击陌生的链接。",
+            "reading": "Búyào diǎnjī mòshēng de liànjiē.",
+            "vi": "Đừng bấm vào đường link lạ."
+          },
+          {
+            "text": "别用生日做密码。",
+            "reading": "Bié yòng shēngrì zuò mìmǎ.",
+            "vi": "Đừng dùng ngày sinh làm mật khẩu."
+          }
+        ],
+        "note_vi": "不要 đọc búyào (不 trước thanh 4 đổi thành thanh 2). 别 ngắn gọn, thân mật; muốn lịch sự hơn thì nói 请不要…."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "要 + động từ (phải)",
+        "reading": "yào …",
+        "usage_vi": "Nói việc bắt buộc phải làm theo quy định.",
+        "examples": [
+          {
+            "text": "密码要有八位以上。",
+            "reading": "Mìmǎ yào yǒu bā wèi yǐshàng.",
+            "vi": "Mật khẩu phải có từ tám ký tự trở lên."
+          },
+          {
+            "text": "每三个月要修改一次密码。",
+            "reading": "Měi sān ge yuè yào xiūgǎi yí cì mìmǎ.",
+            "vi": "Ba tháng một lần phải đổi mật khẩu."
+          },
+          {
+            "text": "登录要输入验证码。",
+            "reading": "Dēnglù yào shūrù yànzhèngmǎ.",
+            "vi": "Đăng nhập phải nhập mã xác minh."
+          }
+        ],
+        "note_vi": "要 ở đây nghĩa là \"phải\", không phải \"muốn\". Phủ định của \"phải\" là 不用 (không cần), không phải 不要 (đừng)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "告诉别人你的密码。",
+        "vi": "Đừng nói mật khẩu cho người khác.",
+        "options": [
+          "别",
+          "没",
+          "不是"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "每三个月",
+        "after": "修改一次密码。",
+        "vi": "Ba tháng một lần phải đổi mật khẩu.",
+        "options": [
+          "在",
+          "过",
+          "要"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Đừng dùng ngày sinh làm mật khẩu.",
+        "tokens": [
+          "别",
+          "生日",
+          "密码。",
+          "用",
+          "做"
+        ],
+        "answer": [
+          0,
+          3,
+          1,
+          4,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Nhân viên mới không đăng nhập được",
+        "lines": [
+          {
+            "speaker": "Lý Minh",
+            "text": "阮工，我登录不了系统。",
+            "reading": "Ruǎn gōng, wǒ dēnglù bu liǎo xìtǒng.",
+            "vi": "Anh Nam ơi, em không đăng nhập được hệ thống."
+          },
+          {
+            "speaker": "Nam",
+            "text": "你用的是新账号吗？",
+            "reading": "Nǐ yòng de shì xīn zhànghào ma?",
+            "vi": "Em dùng tài khoản mới à?"
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "是的，密码也输对了，但是收不到验证码。",
+            "reading": "Shì de, mìmǎ yě shū duì le, dànshì shōu bu dào yànzhèngmǎ.",
+            "vi": "Vâng, mật khẩu cũng nhập đúng rồi, nhưng không nhận được mã xác minh."
+          },
+          {
+            "speaker": "Nam",
+            "text": "我看一下……你的手机号码写错了，我帮你修改一下。",
+            "reading": "Wǒ kàn yíxià…… nǐ de shǒujī hàomǎ xiě cuò le, wǒ bāng nǐ xiūgǎi yíxià.",
+            "vi": "Để anh xem… số điện thoại của em bị ghi sai, anh sửa giúp em."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "好了，收到了！可是我还打不开项目文件夹。",
+            "reading": "Hǎo le, shōudào le! Kěshì wǒ hái dǎ bu kāi xiàngmù wénjiànjiā.",
+            "vi": "Được rồi, nhận được rồi! Nhưng em vẫn chưa mở được thư mục dự án."
+          },
+          {
+            "speaker": "Nam",
+            "text": "你还没有这个权限，要找你的经理申请。",
+            "reading": "Nǐ hái méiyǒu zhège quánxiàn, yào zhǎo nǐ de jīnglǐ shēnqǐng.",
+            "vi": "Em chưa có quyền này, phải xin quản lý của em."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "明白了，谢谢阮工！",
+            "reading": "Míngbai le, xièxie Ruǎn gōng!",
+            "vi": "Em hiểu rồi, cảm ơn anh Nam!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao Lý Minh không nhận được mã xác minh?",
+            "options": [
+              "Mật khẩu bị sai",
+              "Mạng bị hỏng",
+              "Số điện thoại bị ghi sai",
+              "Tài khoản bị khóa"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Muốn có quyền vào thư mục dự án, Lý Minh phải làm gì?",
+            "options": [
+              "Xin quản lý của mình",
+              "Tự đổi mật khẩu",
+              "Tạo tài khoản mới"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một người gọi điện tự xưng là nhân viên IT và xin mật khẩu của đồng nghiệp bạn. Bạn nhắc đồng nghiệp:",
+        "options": [
+          "快告诉他你的密码。",
+          "你的密码要有八位以上。",
+          "请修改一下你的账号。",
+          "别告诉他你的密码！"
+        ],
+        "answer": 3,
+        "explain_vi": "IT thật không bao giờ hỏi mật khẩu. 别 + động từ = đừng làm gì."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hỗ trợ đồng nghiệp đổi mật khẩu",
+        "role_vi": "Bạn là nhân viên IT",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "你好，系统让我修改密码。",
+              "reading": "Nǐ hǎo, xìtǒng ràng wǒ xiūgǎi mìmǎ.",
+              "vi": "Chào bạn, hệ thống bắt tôi đổi mật khẩu."
+            },
+            "options": [
+              "系统没有密码。",
+              "对，每三个月要修改一次。",
+              "别修改，太麻烦了。"
+            ],
+            "answer": 1,
+            "why_vi": "Giải thích quy định: ba tháng phải đổi một lần."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "新密码用我的生日可以吗？",
+              "reading": "Xīn mìmǎ yòng wǒ de shēngrì kěyǐ ma?",
+              "vi": "Mật khẩu mới dùng ngày sinh của tôi được không?"
+            },
+            "options": [
+              "最好别用生日，不太安全。",
+              "可以，生日很好记。",
+              "你的生日是几号？"
+            ],
+            "answer": 0,
+            "why_vi": "Ngày sinh dễ đoán, nên khuyên không dùng."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "好的。密码要几位？",
+              "reading": "Hǎo de. Mìmǎ yào jǐ wèi?",
+              "vi": "Được. Mật khẩu phải có mấy ký tự?"
+            },
+            "options": [
+              "两位就可以。",
+              "我不知道你的密码。",
+              "要八位以上，有字母和数字。"
+            ],
+            "answer": 2,
+            "why_vi": "Nêu đúng yêu cầu độ dài và loại ký tự."
+          },
+          {
+            "partner": {
+              "speaker": "Đồng nghiệp",
+              "text": "改好了，谢谢！",
+              "reading": "Gǎi hǎo le, xièxie!",
+              "vi": "Đổi xong rồi, cảm ơn!"
+            },
+            "options": [
+              "不客气，别告诉别人你的新密码。",
+              "请把新密码发给我。",
+              "太好了，再改一次吧。"
+            ],
+            "answer": 0,
+            "why_vi": "Nhắc lại nguyên tắc bảo mật; không bao giờ xin mật khẩu."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "密码",
+        "answers": [
+          "密码",
+          "mima",
+          "mi ma"
+        ],
+        "display": "密码 (mìmǎ)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "别告诉别人你的密码，每三个月要修改一次。",
+        "reading": "Bié gàosu biérén nǐ de mìmǎ, měi sān ge yuè yào xiūgǎi yí cì.",
+        "vi": "Đừng nói mật khẩu cho người khác, ba tháng phải đổi một lần."
+      }
+    ]
+  },
+  {
+    "title": "Hỗ trợ người dùng qua điện thoại/chat",
+    "objectives_vi": "Tiếp nhận yêu cầu hỗ trợ, hướng dẫn người dùng từng bước (先…然后…) và đề xuất cách xử lý (如果…就…) một cách lịch sự.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "用户",
+        "reading": "yònghù",
+        "meaning_vi": "người dùng",
+        "pos": "danh từ",
+        "example": {
+          "text": "有一个用户打电话来了。",
+          "reading": "Yǒu yí ge yònghù dǎ diànhuà lái le.",
+          "vi": "Có một người dùng gọi điện tới."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "技术支持",
+        "reading": "jìshù zhīchí",
+        "meaning_vi": "hỗ trợ kỹ thuật",
+        "pos": "danh từ",
+        "example": {
+          "text": "您好，这里是技术支持。",
+          "reading": "Nín hǎo, zhèlǐ shì jìshù zhīchí.",
+          "vi": "Xin chào, đây là bộ phận hỗ trợ kỹ thuật."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "系统",
+        "reading": "xìtǒng",
+        "meaning_vi": "hệ thống",
+        "pos": "danh từ",
+        "example": {
+          "text": "系统今天下午要更新。",
+          "reading": "Xìtǒng jīntiān xiàwǔ yào gēngxīn.",
+          "vi": "Chiều nay hệ thống sẽ cập nhật."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "操作",
+        "reading": "cāozuò",
+        "meaning_vi": "thao tác",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "请您按照这个步骤操作。",
+          "reading": "Qǐng nín ànzhào zhège bùzhòu cāozuò.",
+          "vi": "Xin anh/chị thao tác theo các bước này."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "远程",
+        "reading": "yuǎnchéng",
+        "meaning_vi": "từ xa (hỗ trợ, điều khiển từ xa)",
+        "pos": "tính từ / phó từ",
+        "example": {
+          "text": "我可以远程帮您看一下。",
+          "reading": "Wǒ kěyǐ yuǎnchéng bāng nín kàn yíxià.",
+          "vi": "Tôi có thể xem giúp anh/chị từ xa."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "解决",
+        "reading": "jiějué",
+        "meaning_vi": "giải quyết",
+        "pos": "động từ",
+        "example": {
+          "text": "问题解决了吗？",
+          "reading": "Wèntí jiějué le ma?",
+          "vi": "Vấn đề đã được giải quyết chưa?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "远程",
+        "reading": "yuǎnchéng",
+        "vi": "từ xa"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "用户",
+            "right": "người dùng"
+          },
+          {
+            "left": "技术支持",
+            "right": "hỗ trợ kỹ thuật"
+          },
+          {
+            "left": "系统",
+            "right": "hệ thống"
+          },
+          {
+            "left": "操作",
+            "right": "thao tác"
+          },
+          {
+            "left": "远程",
+            "right": "từ xa (hỗ trợ, điều khiển từ xa)"
+          },
+          {
+            "left": "解决",
+            "right": "giải quyết"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "操作",
+        "options": [
+          "giải quyết",
+          "thao tác",
+          "hệ thống",
+          "người dùng"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "问题解决了吗？",
+        "options": [
+          "Vấn đề là gì?",
+          "Vấn đề có nghiêm trọng không?",
+          "Ai giải quyết vấn đề này?",
+          "Vấn đề đã được giải quyết chưa?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "统",
+        "audio_text": "统",
+        "options": [
+          "tōng",
+          "tóng",
+          "tǒng",
+          "tòng"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3: hạ giọng xuống thấp. t bật hơi mạnh như \"th\" tiếng Việt; vần ong đọc tròn môi."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "如果…（的话），就…",
+        "reading": "rúguǒ … (dehuà), jiù …",
+        "usage_vi": "Đưa ra điều kiện và cách xử lý: \"Nếu… thì…\".",
+        "examples": [
+          {
+            "text": "如果还是不行，就重启一下。",
+            "reading": "Rúguǒ háishi bù xíng, jiù chóngqǐ yíxià.",
+            "vi": "Nếu vẫn không được thì khởi động lại."
+          },
+          {
+            "text": "如果您方便的话，我可以远程操作。",
+            "reading": "Rúguǒ nín fāngbiàn dehuà, wǒ kěyǐ yuǎnchéng cāozuò.",
+            "vi": "Nếu anh/chị tiện thì tôi có thể thao tác từ xa."
+          },
+          {
+            "text": "如果问题没解决，请再联系我们。",
+            "reading": "Rúguǒ wèntí méi jiějué, qǐng zài liánxì wǒmen.",
+            "vi": "Nếu vấn đề chưa được giải quyết, xin hãy liên hệ lại với chúng tôi."
+          }
+        ],
+        "note_vi": "就 đứng sau chủ ngữ của vế sau: 我就…, không nói 就我…. Nói với người dùng thì dùng 您 và 请 cho lịch sự."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "先…，然后…",
+        "reading": "xiān …, ránhòu …",
+        "usage_vi": "Hướng dẫn từng bước: \"Trước tiên…, sau đó…\".",
+        "examples": [
+          {
+            "text": "请您先关闭浏览器，然后再打开。",
+            "reading": "Qǐng nín xiān guānbì liúlǎnqì, ránhòu zài dǎkāi.",
+            "vi": "Anh/chị đóng trình duyệt trước, sau đó mở lại."
+          },
+          {
+            "text": "先输入账号，然后点击“下一步”。",
+            "reading": "Xiān shūrù zhànghào, ránhòu diǎnjī “xià yí bù”.",
+            "vi": "Nhập tài khoản trước, sau đó bấm \"Tiếp theo\"."
+          },
+          {
+            "text": "我先查一下，然后给您回电话。",
+            "reading": "Wǒ xiān chá yíxià, ránhòu gěi nín huí diànhuà.",
+            "vi": "Tôi kiểm tra trước rồi gọi lại cho anh/chị."
+          }
+        ],
+        "note_vi": "先 đứng TRƯỚC động từ (先输入), không nói 输入先 theo kiểu \"nhập trước\". Vế sau có thể thêm 再: 然后再…."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "如果还是不行，",
+        "after": "重启一下。",
+        "vi": "Nếu vẫn không được thì khởi động lại.",
+        "options": [
+          "就",
+          "才",
+          "都"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "请您",
+        "after": "关闭浏览器，然后再打开。",
+        "vi": "Anh/chị đóng trình duyệt trước, sau đó mở lại.",
+        "options": [
+          "就",
+          "还",
+          "先"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Nếu anh/chị tiện, tôi có thể thao tác từ xa.",
+        "tokens": [
+          "您",
+          "方便",
+          "远程",
+          "的话，",
+          "如果",
+          "我",
+          "操作。",
+          "可以"
+        ],
+        "answer": [
+          4,
+          0,
+          1,
+          3,
+          5,
+          7,
+          2,
+          6
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Hỗ trợ người dùng qua điện thoại",
+        "lines": [
+          {
+            "speaker": "Nam",
+            "text": "您好，这里是技术支持，请问有什么可以帮您？",
+            "reading": "Nín hǎo, zhèlǐ shì jìshù zhīchí, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+            "vi": "Xin chào, đây là bộ phận hỗ trợ kỹ thuật, tôi có thể giúp gì ạ?"
+          },
+          {
+            "speaker": "Người dùng",
+            "text": "你好，我打不开报表系统了。",
+            "reading": "Nǐ hǎo, wǒ dǎ bu kāi bàobiǎo xìtǒng le.",
+            "vi": "Chào anh, tôi không mở được hệ thống báo cáo nữa."
+          },
+          {
+            "speaker": "Nam",
+            "text": "请您先关闭浏览器，然后再打开试试。",
+            "reading": "Qǐng nín xiān guānbì liúlǎnqì, ránhòu zài dǎkāi shìshi.",
+            "vi": "Chị đóng trình duyệt trước, rồi mở lại thử xem."
+          },
+          {
+            "speaker": "Người dùng",
+            "text": "试过了，还是不行。",
+            "reading": "Shì guo le, háishi bù xíng.",
+            "vi": "Thử rồi, vẫn không được."
+          },
+          {
+            "speaker": "Nam",
+            "text": "如果您方便的话，我可以远程帮您看一下。",
+            "reading": "Rúguǒ nín fāngbiàn dehuà, wǒ kěyǐ yuǎnchéng bāng nín kàn yíxià.",
+            "vi": "Nếu chị tiện, tôi có thể xem giúp chị từ xa."
+          },
+          {
+            "speaker": "Người dùng",
+            "text": "好的，没问题。",
+            "reading": "Hǎo de, méi wèntí.",
+            "vi": "Được, không vấn đề gì."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好了，问题解决了。请您再打开看看。",
+            "reading": "Hǎo le, wèntí jiějué le. Qǐng nín zài dǎkāi kànkan.",
+            "vi": "Xong rồi, vấn đề đã được giải quyết. Chị mở lại xem nhé."
+          },
+          {
+            "speaker": "Người dùng",
+            "text": "可以了，太谢谢你了！",
+            "reading": "Kěyǐ le, tài xièxie nǐ le!",
+            "vi": "Được rồi, cảm ơn anh nhiều lắm!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Người dùng gặp vấn đề gì?",
+            "options": [
+              "Quên mật khẩu",
+              "Máy in bị hỏng",
+              "Không mở được hệ thống báo cáo"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Nhân viên hỗ trợ giải quyết bằng cách nào?",
+            "options": [
+              "Điều khiển máy từ xa",
+              "Đến tận nơi",
+              "Cài lại hệ thống"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn trực chat hỗ trợ. Người dùng nói đã khởi động lại máy mà vẫn lỗi. Bạn đề nghị hỗ trợ từ xa:",
+        "options": [
+          "这不是技术支持的问题。",
+          "我们的系统没有问题。",
+          "您自己再试试吧。",
+          "如果您方便的话，我可以远程帮您看一下。"
+        ],
+        "answer": 3,
+        "explain_vi": "Đề nghị lịch sự với 如果您方便的话 và chủ động hỗ trợ từ xa."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Trước khi kết thúc cuộc gọi, bạn muốn dặn người dùng: nếu còn vấn đề thì liên hệ lại.",
+        "options": [
+          "如果没有问题，就别打电话了。",
+          "如果还有问题，请再联系我们。",
+          "有问题的话，你自己解决吧。",
+          "问题解决了吗？"
+        ],
+        "answer": 1,
+        "explain_vi": "Câu kết lịch sự, mở cửa cho người dùng liên hệ lại."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hỗ trợ đăng nhập qua chat",
+        "role_vi": "Bạn là nhân viên hỗ trợ kỹ thuật",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Người dùng",
+              "text": "你好，我登录不了系统。",
+              "reading": "Nǐ hǎo, wǒ dēnglù bu liǎo xìtǒng.",
+              "vi": "Chào bạn, tôi không đăng nhập được hệ thống."
+            },
+            "options": [
+              "您好，请问系统显示什么提示？",
+              "你的电脑太旧了。",
+              "请明天再登录。"
+            ],
+            "answer": 0,
+            "why_vi": "Hỏi thông báo lỗi để chẩn đoán."
+          },
+          {
+            "partner": {
+              "speaker": "Người dùng",
+              "text": "显示“密码错误”。",
+              "reading": "Xiǎnshì “mìmǎ cuòwù”.",
+              "vi": "Hiện \"Sai mật khẩu\"."
+            },
+            "options": [
+              "请把您的密码发给我。",
+              "那您换一个系统吧。",
+              "请您先重新输入一次密码。"
+            ],
+            "answer": 2,
+            "why_vi": "Hướng dẫn thử lại; không bao giờ xin mật khẩu của người dùng."
+          },
+          {
+            "partner": {
+              "speaker": "Người dùng",
+              "text": "还是不行。",
+              "reading": "Háishi bù xíng.",
+              "vi": "Vẫn không được."
+            },
+            "options": [
+              "那我帮您重置一下密码，好吗？",
+              "您的密码太简单了。",
+              "我也不知道怎么办。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa ra giải pháp tiếp theo: đặt lại mật khẩu."
+          },
+          {
+            "partner": {
+              "speaker": "Người dùng",
+              "text": "好的，谢谢！",
+              "reading": "Hǎo de, xièxie!",
+              "vi": "Được, cảm ơn!"
+            },
+            "options": [
+              "不客气，别再找我们了。",
+              "不客气。如果还有问题，请再联系我们。",
+              "没关系。"
+            ],
+            "answer": 1,
+            "why_vi": "Kết thúc lịch sự và sẵn sàng hỗ trợ tiếp. 没关系 dùng để đáp lời xin lỗi, không phải lời cảm ơn."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "用户",
+        "answers": [
+          "用户",
+          "yonghu",
+          "yong hu"
+        ],
+        "display": "用户 (yònghù)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "如果您方便的话，我可以远程帮您看一下。",
+        "reading": "Rúguǒ nín fāngbiàn dehuà, wǒ kěyǐ yuǎnchéng bāng nín kàn yíxià.",
+        "vi": "Nếu anh/chị tiện, tôi có thể xem giúp từ xa."
+      }
+    ]
+  }
+]

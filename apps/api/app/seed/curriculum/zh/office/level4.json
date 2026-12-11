@@ -1,0 +1,1916 @@
+[
+  {
+    "title": "Thuyết trình & trình bày số liệu",
+    "objectives_vi": "Trình bày doanh số, tăng – giảm theo quý bằng 比…增长/下降了百分之…; nối ý bằng 不仅…而且… và trả lời câu hỏi của lãnh đạo.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "数据",
+        "reading": "shùjù",
+        "meaning_vi": "số liệu, dữ liệu",
+        "pos": "danh từ",
+        "example": {
+          "text": "从数据来看，市场需求在增加。",
+          "reading": "Cóng shùjù lái kàn, shìchǎng xūqiú zài zēngjiā.",
+          "vi": "Nhìn từ số liệu, nhu cầu thị trường đang tăng."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "增长",
+        "reading": "zēngzhǎng",
+        "meaning_vi": "tăng trưởng, tăng",
+        "pos": "động từ",
+        "example": {
+          "text": "今年的利润增长得很快。",
+          "reading": "Jīnnián de lìrùn zēngzhǎng de hěn kuài.",
+          "vi": "Lợi nhuận năm nay tăng rất nhanh."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "下降",
+        "reading": "xiàjiàng",
+        "meaning_vi": "giảm, đi xuống",
+        "pos": "động từ",
+        "example": {
+          "text": "第三季度成本下降了百分之五。",
+          "reading": "Dì sān jìdù chéngběn xiàjiàng le bǎi fēn zhī wǔ.",
+          "vi": "Chi phí quý ba giảm năm phần trăm."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "销售额",
+        "reading": "xiāoshòu'é",
+        "meaning_vi": "doanh số, doanh thu bán hàng",
+        "pos": "danh từ",
+        "example": {
+          "text": "华南地区的销售额最高。",
+          "reading": "Huánán dìqū de xiāoshòu'é zuì gāo.",
+          "vi": "Doanh số khu vực Hoa Nam cao nhất."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "季度",
+        "reading": "jìdù",
+        "meaning_vi": "quý",
+        "pos": "danh từ",
+        "example": {
+          "text": "我来汇报一下第二季度的情况。",
+          "reading": "Wǒ lái huìbào yíxià dì èr jìdù de qíngkuàng.",
+          "vi": "Tôi xin báo cáo tình hình quý hai."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "图表",
+        "reading": "túbiǎo",
+        "meaning_vi": "biểu đồ",
+        "pos": "danh từ",
+        "example": {
+          "text": "请大家看这张图表。",
+          "reading": "Qǐng dàjiā kàn zhè zhāng túbiǎo.",
+          "vi": "Mời mọi người xem biểu đồ này."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "销售额",
+        "reading": "xiāoshòu'é",
+        "vi": "doanh số — xiāo (x mặt lưỡi), shòu (sh uốn lưỡi), é đọc gần “ơ” lên giọng."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "数据",
+            "right": "số liệu"
+          },
+          {
+            "left": "增长",
+            "right": "tăng trưởng"
+          },
+          {
+            "left": "下降",
+            "right": "giảm"
+          },
+          {
+            "left": "销售额",
+            "right": "doanh số"
+          },
+          {
+            "left": "季度",
+            "right": "quý"
+          },
+          {
+            "left": "图表",
+            "right": "biểu đồ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "季度",
+        "options": [
+          "quý",
+          "tuần",
+          "năm tài chính",
+          "tháng"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "今年的销售额比去年增长了百分之十五。",
+        "options": [
+          "Doanh số năm nay tăng 15% so với năm ngoái.",
+          "Doanh số năm nay tăng 50% so với năm ngoái.",
+          "Doanh số năm nay giảm 15% so với năm ngoái.",
+          "Doanh số năm ngoái tăng 15% so với năm kia."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "增",
+        "audio_text": "增",
+        "options": [
+          "zēng",
+          "zéng",
+          "zěng",
+          "zèng"
+        ],
+        "answer": 0,
+        "hint_vi": "增 zēng thanh 1, cao và ngang; z đọc như “ts” không bật hơi."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "A 比 B + 增长 / 下降 + 了 + mức chênh",
+        "reading": "A bǐ B zēngzhǎng / xiàjiàng le …",
+        "usage_vi": "So sánh số liệu giữa hai kỳ. Phần trăm nói 百分之 + số: 15% = 百分之十五.",
+        "examples": [
+          {
+            "text": "今年的销售额比去年增长了百分之十五。",
+            "reading": "Jīnnián de xiāoshòu'é bǐ qùnián zēngzhǎng le bǎi fēn zhī shíwǔ.",
+            "vi": "Doanh số năm nay tăng 15% so với năm ngoái."
+          },
+          {
+            "text": "成本比上个季度下降了百分之三。",
+            "reading": "Chéngběn bǐ shàng ge jìdù xiàjiàng le bǎi fēn zhī sān.",
+            "vi": "Chi phí giảm 3% so với quý trước."
+          },
+          {
+            "text": "与去年同期相比，新客户增加了两百个。",
+            "reading": "Yǔ qùnián tóngqī xiāngbǐ, xīn kèhù zēngjiā le liǎngbǎi ge.",
+            "vi": "So với cùng kỳ năm ngoái, khách hàng mới tăng thêm hai trăm."
+          }
+        ],
+        "note_vi": "增长了 + số = tăng THÊM; 增长到 + số = tăng LÊN ĐẾN. Đừng nói “十五百分之” theo kiểu tiếng Việt — 百分之 luôn đứng trước."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "不仅 … , 而且 …",
+        "reading": "bùjǐn …, érqiě …",
+        "usage_vi": "“Không những… mà còn…” — nêu thêm thành tích, lý do theo hướng tăng tiến; rất hợp khi thuyết trình.",
+        "examples": [
+          {
+            "text": "不仅销售额增长了，而且成本也下降了。",
+            "reading": "Bùjǐn xiāoshòu'é zēngzhǎng le, érqiě chéngběn yě xiàjiàng le.",
+            "vi": "Không những doanh số tăng mà chi phí cũng giảm."
+          },
+          {
+            "text": "这个产品不仅在国内卖得好，而且在东南亚也很受欢迎。",
+            "reading": "Zhège chǎnpǐn bùjǐn zài guónèi mài de hǎo, érqiě zài Dōngnányà yě hěn shòu huānyíng.",
+            "vi": "Sản phẩm này không những bán chạy trong nước mà còn rất được ưa chuộng ở Đông Nam Á."
+          },
+          {
+            "text": "我们不仅完成了计划，而且提前了两个星期。",
+            "reading": "Wǒmen bùjǐn wánchéng le jìhuà, érqiě tíqián le liǎng ge xīngqī.",
+            "vi": "Chúng tôi không những hoàn thành kế hoạch mà còn sớm hơn hai tuần."
+          }
+        ],
+        "note_vi": "Cùng chủ ngữ: 不仅 đứng SAU chủ ngữ (我们不仅…); khác chủ ngữ: 不仅 đứng đầu câu. Khi thuyết trình nên dẫn ý bằng 首先 / 其次 / 最后."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "今年的销售额",
+        "after": "去年增长了百分之十五。",
+        "vi": "Doanh số năm nay tăng 15% so với năm ngoái.",
+        "options": [
+          "从",
+          "比",
+          "跟"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "不仅销售额增长了，",
+        "after": "成本也下降了。",
+        "vi": "Không những doanh số tăng mà chi phí cũng giảm.",
+        "options": [
+          "所以",
+          "而且",
+          "但是"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chi phí giảm 3% so với quý trước.",
+        "tokens": [
+          "比",
+          "上个季度",
+          "百分之三。",
+          "下降了",
+          "成本"
+        ],
+        "answer": [
+          4,
+          0,
+          1,
+          3,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi xin báo cáo tình hình quý hai.",
+        "tokens": [
+          "一下",
+          "汇报",
+          "我",
+          "情况。",
+          "第二季度",
+          "的",
+          "来"
+        ],
+        "answer": [
+          2,
+          6,
+          1,
+          0,
+          4,
+          5,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Báo cáo doanh số quý ba",
+        "lines": [
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "各位好，下面我来汇报一下第三季度的销售情况。",
+            "reading": "Gèwèi hǎo, xiàmiàn wǒ lái huìbào yíxià dì sān jìdù de xiāoshòu qíngkuàng.",
+            "vi": "Kính chào mọi người, sau đây tôi xin báo cáo tình hình kinh doanh quý ba."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "首先，请大家看这张图表。第三季度的销售额是八百五十万元，比第二季度增长了百分之十二。",
+            "reading": "Shǒuxiān, qǐng dàjiā kàn zhè zhāng túbiǎo. Dì sān jìdù de xiāoshòu'é shì bābǎi wǔshí wàn yuán, bǐ dì èr jìdù zēngzhǎng le bǎi fēn zhī shí'èr.",
+            "vi": "Trước hết, mời mọi người xem biểu đồ này. Doanh số quý ba là 8,5 triệu tệ, tăng 12% so với quý hai."
+          },
+          {
+            "speaker": "Giám đốc Vương",
+            "text": "增长的主要原因是什么？",
+            "reading": "Zēngzhǎng de zhǔyào yuányīn shì shénme?",
+            "vi": "Nguyên nhân chính của mức tăng là gì?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "主要是因为新产品卖得很好，不仅老客户的订单多了，而且新增了三十多个客户。",
+            "reading": "Zhǔyào shì yīnwèi xīn chǎnpǐn mài de hěn hǎo, bùjǐn lǎo kèhù de dìngdān duō le, érqiě xīnzēng le sānshí duō ge kèhù.",
+            "vi": "Chủ yếu là do sản phẩm mới bán chạy, không những đơn hàng của khách cũ tăng mà còn có thêm hơn ba mươi khách hàng mới."
+          },
+          {
+            "speaker": "Giám đốc Vương",
+            "text": "成本方面呢？",
+            "reading": "Chéngběn fāngmiàn ne?",
+            "vi": "Còn về chi phí?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "其次，从成本来看，物流费用下降了百分之五，但是原材料涨价了。",
+            "reading": "Qícì, cóng chéngběn lái kàn, wùliú fèiyòng xiàjiàng le bǎi fēn zhī wǔ, dànshì yuáncáiliào zhǎngjià le.",
+            "vi": "Thứ hai, về chi phí, phí logistics giảm 5%, nhưng nguyên vật liệu đã tăng giá."
+          },
+          {
+            "speaker": "Giám đốc Vương",
+            "text": "第四季度你们有什么计划？",
+            "reading": "Dì sì jìdù nǐmen yǒu shénme jìhuà?",
+            "vi": "Quý bốn các bạn có kế hoạch gì?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "最后，我们计划在第四季度开发华南市场，争取销售额达到一千万元。",
+            "reading": "Zuìhòu, wǒmen jìhuà zài dì sì jìdù kāifā Huánán shìchǎng, zhēngqǔ xiāoshòu'é dádào yìqiān wàn yuán.",
+            "vi": "Cuối cùng, quý bốn chúng tôi dự định mở rộng thị trường Hoa Nam, phấn đấu doanh số đạt 10 triệu tệ."
+          },
+          {
+            "speaker": "Giám đốc Vương",
+            "text": "很好，数据很清楚。",
+            "reading": "Hěn hǎo, shùjù hěn qīngchu.",
+            "vi": "Tốt lắm, số liệu rất rõ ràng."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "谢谢王总。大家还有什么问题吗？",
+            "reading": "Xièxie Wáng zǒng. Dàjiā hái yǒu shénme wèntí ma?",
+            "vi": "Cảm ơn giám đốc Vương. Mọi người còn câu hỏi nào không ạ?"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Doanh số quý ba là bao nhiêu?",
+            "options": [
+              "10 triệu tệ, tăng 5% so với quý hai",
+              "8,5 triệu tệ, giảm 12% so với quý hai",
+              "8,5 triệu tệ, tăng 12% so với quý hai"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Nguyên nhân chính của mức tăng là gì?",
+            "options": [
+              "Phí logistics giảm mạnh",
+              "Sản phẩm mới bán chạy, có thêm hơn 30 khách mới",
+              "Nguyên vật liệu giảm giá"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Kế hoạch quý bốn là gì?",
+            "options": [
+              "Giảm giá sản phẩm mới",
+              "Tham gia nhiều hội chợ hơn",
+              "Mở rộng thị trường Hoa Nam, phấn đấu đạt 10 triệu tệ"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn cần nói trong buổi thuyết trình: “So với cùng kỳ năm ngoái, doanh số giảm 8%.” Câu đúng là:",
+        "options": [
+          "与去年同期相比，销售额下降了百分之八。",
+          "销售额比去年同期下降到百分之八。",
+          "与去年同期相比，销售额下降了八百分之。",
+          "销售额百分之八比去年同期下降了。"
+        ],
+        "answer": 0,
+        "explain_vi": "下降了 + mức giảm (下降到 nghĩa là giảm xuống còn); phần trăm nói 百分之八."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trả lời câu hỏi sau phần thuyết trình",
+        "role_vi": "Bạn là nhân viên kinh doanh đang thuyết trình; giám đốc Vương đặt câu hỏi",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Giám đốc Vương",
+              "text": "这个图表上的数据是哪个季度的？",
+              "reading": "Zhège túbiǎo shàng de shùjù shì nǎge jìdù de?",
+              "vi": "Số liệu trên biểu đồ này là của quý nào?"
+            },
+            "options": [
+              "是第三季度的，也就是一月到三月。",
+              "是去年的，我不太清楚。",
+              "是第三季度的，也就是七月到九月。"
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời chính xác và giải thích rõ khoảng thời gian."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Vương",
+              "text": "为什么九月的销售额下降了？",
+              "reading": "Wèishénme jiǔ yuè de xiāoshòu'é xiàjiàng le?",
+              "vi": "Vì sao doanh số tháng chín lại giảm?"
+            },
+            "options": [
+              "主要是因为九月有一个大客户推迟了订单。",
+              "因为九月的销售额下降了。",
+              "下降了，但是我不知道为什么。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa ra nguyên nhân cụ thể, không trả lời vòng vo."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Vương",
+              "text": "这个客户的订单十月能恢复吗？",
+              "reading": "Zhège kèhù de dìngdān shí yuè néng huīfù ma?",
+              "vi": "Đơn hàng của khách này tháng mười có trở lại không?"
+            },
+            "options": [
+              "不仅能，而且不能。",
+              "能，客户已经确认了，十月中旬会下单。",
+              "能不能恢复，跟我们没关系。"
+            ],
+            "answer": 1,
+            "why_vi": "Trả lời dựa trên thông tin đã xác nhận với khách."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Vương",
+              "text": "好，会后把详细数据发给我。",
+              "reading": "Hǎo, huì hòu bǎ xiángxì shùjù fā gěi wǒ.",
+              "vi": "Được, họp xong gửi số liệu chi tiết cho tôi."
+            },
+            "options": [
+              "好的，您会后发给我吧。",
+              "好的，王总，会议结束后我马上发给您。",
+              "数据太多了，不用发了吧。"
+            ],
+            "answer": 1,
+            "why_vi": "Nhận yêu cầu của lãnh đạo và hứa thời điểm gửi."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "数据",
+        "answers": [
+          "数据",
+          "shuju",
+          "shu ju"
+        ],
+        "display": "数据 (shùjù)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "今年的销售额比去年增长了百分之十五。",
+        "reading": "Jīnnián de xiāoshòu'é bǐ qùnián zēngzhǎng le bǎi fēn zhī shíwǔ.",
+        "vi": "Doanh số năm nay tăng 15% so với năm ngoái."
+      }
+    ]
+  },
+  {
+    "title": "Đàm phán với đối tác",
+    "objectives_vi": "Bảo vệ mức giá bằng 虽然…但是…, đưa điều kiện chiết khấu bằng 只要…就…, nhượng bộ có điều kiện và chốt thỏa thuận với đối tác.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "价格",
+        "reading": "jiàgé",
+        "meaning_vi": "giá cả",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个价格我们很难接受。",
+          "reading": "Zhège jiàgé wǒmen hěn nán jiēshòu.",
+          "vi": "Mức giá này chúng tôi khó chấp nhận."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "报价",
+        "reading": "bàojià",
+        "meaning_vi": "báo giá",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "我们下午把报价发给您。",
+          "reading": "Wǒmen xiàwǔ bǎ bàojià fā gěi nín.",
+          "vi": "Chiều nay chúng tôi gửi báo giá cho anh/chị."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "折扣",
+        "reading": "zhékòu",
+        "meaning_vi": "chiết khấu, giảm giá",
+        "pos": "danh từ",
+        "example": {
+          "text": "订单超过一千件，我们可以打九五折。",
+          "reading": "Dìngdān chāoguò yìqiān jiàn, wǒmen kěyǐ dǎ jiǔ wǔ zhé.",
+          "vi": "Đơn hàng trên một nghìn chiếc, chúng tôi có thể giảm 5%."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "合作",
+        "reading": "hézuò",
+        "meaning_vi": "hợp tác",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "希望我们能长期合作。",
+          "reading": "Xīwàng wǒmen néng chángqī hézuò.",
+          "vi": "Hy vọng chúng ta có thể hợp tác lâu dài."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "让步",
+        "reading": "ràngbù",
+        "meaning_vi": "nhượng bộ",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "在交货时间上，我们可以做一些让步。",
+          "reading": "Zài jiāohuò shíjiān shàng, wǒmen kěyǐ zuò yìxiē ràngbù.",
+          "vi": "Về thời gian giao hàng, chúng tôi có thể nhượng bộ một chút."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "付款",
+        "reading": "fùkuǎn",
+        "meaning_vi": "thanh toán, trả tiền",
+        "pos": "động từ",
+        "example": {
+          "text": "付款方式可以再商量。",
+          "reading": "Fùkuǎn fāngshì kěyǐ zài shāngliang.",
+          "vi": "Phương thức thanh toán có thể bàn thêm."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "让步",
+        "reading": "ràngbù",
+        "vi": "nhượng bộ — r uốn lưỡi, rung nhẹ như “r” tiếng Anh, không rung đầu lưỡi."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "价格",
+            "right": "giá cả"
+          },
+          {
+            "left": "报价",
+            "right": "báo giá"
+          },
+          {
+            "left": "折扣",
+            "right": "chiết khấu"
+          },
+          {
+            "left": "合作",
+            "right": "hợp tác"
+          },
+          {
+            "left": "让步",
+            "right": "nhượng bộ"
+          },
+          {
+            "left": "付款",
+            "right": "thanh toán"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "折扣",
+        "options": [
+          "thanh toán",
+          "báo giá",
+          "hợp tác",
+          "chiết khấu"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "这个价格我们很难接受。",
+        "options": [
+          "Chiều nay chúng tôi sẽ gửi báo giá.",
+          "Mức giá này đã bao gồm chiết khấu.",
+          "Mức giá này chúng tôi có thể chấp nhận.",
+          "Mức giá này chúng tôi khó chấp nhận."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "折",
+        "audio_text": "折",
+        "options": [
+          "zhē",
+          "zhé",
+          "zhě",
+          "zhè"
+        ],
+        "answer": 1,
+        "hint_vi": "Trong 折扣 / 打折, 折 đọc zhé thanh 2 (đi lên)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "虽然 … , 但是 / 不过 …",
+        "reading": "suīrán …, dànshì / búguò …",
+        "usage_vi": "“Tuy… nhưng…” — thừa nhận điểm bất lợi rồi nhấn mạnh lợi thế hoặc điều kiện của mình; rất hay dùng để giữ giá khi đàm phán.",
+        "examples": [
+          {
+            "text": "虽然我们的报价比较高，但是质量更有保证。",
+            "reading": "Suīrán wǒmen de bàojià bǐjiào gāo, dànshì zhìliàng gèng yǒu bǎozhèng.",
+            "vi": "Tuy báo giá của chúng tôi khá cao, nhưng chất lượng được bảo đảm hơn."
+          },
+          {
+            "text": "虽然我们不能再降价，但是可以免费送货。",
+            "reading": "Suīrán wǒmen bù néng zài jiàngjià, dànshì kěyǐ miǎnfèi sònghuò.",
+            "vi": "Tuy chúng tôi không thể giảm giá thêm, nhưng có thể giao hàng miễn phí."
+          },
+          {
+            "text": "虽然时间很紧，不过我们会按时交货。",
+            "reading": "Suīrán shíjiān hěn jǐn, búguò wǒmen huì ànshí jiāohuò.",
+            "vi": "Tuy thời gian gấp, nhưng chúng tôi sẽ giao hàng đúng hạn."
+          }
+        ],
+        "note_vi": "Không dùng 虽然 với 所以 hay 而且. Khi đàm phán, đặt điều bất lợi ở vế 虽然 và điều có lợi ở vế 但是 — người nghe sẽ nhớ vế sau."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "只要 … , 就 …",
+        "reading": "zhǐyào …, jiù …",
+        "usage_vi": "“Chỉ cần… thì…” — nêu điều kiện đủ để đối tác nhận ưu đãi. Cách nói chiết khấu: 九五折 = trả 95% (giảm 5%), 九折 = giảm 10%.",
+        "examples": [
+          {
+            "text": "只要订单超过一千件，我们就给九五折。",
+            "reading": "Zhǐyào dìngdān chāoguò yìqiān jiàn, wǒmen jiù gěi jiǔ wǔ zhé.",
+            "vi": "Chỉ cần đơn hàng trên một nghìn chiếc, chúng tôi giảm 5%."
+          },
+          {
+            "text": "只要你们能提前付款，价格还可以再谈。",
+            "reading": "Zhǐyào nǐmen néng tíqián fùkuǎn, jiàgé hái kěyǐ zài tán.",
+            "vi": "Chỉ cần quý công ty thanh toán trước, giá còn có thể thương lượng thêm."
+          },
+          {
+            "text": "只要质量没问题，我们就长期合作。",
+            "reading": "Zhǐyào zhìliàng méi wèntí, wǒmen jiù chángqī hézuò.",
+            "vi": "Chỉ cần chất lượng không có vấn đề, chúng tôi sẽ hợp tác lâu dài."
+          }
+        ],
+        "note_vi": "Đừng hiểu 九折 là giảm 90%: con số chỉ phần trăm khách PHẢI TRẢ. 只要…就 (điều kiện đủ) khác 只有…才 (điều kiện duy nhất)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "我们的报价比较高，但是质量更有保证。",
+        "vi": "Tuy báo giá của chúng tôi khá cao, nhưng chất lượng được bảo đảm hơn.",
+        "options": [
+          "因为",
+          "只要",
+          "虽然"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "只要订单超过一千件，我们",
+        "after": "给九五折。",
+        "vi": "Chỉ cần đơn hàng trên một nghìn chiếc, chúng tôi giảm 5%.",
+        "options": [
+          "就",
+          "才",
+          "还"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chỉ cần quý công ty thanh toán trước, giá còn có thể thương lượng thêm.",
+        "tokens": [
+          "价格",
+          "只要",
+          "提前付款，",
+          "你们",
+          "再谈。",
+          "还可以",
+          "能"
+        ],
+        "answer": [
+          1,
+          3,
+          6,
+          2,
+          0,
+          5,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Hy vọng chúng ta có thể hợp tác lâu dài.",
+        "tokens": [
+          "希望",
+          "能",
+          "合作。",
+          "我们",
+          "长期"
+        ],
+        "answer": [
+          0,
+          3,
+          1,
+          4,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Đàm phán giá với khách hàng",
+        "lines": [
+          {
+            "speaker": "Khách – Lý Minh",
+            "text": "你们的报价我们看了，单价一百二十元，比其他供应商高了不少。",
+            "reading": "Nǐmen de bàojià wǒmen kàn le, dānjià yìbǎi èrshí yuán, bǐ qítā gōngyìngshāng gāo le bù shǎo.",
+            "vi": "Báo giá của các bạn chúng tôi xem rồi, đơn giá 120 tệ, cao hơn khá nhiều so với nhà cung cấp khác."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "李经理，虽然我们的价格高一点，但是质量和售后服务都更好。",
+            "reading": "Lǐ jīnglǐ, suīrán wǒmen de jiàgé gāo yìdiǎn, dànshì zhìliàng hé shòuhòu fúwù dōu gèng hǎo.",
+            "vi": "Anh Lý, tuy giá bên em cao hơn một chút, nhưng chất lượng và dịch vụ hậu mãi đều tốt hơn."
+          },
+          {
+            "speaker": "Khách – Lý Minh",
+            "text": "这我们知道。不过这次订单量比较大，你们能不能给个折扣？",
+            "reading": "Zhè wǒmen zhīdào. Búguò zhè cì dìngdān liàng bǐjiào dà, nǐmen néng bu néng gěi ge zhékòu?",
+            "vi": "Cái đó chúng tôi biết. Nhưng lần này số lượng đặt khá lớn, các bạn có thể chiết khấu không?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "你们这次订多少件？",
+            "reading": "Nǐmen zhè cì dìng duōshao jiàn?",
+            "vi": "Lần này bên anh đặt bao nhiêu chiếc ạ?"
+          },
+          {
+            "speaker": "Khách – Lý Minh",
+            "text": "两千件。",
+            "reading": "Liǎngqiān jiàn.",
+            "vi": "Hai nghìn chiếc."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "只要订单超过一千五百件，我们就可以打九五折。",
+            "reading": "Zhǐyào dìngdān chāoguò yìqiān wǔbǎi jiàn, wǒmen jiù kěyǐ dǎ jiǔ wǔ zhé.",
+            "vi": "Chỉ cần đơn hàng trên 1.500 chiếc, bên em có thể giảm 5%."
+          },
+          {
+            "speaker": "Khách – Lý Minh",
+            "text": "九五折还是有点高。九折怎么样？",
+            "reading": "Jiǔ wǔ zhé háishi yǒudiǎn gāo. Jiǔ zhé zěnmeyàng?",
+            "vi": "Giảm 5% vẫn hơi cao. Giảm 10% thì sao?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "九折我们确实很难接受。不过如果你们能预付百分之三十的货款，我们可以打九二折。",
+            "reading": "Jiǔ zhé wǒmen quèshí hěn nán jiēshòu. Búguò rúguǒ nǐmen néng yùfù bǎi fēn zhī sānshí de huòkuǎn, wǒmen kěyǐ dǎ jiǔ èr zhé.",
+            "vi": "Giảm 10% thì bên em thực sự khó chấp nhận. Nhưng nếu bên anh trả trước 30% tiền hàng, bên em có thể giảm 8%."
+          },
+          {
+            "speaker": "Khách – Lý Minh",
+            "text": "好，我们双方都让一步。交货时间呢？",
+            "reading": "Hǎo, wǒmen shuāngfāng dōu ràng yí bù. Jiāohuò shíjiān ne?",
+            "vi": "Được, hai bên cùng nhường một bước. Còn thời gian giao hàng?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "下单以后三十天内交货。",
+            "reading": "Xiàdān yǐhòu sānshí tiān nèi jiāohuò.",
+            "vi": "Giao hàng trong vòng 30 ngày sau khi đặt hàng."
+          },
+          {
+            "speaker": "Khách – Lý Minh",
+            "text": "没问题。希望我们能长期合作。",
+            "reading": "Méi wèntí. Xīwàng wǒmen néng chángqī hézuò.",
+            "vi": "Không vấn đề gì. Hy vọng chúng ta hợp tác lâu dài."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao khách chê báo giá?",
+            "options": [
+              "Chất lượng không bằng nhà cung cấp khác",
+              "Cao hơn khá nhiều so với nhà cung cấp khác",
+              "Thời gian giao hàng quá lâu"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Mức chiết khấu cuối cùng là bao nhiêu và với điều kiện gì?",
+            "options": [
+              "Giảm 8% nếu trả trước 30% tiền hàng",
+              "Giảm 5% không kèm điều kiện",
+              "Giảm 10% nếu đặt trên 2.000 chiếc"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Hàng được giao khi nào?",
+            "options": [
+              "Trong 30 ngày sau khi đặt hàng",
+              "Trong 15 ngày sau khi thanh toán",
+              "Ngay trong tuần này"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách đòi giảm giá 20%. Công ty không thể giảm mức đó, nhưng bạn muốn giữ quan hệ và đưa ra phương án khác:",
+        "options": [
+          "这个折扣我们确实很难做到，不过我们可以免费提供安装服务。",
+          "价格不是我负责的，你找别人吧。",
+          "不行，你们太过分了。",
+          "好的，打八折没问题，再便宜一点也可以。"
+        ],
+        "answer": 0,
+        "explain_vi": "Từ chối mềm (确实很难做到) rồi đưa lợi ích thay thế (不过…) — giữ giá mà vẫn giữ khách."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Thương lượng điều kiện đơn hàng",
+        "role_vi": "Bạn là nhân viên kinh doanh bên bán; khách là trưởng phòng mua hàng Vương Phương",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Vương Phương",
+              "text": "你们的价格能不能再降一点？",
+              "reading": "Nǐmen de jiàgé néng bu néng zài jiàng yìdiǎn?",
+              "vi": "Giá của các bạn có thể giảm thêm chút nữa không?"
+            },
+            "options": [
+              "不能，这是最低价，您不买就算了。",
+              "王经理，这已经是我们的优惠价了。请问您这次大概订多少？",
+              "能，您说多少就多少。"
+            ],
+            "answer": 1,
+            "why_vi": "Giữ giá một cách lịch sự và hỏi số lượng để có cơ sở thương lượng."
+          },
+          {
+            "partner": {
+              "speaker": "Vương Phương",
+              "text": "大概三千件。",
+              "reading": "Dàgài sānqiān jiàn.",
+              "vi": "Khoảng ba nghìn chiếc."
+            },
+            "options": [
+              "只要超过三千件，我们就可以再给百分之三的折扣。",
+              "虽然三千件，所以没有折扣。",
+              "三千件太少了，我们不卖。"
+            ],
+            "answer": 0,
+            "why_vi": "Nhượng bộ có điều kiện bằng 只要…就…."
+          },
+          {
+            "partner": {
+              "speaker": "Vương Phương",
+              "text": "付款方式呢？我们希望货到以后再付款。",
+              "reading": "Fùkuǎn fāngshì ne? Wǒmen xīwàng huò dào yǐhòu zài fùkuǎn.",
+              "vi": "Còn phương thức thanh toán? Chúng tôi muốn nhận hàng rồi mới trả tiền."
+            },
+            "options": [
+              "不行，必须全部提前付款。",
+              "好的，你们不用付款。",
+              "我们一般要求预付百分之三十，剩下的货到以后付清，您看可以吗？"
+            ],
+            "answer": 2,
+            "why_vi": "Đưa phương án dung hòa và hỏi ý đối tác (您看可以吗)."
+          },
+          {
+            "partner": {
+              "speaker": "Vương Phương",
+              "text": "好吧，就这么定。",
+              "reading": "Hǎo ba, jiù zhème dìng.",
+              "vi": "Được rồi, quyết định vậy nhé."
+            },
+            "options": [
+              "太好了！请您把报价发给我。",
+              "好吧，那我们下次再谈价格。",
+              "太好了！我今天把正式报价发给您，期待我们的合作。"
+            ],
+            "answer": 2,
+            "why_vi": "Bên bán là người gửi báo giá chính thức; kết bằng lời mong hợp tác."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "折扣",
+        "answers": [
+          "折扣",
+          "zhekou",
+          "zhe kou"
+        ],
+        "display": "折扣 (zhékòu)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "虽然价格高一点，但是我们的质量更有保证。",
+        "reading": "Suīrán jiàgé gāo yìdiǎn, dànshì wǒmen de zhìliàng gèng yǒu bǎozhèng.",
+        "vi": "Tuy giá cao hơn một chút, nhưng chất lượng của chúng tôi được bảo đảm hơn."
+      }
+    ]
+  },
+  {
+    "title": "Xử lý khiếu nại của khách hàng",
+    "objectives_vi": "Tiếp nhận khiếu nại, xin lỗi trang trọng, xác minh, đưa giải pháp đổi hàng – bồi thường và cam kết theo dõi đến cùng.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "投诉",
+        "reading": "tóusù",
+        "meaning_vi": "khiếu nại",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "客户投诉我们发错了货。",
+          "reading": "Kèhù tóusù wǒmen fā cuò le huò.",
+          "vi": "Khách hàng khiếu nại chúng ta giao nhầm hàng."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "解决",
+        "reading": "jiějué",
+        "meaning_vi": "giải quyết",
+        "pos": "động từ",
+        "example": {
+          "text": "我们会尽快帮您解决这个问题。",
+          "reading": "Wǒmen huì jǐnkuài bāng nín jiějué zhège wèntí.",
+          "vi": "Chúng tôi sẽ giúp quý khách giải quyết vấn đề này sớm nhất."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "处理",
+        "reading": "chǔlǐ",
+        "meaning_vi": "xử lý",
+        "pos": "động từ",
+        "example": {
+          "text": "这件事由我负责处理。",
+          "reading": "Zhè jiàn shì yóu wǒ fùzé chǔlǐ.",
+          "vi": "Việc này do tôi phụ trách xử lý."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "道歉",
+        "reading": "dàoqiàn",
+        "meaning_vi": "xin lỗi (trang trọng)",
+        "pos": "động từ",
+        "example": {
+          "text": "我代表公司向您道歉。",
+          "reading": "Wǒ dàibiǎo gōngsī xiàng nín dàoqiàn.",
+          "vi": "Tôi thay mặt công ty xin lỗi quý khách."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "赔偿",
+        "reading": "péicháng",
+        "meaning_vi": "bồi thường",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "损失由我们负责赔偿。",
+          "reading": "Sǔnshī yóu wǒmen fùzé péicháng.",
+          "vi": "Thiệt hại sẽ do chúng tôi chịu trách nhiệm bồi thường."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "退换",
+        "reading": "tuìhuàn",
+        "meaning_vi": "đổi trả (hàng)",
+        "pos": "động từ",
+        "example": {
+          "text": "有质量问题的产品可以免费退换。",
+          "reading": "Yǒu zhìliàng wèntí de chǎnpǐn kěyǐ miǎnfèi tuìhuàn.",
+          "vi": "Sản phẩm có lỗi chất lượng được đổi trả miễn phí."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "处理",
+        "reading": "chǔlǐ",
+        "vi": "xử lý — hai thanh 3 liền nhau: chữ đầu đọc gần thanh 2 (chú lǐ), nhưng pinyin vẫn viết chǔlǐ."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "投诉",
+            "right": "khiếu nại"
+          },
+          {
+            "left": "解决",
+            "right": "giải quyết"
+          },
+          {
+            "left": "处理",
+            "right": "xử lý"
+          },
+          {
+            "left": "道歉",
+            "right": "xin lỗi"
+          },
+          {
+            "left": "赔偿",
+            "right": "bồi thường"
+          },
+          {
+            "left": "退换",
+            "right": "đổi trả"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "投诉",
+        "options": [
+          "bồi thường",
+          "đổi trả",
+          "khiếu nại",
+          "xin lỗi"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "给您带来不便，我们深表歉意。",
+        "options": [
+          "Quý khách có thể đổi trả miễn phí.",
+          "Chúng tôi sẽ bồi thường toàn bộ thiệt hại cho quý khách.",
+          "Cảm ơn quý khách đã góp ý cho chúng tôi.",
+          "Chúng tôi thành thật xin lỗi vì đã gây bất tiện cho quý khách."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "诉",
+        "audio_text": "诉",
+        "options": [
+          "sū",
+          "sú",
+          "sǔ",
+          "sù"
+        ],
+        "answer": 3,
+        "hint_vi": "诉 sù thanh 4 rơi mạnh; s đầu lưỡi thẳng, không uốn như sh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "一旦 … , (chủ ngữ) 就 …",
+        "reading": "yídàn …, … jiù …",
+        "usage_vi": "“Một khi… thì…” — nói điều sẽ làm ngay khi một tình huống xảy ra; dùng để cam kết với khách.",
+        "examples": [
+          {
+            "text": "一旦发现质量问题，我们就立即为您更换。",
+            "reading": "Yídàn fāxiàn zhìliàng wèntí, wǒmen jiù lìjí wèi nín gēnghuàn.",
+            "vi": "Một khi phát hiện lỗi chất lượng, chúng tôi sẽ lập tức đổi cho quý khách."
+          },
+          {
+            "text": "一旦确认是我们的责任，我们就全额赔偿。",
+            "reading": "Yídàn quèrèn shì wǒmen de zérèn, wǒmen jiù quán'é péicháng.",
+            "vi": "Một khi xác nhận là trách nhiệm của chúng tôi, chúng tôi sẽ bồi thường toàn bộ."
+          },
+          {
+            "text": "一旦有新的进展，我会马上通知您。",
+            "reading": "Yídàn yǒu xīn de jìnzhǎn, wǒ huì mǎshàng tōngzhī nín.",
+            "vi": "Một khi có tiến triển mới, tôi sẽ báo ngay cho quý khách."
+          }
+        ],
+        "note_vi": "一旦 đọc yídàn (一 trước thanh 4 đổi thành thanh 2). 一旦 thường nói về tình huống chưa chắc xảy ra, khác 如果 ở sắc thái “ngay khi”."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Xin lỗi & cam kết trang trọng: 给您带来不便，深表歉意 / 由…负责",
+        "reading": "gěi nín dàilái búbiàn, shēn biǎo qiànyì / yóu … fùzé",
+        "usage_vi": "Những câu cố định khi làm việc với khách đang không hài lòng: xin lỗi trang trọng, nói rõ ai chịu trách nhiệm và hạn trả lời.",
+        "examples": [
+          {
+            "text": "给您带来不便，我们深表歉意。",
+            "reading": "Gěi nín dàilái búbiàn, wǒmen shēn biǎo qiànyì.",
+            "vi": "Chúng tôi thành thật xin lỗi vì đã gây bất tiện cho quý khách."
+          },
+          {
+            "text": "这件事由我负责处理，请您放心。",
+            "reading": "Zhè jiàn shì yóu wǒ fùzé chǔlǐ, qǐng nín fàngxīn.",
+            "vi": "Việc này do tôi phụ trách xử lý, xin quý khách yên tâm."
+          },
+          {
+            "text": "我们会在三个工作日内给您答复。",
+            "reading": "Wǒmen huì zài sān ge gōngzuòrì nèi gěi nín dáfù.",
+            "vi": "Chúng tôi sẽ trả lời quý khách trong vòng ba ngày làm việc."
+          }
+        ],
+        "note_vi": "Đừng đổ lỗi ngay (“这不是我们的问题”). Thứ tự chuẩn: xin lỗi – hỏi rõ tình hình – xác minh – đưa giải pháp – hẹn thời hạn."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "发现质量问题，我们就立即为您更换。",
+        "vi": "Một khi phát hiện lỗi chất lượng, chúng tôi sẽ lập tức đổi cho quý khách.",
+        "options": [
+          "不仅",
+          "一旦",
+          "虽然"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "这件事",
+        "after": "我负责处理，请您放心。",
+        "vi": "Việc này do tôi phụ trách xử lý, xin quý khách yên tâm.",
+        "options": [
+          "把",
+          "被",
+          "由"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi thành thật xin lỗi vì đã gây bất tiện cho quý khách.",
+        "tokens": [
+          "我们",
+          "不便，",
+          "带来",
+          "歉意。",
+          "给您",
+          "深表"
+        ],
+        "answer": [
+          4,
+          2,
+          1,
+          0,
+          5,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi thay mặt công ty xin lỗi quý khách.",
+        "tokens": [
+          "向您",
+          "代表",
+          "道歉。",
+          "公司",
+          "我"
+        ],
+        "answer": [
+          4,
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Khách hàng khiếu nại giao hàng chậm và nhầm mẫu",
+        "lines": [
+          {
+            "speaker": "Khách – Lưu Cường",
+            "text": "你好，我是星辰贸易公司的刘强。我要投诉。",
+            "reading": "Nǐ hǎo, wǒ shì Xīngchén Màoyì Gōngsī de Liú Qiáng. Wǒ yào tóusù.",
+            "vi": "Chào cô, tôi là Lưu Cường ở công ty thương mại Tinh Thần. Tôi muốn khiếu nại."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "刘先生您好，我是客服部的阮兰。请问发生了什么问题？",
+            "reading": "Liú xiānsheng nín hǎo, wǒ shì kèfúbù de Ruǎn Lán. Qǐngwèn fāshēng le shénme wèntí?",
+            "vi": "Chào anh Lưu, tôi là Nguyễn Lan ở phòng chăm sóc khách hàng. Xin hỏi đã xảy ra vấn đề gì ạ?"
+          },
+          {
+            "speaker": "Khách – Lưu Cường",
+            "text": "我们上周订的打印机昨天才到，比约定的时间晚了五天，而且型号也发错了！",
+            "reading": "Wǒmen shàng zhōu dìng de dǎyìnjī zuótiān cái dào, bǐ yuēdìng de shíjiān wǎn le wǔ tiān, érqiě xínghào yě fā cuò le!",
+            "vi": "Máy in chúng tôi đặt tuần trước hôm qua mới tới, chậm năm ngày so với thỏa thuận, mà còn giao nhầm mẫu nữa!"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "真的非常抱歉，给您带来不便，我们深表歉意。请问您的订单号是多少？",
+            "reading": "Zhēn de fēicháng bàoqiàn, gěi nín dàilái búbiàn, wǒmen shēn biǎo qiànyì. Qǐngwèn nín de dìngdān hào shì duōshao?",
+            "vi": "Thật sự rất xin lỗi anh, chúng tôi thành thật xin lỗi vì sự bất tiện này. Xin cho biết mã đơn hàng của anh ạ?"
+          },
+          {
+            "speaker": "Khách – Lưu Cường",
+            "text": "六八三五二。",
+            "reading": "Liù bā sān wǔ èr.",
+            "vi": "Sáu tám ba năm hai."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我查到了，确实是我们仓库发错了型号。",
+            "reading": "Wǒ chá dào le, quèshí shì wǒmen cāngkù fā cuò le xínghào.",
+            "vi": "Tôi tra được rồi, đúng là kho của chúng tôi giao nhầm mẫu."
+          },
+          {
+            "speaker": "Khách – Lưu Cường",
+            "text": "我们下周就要用，你们打算怎么解决？",
+            "reading": "Wǒmen xià zhōu jiù yào yòng, nǐmen dǎsuàn zěnme jiějué?",
+            "vi": "Tuần sau chúng tôi phải dùng rồi, các cô định giải quyết thế nào?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我们明天就安排给您换货，运费由我们负责。",
+            "reading": "Wǒmen míngtiān jiù ānpái gěi nín huànhuò, yùnfèi yóu wǒmen fùzé.",
+            "vi": "Ngày mai chúng tôi sắp xếp đổi hàng cho anh, phí vận chuyển do chúng tôi chịu."
+          },
+          {
+            "speaker": "Khách – Lưu Cường",
+            "text": "那晚到的五天给我们造成的损失呢？",
+            "reading": "Nà wǎn dào de wǔ tiān gěi wǒmen zàochéng de sǔnshī ne?",
+            "vi": "Thế còn thiệt hại do năm ngày giao chậm gây ra cho chúng tôi?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我理解您的心情。我会向经理申请，给您这次订单百分之五的补偿，今天下班前给您答复。",
+            "reading": "Wǒ lǐjiě nín de xīnqíng. Wǒ huì xiàng jīnglǐ shēnqǐng, gěi nín zhè cì dìngdān bǎi fēn zhī wǔ de bǔcháng, jīntiān xiàbān qián gěi nín dáfù.",
+            "vi": "Tôi hiểu cảm giác của anh. Tôi sẽ đề xuất với trưởng phòng bồi hoàn cho anh 5% giá trị đơn hàng này, trước giờ tan làm hôm nay sẽ trả lời anh."
+          },
+          {
+            "speaker": "Khách – Lưu Cường",
+            "text": "好吧，希望你们以后注意。",
+            "reading": "Hǎo ba, xīwàng nǐmen yǐhòu zhùyì.",
+            "vi": "Thôi được, mong các cô sau này chú ý."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách khiếu nại điều gì?",
+            "options": [
+              "Giao chậm năm ngày và giao nhầm mẫu",
+              "Hóa đơn ghi sai số tiền",
+              "Máy in bị hỏng khi mở hộp"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Giải pháp đổi hàng là gì?",
+            "options": [
+              "Ngày mai đổi hàng, công ty chịu phí vận chuyển",
+              "Khách tự gửi trả hàng rồi chờ hoàn tiền",
+              "Tuần sau mới đổi, khách chịu phí vận chuyển"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Về thiệt hại do giao chậm, Lan hứa gì?",
+            "options": [
+              "Giảm 5% cho đơn hàng lần sau",
+              "Hoàn lại toàn bộ tiền hàng ngay lập tức",
+              "Xin trưởng phòng bồi hoàn 5%, trả lời trước giờ tan làm hôm nay"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một khách hàng gọi đến rất tức giận vì hàng bị hỏng. Câu bạn nên nói đầu tiên là:",
+        "options": [
+          "我不负责这个，您打别的电话吧。",
+          "这不是我们的问题，是快递公司的问题。",
+          "非常抱歉，我理解您的心情。请您告诉我具体情况，我马上帮您处理。",
+          "您别生气，生气也没用。"
+        ],
+        "answer": 2,
+        "explain_vi": "Xoa dịu khách trước: xin lỗi, thể hiện thấu hiểu, hỏi rõ tình hình và cam kết xử lý."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Khách phản ánh máy in bị kẹt giấy",
+        "role_vi": "Bạn là nhân viên chăm sóc khách hàng",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "你们的产品才用了一个星期就坏了！",
+              "reading": "Nǐmen de chǎnpǐn cái yòng le yí ge xīngqī jiù huài le!",
+              "vi": "Sản phẩm của các bạn mới dùng một tuần đã hỏng!"
+            },
+            "options": [
+              "一个星期就坏了，是您用错了吧？",
+              "非常抱歉！请问是哪个产品？出现了什么问题？",
+              "不可能，我们的产品质量很好。"
+            ],
+            "answer": 1,
+            "why_vi": "Xin lỗi trước, rồi hỏi thông tin cụ thể — không phủ nhận hay đổ lỗi cho khách."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "打印机，一打印就卡纸。",
+              "reading": "Dǎyìnjī, yì dǎyìn jiù kǎ zhǐ.",
+              "vi": "Máy in, cứ in là kẹt giấy."
+            },
+            "options": [
+              "明白了。一旦确认是质量问题，我们就免费给您换新的。",
+              "明白了。您自己修一下吧。",
+              "明白了。卡纸很正常，您再试试吧。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa cam kết rõ ràng bằng 一旦…就…."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "要等多久？我们急着用。",
+              "reading": "Yào děng duō jiǔ? Wǒmen jízhe yòng.",
+              "vi": "Phải đợi bao lâu? Chúng tôi đang cần dùng gấp."
+            },
+            "options": [
+              "我们明天上午派技术人员上门检查，最晚后天给您换好。",
+              "大概一个月吧，我们很忙。",
+              "不知道，您等通知吧。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa mốc thời gian cụ thể, nhanh."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "好吧，希望你们说到做到。",
+              "reading": "Hǎo ba, xīwàng nǐmen shuō dào zuò dào.",
+              "vi": "Thôi được, mong các bạn nói được làm được."
+            },
+            "options": [
+              "请您放心，这件事由我负责跟进，有进展我会第一时间通知您。",
+              "放心吧，我们说了就算了。",
+              "好的，您还有其他投诉吗？"
+            ],
+            "answer": 0,
+            "why_vi": "Nhận trách nhiệm theo dõi (由我负责跟进) và hứa cập nhật."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "投诉",
+        "answers": [
+          "投诉",
+          "tousu",
+          "tou su"
+        ],
+        "display": "投诉 (tóusù)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "给您带来不便，我们深表歉意。",
+        "reading": "Gěi nín dàilái búbiàn, wǒmen shēn biǎo qiànyì.",
+        "vi": "Chúng tôi thành thật xin lỗi vì đã gây bất tiện cho quý khách."
+      }
+    ]
+  },
+  {
+    "title": "Góp ý & phản hồi trong nhóm",
+    "objectives_vi": "Khen – góp ý – gợi ý cải thiện một cách gián tiếp (如果…就更好了, 是不是可以…), đề xuất cách làm tốt hơn bằng 与其…不如… và tiếp nhận phản hồi.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "反馈",
+        "reading": "fǎnkuì",
+        "meaning_vi": "phản hồi, góp ý",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "谢谢你的反馈，我会认真考虑。",
+          "reading": "Xièxie nǐ de fǎnkuì, wǒ huì rènzhēn kǎolǜ.",
+          "vi": "Cảm ơn phản hồi của bạn, tôi sẽ cân nhắc nghiêm túc."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "改进",
+        "reading": "gǎijìn",
+        "meaning_vi": "cải tiến, cải thiện",
+        "pos": "động từ",
+        "example": {
+          "text": "这个流程还有需要改进的地方。",
+          "reading": "Zhège liúchéng hái yǒu xūyào gǎijìn de dìfang.",
+          "vi": "Quy trình này vẫn còn chỗ cần cải thiện."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "优点",
+        "reading": "yōudiǎn",
+        "meaning_vi": "ưu điểm",
+        "pos": "danh từ",
+        "example": {
+          "text": "这份方案的优点是成本低。",
+          "reading": "Zhè fèn fāng'àn de yōudiǎn shì chéngběn dī.",
+          "vi": "Ưu điểm của phương án này là chi phí thấp."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "不足",
+        "reading": "bùzú",
+        "meaning_vi": "thiếu sót, điểm chưa tốt",
+        "pos": "danh từ / tính từ",
+        "example": {
+          "text": "报告的不足之处是数据不够详细。",
+          "reading": "Bàogào de bùzú zhī chù shì shùjù bú gòu xiángxì.",
+          "vi": "Thiếu sót của báo cáo là số liệu chưa đủ chi tiết."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "效率",
+        "reading": "xiàolǜ",
+        "meaning_vi": "hiệu suất, năng suất",
+        "pos": "danh từ",
+        "example": {
+          "text": "用这个软件可以提高工作效率。",
+          "reading": "Yòng zhège ruǎnjiàn kěyǐ tígāo gōngzuò xiàolǜ.",
+          "vi": "Dùng phần mềm này có thể nâng cao hiệu suất làm việc."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "配合",
+        "reading": "pèihé",
+        "meaning_vi": "phối hợp",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "感谢大家的配合。",
+          "reading": "Gǎnxiè dàjiā de pèihé.",
+          "vi": "Cảm ơn mọi người đã phối hợp."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "效率",
+        "reading": "xiàolǜ",
+        "vi": "hiệu suất — lǜ có nguyên âm ü: tròn môi như “u” nhưng lưỡi đặt như “i”."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "反馈",
+            "right": "phản hồi"
+          },
+          {
+            "left": "改进",
+            "right": "cải thiện"
+          },
+          {
+            "left": "优点",
+            "right": "ưu điểm"
+          },
+          {
+            "left": "不足",
+            "right": "thiếu sót"
+          },
+          {
+            "left": "效率",
+            "right": "hiệu suất"
+          },
+          {
+            "left": "配合",
+            "right": "phối hợp"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "不足",
+        "options": [
+          "thiếu sót",
+          "phối hợp",
+          "ưu điểm",
+          "phản hồi"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "你的报告写得很好，如果数据再详细一点就更好了。",
+        "options": [
+          "Báo cáo của bạn viết chưa tốt, số liệu sai nhiều.",
+          "Báo cáo của bạn rất chi tiết, không cần sửa gì.",
+          "Nếu có thời gian, bạn viết thêm một báo cáo nữa nhé.",
+          "Báo cáo của bạn viết rất tốt, nếu số liệu chi tiết hơn một chút thì càng tốt."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "改",
+        "audio_text": "改",
+        "options": [
+          "gāi",
+          "gái",
+          "gǎi",
+          "gài"
+        ],
+        "answer": 2,
+        "hint_vi": "改 gǎi thanh 3: hạ thấp rồi lên. 改进 gǎijìn: thanh 3 + thanh 4, chữ đầu chỉ cần đọc thấp."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Góp ý gián tiếp: 如果…就更好了 / 是不是可以… / 可以考虑…",
+        "reading": "rúguǒ … jiù gèng hǎo le / shì bu shì kěyǐ … / kěyǐ kǎolǜ …",
+        "usage_vi": "Trong nhóm làm việc ở Trung Quốc, góp ý thường theo kiểu “khen – góp ý – gợi ý”, dùng câu gián tiếp để giữ thể diện cho người nghe.",
+        "examples": [
+          {
+            "text": "如果数据再详细一点，就更好了。",
+            "reading": "Rúguǒ shùjù zài xiángxì yìdiǎn, jiù gèng hǎo le.",
+            "vi": "Nếu số liệu chi tiết hơn một chút thì càng tốt."
+          },
+          {
+            "text": "你是不是可以先跟客户确认一下？",
+            "reading": "Nǐ shì bu shì kěyǐ xiān gēn kèhù quèrèn yíxià?",
+            "vi": "Hay là bạn xác nhận với khách hàng trước xem sao?"
+          },
+          {
+            "text": "我们可以考虑换一种方式，既省时间又省钱。",
+            "reading": "Wǒmen kěyǐ kǎolǜ huàn yì zhǒng fāngshì, jì shěng shíjiān yòu shěng qián.",
+            "vi": "Chúng ta có thể cân nhắc đổi cách làm, vừa tiết kiệm thời gian vừa tiết kiệm tiền."
+          }
+        ],
+        "note_vi": "Tránh nói thẳng 你错了 / 你这样不行, nhất là trước mặt người khác. 既…又… = vừa… vừa…, hai vế cùng chiều."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "与其 A，不如 B",
+        "reading": "yǔqí A, bùrú B",
+        "usage_vi": "“Thay vì A, chi bằng B” — so sánh hai cách làm và đề xuất cách B tốt hơn.",
+        "examples": [
+          {
+            "text": "与其每天开会，不如用共享表格更新进度。",
+            "reading": "Yǔqí měi tiān kāihuì, bùrú yòng gòngxiǎng biǎogé gēngxīn jìndù.",
+            "vi": "Thay vì ngày nào cũng họp, chi bằng cập nhật tiến độ bằng bảng tính dùng chung."
+          },
+          {
+            "text": "与其等客户投诉，不如我们主动联系他们。",
+            "reading": "Yǔqí děng kèhù tóusù, bùrú wǒmen zhǔdòng liánxì tāmen.",
+            "vi": "Thay vì đợi khách khiếu nại, chi bằng chúng ta chủ động liên hệ họ."
+          },
+          {
+            "text": "与其一个人加班，不如大家分工合作。",
+            "reading": "Yǔqí yí ge rén jiābān, bùrú dàjiā fēngōng hézuò.",
+            "vi": "Thay vì một người tăng ca, chi bằng mọi người chia việc cùng làm."
+          }
+        ],
+        "note_vi": "Vế sau 不如 là phương án người nói ủng hộ. Không ghép 与其 với 但是 hay 而且."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "如果数据再详细一点，",
+        "after": "更好了。",
+        "vi": "Nếu số liệu chi tiết hơn một chút thì càng tốt.",
+        "options": [
+          "才",
+          "就",
+          "也"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "每天开会，不如用共享表格更新进度。",
+        "vi": "Thay vì ngày nào cũng họp, chi bằng cập nhật tiến độ bằng bảng tính dùng chung.",
+        "options": [
+          "与其",
+          "虽然",
+          "只要"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hay là bạn xác nhận với khách hàng trước xem sao?",
+        "tokens": [
+          "确认一下？",
+          "是不是",
+          "你",
+          "跟客户",
+          "可以",
+          "先"
+        ],
+        "answer": [
+          2,
+          1,
+          4,
+          5,
+          3,
+          0
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Thay vì đợi khách khiếu nại, chi bằng chúng ta chủ động liên hệ họ.",
+        "tokens": [
+          "主动",
+          "等客户投诉，",
+          "我们",
+          "与其",
+          "联系他们。",
+          "不如"
+        ],
+        "answer": [
+          3,
+          1,
+          5,
+          2,
+          0,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Trưởng phòng góp ý báo cáo",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "刘洋，你的市场分析报告我看了，有几点反馈想跟你聊聊。",
+            "reading": "Liú Yáng, nǐ de shìchǎng fēnxī bàogào wǒ kàn le, yǒu jǐ diǎn fǎnkuì xiǎng gēn nǐ liáoliao.",
+            "vi": "Dương, báo cáo phân tích thị trường của em anh đọc rồi, có vài góp ý muốn trao đổi với em."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "好的，张经理，您请说。",
+            "reading": "Hǎo de, Zhāng jīnglǐ, nín qǐng shuō.",
+            "vi": "Vâng, anh cứ nói ạ."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "首先，报告的优点很明显：结构清楚，结论也很有说服力。",
+            "reading": "Shǒuxiān, bàogào de yōudiǎn hěn míngxiǎn: jiégòu qīngchu, jiélùn yě hěn yǒu shuōfúlì.",
+            "vi": "Trước hết, ưu điểm của báo cáo rất rõ: bố cục mạch lạc, kết luận cũng rất thuyết phục."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "谢谢您！",
+            "reading": "Xièxie nín!",
+            "vi": "Em cảm ơn anh!"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "不足的地方是，有些数据没有标明来源。如果能把来源写清楚，就更有说服力了。",
+            "reading": "Bùzú de dìfang shì, yǒuxiē shùjù méiyǒu biāomíng láiyuán. Rúguǒ néng bǎ láiyuán xiě qīngchu, jiù gèng yǒu shuōfúlì le.",
+            "vi": "Điểm chưa tốt là một số số liệu chưa ghi rõ nguồn. Nếu ghi rõ nguồn thì sẽ thuyết phục hơn nữa."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "明白了，我今天就补上。",
+            "reading": "Míngbai le, wǒ jīntiān jiù bǔ shàng.",
+            "vi": "Em hiểu rồi, hôm nay em bổ sung luôn."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "还有，这次报告比截止日期晚交了两天，影响了大家的进度。",
+            "reading": "Hái yǒu, zhè cì bàogào bǐ jiézhǐ rìqī wǎn jiāo le liǎng tiān, yǐngxiǎng le dàjiā de jìndù.",
+            "vi": "Ngoài ra, lần này báo cáo nộp trễ hai ngày so với hạn chót, ảnh hưởng đến tiến độ của mọi người."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "对不起，数据分析都是我一个人做的，时间不太够。",
+            "reading": "Duìbuqǐ, shùjù fēnxī dōu shì wǒ yí ge rén zuò de, shíjiān bú tài gòu.",
+            "vi": "Em xin lỗi, phần phân tích số liệu một mình em làm nên không đủ thời gian."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "以后遇到这种情况，与其一个人加班，不如早点告诉我，我们可以调整分工。",
+            "reading": "Yǐhòu yùdào zhè zhǒng qíngkuàng, yǔqí yí ge rén jiābān, bùrú zǎo diǎn gàosu wǒ, wǒmen kěyǐ tiáozhěng fēngōng.",
+            "vi": "Sau này gặp trường hợp như vậy, thay vì một mình tăng ca, chi bằng báo anh sớm, mình có thể điều chỉnh phân công."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "好的，谢谢您的反馈，我会注意改进。",
+            "reading": "Hǎo de, xièxie nín de fǎnkuì, wǒ huì zhùyì gǎijìn.",
+            "vi": "Vâng, cảm ơn góp ý của anh, em sẽ chú ý cải thiện."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Trưởng phòng khen báo cáo ở điểm nào?",
+            "options": [
+              "Số liệu rất chi tiết, có nguồn rõ ràng",
+              "Nộp sớm hơn hạn chót",
+              "Bố cục mạch lạc, kết luận thuyết phục"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Những thiếu sót được nêu là gì?",
+            "options": [
+              "Viết quá dài và nhiều lỗi chính tả",
+              "Kết luận sai và thiếu biểu đồ",
+              "Chưa ghi nguồn số liệu và nộp trễ hai ngày"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Trưởng phòng khuyên Lưu Dương điều gì?",
+            "options": [
+              "Báo sớm để điều chỉnh phân công thay vì tăng ca một mình",
+              "Nhờ khách hàng cung cấp số liệu",
+              "Tăng ca nhiều hơn để kịp hạn"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp nhờ bạn góp ý bộ slide thuyết trình. Slide đẹp nhưng mỗi trang quá nhiều chữ. Bạn nói:",
+        "options": [
+          "很好，没有问题，你直接用吧。",
+          "你的幻灯片不如我的好。",
+          "你的幻灯片字太多了，这样不行。",
+          "你的幻灯片做得很漂亮，不过每页的字有点多，是不是可以再精简一下？"
+        ],
+        "answer": 3,
+        "explain_vi": "Khen trước, nêu vấn đề cụ thể, rồi gợi ý cải thiện bằng 是不是可以… — vừa thẳng thắn vừa giữ thể diện."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Góp ý cho thành viên mới",
+        "role_vi": "Bạn là trưởng nhóm; Trần Tĩnh là thành viên mới nhờ bạn xem phương án gửi khách",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "组长，这是我写的客户方案，您帮我看看有什么问题。",
+              "reading": "Zǔzhǎng, zhè shì wǒ xiě de kèhù fāng'àn, nín bāng wǒ kànkan yǒu shénme wèntí.",
+              "vi": "Trưởng nhóm ơi, đây là phương án cho khách em viết, anh/chị xem giúp em có vấn đề gì không."
+            },
+            "options": [
+              "好的，没问题，你直接发给客户吧。",
+              "好的。整体思路很清楚，优点是成本算得很细。",
+              "好的。问题很多，你重新写吧。"
+            ],
+            "answer": 1,
+            "why_vi": "Đọc kỹ và mở đầu bằng điểm mạnh cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "有什么需要改进的地方吗？",
+              "reading": "Yǒu shénme xūyào gǎijìn de dìfang ma?",
+              "vi": "Có chỗ nào cần cải thiện không ạ?"
+            },
+            "options": [
+              "有一点：交货时间写得不够具体，如果能写清楚日期就更好了。",
+              "没有，你的方案比我的好多了。",
+              "有一点：你这个人做事不认真。"
+            ],
+            "answer": 0,
+            "why_vi": "Góp ý vào công việc, cụ thể và có hướng sửa — không nhận xét con người."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "好的，我改一下。可是我还不太清楚工厂的生产时间。",
+              "reading": "Hǎo de, wǒ gǎi yíxià. Kěshì wǒ hái bú tài qīngchu gōngchǎng de shēngchǎn shíjiān.",
+              "vi": "Vâng, em sửa ạ. Nhưng em chưa rõ thời gian sản xuất của nhà máy."
+            },
+            "options": [
+              "与其自己猜，不如直接问一下生产部的王经理，他最清楚。",
+              "那就不写了，客户不会看的。",
+              "那你随便写一个日期吧。"
+            ],
+            "answer": 0,
+            "why_vi": "Chỉ cách làm đúng bằng 与其…不如…."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "明白了，谢谢您的反馈！",
+              "reading": "Míngbai le, xièxie nín de fǎnkuì!",
+              "vi": "Em hiểu rồi, cảm ơn góp ý của anh/chị!"
+            },
+            "options": [
+              "不客气，改好以后发给我，我们再一起看看。",
+              "不客气，以后不要问我了。",
+              "不客气，改不好也没关系。"
+            ],
+            "answer": 0,
+            "why_vi": "Động viên và hẹn cùng xem lại — vai trò hỗ trợ của trưởng nhóm."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "反馈",
+        "answers": [
+          "反馈",
+          "fankui",
+          "fan kui"
+        ],
+        "display": "反馈 (fǎnkuì)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "如果数据再详细一点，就更好了。",
+        "reading": "Rúguǒ shùjù zài xiángxì yìdiǎn, jiù gèng hǎo le.",
+        "vi": "Nếu số liệu chi tiết hơn một chút thì càng tốt."
+      }
+    ]
+  }
+]

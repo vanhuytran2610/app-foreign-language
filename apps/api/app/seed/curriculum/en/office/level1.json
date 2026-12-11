@@ -1,0 +1,1598 @@
+[
+  {
+    "title": "Chào hỏi & giới thiệu ở nơi làm việc",
+    "objectives_vi": "Chào đồng nghiệp mới, tự giới thiệu, giới thiệu người khác và nói mình làm ở bộ phận nào, cho công ty nào.",
+    "est_minutes": 10,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "colleague",
+        "reading": "/ˈkɑːliːɡ/",
+        "meaning_vi": "đồng nghiệp",
+        "pos": "danh từ",
+        "example": {
+          "text": "This is my colleague, David.",
+          "vi": "Đây là đồng nghiệp của tôi, David."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "team",
+        "reading": "/tiːm/",
+        "meaning_vi": "nhóm, đội",
+        "pos": "danh từ",
+        "example": {
+          "text": "Welcome to the team!",
+          "vi": "Chào mừng bạn đến với nhóm!"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "introduce",
+        "reading": "/ˌɪntrəˈduːs/",
+        "meaning_vi": "giới thiệu",
+        "pos": "động từ",
+        "example": {
+          "text": "Let me introduce myself. I'm Linh.",
+          "vi": "Để tôi tự giới thiệu. Tôi là Linh."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "first day",
+        "reading": "/ˌfɜːrst ˈdeɪ/",
+        "meaning_vi": "ngày đầu tiên đi làm",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "It's my first day here.",
+          "vi": "Hôm nay là ngày đầu tiên tôi làm ở đây."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "work for",
+        "reading": "/ˈwɜːrk fɔːr/",
+        "meaning_vi": "làm việc cho (công ty nào)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "I work for Green Leaf Trading.",
+          "vi": "Tôi làm việc cho công ty Green Leaf Trading."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "Nice to meet you.",
+        "reading": "/ˌnaɪs tə ˈmiːt juː/",
+        "meaning_vi": "Rất vui được gặp bạn.",
+        "pos": "cụm từ giao tiếp",
+        "example": {
+          "text": "Hi, I'm Minh. Nice to meet you.",
+          "vi": "Chào bạn, tôi là Minh. Rất vui được gặp bạn."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "colleague",
+        "reading": "/ˈkɑːliːɡ/",
+        "vi": "đồng nghiệp (nhấn âm đầu, không đọc là 'cô-lí-gơ')"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "colleague",
+            "right": "đồng nghiệp"
+          },
+          {
+            "left": "team",
+            "right": "nhóm"
+          },
+          {
+            "left": "introduce",
+            "right": "giới thiệu"
+          },
+          {
+            "left": "first day",
+            "right": "ngày đầu đi làm"
+          },
+          {
+            "left": "work for",
+            "right": "làm việc cho"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Welcome to the team!",
+        "options": [
+          "Rất vui được gặp bạn.",
+          "Hôm nay là ngày đầu tiên của tôi.",
+          "Chào mừng bạn đến với nhóm!",
+          "Đây là đồng nghiệp của tôi."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "team",
+        "options": [
+          "Tim",
+          "team",
+          "teen"
+        ],
+        "answer": 1,
+        "hint_vi": "team /tiːm/ có âm i dài và kết thúc bằng /m/ (khép môi); Tim /tɪm/ có âm i ngắn; teen /tiːn/ kết thúc bằng /n/ (lưỡi chạm lợi trên)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "This is + tên. He's / She's + …",
+        "usage_vi": "Dùng 'This is…' để giới thiệu một người đang ở cạnh mình với người khác.",
+        "examples": [
+          {
+            "text": "This is Emma. She's our new designer.",
+            "vi": "Đây là Emma. Cô ấy là nhà thiết kế mới của chúng ta."
+          },
+          {
+            "text": "Emma, this is David. He works in Sales.",
+            "vi": "Emma, đây là David. Anh ấy làm ở phòng Kinh doanh."
+          },
+          {
+            "text": "This is my manager, Mr. Brown.",
+            "vi": "Đây là quản lý của tôi, ông Brown."
+          }
+        ],
+        "note_vi": "Người Việt hay nói 'He is David' hoặc 'Here is David' khi giới thiệu. Trong tiếng Anh, giới thiệu người khác luôn dùng 'This is…'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "I'm + tên. I work in + bộ phận / I work for + công ty",
+        "usage_vi": "Tự giới thiệu: tên, bộ phận và công ty. 'in' đi với phòng ban, 'for' đi với công ty.",
+        "examples": [
+          {
+            "text": "I'm Linh. I work in Marketing.",
+            "vi": "Tôi là Linh. Tôi làm ở phòng Marketing."
+          },
+          {
+            "text": "I work for Blue Sky Logistics.",
+            "vi": "Tôi làm việc cho công ty Blue Sky Logistics."
+          },
+          {
+            "text": "I'm new here.",
+            "vi": "Tôi là người mới ở đây."
+          }
+        ],
+        "note_vi": "Đừng bỏ động từ 'be': nói 'I'm new here', không nói 'I new here'. Tên phòng ban thường viết hoa: Sales, Marketing."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Emma,",
+        "after": "is David. He works in Sales.",
+        "vi": "Emma, đây là David. Anh ấy làm ở phòng Kinh doanh.",
+        "options": [
+          "he",
+          "this",
+          "it"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "I work",
+        "after": "Marketing.",
+        "vi": "Tôi làm ở phòng Marketing.",
+        "options": [
+          "on",
+          "to",
+          "in",
+          "of"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Để tôi tự giới thiệu.",
+        "tokens": [
+          "introduce",
+          "Let",
+          "myself.",
+          "me"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Chào mừng bạn đến với nhóm của chúng tôi!",
+        "tokens": [
+          "team!",
+          "to",
+          "Welcome",
+          "our"
+        ],
+        "answer": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "A new colleague",
+        "lines": [
+          {
+            "speaker": "Sarah",
+            "text": "Good morning, everyone. This is Minh. It's his first day today.",
+            "vi": "Chào buổi sáng mọi người. Đây là Minh. Hôm nay là ngày đầu tiên của cậu ấy."
+          },
+          {
+            "speaker": "James",
+            "text": "Hi Minh, I'm James. Welcome to the team!",
+            "vi": "Chào Minh, mình là James. Chào mừng bạn đến với nhóm!"
+          },
+          {
+            "speaker": "Minh",
+            "text": "Thank you. Nice to meet you, James.",
+            "vi": "Cảm ơn anh. Rất vui được gặp anh, James."
+          },
+          {
+            "speaker": "James",
+            "text": "Nice to meet you too. Are you in Sales?",
+            "vi": "Mình cũng rất vui được gặp bạn. Bạn làm ở phòng Kinh doanh à?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "No, I work in Accounting.",
+            "vi": "Không, tôi làm ở phòng Kế toán."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Hôm nay là ngày gì đối với Minh?",
+            "options": [
+              "Ngày nghỉ",
+              "Ngày đầu tiên đi làm",
+              "Ngày cuối cùng ở công ty"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Minh làm ở bộ phận nào?",
+            "options": [
+              "Kế toán",
+              "Kinh doanh",
+              "Marketing"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một đồng nghiệp mới đến bàn bạn và nói: \"Hi, I'm Rachel. I'm new here.\" Bạn đáp:",
+        "options": [
+          "Goodbye, Rachel. See you tomorrow.",
+          "Rachel, this is my desk.",
+          "This is my first day too.",
+          "Hi Rachel, I'm Linh. Welcome to the team!"
+        ],
+        "answer": 3,
+        "explain_vi": "Chào lại, nói tên mình và chào mừng người mới là cách đáp tự nhiên, thân thiện nhất."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Quản lý mới hỏi bạn làm ở bộ phận nào. Bạn trả lời:",
+        "options": [
+          "I'm fine, thank you.",
+          "I work in Sales.",
+          "Nice to meet you too.",
+          "It's my first day."
+        ],
+        "answer": 1,
+        "explain_vi": "Câu hỏi về bộ phận nên trả lời bằng 'I work in + tên phòng ban'."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "At the coffee machine",
+        "role_vi": "Bạn là Linh, nhân viên phòng Kế toán",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "David",
+              "text": "Hi! Are you new here?",
+              "vi": "Chào! Bạn là người mới à?"
+            },
+            "options": [
+              "No, thank you.",
+              "Yes, it's my first day. I'm Linh.",
+              "Goodbye, see you later."
+            ],
+            "answer": 1,
+            "why_vi": "Trả lời câu hỏi và tự giới thiệu tên ngay để bắt đầu làm quen."
+          },
+          {
+            "partner": {
+              "speaker": "David",
+              "text": "Nice to meet you, Linh. I'm David. I work in IT.",
+              "vi": "Rất vui được gặp bạn, Linh. Mình là David, mình làm ở phòng IT."
+            },
+            "options": [
+              "This is David.",
+              "I work in IT too.",
+              "Nice to meet you too, David."
+            ],
+            "answer": 2,
+            "why_vi": "Khi người khác nói 'Nice to meet you', ta đáp 'Nice to meet you too'. Linh làm ở Kế toán nên không nói 'I work in IT too'."
+          },
+          {
+            "partner": {
+              "speaker": "David",
+              "text": "Which team are you on?",
+              "vi": "Bạn ở nhóm nào?"
+            },
+            "options": [
+              "I'm on the Accounting team.",
+              "I work for IT.",
+              "I'm on my first day."
+            ],
+            "answer": 0,
+            "why_vi": "Linh làm ở phòng Kế toán; 'be on the … team' là cách nói tự nhiên về nhóm mình thuộc về."
+          },
+          {
+            "partner": {
+              "speaker": "David",
+              "text": "Great. Welcome to the company!",
+              "vi": "Tuyệt. Chào mừng bạn đến với công ty!"
+            },
+            "options": [
+              "Welcome to the team!",
+              "Sorry, I'm late.",
+              "Thanks, David. See you later."
+            ],
+            "answer": 2,
+            "why_vi": "Được chào mừng thì cảm ơn và chào tạm biệt; không chào mừng ngược lại người đã làm lâu ở công ty."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "colleague",
+        "answers": [
+          "colleague"
+        ],
+        "display": "colleague"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Let me introduce myself. I'm Linh, and I work in Accounting.",
+        "vi": "Để tôi tự giới thiệu. Tôi là Linh, tôi làm ở phòng Kế toán."
+      }
+    ]
+  },
+  {
+    "title": "Đồ dùng & khu vực văn phòng",
+    "objectives_vi": "Gọi tên đồ dùng và khu vực trong văn phòng; hỏi và chỉ vị trí đồ vật bằng There is / There are và giới từ chỉ nơi chốn.",
+    "est_minutes": 10,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "desk",
+        "reading": "/desk/",
+        "meaning_vi": "bàn làm việc",
+        "pos": "danh từ",
+        "example": {
+          "text": "Your desk is next to the window.",
+          "vi": "Bàn làm việc của bạn ở cạnh cửa sổ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "printer",
+        "reading": "/ˈprɪntər/",
+        "meaning_vi": "máy in",
+        "pos": "danh từ",
+        "example": {
+          "text": "The printer is out of paper.",
+          "vi": "Máy in hết giấy rồi."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "stapler",
+        "reading": "/ˈsteɪplər/",
+        "meaning_vi": "cái dập ghim",
+        "pos": "danh từ",
+        "example": {
+          "text": "Can I use your stapler?",
+          "vi": "Tôi dùng cái dập ghim của bạn được không?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "folder",
+        "reading": "/ˈfoʊldər/",
+        "meaning_vi": "bìa hồ sơ; thư mục (trên máy tính)",
+        "pos": "danh từ",
+        "example": {
+          "text": "The contracts are in the blue folder.",
+          "vi": "Các hợp đồng nằm trong bìa hồ sơ màu xanh."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "meeting room",
+        "reading": "/ˈmiːtɪŋ ruːm/",
+        "meaning_vi": "phòng họp",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "The meeting room is on the second floor.",
+          "vi": "Phòng họp ở tầng hai."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "break room",
+        "reading": "/ˈbreɪk ruːm/",
+        "meaning_vi": "phòng nghỉ, phòng pantry",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "There's free coffee in the break room.",
+          "vi": "Trong phòng nghỉ có cà phê miễn phí."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "stapler",
+        "reading": "/ˈsteɪplər/",
+        "vi": "cái dập ghim (âm 'a' đọc là /eɪ/: 'xtây-plơ')"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "desk",
+            "right": "bàn làm việc"
+          },
+          {
+            "left": "printer",
+            "right": "máy in"
+          },
+          {
+            "left": "stapler",
+            "right": "dập ghim"
+          },
+          {
+            "left": "folder",
+            "right": "bìa hồ sơ"
+          },
+          {
+            "left": "meeting room",
+            "right": "phòng họp"
+          },
+          {
+            "left": "break room",
+            "right": "phòng nghỉ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "The printer is out of paper.",
+        "options": [
+          "Máy in bị hỏng rồi.",
+          "Giấy ở trong ngăn kéo.",
+          "Máy in ở phòng họp.",
+          "Máy in hết giấy rồi."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "desk",
+        "options": [
+          "disk",
+          "desk",
+          "dusk"
+        ],
+        "answer": 1,
+        "hint_vi": "desk /desk/ có âm 'e' giống tiếng Việt; disk /dɪsk/ có âm i ngắn; dusk /dʌsk/ có âm gần 'ă'. Nhớ đọc rõ âm cuối /sk/."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "There is + danh từ số ít / There are + danh từ số nhiều",
+        "usage_vi": "Nói ở một nơi nào đó 'có' cái gì. Câu hỏi: Is there…? / Are there…?",
+        "examples": [
+          {
+            "text": "There's a printer next to the door.",
+            "vi": "Có một máy in ở cạnh cửa."
+          },
+          {
+            "text": "There are two meeting rooms on this floor.",
+            "vi": "Tầng này có hai phòng họp."
+          },
+          {
+            "text": "Is there a stapler on your desk?",
+            "vi": "Trên bàn bạn có dập ghim không?"
+          }
+        ],
+        "note_vi": "Người Việt hay dịch 'có' thành 'have/has' (sai: 'Here has a printer'). Khi nói ở một nơi có cái gì, dùng There is / There are."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "in / on / next to / under / between + nơi chốn",
+        "usage_vi": "Giới từ chỉ vị trí. Hỏi: Where is…? / Where are…?",
+        "examples": [
+          {
+            "text": "The paper is in the drawer.",
+            "vi": "Giấy ở trong ngăn kéo."
+          },
+          {
+            "text": "Your folder is on my desk.",
+            "vi": "Bìa hồ sơ của bạn ở trên bàn tôi."
+          },
+          {
+            "text": "The break room is between the meeting room and the kitchen.",
+            "vi": "Phòng nghỉ nằm giữa phòng họp và nhà bếp."
+          }
+        ],
+        "note_vi": "in = bên trong, on = trên bề mặt, next to = bên cạnh, under = bên dưới, between A and B = ở giữa A và B."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "There",
+        "after": "two printers on this floor.",
+        "vi": "Ở tầng này có hai máy in.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "has"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "The break room is",
+        "after": "to the meeting room.",
+        "vi": "Phòng nghỉ ở cạnh phòng họp.",
+        "options": [
+          "near",
+          "in",
+          "next",
+          "between"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Ở tầng hai có một phòng họp.",
+        "tokens": [
+          "on",
+          "There's",
+          "second",
+          "meeting",
+          "a",
+          "floor.",
+          "room",
+          "the"
+        ],
+        "answer": [
+          1,
+          4,
+          3,
+          6,
+          0,
+          7,
+          2,
+          5
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Máy in ở đâu vậy?",
+        "tokens": [
+          "the",
+          "printer?",
+          "Where",
+          "is"
+        ],
+        "answer": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Where is the printer?",
+        "lines": [
+          {
+            "speaker": "Minh",
+            "text": "Excuse me, Kevin. Where is the printer?",
+            "vi": "Xin lỗi anh Kevin. Máy in ở đâu vậy?"
+          },
+          {
+            "speaker": "Kevin",
+            "text": "It's next to the break room, on the left.",
+            "vi": "Nó ở cạnh phòng nghỉ, phía bên trái."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Thanks. Is there a stapler near the printer?",
+            "vi": "Cảm ơn anh. Gần máy in có dập ghim không?"
+          },
+          {
+            "speaker": "Kevin",
+            "text": "No, there isn't. But there's one on my desk. Here you are.",
+            "vi": "Không có. Nhưng trên bàn tôi có một cái. Của bạn đây."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Great, thank you!",
+            "vi": "Tuyệt quá, cảm ơn anh!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Máy in ở đâu?",
+            "options": [
+              "Trong phòng họp",
+              "Cạnh phòng nghỉ",
+              "Trên bàn của Kevin"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Cái dập ghim ở đâu?",
+            "options": [
+              "Cạnh máy in",
+              "Trong phòng nghỉ",
+              "Trên bàn của Kevin"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một đồng nghiệp người Úc hỏi: \"Where can I get a coffee?\" Bạn trả lời:",
+        "options": [
+          "There's a coffee machine in the break room.",
+          "The printer is out of paper.",
+          "Your desk is next to the window."
+        ],
+        "answer": 0,
+        "explain_vi": "Đồng nghiệp hỏi chỗ lấy cà phê, nên chỉ đến phòng nghỉ bằng 'There's … in the break room'."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Showing a new colleague around",
+        "role_vi": "Bạn là Linh, đang dẫn đồng nghiệp mới đi xem văn phòng",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Olivia",
+              "text": "Hi Linh. Which desk is mine?",
+              "vi": "Chào Linh. Bàn nào là của tôi vậy?"
+            },
+            "options": [
+              "My desk is very small.",
+              "Your desk is next to the window.",
+              "There are two printers."
+            ],
+            "answer": 1,
+            "why_vi": "Olivia hỏi bàn của cô ấy, nên chỉ vị trí bàn: 'Your desk is next to…'."
+          },
+          {
+            "partner": {
+              "speaker": "Olivia",
+              "text": "Thanks. Is there a meeting room on this floor?",
+              "vi": "Cảm ơn. Tầng này có phòng họp không?"
+            },
+            "options": [
+              "Yes, the printer is new.",
+              "No, it's my first day.",
+              "Yes, there are two. They're at the end of the hall."
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời 'Is there…?' bằng 'Yes, there is/there are…' rồi nói vị trí."
+          },
+          {
+            "partner": {
+              "speaker": "Olivia",
+              "text": "And where's the break room?",
+              "vi": "Còn phòng nghỉ ở đâu?"
+            },
+            "options": [
+              "It's next to the meeting rooms. There's free coffee there.",
+              "It's in the blue folder.",
+              "Sorry, I don't have a stapler."
+            ],
+            "answer": 0,
+            "why_vi": "Câu đúng chỉ vị trí phòng nghỉ và thêm thông tin hữu ích cho người mới."
+          },
+          {
+            "partner": {
+              "speaker": "Olivia",
+              "text": "Perfect. Thank you so much!",
+              "vi": "Tuyệt. Cảm ơn bạn nhiều nhé!"
+            },
+            "options": [
+              "No, thank you.",
+              "Here is your stapler.",
+              "You're welcome. Let me know if you need anything."
+            ],
+            "answer": 2,
+            "why_vi": "Đáp lời cảm ơn bằng 'You're welcome' và mời người mới hỏi thêm khi cần."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "folder",
+        "answers": [
+          "folder"
+        ],
+        "display": "folder"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "The meeting room is next to the break room.",
+        "vi": "Phòng họp ở cạnh phòng nghỉ."
+      }
+    ]
+  },
+  {
+    "title": "Phòng ban & chức danh",
+    "objectives_vi": "Nói tên các phòng ban, chức danh phổ biến; hỏi và trả lời ai làm nghề gì, ở bộ phận nào.",
+    "est_minutes": 10,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "department",
+        "reading": "/dɪˈpɑːrtmənt/",
+        "meaning_vi": "phòng ban, bộ phận",
+        "pos": "danh từ",
+        "example": {
+          "text": "Which department are you in?",
+          "vi": "Bạn làm ở phòng ban nào?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "manager",
+        "reading": "/ˈmænɪdʒər/",
+        "meaning_vi": "quản lý, trưởng phòng",
+        "pos": "danh từ",
+        "example": {
+          "text": "Ms. Taylor is the sales manager.",
+          "vi": "Chị Taylor là trưởng phòng kinh doanh."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "accountant",
+        "reading": "/əˈkaʊntənt/",
+        "meaning_vi": "kế toán viên",
+        "pos": "danh từ",
+        "example": {
+          "text": "Our accountant checks all the invoices.",
+          "vi": "Kế toán của chúng tôi kiểm tra tất cả hóa đơn."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "assistant",
+        "reading": "/əˈsɪstənt/",
+        "meaning_vi": "trợ lý",
+        "pos": "danh từ",
+        "example": {
+          "text": "Please ask my assistant, Lisa. She has my schedule.",
+          "vi": "Bạn hỏi trợ lý của tôi là Lisa nhé. Cô ấy giữ lịch làm việc của tôi."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "Human Resources (HR)",
+        "reading": "/ˌhjuːmən ˈriːsɔːrsɪz/",
+        "meaning_vi": "phòng Nhân sự",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Please send your documents to HR.",
+          "vi": "Vui lòng gửi giấy tờ của bạn cho phòng Nhân sự."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "Sales",
+        "reading": "/seɪlz/",
+        "meaning_vi": "bộ phận Kinh doanh, bán hàng",
+        "pos": "danh từ",
+        "example": {
+          "text": "Our sales team is on the fifth floor.",
+          "vi": "Nhóm kinh doanh của chúng tôi ở tầng năm."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "department",
+        "reading": "/dɪˈpɑːrtmənt/",
+        "vi": "phòng ban (nhấn âm thứ hai: đi-PART-mừn)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "department",
+            "right": "phòng ban"
+          },
+          {
+            "left": "manager",
+            "right": "quản lý"
+          },
+          {
+            "left": "accountant",
+            "right": "kế toán viên"
+          },
+          {
+            "left": "assistant",
+            "right": "trợ lý"
+          },
+          {
+            "left": "HR",
+            "right": "phòng Nhân sự"
+          },
+          {
+            "left": "Sales",
+            "right": "phòng Kinh doanh"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "She's an accountant.",
+        "options": [
+          "Cô ấy là trợ lý.",
+          "Cô ấy là trưởng phòng.",
+          "Cô ấy là kế toán viên.",
+          "Cô ấy làm ở phòng Nhân sự."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "Which department are you in?",
+        "options": [
+          "Bạn làm cho công ty nào?",
+          "Bạn làm chức vụ gì?",
+          "Bạn ngồi ở tầng nào?",
+          "Bạn làm ở phòng ban nào?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "work",
+        "options": [
+          "walk",
+          "woke",
+          "work"
+        ],
+        "answer": 2,
+        "hint_vi": "work /wɜːrk/ có âm 'ơ' và cong lưỡi cho âm r; walk /wɔːk/ là âm 'o' tròn môi, chữ l câm; woke /woʊk/ là 'âu'."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "What do you do? — I'm a / an + nghề",
+        "usage_vi": "Hỏi và nói về nghề, chức danh. Dùng 'an' trước từ bắt đầu bằng nguyên âm: an accountant, an assistant.",
+        "examples": [
+          {
+            "text": "What do you do? — I'm an accountant.",
+            "vi": "Bạn làm nghề gì? — Tôi là kế toán viên."
+          },
+          {
+            "text": "She's a marketing manager.",
+            "vi": "Cô ấy là một trưởng phòng marketing."
+          },
+          {
+            "text": "He's the HR manager.",
+            "vi": "Anh ấy là trưởng phòng Nhân sự."
+          }
+        ],
+        "note_vi": "Không bỏ a/an trước nghề: nói 'I'm an accountant', không nói 'I'm accountant'. Dùng 'the' khi chỉ có một người giữ chức đó trong công ty."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "He / She + động từ thêm -s (works, manages)",
+        "usage_vi": "Hiện tại đơn với ngôi thứ ba số ít để nói ai làm việc gì. Câu hỏi dùng Does + động từ nguyên mẫu.",
+        "examples": [
+          {
+            "text": "Tom works in Sales.",
+            "vi": "Tom làm ở phòng Kinh doanh."
+          },
+          {
+            "text": "Mai manages the HR team.",
+            "vi": "Mai quản lý nhóm Nhân sự."
+          },
+          {
+            "text": "Does she work in Marketing? — Yes, she does.",
+            "vi": "Cô ấy làm ở phòng Marketing à? — Đúng vậy."
+          }
+        ],
+        "note_vi": "Lỗi rất hay gặp: 'She work in HR'. Nhớ thêm -s. Trong câu hỏi thì không thêm -s: 'Does she work…?', không nói 'Does she works…?'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "I'm",
+        "after": "accountant.",
+        "vi": "Tôi là kế toán viên.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Anna",
+        "after": "in Human Resources.",
+        "vi": "Anna làm ở phòng Nhân sự.",
+        "options": [
+          "works",
+          "work",
+          "working",
+          "is work"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Anh ấy là trưởng phòng kinh doanh.",
+        "tokens": [
+          "sales",
+          "He's",
+          "manager.",
+          "the"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Cô ấy làm ở phòng ban nào?",
+        "tokens": [
+          "she",
+          "in?",
+          "Which",
+          "work",
+          "does",
+          "department"
+        ],
+        "answer": [
+          2,
+          5,
+          4,
+          0,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Who's who?",
+        "lines": [
+          {
+            "speaker": "Emma",
+            "text": "Linh, do you know Mr. Harris?",
+            "vi": "Linh, em có biết ông Harris không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "No, I don't. What does he do?",
+            "vi": "Dạ không. Ông ấy làm gì ạ?"
+          },
+          {
+            "speaker": "Emma",
+            "text": "He's the finance manager. His office is on the sixth floor.",
+            "vi": "Ông ấy là trưởng phòng tài chính. Văn phòng của ông ấy ở tầng sáu."
+          },
+          {
+            "speaker": "Linh",
+            "text": "And who is the woman next to him?",
+            "vi": "Còn người phụ nữ đứng cạnh ông ấy là ai ạ?"
+          },
+          {
+            "speaker": "Emma",
+            "text": "That's Grace, his assistant. She's very helpful.",
+            "vi": "Đó là Grace, trợ lý của ông ấy. Cô ấy rất nhiệt tình."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Ông Harris làm chức vụ gì?",
+            "options": [
+              "Kế toán viên",
+              "Trưởng phòng nhân sự",
+              "Trưởng phòng tài chính"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Grace là ai?",
+            "options": [
+              "Trợ lý của ông Harris",
+              "Quản lý của Emma",
+              "Đồng nghiệp mới của Linh"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một nhân viên mới hỏi bạn nên hỏi ai về hợp đồng lao động và ngày nghỉ phép. Bạn nói:",
+        "options": [
+          "You can ask the sales team.",
+          "You can ask HR. They're on the third floor.",
+          "You can ask our accountant."
+        ],
+        "answer": 1,
+        "explain_vi": "Hợp đồng lao động và ngày nghỉ là việc của phòng Nhân sự (HR)."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A visitor at reception",
+        "role_vi": "Bạn là nhân viên lễ tân của công ty",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Visitor",
+              "text": "Hello. I have a meeting with Mr. Wilson.",
+              "vi": "Xin chào. Tôi có cuộc họp với ông Wilson."
+            },
+            "options": [
+              "Is he an accountant?",
+              "Of course. He's the marketing manager. He's on the fourth floor.",
+              "I'm the marketing manager."
+            ],
+            "answer": 1,
+            "why_vi": "Lễ tân xác nhận và chỉ chỗ cho khách; không hỏi ngược lại khách về chức vụ của ông Wilson."
+          },
+          {
+            "partner": {
+              "speaker": "Visitor",
+              "text": "Thank you. Is his assistant there too?",
+              "vi": "Cảm ơn. Trợ lý của ông ấy có ở đó không?"
+            },
+            "options": [
+              "No, I work in Sales.",
+              "Yes, it's his first day.",
+              "Yes, Ms. Lee is his assistant. She can help you."
+            ],
+            "answer": 2,
+            "why_vi": "Khách hỏi về trợ lý, nên giới thiệu tên trợ lý và cho biết cô ấy có thể giúp."
+          },
+          {
+            "partner": {
+              "speaker": "Visitor",
+              "text": "Great. And where is the HR department? I have some documents for them.",
+              "vi": "Tốt quá. Còn phòng Nhân sự ở đâu? Tôi có ít giấy tờ gửi họ."
+            },
+            "options": [
+              "HR is on the second floor, next to the meeting rooms.",
+              "Yes, I'm in HR.",
+              "They work in Sales."
+            ],
+            "answer": 0,
+            "why_vi": "Khách hỏi 'where', nên trả lời bằng vị trí cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Visitor",
+              "text": "Thanks for your help.",
+              "vi": "Cảm ơn bạn đã giúp."
+            },
+            "options": [
+              "Nice to meet you, Mr. Wilson.",
+              "No problem. Have a good day!",
+              "Sorry, I'm busy."
+            ],
+            "answer": 1,
+            "why_vi": "Đáp lời cảm ơn lịch sự và chúc khách một ngày tốt lành."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "manager",
+        "answers": [
+          "manager"
+        ],
+        "display": "manager"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "She's the sales manager, and he's her assistant.",
+        "vi": "Cô ấy là trưởng phòng kinh doanh, còn anh ấy là trợ lý của cô ấy."
+      }
+    ]
+  },
+  {
+    "title": "Lịch làm việc: giờ giấc & hẹn lịch",
+    "objectives_vi": "Nói giờ làm việc và giờ nghỉ trưa, hỏi ai đó có rảnh không, đề nghị và chốt một giờ hẹn.",
+    "est_minutes": 10,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "schedule",
+        "reading": "/ˈskedʒuːl/",
+        "meaning_vi": "lịch làm việc, lịch trình",
+        "pos": "danh từ",
+        "example": {
+          "text": "My schedule is very full today.",
+          "vi": "Hôm nay lịch của tôi kín lắm."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "appointment",
+        "reading": "/əˈpɔɪntmənt/",
+        "meaning_vi": "cuộc hẹn",
+        "pos": "danh từ",
+        "example": {
+          "text": "I have an appointment at 3 p.m.",
+          "vi": "Tôi có một cuộc hẹn lúc 3 giờ chiều."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "lunch break",
+        "reading": "/ˈlʌntʃ breɪk/",
+        "meaning_vi": "giờ nghỉ trưa",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Our lunch break is from 12 to 1.",
+          "vi": "Giờ nghỉ trưa của chúng tôi từ 12 đến 1 giờ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "busy",
+        "reading": "/ˈbɪzi/",
+        "meaning_vi": "bận",
+        "pos": "tính từ",
+        "example": {
+          "text": "Sorry, I'm busy on Monday morning.",
+          "vi": "Xin lỗi, sáng thứ Hai tôi bận."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "free",
+        "reading": "/friː/",
+        "meaning_vi": "rảnh, trống lịch",
+        "pos": "tính từ",
+        "example": {
+          "text": "Are you free on Thursday afternoon?",
+          "vi": "Chiều thứ Năm bạn có rảnh không?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "calendar",
+        "reading": "/ˈkælɪndər/",
+        "meaning_vi": "lịch (trên điện thoại, máy tính hoặc treo tường)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Please check your calendar.",
+          "vi": "Bạn xem lịch của mình nhé."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "schedule",
+        "reading": "/ˈskedʒuːl/",
+        "vi": "lịch làm việc (giọng Mỹ: 'xkét-giun'; giọng Anh: /ˈʃedjuːl/)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "schedule",
+            "right": "lịch làm việc"
+          },
+          {
+            "left": "appointment",
+            "right": "cuộc hẹn"
+          },
+          {
+            "left": "lunch break",
+            "right": "giờ nghỉ trưa"
+          },
+          {
+            "left": "busy",
+            "right": "bận"
+          },
+          {
+            "left": "free",
+            "right": "rảnh"
+          },
+          {
+            "left": "calendar",
+            "right": "tờ lịch, ứng dụng lịch"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Are you free on Thursday?",
+        "options": [
+          "Thứ Ba bạn có bận không?",
+          "Thứ Năm bạn có cuộc hẹn à?",
+          "Thứ Sáu bạn có rảnh không?",
+          "Thứ Năm bạn có rảnh không?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "a quarter past nine",
+        "options": [
+          "9 giờ kém 15",
+          "9 giờ 15",
+          "9 giờ 30"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "thirteen",
+        "options": [
+          "thirty",
+          "thirteen"
+        ],
+        "answer": 1,
+        "hint_vi": "thirteen /ˌθɜːrˈtiːn/ nhấn vào âm cuối, 'teen' kéo dài; thirty /ˈθɜːrti/ nhấn âm đầu, âm cuối ngắn và nhẹ."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "at + giờ / on + thứ, ngày / in + buổi",
+        "usage_vi": "Giới từ chỉ thời gian khi nói lịch làm việc.",
+        "examples": [
+          {
+            "text": "The meeting is at 10 o'clock.",
+            "vi": "Cuộc họp lúc 10 giờ."
+          },
+          {
+            "text": "I'm free on Friday.",
+            "vi": "Thứ Sáu tôi rảnh."
+          },
+          {
+            "text": "Let's meet in the afternoon.",
+            "vi": "Mình gặp nhau vào buổi chiều nhé."
+          }
+        ],
+        "note_vi": "Nói 'in the morning' nhưng 'on Monday morning' (có thứ thì dùng on) và 'at night'. Người Việt hay nhầm thành 'in Monday'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Can we meet + thời gian? / How about + thời gian?",
+        "usage_vi": "Đề nghị một giờ hẹn. Đồng ý: Yes, that's fine. Từ chối: Sorry, I'm busy then.",
+        "examples": [
+          {
+            "text": "Can we meet at 2:30?",
+            "vi": "Chúng ta gặp lúc 2 giờ 30 được không?"
+          },
+          {
+            "text": "Can you come on Wednesday?",
+            "vi": "Thứ Tư bạn đến được không?"
+          },
+          {
+            "text": "Sorry, I can't. How about 4 o'clock?",
+            "vi": "Xin lỗi, tôi không được. 4 giờ thì sao?"
+          }
+        ],
+        "note_vi": "Sau 'can' động từ để nguyên mẫu: 'Can you come…?', không nói 'Can you comes…?' hay 'Can you to come…?'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "I'm free",
+        "after": "Friday afternoon.",
+        "vi": "Chiều thứ Sáu tôi rảnh.",
+        "options": [
+          "in",
+          "at",
+          "on"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Our lunch break starts",
+        "after": "12 o'clock.",
+        "vi": "Giờ nghỉ trưa của chúng tôi bắt đầu lúc 12 giờ.",
+        "options": [
+          "at",
+          "on",
+          "in"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng ta gặp nhau lúc 3 giờ được không?",
+        "tokens": [
+          "meet",
+          "Can",
+          "o'clock?",
+          "at",
+          "we",
+          "3"
+        ],
+        "answer": [
+          1,
+          4,
+          0,
+          3,
+          5,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Xin lỗi, sáng thứ Hai tôi bận.",
+        "tokens": [
+          "on",
+          "morning.",
+          "I'm",
+          "Sorry,",
+          "Monday",
+          "busy"
+        ],
+        "answer": [
+          3,
+          2,
+          5,
+          0,
+          4,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Setting a time",
+        "lines": [
+          {
+            "speaker": "Daniel",
+            "text": "Hi Linh, are you free this afternoon?",
+            "vi": "Chào Linh, chiều nay em có rảnh không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Sorry, I have an appointment at 2. Is 4 o'clock OK?",
+            "vi": "Xin lỗi anh, em có hẹn lúc 2 giờ. 4 giờ được không ạ?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Hmm, I'm busy at 4. Can we meet tomorrow morning?",
+            "vi": "Ừm, 4 giờ anh bận. Sáng mai mình gặp được không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Sure. How about 9:30?",
+            "vi": "Được ạ. 9 giờ 30 thì sao anh?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "9:30 is fine. See you in the meeting room.",
+            "vi": "9 giờ 30 được. Gặp em ở phòng họp nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Chiều nay Linh có hẹn lúc mấy giờ?",
+            "options": [
+              "2 giờ",
+              "4 giờ",
+              "9 giờ 30"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Họ hẹn gặp nhau khi nào?",
+            "options": [
+              "Chiều nay lúc 4 giờ",
+              "Sáng mai lúc 9 giờ 30",
+              "Sáng mai lúc 10 giờ 30"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp hỏi: \"Can we meet at 11?\" Nhưng lúc 11 giờ bạn đã có hẹn khác. Bạn nói:",
+        "options": [
+          "Yes, see you at 11.",
+          "My lunch break is at 12.",
+          "Sorry, I have an appointment at 11. Can we meet at 2?"
+        ],
+        "answer": 2,
+        "explain_vi": "Từ chối lịch sự bằng 'Sorry', nêu lý do ngắn gọn và đề nghị giờ khác."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Booking a time with your manager",
+        "role_vi": "Bạn là Minh, muốn hẹn gặp quản lý Rachel",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Rachel",
+              "text": "Hi Minh. Do you need something?",
+              "vi": "Chào Minh. Em cần gì à?"
+            },
+            "options": [
+              "Yes, I need a stapler.",
+              "Yes. Can we meet today? I have some questions about the report.",
+              "No, I'm busy today."
+            ],
+            "answer": 1,
+            "why_vi": "Minh muốn hẹn gặp, nên đề nghị gặp và nói ngắn gọn lý do."
+          },
+          {
+            "partner": {
+              "speaker": "Rachel",
+              "text": "Sure. I'm free at 3 or at 5 today.",
+              "vi": "Được. Hôm nay chị rảnh lúc 3 giờ hoặc 5 giờ."
+            },
+            "options": [
+              "3 o'clock is good for me. Where can we meet?",
+              "I have an appointment.",
+              "Are you free?"
+            ],
+            "answer": 0,
+            "why_vi": "Chọn một giờ quản lý đưa ra và hỏi thêm địa điểm."
+          },
+          {
+            "partner": {
+              "speaker": "Rachel",
+              "text": "Let's meet in my office.",
+              "vi": "Mình gặp ở phòng chị nhé."
+            },
+            "options": [
+              "Sorry, I'm busy.",
+              "OK, my lunch break is at 12.",
+              "Great. See you at 3, then. Thank you!"
+            ],
+            "answer": 2,
+            "why_vi": "Chốt lại giờ hẹn ('See you at 3, then') và cảm ơn quản lý."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "lunch break",
+        "answers": [
+          "lunch break",
+          "lunchbreak",
+          "lunch-break"
+        ],
+        "display": "lunch break"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Can we meet on Thursday at ten o'clock?",
+        "vi": "Chúng ta gặp nhau lúc 10 giờ thứ Năm được không?"
+      }
+    ]
+  }
+]

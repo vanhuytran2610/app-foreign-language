@@ -1,0 +1,1750 @@
+[
+  {
+    "title": "Xử lý phàn nàn về món ăn",
+    "objectives_vi": "Lắng nghe và xin lỗi đúng mực khi khách phàn nàn về món ăn, đề xuất làm lại, đổi món hoặc miễn phí, và theo dõi đến khi khách hài lòng.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "complaint",
+        "reading": "/kəmˈpleɪnt/",
+        "meaning_vi": "lời phàn nàn, khiếu nại",
+        "pos": "danh từ",
+        "example": {
+          "text": "When a guest makes a complaint, listen first and don't interrupt.",
+          "vi": "Khi khách phàn nàn, hãy lắng nghe trước và đừng ngắt lời."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "overcooked",
+        "reading": "/ˌoʊvərˈkʊkt/",
+        "meaning_vi": "nấu quá chín, quá lửa",
+        "pos": "tính từ",
+        "example": {
+          "text": "I'm terribly sorry the lamb is overcooked.",
+          "vi": "Tôi thành thật xin lỗi vì món cừu bị nấu quá chín."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "undercooked",
+        "reading": "/ˌʌndərˈkʊkt/",
+        "meaning_vi": "chưa chín tới",
+        "pos": "tính từ",
+        "example": {
+          "text": "The guest says the chicken is undercooked in the middle.",
+          "vi": "Khách nói phần giữa miếng gà chưa chín."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "send back",
+        "reading": "/send bæk/",
+        "meaning_vi": "trả lại món (cho bếp)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Table 6 sent back their pasta because it was cold.",
+          "vi": "Bàn 6 đã trả lại món mì Ý vì bị nguội."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "replacement",
+        "reading": "/rɪˈpleɪsmənt/",
+        "meaning_vi": "món thay thế, phần làm lại",
+        "pos": "danh từ",
+        "example": {
+          "text": "Would you like a replacement, or would you prefer to choose something else?",
+          "vi": "Quý khách muốn làm lại phần mới hay muốn chọn món khác ạ?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "on the house",
+        "reading": "/ɑːn ðə haʊs/",
+        "meaning_vi": "nhà hàng mời, miễn phí",
+        "pos": "cụm từ",
+        "example": {
+          "text": "Your dessert is on the house tonight.",
+          "vi": "Món tráng miệng tối nay nhà hàng xin mời quý khách."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "complaint",
+        "reading": "/kəmˈpleɪnt/",
+        "vi": "lời phàn nàn"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "complaint",
+            "right": "lời phàn nàn"
+          },
+          {
+            "left": "overcooked",
+            "right": "nấu quá chín"
+          },
+          {
+            "left": "undercooked",
+            "right": "chưa chín tới"
+          },
+          {
+            "left": "send back",
+            "right": "trả lại món"
+          },
+          {
+            "left": "replacement",
+            "right": "món thay thế"
+          },
+          {
+            "left": "on the house",
+            "right": "nhà hàng mời"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "The chicken is undercooked.",
+        "options": [
+          "Món gà bị nấu quá chín.",
+          "Món gà chưa chín tới.",
+          "Món gà bị nguội.",
+          "Món gà quá mặn."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "Your dessert is on the house.",
+        "options": [
+          "Món tráng miệng đã hết.",
+          "Món tráng miệng đang được chuẩn bị.",
+          "Món tráng miệng sẽ tính thêm phí.",
+          "Món tráng miệng do nhà hàng mời."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "bland",
+        "options": [
+          "bland",
+          "brand",
+          "band"
+        ],
+        "answer": 0,
+        "hint_vi": "bland /blænd/ (nhạt, không đậm vị) có âm l: đầu lưỡi chạm lợi trên; brand /brænd/ có âm r: lưỡi cong, không chạm; band /bænd/ không có l hay r."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "I'm so sorry / I do apologize … Would you like me to + động từ?",
+        "usage_vi": "Xin lỗi chân thành rồi đề nghị giải pháp một cách lịch sự, để khách chọn.",
+        "examples": [
+          {
+            "text": "I'm so sorry about that. Would you like me to bring you a fresh one?",
+            "vi": "Tôi rất xin lỗi. Quý khách có muốn tôi mang phần mới ra không ạ?"
+          },
+          {
+            "text": "I do apologize. Would you like me to take it back to the kitchen?",
+            "vi": "Tôi thành thật xin lỗi. Quý khách có muốn tôi mang món này trả lại bếp không ạ?"
+          },
+          {
+            "text": "I'm afraid the new steak will take about fifteen minutes. Would you like something while you wait?",
+            "vi": "Rất tiếc bít tết mới sẽ mất khoảng mười lăm phút. Quý khách có muốn dùng tạm gì trong lúc chờ không ạ?"
+          }
+        ],
+        "note_vi": "‘I do apologize’ và ‘I'm terribly sorry’ trang trọng hơn ‘Sorry’. Không cãi lại khách và không đổ lỗi cho bếp trước mặt khách."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "have + người + V / get + người + to V / have + vật + V3",
+        "usage_vi": "Cấu trúc nhờ người khác làm (causative): cho khách thấy bạn chủ động giải quyết.",
+        "examples": [
+          {
+            "text": "I'll have the chef prepare a new one right away.",
+            "vi": "Tôi sẽ nhờ bếp trưởng làm phần mới ngay ạ."
+          },
+          {
+            "text": "I'll get the kitchen to remake it without the sauce.",
+            "vi": "Tôi sẽ bảo bếp làm lại món này không có nước sốt."
+          },
+          {
+            "text": "Let me have that replaced for you.",
+            "vi": "Để tôi đổi món đó cho quý khách."
+          }
+        ],
+        "note_vi": "Sau ‘have + người’ là động từ nguyên mẫu (have the chef prepare), sau ‘get + người’ là ‘to V’ (get the kitchen to remake). Nghe chuyên nghiệp hơn ‘I will tell the chef’."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Would you like me",
+        "after": "take it back to the kitchen?",
+        "vi": "Quý khách có muốn tôi mang món này trả lại bếp không ạ?",
+        "options": [
+          "for",
+          "that",
+          "to"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "I'll have the chef",
+        "after": "a new one right away.",
+        "vi": "Tôi sẽ nhờ bếp trưởng làm phần mới ngay ạ.",
+        "options": [
+          "prepare",
+          "to prepare",
+          "prepared",
+          "preparing"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Quý khách có muốn tôi mang phần mới ra không ạ?",
+        "tokens": [
+          "me",
+          "Would you like",
+          "a fresh one?",
+          "to bring you"
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "An overcooked steak",
+        "lines": [
+          {
+            "speaker": "Mr. Walker",
+            "text": "Excuse me. I asked for my steak medium-rare, but this is well-done.",
+            "vi": "Xin lỗi. Tôi gọi bít tết tái vừa, nhưng miếng này chín kỹ rồi."
+          },
+          {
+            "speaker": "Server",
+            "text": "I'm so sorry about that. You're right, it's definitely overcooked.",
+            "vi": "Tôi rất xin lỗi. Quý khách nói đúng, miếng thịt rõ ràng bị chín quá."
+          },
+          {
+            "speaker": "Mr. Walker",
+            "text": "I was really looking forward to it.",
+            "vi": "Tôi đã rất mong được ăn món này."
+          },
+          {
+            "speaker": "Server",
+            "text": "I completely understand. Would you like me to have the chef cook you a new one?",
+            "vi": "Tôi hoàn toàn hiểu ạ. Quý khách có muốn tôi nhờ bếp trưởng làm phần mới không ạ?"
+          },
+          {
+            "speaker": "Mr. Walker",
+            "text": "How long will that take? My wife has almost finished.",
+            "vi": "Mất bao lâu? Vợ tôi sắp ăn xong rồi."
+          },
+          {
+            "speaker": "Server",
+            "text": "About twelve minutes. I'll ask the kitchen to make it a priority.",
+            "vi": "Khoảng mười hai phút ạ. Tôi sẽ đề nghị bếp ưu tiên làm trước."
+          },
+          {
+            "speaker": "Mr. Walker",
+            "text": "OK, but I'd rather not wait too long.",
+            "vi": "Được, nhưng tôi không muốn chờ lâu quá."
+          },
+          {
+            "speaker": "Server",
+            "text": "Of course. While you wait, may I bring you a side salad, on the house?",
+            "vi": "Dạ tất nhiên. Trong lúc chờ, tôi mang một đĩa salad nhỏ cho quý khách nhé, nhà hàng xin mời ạ."
+          },
+          {
+            "speaker": "Mr. Walker",
+            "text": "That would be nice, thank you.",
+            "vi": "Vậy thì tốt quá, cảm ơn bạn."
+          },
+          {
+            "speaker": "Server",
+            "text": "You're welcome. I'll check on your steak personally.",
+            "vi": "Không có gì ạ. Tôi sẽ đích thân theo dõi món bít tết của quý khách."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách phàn nàn điều gì?",
+            "options": [
+              "Bít tết bị nguội",
+              "Bít tết bị chín quá so với yêu cầu",
+              "Bít tết quá mặn"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Làm lại món mất khoảng bao lâu?",
+            "options": [
+              "Khoảng 20 phút",
+              "Khoảng 5 phút",
+              "Khoảng 12 phút"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Nhân viên mời khách dùng miễn phí món gì?",
+            "options": [
+              "Một đĩa salad nhỏ",
+              "Một ly vang",
+              "Món tráng miệng"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách phàn nàn món cá quá mặn. Bạn nói:",
+        "options": [
+          "That's how the chef always makes it.",
+          "I'm terribly sorry. Would you like me to have the kitchen prepare a new one with less salt?",
+          "Fish is always a bit salty, I'm afraid.",
+          "Maybe you could drink more water with it."
+        ],
+        "answer": 1,
+        "explain_vi": "Xin lỗi, không bào chữa, và đề nghị giải pháp cụ thể để khách quyết định."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Sau khi xử lý xong phàn nàn, quản lý đồng ý miễn phí món tráng miệng. Bạn nói với khách:",
+        "options": [
+          "Your dessert is free because the food was bad.",
+          "You don't have to pay for anything tonight.",
+          "Have you tried our desserts?",
+          "As an apology, your dessert is on the house tonight."
+        ],
+        "answer": 3,
+        "explain_vi": "‘on the house’ là cách nói tự nhiên, lịch sự; tránh nhắc lại ‘the food was bad’."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A lukewarm soup",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Sorry, but my soup is only lukewarm.",
+              "vi": "Xin lỗi, nhưng súp của tôi chỉ âm ấm thôi."
+            },
+            "options": [
+              "I'm so sorry about that. Let me take it back and have it heated up for you.",
+              "It's supposed to be like that.",
+              "Lukewarm soup is better for your stomach."
+            ],
+            "answer": 0,
+            "why_vi": "Xin lỗi và đề nghị xử lý ngay bằng cấu trúc ‘have it heated up’."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Actually, I'd rather have something else. I'm not really in the mood for soup now.",
+              "vi": "Thật ra tôi muốn đổi món khác. Giờ tôi không còn muốn ăn súp nữa."
+            },
+            "options": [
+              "But you ordered the soup.",
+              "The soup will be ready in a minute.",
+              "Of course. Would you like me to bring the menu so you can choose a replacement?"
+            ],
+            "answer": 2,
+            "why_vi": "Tôn trọng mong muốn của khách và để khách tự chọn món thay thế."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Could I have the spring rolls instead?",
+              "vi": "Cho tôi đổi sang chả giò được không?"
+            },
+            "options": [
+              "Sure, but you'll still pay for the soup.",
+              "Certainly. I'll have the kitchen prepare them right away, and I'll take the soup off your bill.",
+              "Spring rolls are more expensive, though."
+            ],
+            "answer": 1,
+            "why_vi": "Đồng ý, cho bếp làm ngay và bỏ món súp khỏi hóa đơn — cách xử lý trọn vẹn."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Thanks, that's very kind.",
+              "vi": "Cảm ơn bạn, bạn chu đáo quá."
+            },
+            "options": [
+              "Not at all. I'm sorry again for the trouble.",
+              "It was the chef's fault, not mine.",
+              "Is everything OK with the soup?"
+            ],
+            "answer": 0,
+            "why_vi": "Đáp lời cảm ơn và xin lỗi thêm một lần; không đổ lỗi cho đồng nghiệp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "on the house",
+        "answers": [
+          "on the house"
+        ],
+        "display": "on the house",
+        "hint_vi": "Ba từ: on + the + house."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I'm so sorry about that. Would you like me to have the chef prepare a new one?",
+        "vi": "Tôi rất xin lỗi. Quý khách có muốn tôi nhờ bếp trưởng làm phần mới không ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Món ra chậm & nhầm order",
+    "objectives_vi": "Xin lỗi khi món ra chậm hoặc mang nhầm món, kiểm tra với bếp, thuật lại thông tin từ bếp cho khách và nhận lỗi một cách chuyên nghiệp.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "delay",
+        "reading": "/dɪˈleɪ/",
+        "meaning_vi": "sự chậm trễ",
+        "pos": "danh từ",
+        "example": {
+          "text": "I apologize for the delay. Your main courses are on their way.",
+          "vi": "Tôi xin lỗi vì sự chậm trễ. Món chính của quý khách đang được mang ra."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "mix-up",
+        "reading": "/ˈmɪks ʌp/",
+        "meaning_vi": "sự nhầm lẫn",
+        "pos": "danh từ",
+        "example": {
+          "text": "There's been a mix-up with your order. I'm very sorry.",
+          "vi": "Order của quý khách đã bị nhầm. Tôi thành thật xin lỗi."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "check on",
+        "reading": "/tʃek ɑːn/",
+        "meaning_vi": "kiểm tra tình trạng (của món, của khách)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Let me check on your food for you.",
+          "vi": "Để tôi kiểm tra món của quý khách ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "bear with",
+        "reading": "/ber wɪð/",
+        "meaning_vi": "kiên nhẫn chờ, thông cảm cho",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Thank you for bearing with us. We're extremely busy tonight.",
+          "vi": "Cảm ơn quý khách đã kiên nhẫn chờ. Tối nay nhà hàng rất đông."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "in the meantime",
+        "reading": "/ɪn ðə ˈmiːntaɪm/",
+        "meaning_vi": "trong lúc chờ đợi",
+        "pos": "cụm trạng từ",
+        "example": {
+          "text": "In the meantime, can I get you some more bread?",
+          "vi": "Trong lúc chờ, tôi mang thêm bánh mì cho quý khách nhé?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "complimentary",
+        "reading": "/ˌkɑːmplɪˈmentri/",
+        "meaning_vi": "miễn phí, nhà hàng tặng",
+        "pos": "tính từ",
+        "example": {
+          "text": "Please enjoy a complimentary glass of wine while you wait.",
+          "vi": "Mời quý khách dùng một ly vang do nhà hàng tặng trong lúc chờ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "complimentary",
+        "reading": "/ˌkɑːmplɪˈmentri/",
+        "vi": "miễn phí, nhà hàng tặng"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "delay",
+            "right": "sự chậm trễ"
+          },
+          {
+            "left": "mix-up",
+            "right": "sự nhầm lẫn"
+          },
+          {
+            "left": "check on",
+            "right": "kiểm tra tình trạng"
+          },
+          {
+            "left": "bear with",
+            "right": "kiên nhẫn chờ"
+          },
+          {
+            "left": "in the meantime",
+            "right": "trong lúc chờ"
+          },
+          {
+            "left": "complimentary",
+            "right": "miễn phí, được tặng"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Let me check on your food.",
+        "options": [
+          "Để tôi mang món ra ngay.",
+          "Để tôi đổi món cho quý khách.",
+          "Để tôi kiểm tra món của quý khách.",
+          "Để tôi mang hóa đơn đến."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "Thank you for bearing with us.",
+        "options": [
+          "Cảm ơn quý khách đã kiên nhẫn chờ đợi.",
+          "Cảm ơn quý khách đã đặt bàn.",
+          "Cảm ơn quý khách đã góp ý.",
+          "Cảm ơn quý khách đã ghé thăm."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "late",
+        "options": [
+          "rate",
+          "late"
+        ],
+        "answer": 1,
+        "hint_vi": "late /leɪt/: đầu lưỡi chạm lợi trên rồi buông ra; rate /reɪt/: lưỡi cong về sau, không chạm vòm miệng, môi hơi tròn."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Câu tường thuật: The chef said (that) … / The kitchen told me (that) …",
+        "usage_vi": "Thuật lại cho khách thông tin bạn vừa nhận từ bếp.",
+        "examples": [
+          {
+            "text": "The chef said your food would be ready in five minutes.",
+            "vi": "Bếp trưởng nói món của quý khách sẽ xong trong năm phút nữa."
+          },
+          {
+            "text": "The kitchen told me they had run out of salmon.",
+            "vi": "Bếp báo với tôi là đã hết cá hồi."
+          },
+          {
+            "text": "You said you wanted the dressing on the side, didn't you?",
+            "vi": "Quý khách có dặn để nước sốt riêng đúng không ạ?"
+          }
+        ],
+        "note_vi": "Khi tường thuật, lùi thì: will → would, want → wanted, have run out → had run out. ‘said’ không có tân ngữ đi liền; ‘told’ phải có tân ngữ (told me). Không nói ‘said me’."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "If + had + V3, … would have + V3 / should have + V3",
+        "usage_vi": "Câu điều kiện loại 3 và ‘should have’: nhận lỗi về việc đã xảy ra.",
+        "examples": [
+          {
+            "text": "If I had read the ticket more carefully, you would have got the right dish.",
+            "vi": "Nếu tôi đọc phiếu order kỹ hơn thì quý khách đã nhận đúng món."
+          },
+          {
+            "text": "If we had known you were in a hurry, we would have fired your order first.",
+            "vi": "Nếu chúng tôi biết quý khách đang vội thì đã cho bếp làm món của quý khách trước."
+          },
+          {
+            "text": "I should have checked with you first.",
+            "vi": "Lẽ ra tôi phải hỏi lại quý khách trước."
+          }
+        ],
+        "note_vi": "Nhận lỗi rõ ràng rồi đưa ngay giải pháp; đừng chỉ dừng ở lời xin lỗi. Người Việt hay nói ‘If I read…, you would get…’ — sai thì khi nói về quá khứ."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "The chef said your food",
+        "after": "be ready in five minutes.",
+        "vi": "Bếp trưởng nói món của quý khách sẽ xong trong năm phút nữa.",
+        "options": [
+          "will",
+          "would",
+          "is",
+          "was"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "If I had checked the ticket, this wouldn't have",
+        "after": ".",
+        "vi": "Nếu tôi kiểm tra phiếu order thì chuyện này đã không xảy ra.",
+        "options": [
+          "happen",
+          "happens",
+          "happened"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Bếp trưởng nói món sẽ xong trong năm phút nữa.",
+        "tokens": [
+          "would be ready",
+          "The chef said",
+          "in five minutes.",
+          "it"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Waiting too long",
+        "lines": [
+          {
+            "speaker": "Mrs. Hughes",
+            "text": "Excuse me, we ordered forty minutes ago. Is our food coming?",
+            "vi": "Xin lỗi, chúng tôi gọi món bốn mươi phút trước rồi. Món sắp ra chưa?"
+          },
+          {
+            "speaker": "Server",
+            "text": "I'm very sorry for the delay. Let me check on it for you right away.",
+            "vi": "Tôi rất xin lỗi vì sự chậm trễ. Để tôi kiểm tra ngay cho quý khách."
+          },
+          {
+            "speaker": "Server",
+            "text": "I've spoken to the kitchen. There's been a mix-up: your order was sent to the wrong station.",
+            "vi": "Tôi đã hỏi bếp. Có sự nhầm lẫn: order của quý khách bị chuyển nhầm khu bếp."
+          },
+          {
+            "speaker": "Mrs. Hughes",
+            "text": "Oh, that's frustrating. We have a show at eight thirty.",
+            "vi": "Ôi, bực thật. Chúng tôi có buổi diễn lúc tám giờ rưỡi."
+          },
+          {
+            "speaker": "Server",
+            "text": "I completely understand. The chef said your mains would be out in ten minutes, and they're top priority now.",
+            "vi": "Tôi hoàn toàn hiểu ạ. Bếp trưởng nói món chính sẽ ra trong mười phút nữa, và giờ đang được ưu tiên hàng đầu."
+          },
+          {
+            "speaker": "Mrs. Hughes",
+            "text": "Ten minutes? Are you sure?",
+            "vi": "Mười phút à? Bạn chắc không?"
+          },
+          {
+            "speaker": "Server",
+            "text": "Yes, I'll bring them out myself. In the meantime, may I offer you some complimentary garlic bread?",
+            "vi": "Dạ chắc ạ, tôi sẽ tự mang ra. Trong lúc chờ, tôi mời quý khách dùng bánh mì bơ tỏi miễn phí nhé?"
+          },
+          {
+            "speaker": "Mrs. Hughes",
+            "text": "All right. Thank you.",
+            "vi": "Được. Cảm ơn bạn."
+          },
+          {
+            "speaker": "Server",
+            "text": "And if you like, I can bring the bill with your mains, so you won't be late for your show.",
+            "vi": "Và nếu quý khách muốn, tôi có thể mang hóa đơn ra cùng món chính để quý khách không bị trễ buổi diễn."
+          },
+          {
+            "speaker": "Mrs. Hughes",
+            "text": "That would be very helpful.",
+            "vi": "Vậy thì tiện quá."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách đã chờ bao lâu?",
+            "options": [
+              "10 phút",
+              "30 phút",
+              "40 phút"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Nguyên nhân món ra chậm là gì?",
+            "options": [
+              "Bếp hết nguyên liệu",
+              "Order bị chuyển nhầm khu bếp",
+              "Nhân viên quên ghi order"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vì sao nhân viên đề nghị mang hóa đơn ra cùng món chính?",
+            "options": [
+              "Để khách kịp buổi diễn",
+              "Vì nhà hàng sắp đóng cửa",
+              "Vì khách muốn chia hóa đơn"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn mang nhầm món: khách gọi cà ri gà nhưng bạn đưa cà ri bò. Bạn nói:",
+        "options": [
+          "Beef curry is better anyway, you know.",
+          "I'm so sorry, that's my mistake. I'll have the chicken curry brought out right away.",
+          "Are you sure you ordered the chicken?",
+          "The kitchen made the mistake, not me."
+        ],
+        "answer": 1,
+        "explain_vi": "Nhận lỗi ngay, không nghi ngờ khách, không đổ lỗi cho bếp, và nói rõ giải pháp."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi món đã xong chưa. Bạn vừa hỏi bếp và bếp nói cần thêm khoảng năm phút. Bạn trả lời:",
+        "options": [
+          "I've just checked with the kitchen. The chef said it would be about five more minutes.",
+          "It's coming, it's coming.",
+          "I don't know. You can ask the kitchen.",
+          "Your food was ready a long time ago."
+        ],
+        "answer": 0,
+        "explain_vi": "Thuật lại thông tin cụ thể từ bếp bằng câu tường thuật giúp khách yên tâm."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "The wrong dish",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Excuse me, this isn't what I ordered. I asked for the vegetarian pasta.",
+              "vi": "Xin lỗi, đây không phải món tôi gọi. Tôi gọi mì Ý chay."
+            },
+            "options": [
+              "No, I think you ordered this one.",
+              "It has some meat, but it's very good.",
+              "I'm terribly sorry. You're right, there's been a mix-up. I'll take this back right away."
+            ],
+            "answer": 2,
+            "why_vi": "Thừa nhận nhầm lẫn và dọn món sai đi ngay, đặc biệt quan trọng với khách ăn chay."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "How long will the right one take?",
+              "vi": "Món đúng thì bao lâu nữa?"
+            },
+            "options": [
+              "The chef said about eight minutes. Would you like some bread in the meantime?",
+              "Maybe an hour, I'm not sure.",
+              "Sorry, it's not my table."
+            ],
+            "answer": 0,
+            "why_vi": "Thuật lại thời gian từ bếp và mời khách dùng tạm gì đó."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Fine. But my friends have already started eating.",
+              "vi": "Được. Nhưng bạn tôi ăn trước mất rồi."
+            },
+            "options": [
+              "Then they should wait for you.",
+              "I'm sorry about that. I'll make sure your pasta comes out as fast as possible.",
+              "They can share their food with you."
+            ],
+            "answer": 1,
+            "why_vi": "Thông cảm với cảm giác của khách và cam kết theo dõi món."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "OK, thanks for sorting it out.",
+              "vi": "Được rồi, cảm ơn bạn đã xử lý."
+            },
+            "options": [
+              "No problem, it happens all the time.",
+              "Please leave us a good review.",
+              "Again, I apologize. I should have double-checked the ticket."
+            ],
+            "answer": 2,
+            "why_vi": "Xin lỗi lần cuối và nhận trách nhiệm; nói ‘it happens all the time’ khiến nhà hàng mất uy tín."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "mix-up",
+        "answers": [
+          "mix-up",
+          "mix up",
+          "mixup"
+        ],
+        "display": "mix-up",
+        "hint_vi": "Danh từ viết có gạch nối: mix-up; động từ là mix up."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I apologize for the delay. Let me check on your food right away.",
+        "vi": "Tôi xin lỗi vì sự chậm trễ. Để tôi kiểm tra món của quý khách ngay."
+      }
+    ]
+  },
+  {
+    "title": "Đặt tiệc & thực đơn đoàn",
+    "objectives_vi": "Tư vấn đặt tiệc và thực đơn cho đoàn: hỏi số khách, ngày, ngân sách một cách tế nhị; giải thích phòng riêng, giá theo đầu người, tiền cọc và chi tiêu tối thiểu.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "private dining room",
+        "reading": "/ˈpraɪvət ˈdaɪnɪŋ ruːm/",
+        "meaning_vi": "phòng ăn riêng",
+        "pos": "danh từ",
+        "example": {
+          "text": "Our private dining room seats up to forty guests.",
+          "vi": "Phòng ăn riêng của chúng tôi chứa tối đa bốn mươi khách."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "per head",
+        "reading": "/pər hed/",
+        "meaning_vi": "mỗi người, tính theo đầu người",
+        "pos": "cụm từ",
+        "example": {
+          "text": "The group menu is forty-five dollars per head.",
+          "vi": "Thực đơn đoàn giá bốn mươi lăm đô mỗi người."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "deposit",
+        "reading": "/dɪˈpɑːzɪt/",
+        "meaning_vi": "tiền đặt cọc",
+        "pos": "danh từ",
+        "example": {
+          "text": "We require a twenty percent deposit to confirm the booking.",
+          "vi": "Chúng tôi cần đặt cọc hai mươi phần trăm để xác nhận đặt tiệc."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "minimum spend",
+        "reading": "/ˈmɪnɪməm spend/",
+        "meaning_vi": "mức chi tiêu tối thiểu",
+        "pos": "danh từ",
+        "example": {
+          "text": "There's a minimum spend of $1,500 for the private room on Saturdays.",
+          "vi": "Phòng riêng vào thứ Bảy có mức chi tiêu tối thiểu là 1.500 đô."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "final headcount",
+        "reading": "/ˈfaɪnl ˈhedkaʊnt/",
+        "meaning_vi": "số lượng khách chốt cuối cùng",
+        "pos": "danh từ",
+        "example": {
+          "text": "We'll need your final headcount three days before the event.",
+          "vi": "Chúng tôi cần quý khách chốt số lượng khách ba ngày trước sự kiện."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "buffet",
+        "reading": "/bəˈfeɪ/",
+        "meaning_vi": "tiệc tự chọn, buffet",
+        "pos": "danh từ",
+        "example": {
+          "text": "For groups of over fifty, we usually recommend a buffet.",
+          "vi": "Với đoàn trên năm mươi người, chúng tôi thường gợi ý tiệc buffet."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "buffet",
+        "reading": "/bəˈfeɪ/",
+        "vi": "tiệc tự chọn"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "private dining room",
+            "right": "phòng ăn riêng"
+          },
+          {
+            "left": "per head",
+            "right": "mỗi người"
+          },
+          {
+            "left": "deposit",
+            "right": "tiền đặt cọc"
+          },
+          {
+            "left": "minimum spend",
+            "right": "chi tiêu tối thiểu"
+          },
+          {
+            "left": "final headcount",
+            "right": "số khách chốt"
+          },
+          {
+            "left": "buffet",
+            "right": "tiệc tự chọn"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "It's forty-five dollars per head.",
+        "options": [
+          "45 đô cho cả bàn.",
+          "54 đô mỗi người.",
+          "45 đô mỗi người.",
+          "45 đô tiền cọc."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "We'll need a deposit to confirm the booking.",
+        "options": [
+          "Chúng tôi cần tiền đặt cọc để xác nhận đặt tiệc.",
+          "Chúng tôi cần quý khách chốt số lượng khách.",
+          "Chúng tôi cần quý khách chọn thực đơn.",
+          "Chúng tôi cần quý khách thanh toán toàn bộ."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "head",
+        "options": [
+          "had",
+          "head"
+        ],
+        "answer": 1,
+        "hint_vi": "head /hed/: miệng mở vừa, giống ‘e’ tiếng Việt; had /hæd/: miệng mở rộng hơn, giữa ‘e’ và ‘a’, hàm dưới hạ thấp."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Câu hỏi gián tiếp: Could you tell me + từ để hỏi + chủ ngữ + động từ?",
+        "usage_vi": "Hỏi thông tin một cách tế nhị, đặc biệt là các chi tiết như ngân sách, thời gian.",
+        "examples": [
+          {
+            "text": "Could you tell me how many guests you're expecting?",
+            "vi": "Quý khách cho tôi biết dự kiến có bao nhiêu khách được không ạ?"
+          },
+          {
+            "text": "Do you know what time the event will finish?",
+            "vi": "Quý khách có biết sự kiện kết thúc lúc mấy giờ không ạ?"
+          },
+          {
+            "text": "May I ask what budget per head you have in mind?",
+            "vi": "Cho phép tôi hỏi quý khách dự tính ngân sách khoảng bao nhiêu mỗi người ạ?"
+          }
+        ],
+        "note_vi": "Trong câu hỏi gián tiếp, chủ ngữ đứng trước động từ và không dùng do/does: ‘how many guests you're expecting’, không phải ‘how many guests are you expecting’."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Câu điều kiện loại 2: If + V2 / were, … would / could + V",
+        "usage_vi": "Nói về tình huống giả định hoặc đưa lời khuyên tế nhị khi tư vấn tiệc.",
+        "examples": [
+          {
+            "text": "If you had more than forty guests, we would need to use the terrace as well.",
+            "vi": "Nếu quý khách có hơn bốn mươi khách, chúng tôi sẽ cần dùng thêm khu sân hiên."
+          },
+          {
+            "text": "If the group were smaller, we could seat you in the main dining room.",
+            "vi": "Nếu đoàn ít người hơn, chúng tôi có thể xếp quý khách ở sảnh chính."
+          },
+          {
+            "text": "If I were you, I'd choose the three-course menu. It's easier for large groups.",
+            "vi": "Nếu là quý khách, tôi sẽ chọn thực đơn ba món. Như vậy tiện hơn cho đoàn đông."
+          }
+        ],
+        "note_vi": "Văn phong chuẩn dùng ‘were’ cho mọi ngôi (If I were, If the group were). ‘If I were you, I'd…’ là cách khuyên nhẹ nhàng, không áp đặt."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Could you tell me how many guests",
+        "after": "expecting?",
+        "vi": "Quý khách cho tôi biết dự kiến có bao nhiêu khách được không ạ?",
+        "options": [
+          "are you",
+          "you are",
+          "do you",
+          "you"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "If the group were smaller, we",
+        "after": "seat you in the main dining room.",
+        "vi": "Nếu đoàn ít người hơn, chúng tôi có thể xếp quý khách ở sảnh chính.",
+        "options": [
+          "will",
+          "can",
+          "are",
+          "could"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Quý khách cho tôi biết dự kiến có bao nhiêu khách được không ạ?",
+        "tokens": [
+          "how many guests",
+          "Could you",
+          "you're expecting?",
+          "tell me"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Booking a company dinner",
+        "lines": [
+          {
+            "speaker": "Events coordinator",
+            "text": "Good morning, events team. How can I help?",
+            "vi": "Xin chào, bộ phận sự kiện xin nghe. Tôi có thể giúp gì ạ?"
+          },
+          {
+            "speaker": "Ms. Carter",
+            "text": "Hi, I'm organizing a company dinner on the fourteenth of next month.",
+            "vi": "Chào bạn, tôi đang tổ chức bữa tối cho công ty vào ngày 14 tháng sau."
+          },
+          {
+            "speaker": "Events coordinator",
+            "text": "Lovely. Could you tell me how many guests you're expecting?",
+            "vi": "Tuyệt quá. Chị cho tôi biết dự kiến có bao nhiêu khách được không ạ?"
+          },
+          {
+            "speaker": "Ms. Carter",
+            "text": "Around thirty-five.",
+            "vi": "Khoảng ba mươi lăm người."
+          },
+          {
+            "speaker": "Events coordinator",
+            "text": "Our private dining room seats up to forty, so that would work perfectly.",
+            "vi": "Phòng ăn riêng của chúng tôi chứa tối đa bốn mươi người, vậy là rất vừa ạ."
+          },
+          {
+            "speaker": "Ms. Carter",
+            "text": "Great. What are the menu options?",
+            "vi": "Tốt quá. Có những lựa chọn thực đơn nào?"
+          },
+          {
+            "speaker": "Events coordinator",
+            "text": "We have two group menus: three courses at forty-five dollars per head, or four courses at sixty.",
+            "vi": "Chúng tôi có hai thực đơn đoàn: ba món giá bốn mươi lăm đô mỗi người, hoặc bốn món giá sáu mươi đô."
+          },
+          {
+            "speaker": "Ms. Carter",
+            "text": "Is there a minimum spend for the room?",
+            "vi": "Phòng có yêu cầu chi tiêu tối thiểu không?"
+          },
+          {
+            "speaker": "Events coordinator",
+            "text": "On weekdays it's twelve hundred dollars, which you would easily reach with thirty-five guests.",
+            "vi": "Ngày thường là một nghìn hai trăm đô, với ba mươi lăm khách thì chị sẽ dễ dàng đạt mức này."
+          },
+          {
+            "speaker": "Ms. Carter",
+            "text": "And what do you need from me to confirm?",
+            "vi": "Vậy tôi cần làm gì để xác nhận?"
+          },
+          {
+            "speaker": "Events coordinator",
+            "text": "A twenty percent deposit, and we'll need your final headcount three days before the dinner.",
+            "vi": "Chị đặt cọc hai mươi phần trăm, và chốt số lượng khách ba ngày trước bữa tiệc ạ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Dự kiến có bao nhiêu khách?",
+            "options": [
+              "Khoảng 25",
+              "Khoảng 35",
+              "Khoảng 40"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Thực đơn bốn món giá bao nhiêu mỗi người?",
+            "options": [
+              "$45",
+              "$54",
+              "$60"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Khách cần chốt số lượng khi nào?",
+            "options": [
+              "Ba ngày trước bữa tiệc",
+              "Một tuần trước bữa tiệc",
+              "Ngay trong hôm nay"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Phòng ăn riêng chứa tối đa bao nhiêu khách?",
+            "options": [
+              "30",
+              "35",
+              "40"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách muốn đặt tiệc 60 người, nhưng phòng riêng chỉ chứa tối đa 40. Bạn tư vấn:",
+        "options": [
+          "For sixty guests, I'd suggest booking the whole terrace. If you had forty or fewer, the private room would be perfect.",
+          "Sorry, that's impossible.",
+          "You could just squeeze everyone into the private room.",
+          "The private room costs twelve hundred dollars."
+        ],
+        "answer": 0,
+        "explain_vi": "Không từ chối thẳng; đưa giải pháp thay thế và dùng câu điều kiện loại 2 để giải thích."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn cần biết ngân sách mỗi người của khách nhưng muốn hỏi một cách tế nhị:",
+        "options": [
+          "How much money do you have?",
+          "May I ask what budget per head you have in mind?",
+          "Is your company rich?",
+          "Tell me your budget, please."
+        ],
+        "answer": 1,
+        "explain_vi": "Câu hỏi gián tiếp ‘May I ask…’ giúp hỏi chuyện tiền bạc lịch sự, không gây khó chịu."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A birthday party enquiry",
+        "role_vi": "Bạn là nhân viên phụ trách đặt tiệc",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "I'd like to book a birthday dinner for about twenty people.",
+              "vi": "Tôi muốn đặt tiệc sinh nhật cho khoảng hai mươi người."
+            },
+            "options": [
+              "Twenty people is a lot.",
+              "Lovely! Could you tell me which date you have in mind?",
+              "Do you have a reservation?"
+            ],
+            "answer": 1,
+            "why_vi": "Thể hiện sự nhiệt tình và hỏi ngày bằng câu hỏi gián tiếp."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Saturday the ninth. Is a buffet possible?",
+              "vi": "Thứ Bảy ngày 9. Làm buffet được không?"
+            },
+            "options": [
+              "For twenty guests, we'd normally recommend a group menu. A buffet works better for fifty or more.",
+              "Buffets are cheaper, so we don't do them.",
+              "Yes, a buffet is always possible for everyone."
+            ],
+            "answer": 0,
+            "why_vi": "Tư vấn trung thực theo quy mô đoàn và giải thích lý do."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "OK, a group menu then. Do I need to pay anything now?",
+              "vi": "Vậy chọn thực đơn đoàn. Giờ tôi có cần trả trước gì không?"
+            },
+            "options": [
+              "No, you just pay at the end.",
+              "Yes, the full amount now, please.",
+              "Yes, we take a thirty percent deposit to secure the date, and the rest is paid on the night."
+            ],
+            "answer": 2,
+            "why_vi": "Giải thích rõ tiền cọc và thời điểm thanh toán phần còn lại."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Can I bring my own birthday cake?",
+              "vi": "Tôi có thể tự mang bánh sinh nhật đến không?"
+            },
+            "options": [
+              "Of course. There's a small cake-cutting fee of three dollars per head.",
+              "No, outside food is never allowed.",
+              "I'm afraid cakes are sold out."
+            ],
+            "answer": 0,
+            "why_vi": "Đồng ý và báo trước phụ phí cắt bánh để khách không bất ngờ khi thanh toán."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "per head",
+        "answers": [
+          "per head"
+        ],
+        "display": "per head",
+        "hint_vi": "Hai từ: per (mỗi) + head (đầu)."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Could you tell me how many guests you're expecting and which date you have in mind?",
+        "vi": "Quý khách cho tôi biết dự kiến có bao nhiêu khách và định tổ chức vào ngày nào được không ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Tình huống đặc biệt: trẻ em, người khuyết tật, khách say",
+    "objectives_vi": "Phục vụ chu đáo gia đình có trẻ nhỏ và khách khuyết tật; từ chối phục vụ thêm rượu cho khách say một cách khéo léo, giữ an toàn cho mọi người.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "high chair",
+        "reading": "/ˈhaɪ tʃer/",
+        "meaning_vi": "ghế ăn cho em bé",
+        "pos": "danh từ",
+        "example": {
+          "text": "Would you like a high chair for your little one?",
+          "vi": "Anh chị có cần ghế ăn cho bé không ạ?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "kids' menu",
+        "reading": "/ˈkɪdz ˌmenjuː/",
+        "meaning_vi": "thực đơn trẻ em",
+        "pos": "danh từ",
+        "example": {
+          "text": "Our kids' menu is for children under twelve.",
+          "vi": "Thực đơn trẻ em dành cho các bé dưới mười hai tuổi."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "wheelchair-accessible",
+        "reading": "/ˈwiːltʃer əkˈsesəbl/",
+        "meaning_vi": "có lối đi, tiện nghi cho xe lăn",
+        "pos": "tính từ",
+        "example": {
+          "text": "The side entrance is wheelchair-accessible.",
+          "vi": "Lối vào bên hông có lối đi cho xe lăn."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "ramp",
+        "reading": "/ræmp/",
+        "meaning_vi": "đường dốc (thay cho bậc thang)",
+        "pos": "danh từ",
+        "example": {
+          "text": "There's a ramp next to the main steps.",
+          "vi": "Có đường dốc ngay cạnh bậc thang chính."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "intoxicated",
+        "reading": "/ɪnˈtɑːksɪkeɪtɪd/",
+        "meaning_vi": "say xỉn (cách nói trang trọng)",
+        "pos": "tính từ",
+        "example": {
+          "text": "By law, we can't serve alcohol to guests who are visibly intoxicated.",
+          "vi": "Theo luật, chúng tôi không được phục vụ rượu cho khách có biểu hiện say rõ ràng."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "cut someone off",
+        "reading": "/kʌt ˈsʌmwʌn ɔːf/",
+        "meaning_vi": "ngừng phục vụ rượu cho ai",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "The manager decided to cut him off after his fifth beer.",
+          "vi": "Quản lý quyết định ngừng phục vụ rượu cho anh ta sau cốc bia thứ năm."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "wheelchair",
+        "reading": "/ˈwiːltʃer/",
+        "vi": "xe lăn"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "high chair",
+            "right": "ghế ăn cho em bé"
+          },
+          {
+            "left": "kids' menu",
+            "right": "thực đơn trẻ em"
+          },
+          {
+            "left": "wheelchair-accessible",
+            "right": "tiện cho xe lăn"
+          },
+          {
+            "left": "ramp",
+            "right": "đường dốc"
+          },
+          {
+            "left": "intoxicated",
+            "right": "say xỉn"
+          },
+          {
+            "left": "cut someone off",
+            "right": "ngừng phục vụ rượu"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Would you like a high chair?",
+        "options": [
+          "Anh chị có cần xe lăn không ạ?",
+          "Anh chị có muốn xem thực đơn trẻ em không ạ?",
+          "Anh chị muốn ngồi bàn cao không ạ?",
+          "Anh chị có cần ghế ăn cho bé không ạ?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "The side entrance is wheelchair-accessible.",
+        "options": [
+          "Lối vào bên hông đang đóng.",
+          "Lối vào bên hông có lối đi cho xe lăn.",
+          "Lối vào chính có nhiều bậc thang.",
+          "Thang máy đang bảo trì."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "chair",
+        "options": [
+          "chair",
+          "share"
+        ],
+        "answer": 0,
+        "hint_vi": "chair /tʃer/ bắt đầu bằng tʃ: lưỡi chạm vòm miệng rồi bật ra (gần ‘ch’ tiếng Việt nhưng có hơi); share /ʃer/ bắt đầu bằng ʃ: hơi thoát ra liên tục, lưỡi không chạm, môi chu ra."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "I'm afraid I'm not able to … / Unfortunately, … but …",
+        "usage_vi": "Từ chối hoặc báo tin không vui một cách mềm mỏng, kèm phương án khác.",
+        "examples": [
+          {
+            "text": "I'm afraid I'm not able to serve you any more alcohol tonight.",
+            "vi": "Rất tiếc, tối nay tôi không thể phục vụ thêm đồ uống có cồn cho anh."
+          },
+          {
+            "text": "Unfortunately, the upstairs area isn't wheelchair-accessible, but we have a lovely table downstairs.",
+            "vi": "Rất tiếc, khu tầng trên không có lối cho xe lăn, nhưng chúng tôi có một bàn rất đẹp ở tầng dưới."
+          },
+          {
+            "text": "I'm afraid the kitchen can't make that dish smaller, but the kids' menu has a similar option.",
+            "vi": "Rất tiếc bếp không thể làm món đó phần nhỏ hơn, nhưng thực đơn trẻ em có món tương tự."
+          }
+        ],
+        "note_vi": "Không nói thẳng ‘You're drunk’ hay ‘No’. Dùng ‘I'm afraid…’, viện dẫn quy định hoặc sự an toàn của khách, và luôn đưa ra một lựa chọn khác."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Would you mind + V-ing? / Would you mind if I + V2?",
+        "usage_vi": "Nhờ khách làm gì hoặc xin phép khách một cách rất lịch sự.",
+        "examples": [
+          {
+            "text": "Would you mind keeping an eye on your son near the kitchen door?",
+            "vi": "Anh chị vui lòng để mắt đến bé khi bé chơi gần cửa bếp được không ạ?"
+          },
+          {
+            "text": "Would you mind if I moved your table a little to make space for the wheelchair?",
+            "vi": "Anh chị có phiền nếu tôi dời bàn một chút để có chỗ cho xe lăn không ạ?"
+          },
+          {
+            "text": "Would you mind waiting here while I call you a taxi?",
+            "vi": "Anh vui lòng đợi ở đây trong lúc tôi gọi taxi được không ạ?"
+          }
+        ],
+        "note_vi": "Khách đồng ý sẽ trả lời ‘No, not at all’ (không phiền gì) — đừng hiểu nhầm là từ chối. Sau ‘Would you mind if I…’ dùng quá khứ đơn (moved) để lịch sự hơn."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Would you mind",
+        "after": "your voice down a little, please?",
+        "vi": "Anh vui lòng nói nhỏ lại một chút được không ạ?",
+        "options": [
+          "keep",
+          "keeping",
+          "to keep",
+          "kept"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "I'm not able to serve you any more alcohol tonight.",
+        "vi": "Rất tiếc, tối nay tôi không thể phục vụ thêm đồ uống có cồn cho anh.",
+        "options": [
+          "I'm afraid",
+          "I hope",
+          "I'm sure"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Anh chị có phiền nếu tôi dời bàn một chút không ạ?",
+        "tokens": [
+          "if I moved",
+          "Would you mind",
+          "a little?",
+          "your table"
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "A guest who has had too much",
+        "lines": [
+          {
+            "speaker": "Steve",
+            "text": "Hey! Another beer over here! Make it two!",
+            "vi": "Này! Thêm bia ở đây! Hai cốc luôn!"
+          },
+          {
+            "speaker": "Server",
+            "text": "Sir, can I bring you some water and something to eat first?",
+            "vi": "Thưa anh, tôi mang cho anh chút nước và đồ ăn trước nhé?"
+          },
+          {
+            "speaker": "Steve",
+            "text": "I don't want water. I want another beer.",
+            "vi": "Tôi không cần nước. Tôi muốn thêm bia."
+          },
+          {
+            "speaker": "Server",
+            "text": "I'm afraid I'm not able to serve you any more alcohol tonight. It's our policy.",
+            "vi": "Rất tiếc, tối nay tôi không thể phục vụ thêm đồ uống có cồn cho anh. Đó là quy định của nhà hàng."
+          },
+          {
+            "speaker": "Steve",
+            "text": "What? I'm fine! I've only had five.",
+            "vi": "Cái gì? Tôi vẫn ổn mà! Tôi mới uống có năm cốc."
+          },
+          {
+            "speaker": "Server",
+            "text": "I understand, sir, and I don't want to spoil your evening. It's for your safety.",
+            "vi": "Tôi hiểu, thưa anh, và tôi không muốn làm hỏng buổi tối của anh. Đây là vì sự an toàn của anh."
+          },
+          {
+            "speaker": "Manager",
+            "text": "Good evening, sir. I'm Karen, the manager. My colleague is following our policy, and I fully support her.",
+            "vi": "Chào anh. Tôi là Karen, quản lý. Đồng nghiệp của tôi đang làm theo quy định, và tôi hoàn toàn ủng hộ cô ấy."
+          },
+          {
+            "speaker": "Steve",
+            "text": "Fine. Whatever. I'll just go.",
+            "vi": "Được thôi. Sao cũng được. Tôi về."
+          },
+          {
+            "speaker": "Manager",
+            "text": "Would you mind waiting here for a moment? We'd like to call you a taxi.",
+            "vi": "Anh vui lòng đợi ở đây một lát được không? Chúng tôi muốn gọi taxi cho anh."
+          },
+          {
+            "speaker": "Steve",
+            "text": "I drove here.",
+            "vi": "Tôi tự lái xe đến."
+          },
+          {
+            "speaker": "Manager",
+            "text": "In that case, I'd strongly suggest leaving your car here tonight. It'll be safe, and the taxi is on us.",
+            "vi": "Vậy thì tôi thật lòng khuyên anh để xe lại đây tối nay. Xe sẽ được giữ an toàn, và tiền taxi nhà hàng sẽ trả."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách nói mình đã uống bao nhiêu cốc?",
+            "options": [
+              "Ba",
+              "Năm",
+              "Bảy"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Nhân viên đưa ra lý do gì khi từ chối?",
+            "options": [
+              "Quầy bar đã hết bia",
+              "Khách chưa trả tiền",
+              "Quy định của nhà hàng và sự an toàn của khách"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Quản lý khuyên khách làm gì với chiếc xe?",
+            "options": [
+              "Để xe lại nhà hàng tối nay",
+              "Lái xe về thật chậm",
+              "Gọi người nhà đến lấy xe"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một gia đình có em bé khoảng một tuổi vừa được dẫn vào bàn. Bạn hỏi:",
+        "options": [
+          "Children aren't really allowed in this area.",
+          "Would you like to see the wine list first?",
+          "Would you like a high chair for your little one?",
+          "The kids' menu is for older children only."
+        ],
+        "answer": 2,
+        "explain_vi": "Chủ động mang ghế ăn cho bé là cử chỉ chu đáo mà gia đình nào cũng đánh giá cao."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách ngồi xe lăn đến, nhưng bàn họ đặt ở tầng trên và nhà hàng không có thang máy. Bạn nói:",
+        "options": [
+          "Unfortunately, the upstairs area isn't wheelchair-accessible, but we've prepared a table for you by the window downstairs.",
+          "You'll have to go upstairs, I'm afraid.",
+          "Could you walk up the stairs a little?",
+          "We don't have tables for wheelchairs."
+        ],
+        "answer": 0,
+        "explain_vi": "Báo hạn chế một cách tế nhị và đưa ngay giải pháp đã chuẩn bị sẵn."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A family with young children",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Hi, a table for two adults and two kids, please. One of them is a baby.",
+              "vi": "Chào bạn, cho bàn hai người lớn và hai trẻ em. Một bé còn nhỏ lắm."
+            },
+            "options": [
+              "Babies can be very noisy, you know.",
+              "Of course. I'll bring a high chair for the baby. Would you prefer a quieter table?",
+              "Do you have a reservation for the baby?"
+            ],
+            "answer": 1,
+            "why_vi": "Chuẩn bị ghế ăn cho bé và gợi ý bàn yên tĩnh — chu đáo với cả gia đình và các bàn khác."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Yes, please. Do you have anything for a six-year-old?",
+              "vi": "Có, cảm ơn. Có món gì cho bé sáu tuổi không?"
+            },
+            "options": [
+              "Yes, here's our kids' menu. The chicken noodles are very popular with children, and they come with a juice.",
+              "Children can only order from the main menu.",
+              "No, we only have spicy food."
+            ],
+            "answer": 0,
+            "why_vi": "Đưa thực đơn trẻ em và gợi ý món cụ thể mà trẻ thường thích."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Great. Could you warm up this baby bottle for us?",
+              "vi": "Tốt quá. Bạn hâm nóng giúp bình sữa này được không?"
+            },
+            "options": [
+              "I'm afraid bottles aren't allowed.",
+              "Warm milk isn't on the menu.",
+              "Of course. I'll ask the kitchen to warm it and bring it back in a few minutes."
+            ],
+            "answer": 2,
+            "why_vi": "Đây là yêu cầu hợp lý, nhà hàng thân thiện với gia đình luôn sẵn lòng hỗ trợ."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Oh no, my son has just spilled his juice everywhere.",
+              "vi": "Ôi không, con tôi vừa làm đổ nước ép tung tóe."
+            },
+            "options": [
+              "Please be more careful next time.",
+              "No problem at all. I'll clean it up and bring him a new one.",
+              "That'll be four dollars extra."
+            ],
+            "answer": 1,
+            "why_vi": "Giữ thái độ thoải mái, dọn dẹp ngay và mang ly mới để bố mẹ không ngại."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "high chair",
+        "answers": [
+          "high chair",
+          "highchair"
+        ],
+        "display": "high chair",
+        "hint_vi": "high (cao) + chair (ghế)."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I'm afraid I'm not able to serve you any more alcohol, but I'd be happy to call you a taxi.",
+        "vi": "Rất tiếc, tôi không thể phục vụ thêm đồ uống có cồn cho anh, nhưng tôi rất sẵn lòng gọi taxi cho anh."
+      }
+    ]
+  }
+]

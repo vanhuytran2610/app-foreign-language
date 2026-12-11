@@ -1,0 +1,1768 @@
+[
+  {
+    "title": "Phản hồi đánh giá trực tuyến",
+    "objectives_vi": "Viết và trao đổi về phản hồi đánh giá trực tuyến bằng văn phong trang trọng: cảm ơn, nhận trách nhiệm, nêu biện pháp khắc phục và mời khách liên hệ riêng.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "address",
+        "reading": "/əˈdres/",
+        "meaning_vi": "giải quyết, xử lý (vấn đề, mối lo ngại)",
+        "pos": "động từ",
+        "example": {
+          "text": "We read every review and address each concern individually.",
+          "vi": "Chúng tôi đọc mọi đánh giá và giải quyết từng ý kiến một."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "fall short of",
+        "reading": "/fɔːl ʃɔːrt əv/",
+        "meaning_vi": "không đạt (kỳ vọng, tiêu chuẩn)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "We're sorry that your visit fell short of your expectations.",
+          "vi": "Chúng tôi rất tiếc vì lần ghé thăm vừa rồi chưa đáp ứng được kỳ vọng của quý khách."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "take on board",
+        "reading": "/teɪk ɑːn bɔːrd/",
+        "meaning_vi": "tiếp thu (ý kiến, góp ý)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "We have taken your comments on board and shared them with our kitchen team.",
+          "vi": "Chúng tôi đã tiếp thu góp ý của quý khách và chia sẻ với đội bếp."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "regrettably",
+        "reading": "/rɪˈɡretəbli/",
+        "meaning_vi": "đáng tiếc là",
+        "pos": "trạng từ",
+        "example": {
+          "text": "Regrettably, we were short-staffed that evening.",
+          "vi": "Đáng tiếc là tối hôm đó nhà hàng bị thiếu nhân viên."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "look into",
+        "reading": "/lʊk ˈɪntuː/",
+        "meaning_vi": "xem xét, tìm hiểu kỹ (sự việc)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Our manager is looking into what happened with your booking.",
+          "vi": "Quản lý của chúng tôi đang xem xét chuyện gì đã xảy ra với lượt đặt bàn của quý khách."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "constructive",
+        "reading": "/kənˈstrʌktɪv/",
+        "meaning_vi": "mang tính xây dựng",
+        "pos": "tính từ",
+        "example": {
+          "text": "Thank you for your detailed and constructive feedback.",
+          "vi": "Cảm ơn quý khách vì những góp ý chi tiết và mang tính xây dựng."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "regrettably",
+        "reading": "/rɪˈɡretəbli/",
+        "vi": "đáng tiếc là"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "address",
+            "right": "giải quyết (vấn đề)"
+          },
+          {
+            "left": "fall short of",
+            "right": "không đạt (kỳ vọng)"
+          },
+          {
+            "left": "take on board",
+            "right": "tiếp thu"
+          },
+          {
+            "left": "regrettably",
+            "right": "đáng tiếc là"
+          },
+          {
+            "left": "look into",
+            "right": "xem xét kỹ"
+          },
+          {
+            "left": "constructive",
+            "right": "mang tính xây dựng"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "We're sorry your visit fell short of your expectations.",
+        "options": [
+          "Chúng tôi rất vui vì quý khách hài lòng.",
+          "Chúng tôi rất tiếc vì lần ghé thăm chưa đáp ứng được kỳ vọng của quý khách.",
+          "Chúng tôi rất tiếc vì quý khách phải chờ lâu.",
+          "Chúng tôi rất mong được đón quý khách lần sau."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "We have taken your comments on board.",
+        "options": [
+          "Chúng tôi đã xóa bình luận của quý khách.",
+          "Chúng tôi đã chuyển bình luận cho bên thứ ba.",
+          "Chúng tôi đã đọc nhưng không đồng ý.",
+          "Chúng tôi đã tiếp thu góp ý của quý khách."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "loyal",
+        "options": [
+          "loyal",
+          "royal"
+        ],
+        "answer": 0,
+        "hint_vi": "loyal /ˈlɔɪəl/ (trung thành, như ‘loyal guests’) bắt đầu bằng l: đầu lưỡi chạm lợi trên; royal /ˈrɔɪəl/ (hoàng gia) bắt đầu bằng r: lưỡi cong, không chạm, môi hơi tròn."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Thank you for taking the time to … / We sincerely regret that … / Please accept our apologies for …",
+        "usage_vi": "Các cụm mở đầu và xin lỗi trang trọng trong phản hồi đánh giá công khai.",
+        "examples": [
+          {
+            "text": "Thank you for taking the time to share your experience.",
+            "vi": "Cảm ơn quý khách đã dành thời gian chia sẻ trải nghiệm."
+          },
+          {
+            "text": "We sincerely regret that your main courses took so long to arrive.",
+            "vi": "Chúng tôi thành thật lấy làm tiếc vì món chính của quý khách ra quá chậm."
+          },
+          {
+            "text": "Please accept our apologies for the inconvenience this caused.",
+            "vi": "Xin quý khách nhận lời xin lỗi của chúng tôi vì sự bất tiện đã gây ra."
+          }
+        ],
+        "note_vi": "Phản hồi tốt phải nhắc đúng vấn đề khách nêu, không dùng mẫu chung chung, không tranh cãi công khai và mời khách liên hệ riêng. Sau ‘Thank you for’ dùng V-ing."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Đảo ngữ: Not only + trợ động từ + S …, but … also / Rarely do we … / At no point should …",
+        "usage_vi": "Nhấn mạnh trong văn phong trang trọng: thừa nhận mức độ nghiêm trọng hoặc khẳng định tiêu chuẩn của nhà hàng.",
+        "examples": [
+          {
+            "text": "Not only was the wait unacceptable, but you were also not kept informed.",
+            "vi": "Không những thời gian chờ là không thể chấp nhận, quý khách còn không được thông báo tình hình."
+          },
+          {
+            "text": "Rarely do we receive comments like this, so we have taken it very seriously.",
+            "vi": "Hiếm khi chúng tôi nhận được phản hồi như vậy, nên chúng tôi rất coi trọng việc này."
+          },
+          {
+            "text": "At no point should a guest feel rushed at our restaurant.",
+            "vi": "Không bao giờ khách của chúng tôi phải cảm thấy bị hối thúc."
+          }
+        ],
+        "note_vi": "Sau trạng từ phủ định đầu câu, đảo trợ động từ lên trước chủ ngữ (Rarely do we, không phải Rarely we receive). Dùng tiết chế: một câu đảo ngữ trong một phản hồi là đủ."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Thank you for",
+        "after": "the time to share your experience.",
+        "vi": "Cảm ơn quý khách đã dành thời gian chia sẻ trải nghiệm.",
+        "options": [
+          "take",
+          "to take",
+          "taking"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Rarely",
+        "after": "we receive complaints about our service.",
+        "vi": "Hiếm khi chúng tôi nhận được phàn nàn về chất lượng phục vụ.",
+        "options": [
+          "are",
+          "do",
+          "have"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi thành thật lấy làm tiếc vì bữa ăn của quý khách chưa đạt tiêu chuẩn của chúng tôi.",
+        "tokens": [
+          "fell short of",
+          "We sincerely regret",
+          "our standards.",
+          "that your meal"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Drafting a reply to a two-star review",
+        "lines": [
+          {
+            "speaker": "Helen (manager)",
+            "text": "Have you seen the two-star review from Saturday? The guest waited almost an hour for her mains.",
+            "vi": "Em xem đánh giá hai sao hôm thứ Bảy chưa? Khách chờ món chính gần một tiếng."
+          },
+          {
+            "speaker": "Assistant manager",
+            "text": "Yes. To be fair, it's largely justified. We were two servers short that night.",
+            "vi": "Em xem rồi. Công bằng mà nói, phần lớn là đúng. Tối đó mình thiếu hai nhân viên phục vụ."
+          },
+          {
+            "speaker": "Helen (manager)",
+            "text": "Agreed. So let's not get defensive. How would you open the reply?",
+            "vi": "Đồng ý. Vậy mình đừng phản ứng kiểu bào chữa. Em sẽ mở đầu phản hồi thế nào?"
+          },
+          {
+            "speaker": "Assistant manager",
+            "text": "I'd thank her for taking the time to write, then acknowledge the specific issues: the wait and the lack of updates.",
+            "vi": "Em sẽ cảm ơn chị ấy đã dành thời gian viết, rồi thừa nhận đúng các vấn đề: chờ lâu và không được cập nhật tình hình."
+          },
+          {
+            "speaker": "Helen (manager)",
+            "text": "Good. Should we mention the staff shortage?",
+            "vi": "Tốt. Có nên nhắc chuyện thiếu nhân viên không?"
+          },
+          {
+            "speaker": "Assistant manager",
+            "text": "Briefly, perhaps, but as context rather than an excuse: 'Regrettably, we were short-staffed, but that is no excuse for the experience you had.'",
+            "vi": "Có lẽ chỉ nhắc ngắn, như một bối cảnh chứ không phải lý do bào chữa: ‘Đáng tiếc là chúng tôi thiếu nhân viên, nhưng điều đó không biện minh cho trải nghiệm quý khách đã gặp.’"
+          },
+          {
+            "speaker": "Helen (manager)",
+            "text": "I like that. What about compensation?",
+            "vi": "Chị thích câu đó. Còn bồi thường thì sao?"
+          },
+          {
+            "speaker": "Assistant manager",
+            "text": "I'd avoid offering anything publicly. It might encourage others to post complaints just to get a discount.",
+            "vi": "Em nghĩ không nên đề nghị gì công khai. Điều đó có thể khiến người khác đăng phàn nàn chỉ để được giảm giá."
+          },
+          {
+            "speaker": "Helen (manager)",
+            "text": "True. So we invite her to contact us directly.",
+            "vi": "Đúng. Vậy mình mời chị ấy liên hệ trực tiếp."
+          },
+          {
+            "speaker": "Assistant manager",
+            "text": "Exactly. We give her my email and say we'd welcome the opportunity to make it up to her.",
+            "vi": "Chính xác. Mình đưa email của em và nói rằng nhà hàng rất mong có cơ hội bù đắp cho chị ấy."
+          },
+          {
+            "speaker": "Helen (manager)",
+            "text": "And let's mention what we've changed, so other readers can see we've taken it on board.",
+            "vi": "Và nhắc luôn những gì mình đã thay đổi, để người đọc khác thấy mình đã tiếp thu."
+          },
+          {
+            "speaker": "Assistant manager",
+            "text": "I'll add that we now check on every table every fifteen minutes during peak hours.",
+            "vi": "Em sẽ thêm rằng giờ đây vào giờ cao điểm, cứ mười lăm phút mình kiểm tra từng bàn một lần."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách đã chờ món chính bao lâu?",
+            "options": [
+              "Khoảng 15 phút",
+              "Gần một tiếng",
+              "Hơn hai tiếng"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vì sao không nên đề nghị bồi thường công khai?",
+            "options": [
+              "Có thể khiến người khác cố tình phàn nàn để được giảm giá",
+              "Nhà hàng không có ngân sách",
+              "Khách không yêu cầu bồi thường"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nhà hàng đã thay đổi điều gì?",
+            "options": [
+              "Tuyển thêm đầu bếp",
+              "Giảm giá vào giờ cao điểm",
+              "Kiểm tra từng bàn 15 phút một lần vào giờ cao điểm"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một khách viết đánh giá 1 sao nói nhân viên thô lỗ, nhưng camera cho thấy nhân viên vẫn lịch sự. Câu phản hồi công khai nào phù hợp?",
+        "options": [
+          "Our cameras clearly show that this is not true.",
+          "We're sorry to read about your experience. We have looked into this carefully and would welcome the chance to discuss it with you directly.",
+          "Our staff are never rude to anyone.",
+          "Perhaps you should reflect on your own behaviour."
+        ],
+        "answer": 1,
+        "explain_vi": "Không tranh cãi công khai; giữ giọng điềm tĩnh, cho thấy nhà hàng đã xem xét và mời khách trao đổi riêng."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Một khách khen nhà hàng trên mạng và nhắc tên nhân viên Mai. Bạn phản hồi:",
+        "options": [
+          "Thanks.",
+          "Mai is our best server, unlike some of the others.",
+          "Please remember to give us five stars next time too.",
+          "Thank you so much for your kind words. I've passed them on to Mai, who was delighted. We look forward to welcoming you back."
+        ],
+        "answer": 3,
+        "explain_vi": "Đánh giá tích cực cũng cần phản hồi cá nhân hóa: cảm ơn cụ thể, ghi nhận nhân viên và mời khách quay lại."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Calling a guest after a negative review",
+        "role_vi": "Bạn là Thanh, quản lý nhà hàng, gọi lại cho khách đã viết đánh giá tiêu cực",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Laura Bennett",
+              "text": "Hello, Laura Bennett speaking.",
+              "vi": "Alô, Laura Bennett nghe."
+            },
+            "options": [
+              "Hi, why did you write that review about us?",
+              "Good afternoon, Ms. Bennett. This is Thanh, the manager at Riverside Grill. I'm calling about the review you kindly left on Saturday.",
+              "Hello, would you like to book a table?"
+            ],
+            "answer": 1,
+            "why_vi": "Giới thiệu rõ tên, chức vụ và lý do gọi, với giọng trân trọng (‘kindly left’)."
+          },
+          {
+            "partner": {
+              "speaker": "Laura Bennett",
+              "text": "Oh. Well, I meant every word. The evening was a disaster.",
+              "vi": "Ồ. Tôi viết thật lòng từng chữ. Buổi tối hôm đó là một thảm họa."
+            },
+            "options": [
+              "I completely understand, and I'm not calling to dispute it. Not only did you wait far too long, but nobody kept you informed.",
+              "It wasn't a disaster, just a little slow.",
+              "Other guests were quite happy that night."
+            ],
+            "answer": 0,
+            "why_vi": "Thừa nhận trải nghiệm của khách, không phủ nhận; câu đảo ngữ ‘Not only…’ thể hiện mức độ nghiêm túc."
+          },
+          {
+            "partner": {
+              "speaker": "Laura Bennett",
+              "text": "So what's going to happen now?",
+              "vi": "Vậy giờ thì sao?"
+            },
+            "options": [
+              "Nothing, really. These things happen.",
+              "You could delete the review if you want.",
+              "We've taken your feedback on board, and we now check every table during peak hours. I'd also like to invite you back as our guest."
+            ],
+            "answer": 2,
+            "why_vi": "Nêu biện pháp cụ thể đã thực hiện và mời khách quay lại; không yêu cầu khách xóa đánh giá."
+          },
+          {
+            "partner": {
+              "speaker": "Laura Bennett",
+              "text": "That's actually very decent of you. I might take you up on that.",
+              "vi": "Vậy thì các bạn thật sự chu đáo. Có lẽ tôi sẽ nhận lời."
+            },
+            "options": [
+              "Thank you, I really appreciate that. I'll email you the details, and I'll look after your table personally.",
+              "Great, and please update your review afterwards.",
+              "Don't forget to bring your friends."
+            ],
+            "answer": 0,
+            "why_vi": "Cảm ơn, hẹn bước tiếp theo rõ ràng; không gây áp lực đòi khách sửa đánh giá."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "look into",
+        "answers": [
+          "look into"
+        ],
+        "display": "look into",
+        "hint_vi": "Hai từ: look + into."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Thank you for taking the time to share your feedback. We sincerely regret that your visit fell short of your expectations.",
+        "vi": "Cảm ơn quý khách đã dành thời gian góp ý. Chúng tôi thành thật lấy làm tiếc vì lần ghé thăm chưa đáp ứng được kỳ vọng của quý khách."
+      }
+    ]
+  },
+  {
+    "title": "An toàn vệ sinh thực phẩm",
+    "objectives_vi": "Trao đổi về quy định an toàn thực phẩm: bảo quản, nhiệt độ, dán nhãn, chống lây nhiễm chéo; báo cáo sự cố bằng ngôn ngữ thận trọng và làm việc với thanh tra.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "cross-contamination",
+        "reading": "/ˌkrɔːs kənˌtæmɪˈneɪʃn/",
+        "meaning_vi": "lây nhiễm chéo",
+        "pos": "danh từ",
+        "example": {
+          "text": "Use separate cutting boards for raw meat and vegetables to prevent cross-contamination.",
+          "vi": "Dùng thớt riêng cho thịt sống và rau để tránh lây nhiễm chéo."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "perishable",
+        "reading": "/ˈperɪʃəbl/",
+        "meaning_vi": "dễ hỏng, dễ ôi thiu",
+        "pos": "tính từ",
+        "example": {
+          "text": "Perishable items must be refrigerated as soon as they are delivered.",
+          "vi": "Thực phẩm dễ hỏng phải được cho vào tủ lạnh ngay khi nhận hàng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "sanitize",
+        "reading": "/ˈsænɪtaɪz/",
+        "meaning_vi": "khử trùng",
+        "pos": "động từ",
+        "example": {
+          "text": "All work surfaces must be sanitized between tasks.",
+          "vi": "Mọi bề mặt làm việc phải được khử trùng giữa các công đoạn."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "danger zone",
+        "reading": "/ˈdeɪndʒər zoʊn/",
+        "meaning_vi": "vùng nhiệt độ nguy hiểm (41–135°F, khoảng 5–57°C)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Bacteria multiply fastest in the danger zone, between 41°F and 135°F.",
+          "vi": "Vi khuẩn sinh sôi nhanh nhất trong vùng nguy hiểm, từ 41°F đến 135°F."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "FIFO (first in, first out)",
+        "reading": "/ˈfaɪfoʊ/",
+        "meaning_vi": "nhập trước, dùng trước",
+        "pos": "danh từ",
+        "example": {
+          "text": "We follow FIFO, so older stock is always used first.",
+          "vi": "Chúng tôi áp dụng nguyên tắc nhập trước dùng trước, nên hàng cũ luôn được dùng trước."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "core temperature",
+        "reading": "/kɔːr ˈtemprətʃər/",
+        "meaning_vi": "nhiệt độ lõi (ở phần giữa miếng thực phẩm)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Chicken must reach a core temperature of 165°F.",
+          "vi": "Thịt gà phải đạt nhiệt độ lõi 165°F (khoảng 74°C)."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "sanitize",
+        "reading": "/ˈsænɪtaɪz/",
+        "vi": "khử trùng"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "cross-contamination",
+            "right": "lây nhiễm chéo"
+          },
+          {
+            "left": "perishable",
+            "right": "dễ hỏng"
+          },
+          {
+            "left": "sanitize",
+            "right": "khử trùng"
+          },
+          {
+            "left": "danger zone",
+            "right": "vùng nhiệt độ nguy hiểm"
+          },
+          {
+            "left": "FIFO",
+            "right": "nhập trước, dùng trước"
+          },
+          {
+            "left": "core temperature",
+            "right": "nhiệt độ lõi"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Perishable items must be refrigerated.",
+        "options": [
+          "Thực phẩm khô phải để nơi thoáng mát.",
+          "Thực phẩm hết hạn phải được bỏ đi.",
+          "Thực phẩm dễ hỏng phải được bảo quản lạnh.",
+          "Thực phẩm đông lạnh phải được rã đông."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "Sanitize the board between tasks.",
+        "options": [
+          "Khử trùng thớt giữa các công đoạn.",
+          "Thay thớt mới mỗi ngày.",
+          "Rửa tay trước khi chế biến.",
+          "Dán nhãn lên thớt."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "thaw",
+        "options": [
+          "saw",
+          "thaw"
+        ],
+        "answer": 1,
+        "hint_vi": "thaw /θɔː/ (rã đông) bắt đầu bằng θ: đưa đầu lưỡi ra giữa hai hàm răng và thổi hơi; saw /sɔː/ bắt đầu bằng s: lưỡi ở sau răng, hơi xì qua kẽ răng."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Bị động với động từ khuyết thiếu: must be / should be / must not be + V3",
+        "usage_vi": "Văn phong quy định, nội quy bếp: nêu điều bắt buộc, nên làm và bị cấm.",
+        "examples": [
+          {
+            "text": "Raw meat must be stored on the bottom shelf.",
+            "vi": "Thịt sống phải được để ở ngăn dưới cùng."
+          },
+          {
+            "text": "Opened sauces should be labelled with the date and discarded after three days.",
+            "vi": "Nước sốt đã mở nên được dán nhãn ngày và bỏ đi sau ba ngày."
+          },
+          {
+            "text": "Cooked food must not be left at room temperature for more than two hours.",
+            "vi": "Thức ăn đã nấu không được để ở nhiệt độ phòng quá hai tiếng."
+          }
+        ],
+        "note_vi": "‘must not’ = bị cấm; ‘don't have to’ = không bắt buộc. Nhầm hai cấu trúc này trong quy định an toàn có thể gây hậu quả nghiêm trọng."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Ngôn ngữ rào đón: may / might / could have been + V3; It appears that …",
+        "usage_vi": "Báo cáo hoặc giải thích sự cố khi chưa có kết luận chắc chắn, vừa thận trọng vừa thể hiện trách nhiệm.",
+        "examples": [
+          {
+            "text": "It appears that the fridge temperature rose overnight.",
+            "vi": "Có vẻ như nhiệt độ tủ lạnh đã tăng lên trong đêm."
+          },
+          {
+            "text": "The sauce could have been contaminated if the same spoon was used.",
+            "vi": "Nước sốt có thể đã bị nhiễm bẩn nếu dùng chung một chiếc thìa."
+          },
+          {
+            "text": "The problem may have been caused by a faulty door seal.",
+            "vi": "Sự cố có thể do gioăng cửa tủ bị hỏng gây ra."
+          }
+        ],
+        "note_vi": "Chưa điều tra xong thì không khẳng định (‘It was the fridge’) và cũng không phủ nhận ngay. ‘may/might/could have been + V3’ là bị động ở quá khứ, mức chắc chắn thấp."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Raw meat must",
+        "after": "on the bottom shelf of the fridge.",
+        "vi": "Thịt sống phải được để ở ngăn dưới cùng của tủ lạnh.",
+        "options": [
+          "store",
+          "be stored",
+          "stored",
+          "be storing"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "The problem may have been",
+        "after": "by a faulty door seal.",
+        "vi": "Sự cố có thể do gioăng cửa tủ bị hỏng gây ra.",
+        "options": [
+          "cause",
+          "causing",
+          "caused"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Thịt sống phải được để ở ngăn dưới cùng.",
+        "tokens": [
+          "on the bottom",
+          "must",
+          "Raw meat",
+          "shelf.",
+          "be stored"
+        ],
+        "answer": [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Going over an inspection report",
+        "lines": [
+          {
+            "speaker": "Head chef",
+            "text": "Before we open, I want to go over yesterday's inspection report.",
+            "vi": "Trước khi mở cửa, tôi muốn xem lại biên bản kiểm tra hôm qua."
+          },
+          {
+            "speaker": "Supervisor",
+            "text": "Of course. Were there any major issues?",
+            "vi": "Vâng ạ. Có vấn đề gì nghiêm trọng không chị?"
+          },
+          {
+            "speaker": "Head chef",
+            "text": "Nothing critical, but two points need to be addressed immediately.",
+            "vi": "Không có gì nghiêm trọng, nhưng có hai điểm cần khắc phục ngay."
+          },
+          {
+            "speaker": "Head chef",
+            "text": "First, a tray of raw chicken was found above the salad station. That's a serious cross-contamination risk.",
+            "vi": "Thứ nhất, có một khay gà sống để phía trên khu sơ chế salad. Đó là nguy cơ lây nhiễm chéo nghiêm trọng."
+          },
+          {
+            "speaker": "Supervisor",
+            "text": "That may have happened during the delivery rush. I'll make sure raw meat is always stored on the bottom shelf.",
+            "vi": "Có thể chuyện đó xảy ra lúc nhận hàng vội. Em sẽ đảm bảo thịt sống luôn được để ở ngăn dưới cùng."
+          },
+          {
+            "speaker": "Head chef",
+            "text": "Second, several containers in the walk-in weren't labelled, so the inspector couldn't tell when they'd been opened.",
+            "vi": "Thứ hai, nhiều hộp trong kho lạnh không dán nhãn, nên thanh tra không biết chúng được mở từ khi nào."
+          },
+          {
+            "speaker": "Supervisor",
+            "text": "Understood. From today, every container will be labelled with the date, and we'll stick strictly to FIFO.",
+            "vi": "Em hiểu. Từ hôm nay, mọi hộp đều được dán nhãn ngày và mình sẽ tuân thủ nghiêm nguyên tắc nhập trước dùng trước."
+          },
+          {
+            "speaker": "Head chef",
+            "text": "Good. Also, the fridge log showed forty-five degrees at six this morning.",
+            "vi": "Tốt. Ngoài ra, sổ theo dõi ghi tủ lạnh ở mức 45 độ F lúc sáu giờ sáng nay."
+          },
+          {
+            "speaker": "Supervisor",
+            "text": "That's above forty-one, so it's in the danger zone. The door might have been left open during cleaning.",
+            "vi": "Vậy là trên 41 độ, nằm trong vùng nguy hiểm rồi. Có thể cửa tủ bị để mở khi dọn dẹp."
+          },
+          {
+            "speaker": "Head chef",
+            "text": "Possibly, but let's not assume. Get a technician to check the seal, and log the temperature every two hours today.",
+            "vi": "Có thể, nhưng đừng vội kết luận. Gọi thợ kiểm tra gioăng cửa, và hôm nay ghi nhiệt độ hai tiếng một lần."
+          },
+          {
+            "speaker": "Supervisor",
+            "text": "Will do. I'll brief the whole team before service as well.",
+            "vi": "Em làm ngay. Em cũng sẽ phổ biến cho cả đội trước giờ phục vụ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Lỗi đầu tiên trong biên bản là gì?",
+            "options": [
+              "Gà sống để phía trên khu sơ chế salad",
+              "Nhân viên không rửa tay",
+              "Tủ lạnh bị hỏng hoàn toàn"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao việc dán nhãn hộp đựng quan trọng?",
+            "options": [
+              "Để biết giá nguyên liệu",
+              "Để biết thời điểm mở hộp và dùng theo FIFO",
+              "Để phân biệt món chay"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Nhiệt độ tủ lạnh lúc 6 giờ sáng là bao nhiêu?",
+            "options": [
+              "135°F",
+              "41°F",
+              "45°F"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một khách gọi điện nói bị đau bụng sau khi ăn ở nhà hàng tối qua. Chưa rõ nguyên nhân. Bạn trả lời:",
+        "options": [
+          "I'm very sorry to hear you're unwell. We take this extremely seriously, and I'd like to take some details so we can look into it straight away.",
+          "That's impossible. Our food is always safe.",
+          "You probably ate something bad somewhere else.",
+          "I'm afraid there's nothing we can do about it."
+        ],
+        "answer": 0,
+        "explain_vi": "Thể hiện sự quan tâm, không phủ nhận cũng không nhận lỗi vội, và thu thập thông tin để điều tra."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn thấy một nhân viên mới dùng cùng một thớt để cắt gà sống rồi thái rau làm salad. Bạn nói:",
+        "options": [
+          "Nice work, you're really fast.",
+          "Hold on: that board must be washed and sanitized first, or we risk cross-contamination. Let's use the green board for vegetables.",
+          "Just rinse it quickly with water and keep going.",
+          "Don't worry, a little chicken won't hurt anyone."
+        ],
+        "answer": 1,
+        "explain_vi": "Dừng ngay, giải thích lý do và hướng dẫn cách làm đúng (thớt màu riêng cho rau)."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A health inspector's visit",
+        "role_vi": "Bạn là quản lý ca; người nói là thanh tra an toàn thực phẩm",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Inspector",
+              "text": "Good morning. I'm here for a routine food safety inspection.",
+              "vi": "Chào anh. Tôi đến để kiểm tra an toàn thực phẩm định kỳ."
+            },
+            "options": [
+              "Could you come back tomorrow? We're very busy.",
+              "Good morning. Of course, please come in. I'm the shift manager, and I'll accompany you throughout.",
+              "We passed last year, so there's really no need."
+            ],
+            "answer": 1,
+            "why_vi": "Hợp tác, giới thiệu vai trò và đi cùng thanh tra suốt buổi kiểm tra."
+          },
+          {
+            "partner": {
+              "speaker": "Inspector",
+              "text": "How do you make sure older stock is used before new deliveries?",
+              "vi": "Anh làm thế nào để hàng cũ được dùng trước hàng mới?"
+            },
+            "options": [
+              "We follow FIFO: new deliveries go behind existing stock, and everything is labelled with its delivery date.",
+              "We just use whatever is at the front.",
+              "The chef remembers everything."
+            ],
+            "answer": 0,
+            "why_vi": "Mô tả quy trình cụ thể, có thể kiểm chứng được."
+          },
+          {
+            "partner": {
+              "speaker": "Inspector",
+              "text": "What core temperature does chicken need to reach here?",
+              "vi": "Thịt gà ở đây phải đạt nhiệt độ lõi bao nhiêu?"
+            },
+            "options": [
+              "About a hundred degrees, roughly.",
+              "We cook it until it looks done.",
+              "It must reach 165°F, and the cooks check every batch with a probe thermometer."
+            ],
+            "answer": 2,
+            "why_vi": "Nêu đúng con số tiêu chuẩn và cách kiểm tra bằng nhiệt kế que."
+          },
+          {
+            "partner": {
+              "speaker": "Inspector",
+              "text": "I noticed the hand-washing sink was blocked by boxes.",
+              "vi": "Tôi thấy bồn rửa tay bị thùng hàng chắn lối."
+            },
+            "options": [
+              "It's only temporary.",
+              "Thank you for pointing that out. It shouldn't have been blocked. I'll have it cleared immediately and remind the team.",
+              "Those boxes aren't ours."
+            ],
+            "answer": 1,
+            "why_vi": "Nhận lỗi bằng ‘shouldn't have been’, khắc phục ngay và nhắc nhở đội."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "danger zone",
+        "answers": [
+          "danger zone"
+        ],
+        "display": "danger zone",
+        "hint_vi": "danger (nguy hiểm) + zone (vùng)."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Raw meat must be stored on the bottom shelf to prevent cross-contamination.",
+        "vi": "Thịt sống phải được để ở ngăn dưới cùng để tránh lây nhiễm chéo."
+      }
+    ]
+  },
+  {
+    "title": "Quản lý ca & đào tạo nhân viên",
+    "objectives_vi": "Điều hành buổi họp đầu ca, phân khu phục vụ, giao việc và góp ý tế nhị, xử lý yêu cầu đổi ca và hướng dẫn nhân viên mới.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "pre-shift briefing",
+        "reading": "/ˌpriː ʃɪft ˈbriːfɪŋ/",
+        "meaning_vi": "buổi họp ngắn đầu ca",
+        "pos": "danh từ",
+        "example": {
+          "text": "At the pre-shift briefing, we go over the specials, allergens and VIP bookings.",
+          "vi": "Trong buổi họp đầu ca, chúng ta điểm lại món đặc biệt, chất gây dị ứng và các bàn khách VIP."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "covers",
+        "reading": "/ˈkʌvərz/",
+        "meaning_vi": "số suất ăn, lượt khách (dùng trong ngành)",
+        "pos": "danh từ (số nhiều)",
+        "example": {
+          "text": "We're expecting around a hundred and eighty covers tonight.",
+          "vi": "Tối nay dự kiến khoảng 180 lượt khách."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "section",
+        "reading": "/ˈsekʃn/",
+        "meaning_vi": "khu vực bàn được phân công phục vụ",
+        "pos": "danh từ",
+        "example": {
+          "text": "Tom, you're taking section three tonight: tables twenty to twenty-six.",
+          "vi": "Tom, tối nay em phụ trách khu ba: từ bàn 20 đến bàn 26."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "shadow",
+        "reading": "/ˈʃædoʊ/",
+        "meaning_vi": "đi kèm (người có kinh nghiệm) để học việc",
+        "pos": "động từ",
+        "example": {
+          "text": "New servers shadow an experienced colleague for their first three shifts.",
+          "vi": "Nhân viên phục vụ mới đi kèm một đồng nghiệp có kinh nghiệm trong ba ca đầu tiên."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "swap shifts",
+        "reading": "/swɑːp ʃɪfts/",
+        "meaning_vi": "đổi ca",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "If you need to swap shifts, get your manager's approval first.",
+          "vi": "Nếu cần đổi ca, hãy xin quản lý duyệt trước."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "side work",
+        "reading": "/ˈsaɪd wɜːrk/",
+        "meaning_vi": "việc phụ (bổ sung đồ, lau dọn, chuẩn bị quầy)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Please finish your side work before you clock out.",
+          "vi": "Hãy làm xong việc phụ trước khi chấm công ra về."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "shadow",
+        "reading": "/ˈʃædoʊ/",
+        "vi": "đi kèm để học việc"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "pre-shift briefing",
+            "right": "họp đầu ca"
+          },
+          {
+            "left": "covers",
+            "right": "lượt khách"
+          },
+          {
+            "left": "section",
+            "right": "khu phụ trách"
+          },
+          {
+            "left": "shadow",
+            "right": "đi kèm học việc"
+          },
+          {
+            "left": "swap shifts",
+            "right": "đổi ca"
+          },
+          {
+            "left": "side work",
+            "right": "việc phụ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "We're expecting around a hundred and eighty covers tonight.",
+        "options": [
+          "Tối nay cần chuẩn bị 180 bộ dao nĩa.",
+          "Tối nay dự kiến khoảng 180 lượt khách.",
+          "Tối nay có 18 bàn đặt trước.",
+          "Tối nay nhà hàng cần 18 nhân viên."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "You'll be shadowing Maria tonight.",
+        "options": [
+          "Tối nay bạn sẽ làm thay ca cho Maria.",
+          "Tối nay bạn sẽ phụ trách khu của Maria.",
+          "Tối nay bạn sẽ đi kèm Maria để học việc.",
+          "Tối nay bạn sẽ đổi ca với Maria."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "shift",
+        "options": [
+          "shift",
+          "sift"
+        ],
+        "answer": 0,
+        "hint_vi": "shift /ʃɪft/ bắt đầu bằng ʃ: môi chu ra, lưỡi lùi về sau (như ‘s’ nặng); sift /sɪft/ bắt đầu bằng s: môi dẹt, hơi xì qua kẽ răng."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "I'd like you to … / It might be worth + V-ing / Would it be possible for you to …?",
+        "usage_vi": "Giao việc và góp ý với nhân viên một cách rõ ràng nhưng tôn trọng.",
+        "examples": [
+          {
+            "text": "I'd like you to take section two tonight.",
+            "vi": "Tối nay anh muốn em phụ trách khu hai."
+          },
+          {
+            "text": "It might be worth double-checking the allergens before you go on the floor.",
+            "vi": "Có lẽ em nên kiểm tra lại các chất gây dị ứng trước khi ra sảnh."
+          },
+          {
+            "text": "Would it be possible for you to stay an extra hour on Friday?",
+            "vi": "Thứ Sáu em có thể ở lại thêm một tiếng được không?"
+          }
+        ],
+        "note_vi": "‘It might be worth + V-ing’ là cách góp ý tế nhị, không làm người nghe mất mặt. Chỉ dùng ‘You must…’ với quy định an toàn bắt buộc."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Đảo ngữ điều kiện: Should + S + V …, … / Were + S + to V …, …",
+        "usage_vi": "Cách nói trang trọng của câu điều kiện, thường dùng trong hướng dẫn, nội quy, email nội bộ.",
+        "examples": [
+          {
+            "text": "Should you need any help, don't hesitate to ask a supervisor.",
+            "vi": "Nếu cần hỗ trợ, đừng ngần ngại hỏi giám sát."
+          },
+          {
+            "text": "Should a guest mention an allergy, inform the kitchen immediately.",
+            "vi": "Nếu khách nhắc đến dị ứng, hãy báo bếp ngay lập tức."
+          },
+          {
+            "text": "Were we to lose another server, we would have to close section four.",
+            "vi": "Nếu mất thêm một nhân viên phục vụ nữa, chúng ta sẽ phải đóng khu bốn."
+          }
+        ],
+        "note_vi": "‘Should you need…’ = ‘If you need…’; ‘Were we to lose…’ = ‘If we were to lose…’. Bỏ ‘if’ khi đảo ngữ — không nói ‘If should you need’."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "you need any help, don't hesitate to ask a supervisor.",
+        "vi": "Nếu cần hỗ trợ, đừng ngần ngại hỏi giám sát.",
+        "options": [
+          "Had",
+          "Should",
+          "Would"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "It might be worth",
+        "after": "the allergens before service.",
+        "vi": "Có lẽ nên kiểm tra lại các chất gây dị ứng trước giờ phục vụ.",
+        "options": [
+          "check",
+          "to check",
+          "checking",
+          "checked"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Nếu khách nhắc đến dị ứng, hãy báo bếp ngay lập tức.",
+        "tokens": [
+          "mention an allergy,",
+          "Should",
+          "inform the kitchen",
+          "a guest",
+          "immediately."
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2,
+          4
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Pre-shift briefing",
+        "lines": [
+          {
+            "speaker": "Manager",
+            "text": "Right, everyone, quick briefing before we open. We've got a hundred and eighty covers tonight, including a party of twelve at eight.",
+            "vi": "Được rồi mọi người, họp nhanh trước khi mở cửa. Tối nay có 180 lượt khách, trong đó có một đoàn mười hai người lúc tám giờ."
+          },
+          {
+            "speaker": "Manager",
+            "text": "Sections: Priya, you're on one and two. Tom, section three. Ben, as it's your first night, you'll be shadowing Priya.",
+            "vi": "Phân khu: Priya phụ trách khu một và hai. Tom khu ba. Ben, vì là tối đầu tiên, em sẽ đi kèm Priya để học việc."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Great. Is there anything I should focus on?",
+            "vi": "Dạ vâng. Em nên tập trung vào điều gì ạ?"
+          },
+          {
+            "speaker": "Manager",
+            "text": "Watch how Priya takes orders and handles allergies. Should a guest ask you something you're unsure about, say you'll check and come and find one of us.",
+            "vi": "Xem Priya nhận order và xử lý dị ứng thế nào. Nếu khách hỏi điều em không chắc, hãy nói sẽ kiểm tra rồi đi tìm một trong hai anh chị."
+          },
+          {
+            "speaker": "Tom",
+            "text": "What are tonight's specials?",
+            "vi": "Món đặc biệt tối nay là gì ạ?"
+          },
+          {
+            "speaker": "Manager",
+            "text": "Seared tuna with a sesame crust, and a lemongrass crème brûlée. The tuna crust contains sesame, so flag it for anyone with allergies.",
+            "vi": "Cá ngừ áp chảo phủ mè và kem brûlée sả. Lớp vỏ cá ngừ có mè, nên phải lưu ý với khách bị dị ứng."
+          },
+          {
+            "speaker": "Priya",
+            "text": "Are we still out of the lamb?",
+            "vi": "Món cừu vẫn hết ạ?"
+          },
+          {
+            "speaker": "Manager",
+            "text": "Yes, until Thursday. It might be worth suggesting the braised beef cheek instead; it's been very popular.",
+            "vi": "Ừ, hết đến thứ Năm. Có lẽ nên gợi ý món má bò om thay thế; món này đang được khách gọi nhiều."
+          },
+          {
+            "speaker": "Tom",
+            "text": "Quick question: could I swap my Sunday shift with Ben next week?",
+            "vi": "Cho em hỏi nhanh: tuần sau em đổi ca Chủ nhật với Ben được không ạ?"
+          },
+          {
+            "speaker": "Manager",
+            "text": "In principle, yes, but let's talk after service. I'd rather Ben finished his training shifts first.",
+            "vi": "Về nguyên tắc thì được, nhưng mình nói chuyện sau giờ phục vụ nhé. Anh muốn Ben hoàn thành các ca đào tạo trước đã."
+          },
+          {
+            "speaker": "Manager",
+            "text": "Last thing: side work. Before anyone clocks out, stations must be restocked and the coffee machine cleaned.",
+            "vi": "Điều cuối: việc phụ. Trước khi ai chấm công ra về, quầy phải được bổ sung đồ và máy cà phê phải được vệ sinh."
+          },
+          {
+            "speaker": "Manager",
+            "text": "OK, doors open in five minutes. Have a great service, everyone.",
+            "vi": "Được rồi, năm phút nữa mở cửa. Chúc mọi người một ca làm việc suôn sẻ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Tối nay dự kiến có bao nhiêu lượt khách?",
+            "options": [
+              "120",
+              "180",
+              "218"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ben sẽ làm gì tối nay?",
+            "options": [
+              "Phụ trách khu ba",
+              "Làm ở quầy bar",
+              "Đi kèm Priya để học việc"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vì sao cần lưu ý món cá ngừ?",
+            "options": [
+              "Lớp vỏ có mè, có thể gây dị ứng",
+              "Cá ngừ đã hết",
+              "Món rất cay"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao quản lý chưa đồng ý ngay cho Tom đổi ca?",
+            "options": [
+              "Chủ nhật nhà hàng đóng cửa",
+              "Ben cần hoàn thành các ca đào tạo trước",
+              "Tom đã đổi ca quá nhiều lần"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn là trưởng ca. Một nhân viên mới hay quên ghi dị ứng lên phiếu order. Bạn góp ý riêng với bạn ấy:",
+        "options": [
+          "You always forget. Do it properly or don't bother coming in.",
+          "Never mind, the kitchen will ask anyway.",
+          "Everyone makes mistakes, so it doesn't really matter.",
+          "You're doing well overall, but it might be worth writing allergies at the top of every ticket. It really helps the kitchen."
+        ],
+        "answer": 3,
+        "explain_vi": "Ghi nhận điểm tốt trước, góp ý cụ thể bằng ‘It might be worth…’ và giải thích lợi ích."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Một nhân viên xin đổi ca vào phút chót cho tối thứ Bảy (ca đông khách nhất). Bạn trả lời:",
+        "options": [
+          "Fine, do whatever you want.",
+          "I understand, but I'm afraid I can't approve a swap at such short notice on a Saturday. Should you need to swap in future, please let me know at least a week ahead.",
+          "No. Don't ask me again.",
+          "That's not my problem. Ask the chef."
+        ],
+        "answer": 1,
+        "explain_vi": "Từ chối có lý do, giữ thái độ tôn trọng và nêu rõ quy trình cho lần sau."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Training a new server",
+        "role_vi": "Bạn là trưởng ca, đang hướng dẫn nhân viên mới tên Ben",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Ben",
+              "text": "Hi, I'm Ben. It's my first day. What should I do first?",
+              "vi": "Chào anh, em là Ben. Hôm nay là ngày đầu của em. Em nên làm gì trước ạ?"
+            },
+            "options": [
+              "Just start serving tables. You'll learn as you go.",
+              "Welcome, Ben! For your first three shifts, you'll be shadowing me. Watch, ask questions, and help with side work.",
+              "Read the manual and come back tomorrow."
+            ],
+            "answer": 1,
+            "why_vi": "Chào đón, giải thích rõ lộ trình đào tạo và kỳ vọng ban đầu."
+          },
+          {
+            "partner": {
+              "speaker": "Ben",
+              "text": "What if a guest asks about ingredients and I don't know the answer?",
+              "vi": "Nếu khách hỏi về nguyên liệu mà em không biết thì sao ạ?"
+            },
+            "options": [
+              "Just make a reasonable guess.",
+              "Tell them everything is fine.",
+              "Never guess. Tell the guest you'll check, then ask the kitchen or me. Should it involve an allergy, always inform the chef."
+            ],
+            "answer": 2,
+            "why_vi": "Quy tắc vàng: không bao giờ đoán về thành phần, đặc biệt khi liên quan đến dị ứng."
+          },
+          {
+            "partner": {
+              "speaker": "Ben",
+              "text": "I'm a bit nervous about carrying three plates at once.",
+              "vi": "Em hơi lo khi phải bưng ba đĩa cùng lúc."
+            },
+            "options": [
+              "That's completely normal. It might be worth practicing with empty plates before service. I'll show you the grip.",
+              "Then don't carry any plates.",
+              "Everyone can do it. It's easy."
+            ],
+            "answer": 0,
+            "why_vi": "Trấn an, gợi ý cách luyện tập cụ thể và chủ động hướng dẫn."
+          },
+          {
+            "partner": {
+              "speaker": "Ben",
+              "text": "Thanks. Anything else before we open?",
+              "vi": "Cảm ơn anh. Còn gì nữa trước khi mở cửa không ạ?"
+            },
+            "options": [
+              "No, that's all. See you later.",
+              "Just one thing: before you clock out, make sure your side work is done. I'll go through the checklist with you at the end.",
+              "Try not to bother the chef."
+            ],
+            "answer": 1,
+            "why_vi": "Nhắc việc phụ cuối ca và cam kết cùng kiểm tra danh sách — nhân viên mới hay quên phần này."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "side work",
+        "answers": [
+          "side work",
+          "sidework"
+        ],
+        "display": "side work",
+        "hint_vi": "side (phụ) + work (việc)."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Should a guest mention an allergy, please inform the kitchen immediately.",
+        "vi": "Nếu khách nhắc đến dị ứng, hãy báo bếp ngay lập tức."
+      }
+    ]
+  },
+  {
+    "title": "Upsell, set menu & khuyến mãi",
+    "objectives_vi": "Gợi ý nâng hạng món, set menu, thực đơn nếm thử và kết hợp rượu một cách tinh tế; giới thiệu khuyến mãi mà không tạo cảm giác ép khách.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "upsell",
+        "reading": "/ˈʌpsel/",
+        "meaning_vi": "bán thêm, gợi ý lựa chọn giá trị cao hơn",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "Good upselling is about recommending, not pushing.",
+          "vi": "Bán thêm giỏi là biết gợi ý, chứ không phải ép khách."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "set menu",
+        "reading": "/ˌset ˈmenjuː/",
+        "meaning_vi": "thực đơn trọn gói (nhiều món, giá cố định)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Our three-course set menu is fifty-five dollars per person.",
+          "vi": "Set menu ba món của chúng tôi giá năm mươi lăm đô mỗi người."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "tasting menu",
+        "reading": "/ˈteɪstɪŋ ˌmenjuː/",
+        "meaning_vi": "thực đơn nếm thử (nhiều món nhỏ do bếp trưởng chọn)",
+        "pos": "danh từ",
+        "example": {
+          "text": "The chef's tasting menu has seven small courses.",
+          "vi": "Thực đơn nếm thử của bếp trưởng gồm bảy món nhỏ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "wine pairing",
+        "reading": "/ˈwaɪn ˌperɪŋ/",
+        "meaning_vi": "rượu vang kết hợp theo từng món",
+        "pos": "danh từ",
+        "example": {
+          "text": "You can add a wine pairing for an extra forty dollars.",
+          "vi": "Quý khách có thể thêm phần rượu kết hợp theo món với giá thêm bốn mươi đô."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "happy hour",
+        "reading": "/ˈhæpi ˌaʊər/",
+        "meaning_vi": "giờ vàng khuyến mãi đồ uống",
+        "pos": "danh từ",
+        "example": {
+          "text": "Happy hour runs from five to seven, with half-price cocktails.",
+          "vi": "Giờ vàng kéo dài từ năm đến bảy giờ, cocktail giảm nửa giá."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "limited-time offer",
+        "reading": "/ˌlɪmɪtɪd taɪm ˈɔːfər/",
+        "meaning_vi": "ưu đãi có thời hạn",
+        "pos": "danh từ",
+        "example": {
+          "text": "The lobster special is a limited-time offer, available until the end of the month.",
+          "vi": "Món tôm hùm đặc biệt là ưu đãi có thời hạn, chỉ áp dụng đến cuối tháng."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "upgrade",
+        "reading": "/ʌpˈɡreɪd/",
+        "meaning_vi": "nâng hạng, đổi sang lựa chọn cao cấp hơn",
+        "pos": "động từ",
+        "example": {
+          "text": "Would you like to upgrade to the dry-aged ribeye for twelve dollars more?",
+          "vi": "Quý khách có muốn đổi sang thăn lưng bò ủ khô với giá thêm mười hai đô không ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "pairing",
+        "reading": "/ˈperɪŋ/",
+        "vi": "sự kết hợp (rượu với món)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "upsell",
+            "right": "bán thêm"
+          },
+          {
+            "left": "set menu",
+            "right": "thực đơn trọn gói"
+          },
+          {
+            "left": "tasting menu",
+            "right": "thực đơn nếm thử"
+          },
+          {
+            "left": "wine pairing",
+            "right": "rượu kết hợp theo món"
+          },
+          {
+            "left": "happy hour",
+            "right": "giờ vàng khuyến mãi"
+          },
+          {
+            "left": "limited-time offer",
+            "right": "ưu đãi có thời hạn"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Happy hour runs from five to seven.",
+        "options": [
+          "Nhà hàng mở cửa từ 5 đến 7 giờ.",
+          "Bếp nghỉ từ 5 đến 7 giờ.",
+          "Thực đơn nếm thử có từ 5 đến 7 món.",
+          "Giờ vàng khuyến mãi kéo dài từ 5 đến 7 giờ."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "price",
+        "options": [
+          "prize",
+          "price"
+        ],
+        "answer": 1,
+        "hint_vi": "price /praɪs/ (giá) kết thúc bằng s không rung, nguyên âm ngắn hơn; prize /praɪz/ (giải thưởng) kết thúc bằng z rung cổ họng, nguyên âm kéo dài hơn."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Might I suggest …? / You may also enjoy … / Many of our guests like to …",
+        "usage_vi": "Gợi ý bán thêm bằng ngôn ngữ mềm, trang trọng, không gây áp lực.",
+        "examples": [
+          {
+            "text": "Might I suggest the wine pairing? Each glass is chosen to complement a course.",
+            "vi": "Tôi xin gợi ý phần rượu kết hợp theo món ạ? Mỗi ly được chọn để tôn lên một món."
+          },
+          {
+            "text": "You may also enjoy our truffle fries as a side.",
+            "vi": "Quý khách có thể cũng sẽ thích khoai tây chiên nấm truffle làm món ăn kèm."
+          },
+          {
+            "text": "Many of our guests like to finish with the lemongrass crème brûlée.",
+            "vi": "Nhiều khách của chúng tôi thích kết thúc bữa ăn bằng kem brûlée sả."
+          }
+        ],
+        "note_vi": "Gợi ý một lựa chọn cụ thể kèm lý do, đừng liệt kê cả thực đơn. ‘Many of our guests…’ tạo sự tin tưởng. Khách từ chối thì vui vẻ chấp nhận, không gợi ý lại."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Câu chẻ: What makes … special is … / It's the … that …",
+        "usage_vi": "Nhấn mạnh điểm bán hàng nổi bật nhất của món hoặc gói ưu đãi.",
+        "examples": [
+          {
+            "text": "What makes our tasting menu special is that every course uses local, seasonal produce.",
+            "vi": "Điều làm nên sự đặc biệt của thực đơn nếm thử là mọi món đều dùng nguyên liệu địa phương theo mùa."
+          },
+          {
+            "text": "It's the slow-cooked broth that gives this dish its depth.",
+            "vi": "Chính nước dùng ninh chậm tạo nên chiều sâu hương vị cho món này."
+          },
+          {
+            "text": "What most guests love about the set menu is the value.",
+            "vi": "Điều hầu hết khách thích ở set menu là sự đáng tiền."
+          }
+        ],
+        "note_vi": "Cụm ‘What + mệnh đề’ được coi là số ít nên dùng ‘is’. Cấu trúc ‘It's … that …’ nhấn vào một yếu tố cụ thể."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "I suggest the wine pairing with your tasting menu?",
+        "vi": "Tôi xin gợi ý phần rượu kết hợp theo món cho thực đơn nếm thử của quý khách ạ?",
+        "options": [
+          "Will",
+          "Might",
+          "Do"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "What makes our tasting menu special",
+        "after": "that every course uses local, seasonal produce.",
+        "vi": "Điều làm nên sự đặc biệt của thực đơn nếm thử là mọi món đều dùng nguyên liệu địa phương theo mùa.",
+        "options": [
+          "are",
+          "does",
+          "is"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi xin gợi ý phần rượu kết hợp theo món ạ?",
+        "tokens": [
+          "suggest",
+          "Might",
+          "the wine pairing?",
+          "I"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "An anniversary dinner",
+        "lines": [
+          {
+            "speaker": "Server",
+            "text": "Good evening. Have you had a chance to look at the menu, or may I tell you about tonight's offers?",
+            "vi": "Chào buổi tối. Anh chị đã xem thực đơn chưa, hay để tôi giới thiệu các lựa chọn đặc biệt tối nay ạ?"
+          },
+          {
+            "speaker": "Mr. Patel",
+            "text": "Go ahead. We're celebrating our anniversary, actually.",
+            "vi": "Bạn cứ giới thiệu. Thật ra hôm nay là kỷ niệm ngày cưới của chúng tôi."
+          },
+          {
+            "speaker": "Server",
+            "text": "Congratulations! In that case, might I suggest the chef's tasting menu? It's seven small courses, at eighty-five dollars per person.",
+            "vi": "Xin chúc mừng anh chị! Vậy thì tôi xin gợi ý thực đơn nếm thử của bếp trưởng: bảy món nhỏ, giá tám mươi lăm đô mỗi người."
+          },
+          {
+            "speaker": "Mrs. Patel",
+            "text": "That sounds lovely, but it might be a bit much for me.",
+            "vi": "Nghe hấp dẫn đấy, nhưng có lẽ hơi nhiều với tôi."
+          },
+          {
+            "speaker": "Server",
+            "text": "Completely understandable. Alternatively, the three-course set menu is fifty-five dollars, and you can choose any starter, main and dessert.",
+            "vi": "Hoàn toàn dễ hiểu ạ. Một lựa chọn khác là set menu ba món giá năm mươi lăm đô, chị được chọn tùy ý món khai vị, món chính và tráng miệng."
+          },
+          {
+            "speaker": "Mr. Patel",
+            "text": "What's the difference, apart from the number of courses?",
+            "vi": "Ngoài số lượng món thì khác nhau chỗ nào?"
+          },
+          {
+            "speaker": "Server",
+            "text": "What makes the tasting menu special is that the chef creates dishes you won't find on the regular menu. Many couples choose it for celebrations.",
+            "vi": "Điều đặc biệt của thực đơn nếm thử là bếp trưởng sáng tạo những món không có trong thực đơn thường. Nhiều cặp đôi chọn thực đơn này cho dịp kỷ niệm."
+          },
+          {
+            "speaker": "Mr. Patel",
+            "text": "I'll go for the tasting menu, then, and my wife will have the set menu.",
+            "vi": "Vậy tôi chọn thực đơn nếm thử, còn vợ tôi dùng set menu."
+          },
+          {
+            "speaker": "Server",
+            "text": "Excellent choice. Would you like to add the wine pairing? It's forty dollars, and each glass is chosen to complement a course.",
+            "vi": "Lựa chọn tuyệt vời ạ. Anh có muốn thêm phần rượu kết hợp theo món không? Giá bốn mươi đô, mỗi ly được chọn để hợp với từng món."
+          },
+          {
+            "speaker": "Mrs. Patel",
+            "text": "Just for him, I think. I'll have a glass of sparkling.",
+            "vi": "Chỉ cho anh ấy thôi. Tôi dùng một ly vang sủi."
+          },
+          {
+            "speaker": "Server",
+            "text": "Of course. And since it's your anniversary, dessert will come with a little surprise from the kitchen.",
+            "vi": "Dạ vâng. Và vì hôm nay là ngày kỷ niệm của anh chị, món tráng miệng sẽ có một bất ngờ nhỏ từ bếp."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Thực đơn nếm thử giá bao nhiêu mỗi người?",
+            "options": [
+              "$55",
+              "$85",
+              "$40"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vì sao bà Patel không chọn thực đơn nếm thử?",
+            "options": [
+              "Bà ăn chay",
+              "Bà không thích hải sản",
+              "Bà sợ quá nhiều món đối với mình"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Ai dùng phần rượu kết hợp theo món?",
+            "options": [
+              "Ông Patel",
+              "Bà Patel",
+              "Cả hai người"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách gọi bít tết thường. Nhà hàng có thăn lưng bò ủ khô cao cấp hơn, giá thêm 12 đô. Bạn gợi ý:",
+        "options": [
+          "Excellent choice. If you'd like something extra special tonight, you could upgrade to the dry-aged ribeye for twelve dollars more.",
+          "You should really take the expensive one.",
+          "The regular steak isn't very good, to be honest.",
+          "Everyone orders the premium steak, you know."
+        ],
+        "answer": 0,
+        "explain_vi": "Khen lựa chọn của khách trước, rồi gợi ý nâng hạng như một tùy chọn, nêu rõ chênh lệch giá; không chê món khách đã chọn."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Lúc 6 giờ 40, khách hỏi có khuyến mãi không. Nhà hàng có happy hour từ 5 đến 7 giờ, cocktail giảm nửa giá. Bạn trả lời:",
+        "options": [
+          "Happy hour ends soon, so you'd better order a lot now.",
+          "Yes, it's happy hour until seven, so all cocktails are half price for the next twenty minutes. Would you like to see the list?",
+          "We don't really do promotions here.",
+          "Promotions are for members only, I'm afraid."
+        ],
+        "answer": 1,
+        "explain_vi": "Thông tin chính xác (còn 20 phút), tạo động lực nhẹ nhàng và mời khách xem danh sách, không thúc ép."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Recommending a set menu to a group",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "There are six of us, and we can't decide what to order.",
+              "vi": "Chúng tôi có sáu người và không biết nên gọi gì."
+            },
+            "options": [
+              "Just order anything you like.",
+              "Six of you? That's quite a big group.",
+              "Might I suggest our sharing set menu? It's designed for groups, with four starters, three mains and desserts to share."
+            ],
+            "answer": 2,
+            "why_vi": "Gợi ý một lựa chọn cụ thể, giải thích vì sao phù hợp với nhóm đông."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "How much is it?",
+              "vi": "Giá bao nhiêu?"
+            },
+            "options": [
+              "It's forty-eight dollars per head, which works out cheaper than ordering à la carte.",
+              "It's expensive, but it's worth it.",
+              "I'll check the price later."
+            ],
+            "answer": 0,
+            "why_vi": "Báo giá rõ ràng và nêu giá trị so với gọi lẻ từng món."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Is there anything else we should know?",
+              "vi": "Còn gì chúng tôi nên biết không?"
+            },
+            "options": [
+              "No, nothing.",
+              "Just that it's a limited-time offer. It's only available until the end of the month, so it's a good time to try it.",
+              "It changes every day; I'm not sure."
+            ],
+            "answer": 1,
+            "why_vi": "Nhắc ưu đãi có thời hạn một cách trung thực, không phóng đại."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "OK, let's go for it. What about drinks?",
+              "vi": "Được, chọn set đó. Còn đồ uống thì sao?"
+            },
+            "options": [
+              "Drinks are extra, of course.",
+              "Since it's happy hour until seven, may I suggest a jug of our house cocktail? It's half price and perfect for sharing.",
+              "Tap water is free."
+            ],
+            "answer": 1,
+            "why_vi": "Kết hợp khuyến mãi đang có với gợi ý phù hợp cho nhóm."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "happy hour",
+        "answers": [
+          "happy hour"
+        ],
+        "display": "happy hour",
+        "hint_vi": "happy (vui vẻ) + hour (giờ, chữ h câm)."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Might I suggest the wine pairing? Each glass is chosen to complement a course.",
+        "vi": "Tôi xin gợi ý phần rượu kết hợp theo món ạ? Mỗi ly được chọn để tôn lên một món."
+      }
+    ]
+  }
+]

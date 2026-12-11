@@ -1,0 +1,1924 @@
+[
+  {
+    "title": "Phàn nàn & đổi trả hàng",
+    "objectives_vi": "Giải thích lỗi của sản phẩm, yêu cầu đổi hoặc hoàn tiền một cách lịch sự nhưng rõ ràng.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "환불",
+        "reading": "hwanbul",
+        "meaning_vi": "hoàn tiền",
+        "pos": "danh từ",
+        "example": {
+          "text": "환불을 받고 싶은데요.",
+          "reading": "Hwanbureul batgo sipeundeyo.",
+          "vi": "Tôi muốn được hoàn tiền ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "교환",
+        "reading": "gyohwan",
+        "meaning_vi": "đổi hàng",
+        "pos": "danh từ",
+        "example": {
+          "text": "사이즈가 안 맞아서 교환하고 싶어요.",
+          "reading": "Saijeuga an majaseo gyohwanhago sipeoyo.",
+          "vi": "Cỡ không vừa nên tôi muốn đổi hàng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "영수증",
+        "reading": "yeongsujeung",
+        "meaning_vi": "hóa đơn, biên lai",
+        "pos": "danh từ",
+        "example": {
+          "text": "영수증을 가지고 오셨어요?",
+          "reading": "Yeongsujeungeul gajigo osyeosseoyo?",
+          "vi": "Bạn có mang theo hóa đơn không ạ?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "불량",
+        "reading": "bullyang",
+        "meaning_vi": "hàng lỗi, kém chất lượng",
+        "pos": "danh từ",
+        "example": {
+          "text": "제품이 불량인 것 같아요.",
+          "reading": "Jepumi bullyangin geot gatayo.",
+          "vi": "Hình như sản phẩm bị lỗi."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "고장 나다",
+        "reading": "gojang nada",
+        "meaning_vi": "bị hỏng",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "산 지 일주일 만에 고장 났어요.",
+          "reading": "San ji iljuil mane gojang nasseoyo.",
+          "vi": "Mua mới được một tuần là đã hỏng."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "보증 기간",
+        "reading": "bojeung gigan",
+        "meaning_vi": "thời hạn bảo hành",
+        "pos": "danh từ",
+        "example": {
+          "text": "보증 기간이 아직 남아 있어요.",
+          "reading": "Bojeung gigani ajik nama isseoyo.",
+          "vi": "Thời hạn bảo hành vẫn còn."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "환불",
+        "reading": "hwanbul",
+        "vi": "hoàn tiền"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "환불",
+            "right": "hoàn tiền"
+          },
+          {
+            "left": "교환",
+            "right": "đổi hàng"
+          },
+          {
+            "left": "영수증",
+            "right": "hóa đơn"
+          },
+          {
+            "left": "불량",
+            "right": "hàng lỗi"
+          },
+          {
+            "left": "고장 나다",
+            "right": "bị hỏng"
+          },
+          {
+            "left": "보증 기간",
+            "right": "thời hạn bảo hành"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "새 제품으로 교환해 주세요.",
+        "options": [
+          "Hãy hoàn tiền cho tôi.",
+          "Hãy sửa sản phẩm giúp tôi.",
+          "Hãy đổi cho tôi sản phẩm mới."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "불",
+        "options": [
+          "불",
+          "뿔",
+          "풀"
+        ],
+        "answer": 0,
+        "hint_vi": "ㅂ thường, nhẹ (불 = lửa); ㅃ căng, không hơi (뿔 = sừng); ㅍ bật hơi mạnh như 'ph' có hơi (풀 = cỏ, hồ dán)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-았/었더니",
+        "reading": "-at/eotdeoni",
+        "usage_vi": "Sau khi tôi làm V thì phát hiện hoặc nhận thấy kết quả. Vế trước là việc chính người nói đã làm, vế sau là điều xảy ra hoặc nhận ra được.",
+        "examples": [
+          {
+            "text": "이어폰을 한 번 썼더니 소리가 안 나요.",
+            "reading": "Ieoponeul han beon sseotdeoni soriga an nayo.",
+            "vi": "Tôi mới dùng tai nghe một lần thì mất tiếng."
+          },
+          {
+            "text": "세탁기를 돌렸더니 이상한 소리가 났어요.",
+            "reading": "Setakgireul dollyeotdeoni isanghan soriga nasseoyo.",
+            "vi": "Tôi bật máy giặt lên thì nghe thấy tiếng kêu lạ."
+          },
+          {
+            "text": "포장을 뜯었더니 상품에 흠집이 있었어요.",
+            "reading": "Pojangeul tteudeotdeoni sangpume heumjibi isseosseoyo.",
+            "vi": "Tôi mở hộp ra thì thấy sản phẩm bị trầy xước."
+          }
+        ],
+        "note_vi": "Chủ ngữ vế trước thường là 'tôi' (hoặc người nói). Không dùng khi vế sau là mệnh lệnh hay đề nghị. Khi muốn phàn nàn, kể lại trải nghiệm bằng -았/었더니 cho thấy bạn đã thử trước rồi mới nhận ra lỗi, nghe khách quan hơn."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-아/어 주실 수 있을까요?",
+        "reading": "-a/eo jusil su isseulkkayo?",
+        "usage_vi": "Cách nhờ vả gián tiếp rất lịch sự, hỏi xem người nghe 'có thể giúp được không'. Mềm hơn -아/어 주세요 và -아/어 주시겠어요?, rất hợp khi khiếu nại mà vẫn muốn giữ thiện cảm.",
+        "examples": [
+          {
+            "text": "새 제품으로 교환해 주실 수 있을까요?",
+            "reading": "Sae jepumeuro gyohwanhae jusil su isseulkkayo?",
+            "vi": "Anh/chị có thể đổi giúp tôi sang sản phẩm mới được không ạ?"
+          },
+          {
+            "text": "환불해 주실 수 있을까요?",
+            "reading": "Hwanbulhae jusil su isseulkkayo?",
+            "vi": "Anh/chị có thể hoàn tiền giúp tôi được không ạ?"
+          },
+          {
+            "text": "수리 기간이 얼마나 걸릴지 알 수 있을까요?",
+            "reading": "Suri gigani eolmana geollilji al su isseulkkayo?",
+            "vi": "Tôi có thể biết việc sửa chữa mất bao lâu không ạ?"
+          }
+        ],
+        "note_vi": "Thêm 죄송하지만 hoặc 번거로우시겠지만 (xin lỗi vì làm phiền) ở đầu câu để giảm bớt cảm giác trách móc. Giọng điệu quá cộc (바꿔 줘요) có thể khiến nhân viên khó chịu và khó giải quyết giúp bạn."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "세탁기를 ",
+        "after": " 이상한 소리가 났어요.",
+        "vi": "Tôi bật máy giặt lên thì có tiếng kêu lạ.",
+        "options": [
+          "돌리면",
+          "돌리려면",
+          "돌릴 텐데",
+          "돌렸더니"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "죄송하지만 새 제품으로 교환해 주실 수 ",
+        "after": "?",
+        "vi": "Xin lỗi, anh/chị có thể đổi giúp tôi sang sản phẩm mới được không ạ?",
+        "options": [
+          "있었어요",
+          "있을까요",
+          "있으니까",
+          "있는데도"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Mua mới được có một tuần mà đã hỏng.",
+        "tokens": [
+          "고장",
+          "일주일밖에",
+          "산",
+          "났어요.",
+          "안",
+          "지",
+          "됐는데"
+        ],
+        "answer": [
+          2,
+          5,
+          1,
+          4,
+          6,
+          0,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Anh/chị có thể đổi giúp tôi sang sản phẩm mới được không ạ?",
+        "tokens": [
+          "교환해",
+          "있을까요?",
+          "새",
+          "주실",
+          "제품으로",
+          "수"
+        ],
+        "answer": [
+          2,
+          4,
+          0,
+          3,
+          5,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Đổi tai nghe bị lỗi",
+        "lines": [
+          {
+            "speaker": "직원",
+            "text": "안녕하세요. 무엇을 도와드릴까요?",
+            "reading": "Annyeonghaseyo. Mueoseul dowadeurilkkayo?",
+            "vi": "Xin chào. Tôi có thể giúp gì cho bạn ạ?"
+          },
+          {
+            "speaker": "소연",
+            "text": "지난주에 이 무선 이어폰을 샀는데 한쪽에서 소리가 안 나요.",
+            "reading": "Jinanjue i museon ieoponeul sanneunde hanjjogeseo soriga an nayo.",
+            "vi": "Tuần trước tôi mua tai nghe không dây này mà một bên không có tiếng."
+          },
+          {
+            "speaker": "직원",
+            "text": "죄송합니다. 영수증을 가지고 오셨어요?",
+            "reading": "Joesonghamnida. Yeongsujeungeul gajigo osyeosseoyo?",
+            "vi": "Xin lỗi chị. Chị có mang theo hóa đơn không ạ?"
+          },
+          {
+            "speaker": "소연",
+            "text": "네, 여기 있어요. 산 지 일주일밖에 안 됐는데 고장 났어요.",
+            "reading": "Ne, yeogi isseoyo. San ji iljuilbakke an dwaenneunde gojang nasseoyo.",
+            "vi": "Có, đây ạ. Mới mua được một tuần mà đã hỏng."
+          },
+          {
+            "speaker": "직원",
+            "text": "확인해 보니 불량이 맞네요. 새 제품으로 교환해 드릴까요, 환불해 드릴까요?",
+            "reading": "Hwaginhae boni bullyangi manneyo. Sae jepumeuro gyohwanhae deurilkkayo, hwanbulhae deurilkkayo?",
+            "vi": "Tôi kiểm tra thì đúng là hàng lỗi. Chị muốn đổi sản phẩm mới hay hoàn tiền ạ?"
+          },
+          {
+            "speaker": "소연",
+            "text": "새 제품이 지금 재고가 있어요?",
+            "reading": "Sae jepumi jigeum jaegoga isseoyo?",
+            "vi": "Hiện có sản phẩm mới trong kho không ạ?"
+          },
+          {
+            "speaker": "직원",
+            "text": "죄송하지만 이 색상은 품절이에요. 다음 주에 입고될 예정이에요.",
+            "reading": "Joesonghajiman i saeksangeun pumjeorieyo. Daeum jue ipgodoel yejeongieyo.",
+            "vi": "Xin lỗi chị, màu này đã hết hàng. Tuần sau dự kiến sẽ nhập về."
+          },
+          {
+            "speaker": "소연",
+            "text": "그럼 일단 환불받고 나중에 다시 살게요.",
+            "reading": "Geureom ildan hwanbulbatgo najunge dasi salgeyo.",
+            "vi": "Vậy trước mắt tôi nhận hoàn tiền, sau này mua lại."
+          },
+          {
+            "speaker": "직원",
+            "text": "알겠습니다. 카드로 결제하셨으니까 카드 취소로 진행하겠습니다.",
+            "reading": "Algetseumnida. Kadeuro gyeoljehasyeosseunikka kadeu chwisoro jinhaenghagetseumnida.",
+            "vi": "Vâng. Chị đã thanh toán bằng thẻ nên chúng tôi sẽ hủy giao dịch thẻ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Sản phẩm của Soyeon bị lỗi gì?",
+            "options": [
+              "Pin hết rất nhanh",
+              "Một bên tai nghe không có tiếng",
+              "Không kết nối được bluetooth"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Soyeon mua sản phẩm được bao lâu?",
+            "options": [
+              "Khoảng một tuần",
+              "Khoảng một tháng",
+              "Khoảng một ngày"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao nhân viên không đổi ngay sản phẩm mới?",
+            "options": [
+              "Màu này hết hàng, tuần sau mới nhập",
+              "Đã quá thời hạn bảo hành",
+              "Khách không có hóa đơn"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Cuối cùng Soyeon chọn cách nào?",
+            "options": [
+              "Đổi sản phẩm mới",
+              "Sửa tại cửa hàng",
+              "Hoàn tiền"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn mới dùng tai nghe một lần thì hỏng, muốn kể lại sự việc với nhân viên. Bạn nói:",
+        "options": [
+          "한 번 썼더니 소리가 안 나요.",
+          "한 번 쓰면 소리가 안 나요.",
+          "한 번 써야 해서 소리가 안 나요."
+        ],
+        "answer": 0,
+        "explain_vi": "-았/었더니 diễn tả việc bạn đã dùng thử rồi mới phát hiện lỗi. -(으)면 chỉ điều kiện giả định, còn câu kia sai logic."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn nhờ nhân viên đổi sang sản phẩm mới một cách lịch sự, gián tiếp. Bạn nói:",
+        "options": [
+          "새 제품으로 교환해 줘요.",
+          "번거로우시겠지만 새 제품으로 교환해 주실 수 있을까요?",
+          "새 제품으로 교환하고 싶었어요."
+        ],
+        "answer": 1,
+        "explain_vi": "번거로우시겠지만 + -아/어 주실 수 있을까요? là cách nhờ rất lịch sự. 교환해 줘요 là thân mật, còn câu kia chỉ nói chuyện quá khứ."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Đổi chiếc áo bị bung chỉ",
+        "role_vi": "Bạn là khách, muốn đổi chiếc áo bị bung chỉ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "직원",
+              "text": "어서 오세요. 무엇을 도와드릴까요?",
+              "reading": "Eoseo oseyo. Mueoseul dowadeurilkkayo?",
+              "vi": "Mời vào. Tôi có thể giúp gì ạ?"
+            },
+            "options": [
+              "이 옷을 교환하고 싶은데요.",
+              "이 옷을 입어 보고 싶은데요.",
+              "이 옷은 얼마예요?"
+            ],
+            "answer": 0,
+            "why_vi": "Mục đích của bạn là đổi hàng nên nói thẳng 교환하고 싶은데요. Các câu kia thuộc tình huống mua sắm thông thường."
+          },
+          {
+            "partner": {
+              "speaker": "직원",
+              "text": "어떤 문제가 있으세요?",
+              "reading": "Eotteon munjega isseuseyo?",
+              "vi": "Áo có vấn đề gì vậy ạ?"
+            },
+            "options": [
+              "빨아야 해서 실밥이 터졌어요.",
+              "한 번 입으려면 실밥이 터졌어요.",
+              "한 번 빨았더니 실밥이 터졌어요."
+            ],
+            "answer": 2,
+            "why_vi": "-았/었더니 kể lại việc đã giặt một lần rồi mới thấy bung chỉ. Hai câu kia sai ngữ pháp hoặc sai logic."
+          },
+          {
+            "partner": {
+              "speaker": "직원",
+              "text": "영수증은 가지고 계세요?",
+              "reading": "Yeongsujeungeun gajigo gyeseyo?",
+              "vi": "Chị có mang theo hóa đơn không ạ?"
+            },
+            "options": [
+              "영수증은 환불해 주실 수 있을까요?",
+              "영수증은 없는데 카드 결제 내역은 있어요.",
+              "네, 영수증이 불량이에요."
+            ],
+            "answer": 1,
+            "why_vi": "Không có hóa đơn nhưng có lịch sử thanh toán thẻ là thông tin hữu ích, được nối bằng -는데. Hai câu kia vô nghĩa trong ngữ cảnh."
+          },
+          {
+            "partner": {
+              "speaker": "직원",
+              "text": "알겠습니다. 같은 사이즈로 교환해 드릴까요?",
+              "reading": "Algetseumnida. Gateun saijeuro gyohwanhae deurilkkayo?",
+              "vi": "Vâng. Tôi đổi cùng cỡ cho chị nhé?"
+            },
+            "options": [
+              "한 사이즈 큰 걸로 교환해 주실 수 있을까요?",
+              "한 사이즈 큰 걸로 교환해 줬어요.",
+              "같은 사이즈로 환불했더니 괜찮아요."
+            ],
+            "answer": 0,
+            "why_vi": "Yêu cầu cỡ lớn hơn bằng cách nhờ lịch sự. Các câu kia dùng sai thì quá khứ hoặc sai logic."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "영수증",
+        "answers": [
+          "영수증",
+          "yeongsujeung"
+        ],
+        "display": "영수증 (yeongsujeung)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "산 지 일주일밖에 안 됐는데 고장 났어요.",
+        "reading": "San ji iljuilbakke an dwaenneunde gojang nasseoyo.",
+        "vi": "Mới mua được một tuần mà đã hỏng."
+      }
+    ]
+  },
+  {
+    "title": "Mời, nhận lời & từ chối khéo",
+    "objectives_vi": "Mời người khác, nhận lời hoặc từ chối một cách mềm mỏng mà vẫn giữ được quan hệ.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "초대하다",
+        "reading": "chodaehada",
+        "meaning_vi": "mời (đến nhà, tiệc)",
+        "pos": "động từ",
+        "example": {
+          "text": "이번 토요일에 집들이에 초대하고 싶어요.",
+          "reading": "Ibeon toyoire jipdeuire chodaehago sipeoyo.",
+          "vi": "Thứ Bảy này tôi muốn mời bạn đến tiệc tân gia."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "거절하다",
+        "reading": "geojeolhada",
+        "meaning_vi": "từ chối",
+        "pos": "động từ",
+        "example": {
+          "text": "부탁을 거절하기가 어려웠어요.",
+          "reading": "Butageul geojeolhagiga eoryeowosseoyo.",
+          "vi": "Tôi thấy khó mà từ chối lời nhờ vả."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "선약",
+        "reading": "seonyak",
+        "meaning_vi": "hẹn trước",
+        "pos": "danh từ",
+        "example": {
+          "text": "그날은 선약이 있어서 어려울 것 같아요.",
+          "reading": "Geunareun seonyagi isseoseo eoryeoul geot gatayo.",
+          "vi": "Hôm đó tôi có hẹn trước nên chắc khó."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "부담스럽다",
+        "reading": "budamseureopda",
+        "meaning_vi": "ngại, thấy áp lực",
+        "pos": "tính từ",
+        "example": {
+          "text": "선물은 부담스러우니까 빈손으로 오세요.",
+          "reading": "Seonmureun budamseureounikka binsoneuro oseyo.",
+          "vi": "Quà thì hơi ngại, bạn cứ đến tay không nhé."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "아쉽다",
+        "reading": "aswipda",
+        "meaning_vi": "tiếc, chưa được trọn vẹn",
+        "pos": "tính từ",
+        "example": {
+          "text": "못 가서 정말 아쉬워요.",
+          "reading": "Mot gaseo jeongmal aswiwoyo.",
+          "vi": "Không đi được nên tôi tiếc thật."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "참석하다",
+        "reading": "chamseokada",
+        "meaning_vi": "tham dự",
+        "pos": "động từ",
+        "example": {
+          "text": "결혼식에 참석해 주셔서 감사합니다.",
+          "reading": "Gyeolhonsige chamseokae jusyeoseo gamsahamnida.",
+          "vi": "Cảm ơn bạn đã đến dự đám cưới."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "아쉽다",
+        "reading": "aswipda",
+        "vi": "tiếc"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "초대하다",
+            "right": "mời"
+          },
+          {
+            "left": "거절하다",
+            "right": "từ chối"
+          },
+          {
+            "left": "선약",
+            "right": "hẹn trước"
+          },
+          {
+            "left": "부담스럽다",
+            "right": "ngại, áp lực"
+          },
+          {
+            "left": "아쉽다",
+            "right": "tiếc"
+          },
+          {
+            "left": "참석하다",
+            "right": "tham dự"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "그날은 선약이 있어요.",
+        "options": [
+          "Hôm đó tôi rảnh cả ngày.",
+          "Hôm đó tôi phải đi công tác.",
+          "Hôm đó tôi có hẹn trước rồi."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "선",
+        "options": [
+          "선",
+          "손",
+          "순"
+        ],
+        "answer": 0,
+        "hint_vi": "ㅓ miệng mở rộng, gần 'ơ' (선 = đường kẻ, trước); ㅗ tròn môi, gần 'ô' (손 = tay); ㅜ chu môi nhiều, gần 'u' (순 = thuần)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V/A-(으)ㄹ 텐데",
+        "reading": "-(eu)l tende",
+        "usage_vi": "Phỏng đoán của người nói và dùng làm bối cảnh cho lời khuyên, đề nghị, câu hỏi hoặc sự tiếc nuối ở vế sau. Thể hiện sự quan tâm đến hoàn cảnh của người nghe.",
+        "examples": [
+          {
+            "text": "요즘 바쁘실 텐데 시간 내 주셔서 감사합니다.",
+            "reading": "Yojeum bappeusil tende sigan nae jusyeoseo gamsahamnida.",
+            "vi": "Dạo này chắc anh/chị bận lắm mà vẫn dành thời gian, cảm ơn anh/chị."
+          },
+          {
+            "text": "비가 올 텐데 우산 가져가세요.",
+            "reading": "Biga ol tende usan gajyeogaseyo.",
+            "vi": "Chắc trời sẽ mưa đấy, mang ô theo nhé."
+          },
+          {
+            "text": "지금 가면 길이 막힐 텐데 조금 이따가 갈까요?",
+            "reading": "Jigeum gamyeon giri makil tende jogeum ittaga galkkayo?",
+            "vi": "Bây giờ đi thì chắc kẹt xe, mình đi muộn một chút nhé?"
+          }
+        ],
+        "note_vi": "Câu sau -(으)ㄹ 텐데 luôn là lời đề nghị, khuyên nhủ hoặc câu hỏi đi kèm. Với quá khứ dùng -았/었을 텐데 (lẽ ra đã... rồi, nên tiếc). Không dùng khi bạn đã biết chắc sự việc."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V/A-기는 하지만 / -긴 한데",
+        "reading": "-gineun hajiman / -gin hande",
+        "usage_vi": "Đúng là có V/A thật, nhưng... Thừa nhận phần tích cực trước, rồi nêu lý do để từ chối hoặc phản bác nhẹ nhàng. Dạng rút gọn -긴 rất hay dùng trong văn nói.",
+        "examples": [
+          {
+            "text": "가고 싶기는 한데 그날 일이 있어요.",
+            "reading": "Gago sipgineun hande geunal iri isseoyo.",
+            "vi": "Đúng là tôi muốn đi nhưng hôm đó tôi có việc."
+          },
+          {
+            "text": "맛있기는 한데 너무 매워요.",
+            "reading": "Masitgineun hande neomu maewoyo.",
+            "vi": "Ngon thì có ngon nhưng cay quá."
+          },
+          {
+            "text": "좋긴 하지만 제가 이번에는 어려울 것 같아요.",
+            "reading": "Jokin hajiman jega ibeoneneun eoryeoul geot gatayo.",
+            "vi": "Hay thì có hay nhưng lần này chắc tôi khó tham gia."
+          }
+        ],
+        "note_vi": "Nhắc lại chính từ gốc (가고 싶기는, 좋긴) rồi mới nối với 하다. Cách này nghe mềm hơn nhiều so với 안 돼요 hoặc 못 가요. Người Việt hay quên bước 'thừa nhận trước', khiến lời từ chối nghe phũ."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "가고 싶",
+        "after": " 한데 그날 선약이 있어요.",
+        "vi": "Tôi muốn đi lắm nhưng hôm đó có hẹn trước.",
+        "options": [
+          "고는",
+          "지는",
+          "면은",
+          "기는"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "요즘 바쁘실 ",
+        "after": " 시간 내 주셔서 감사합니다.",
+        "vi": "Dạo này chắc anh/chị bận lắm mà vẫn dành thời gian, cảm ơn anh/chị.",
+        "options": [
+          "테니까",
+          "텐데",
+          "때문에",
+          "건데"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Ngon thì có ngon nhưng cay quá.",
+        "tokens": [
+          "너무",
+          "맛있기는",
+          "매워요.",
+          "한데"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Bây giờ đi thì chắc kẹt xe, mình đi muộn một chút nhé?",
+        "tokens": [
+          "막힐",
+          "조금",
+          "지금",
+          "갈까요?",
+          "길이",
+          "텐데",
+          "가면",
+          "이따가"
+        ],
+        "answer": [
+          2,
+          6,
+          4,
+          0,
+          5,
+          1,
+          7,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Lời mời đến tiệc tân gia",
+        "lines": [
+          {
+            "speaker": "하나",
+            "text": "준호 씨, 이번 토요일에 시간 있으세요? 저희 집에서 집들이를 하려고 하는데 오시겠어요?",
+            "reading": "Junho ssi, ibeon toyoire sigan isseuseyo? Jeohui jibeseo jipdeurireul haryeogo haneunde osigesseoyo?",
+            "vi": "Junho, thứ Bảy này anh có rảnh không? Nhà em định tổ chức tiệc tân gia, anh đến nhé?"
+          },
+          {
+            "speaker": "준호",
+            "text": "초대해 주셔서 감사합니다. 몇 시에 시작해요?",
+            "reading": "Chodaehae jusyeoseo gamsahamnida. Myeot sie sijakaeyo?",
+            "vi": "Cảm ơn em đã mời. Mấy giờ bắt đầu vậy?"
+          },
+          {
+            "speaker": "하나",
+            "text": "저녁 여섯 시부터예요. 음식은 제가 준비할게요.",
+            "reading": "Jeonyeok yeoseot sibuteoyeyo. Eumsigeun jega junbihalgeyo.",
+            "vi": "Từ sáu giờ tối ạ. Đồ ăn để em chuẩn bị."
+          },
+          {
+            "speaker": "준호",
+            "text": "그날은 선약이 있어서 가고 싶기는 한데 어려울 것 같아요.",
+            "reading": "Geunareun seonyagi isseoseo gago sipgineun hande eoryeoul geot gatayo.",
+            "vi": "Hôm đó anh có hẹn trước nên muốn đi lắm mà chắc khó."
+          },
+          {
+            "speaker": "하나",
+            "text": "아쉽네요. 바쁘실 텐데 억지로 오시지 않아도 괜찮아요.",
+            "reading": "Aswimneyo. Bappeusil tende eokjiro osiji anado gwaenchanayo.",
+            "vi": "Tiếc quá. Chắc anh bận nên không cần cố đến đâu ạ."
+          },
+          {
+            "speaker": "준호",
+            "text": "정말 죄송해요. 대신 일요일에 따로 만나서 식사할까요?",
+            "reading": "Jeongmal joesonghaeyo. Daesin iryoire ttaro mannaseo siksahalkkayo?",
+            "vi": "Anh xin lỗi nhé. Thay vào đó Chủ Nhật mình gặp riêng ăn cơm nhé?"
+          },
+          {
+            "speaker": "하나",
+            "text": "좋아요. 일요일에는 저도 시간이 돼요.",
+            "reading": "Joayo. Iryoireneun jeodo sigani dwaeyo.",
+            "vi": "Được ạ. Chủ Nhật em cũng rảnh."
+          },
+          {
+            "speaker": "준호",
+            "text": "그럼 집들이 선물은 그때 드릴게요.",
+            "reading": "Geureom jipdeuri seonmureun geuttae deurilgeyo.",
+            "vi": "Vậy quà tân gia anh sẽ tặng lúc đó."
+          },
+          {
+            "speaker": "하나",
+            "text": "선물은 부담스러우니까 그냥 오세요. 맛있는 거 같이 먹어요.",
+            "reading": "Seonmureun budamseureounikka geunyang oseyo. Masinneun geo gachi meogeoyo.",
+            "vi": "Quà thì ngại lắm, anh cứ đến thôi. Mình cùng ăn món ngon."
+          },
+          {
+            "speaker": "준호",
+            "text": "알겠어요. 그럼 일요일에 연락할게요.",
+            "reading": "Algesseoyo. Geureom iryoire yeollakalgeyo.",
+            "vi": "Được rồi. Vậy Chủ Nhật anh sẽ liên lạc."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Hana mời Junho làm gì?",
+            "options": [
+              "Dự đám cưới vào thứ Bảy",
+              "Dự tiệc tân gia vào thứ Bảy",
+              "Đi ăn tối vào Chủ Nhật"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vì sao Junho không đến được?",
+            "options": [
+              "Có hẹn từ trước",
+              "Đang bị ốm",
+              "Phải đi công tác"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Junho đề nghị gì thay thế?",
+            "options": [
+              "Gặp riêng ăn cơm vào Chủ Nhật",
+              "Dời tiệc sang Chủ Nhật",
+              "Gửi quà đến nhà"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Hana nói gì về quà?",
+            "options": [
+              "Hãy mang đồ ăn đến",
+              "Hãy mang rượu đến",
+              "Không cần mang quà"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn có hẹn trước nên không đến được bữa tiệc nhưng muốn từ chối nhẹ nhàng. Bạn nói:",
+        "options": [
+          "가고 싶기는 한데 그날 선약이 있어요.",
+          "그날은 안 갈 거예요.",
+          "선약이 있으니까 저는 못 가요."
+        ],
+        "answer": 0,
+        "explain_vi": "Thừa nhận mong muốn rồi nêu lý do bằng -기는 한데 giúp từ chối mềm mỏng. Hai câu kia nói cộc lốc, dễ gây phật ý."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn biết đồng nghiệp đang bận nhưng vẫn muốn mời và tỏ ý quan tâm. Bạn nói:",
+        "options": [
+          "요즘 바쁘시니까 오지 마세요.",
+          "요즘 바쁘실 텐데 와 주시면 정말 기쁘겠어요.",
+          "요즘 바쁘셨는데 오세요."
+        ],
+        "answer": 1,
+        "explain_vi": "-(으)ㄹ 텐데 thể hiện sự quan tâm đến hoàn cảnh của họ trước khi mời. Các câu khác nghe như cấm đoán hoặc mâu thuẫn."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Từ chối lời rủ đi ăn",
+        "role_vi": "Bạn là Junho, tối thứ Sáu đã có hẹn trước",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "하나",
+              "text": "준호 씨, 금요일 저녁에 같이 밥 먹을까요?",
+              "reading": "Junho ssi, geumyoil jeonyeoge gachi bap meogeulkkayo?",
+              "vi": "Junho, tối thứ Sáu mình cùng ăn cơm nhé?"
+            },
+            "options": [
+              "가고 싶기는 한데 그날 선약이 있어요.",
+              "금요일에 같이 밥을 먹고 싶었어요.",
+              "선약이 있으면 같이 먹을까요?"
+            ],
+            "answer": 0,
+            "why_vi": "Thừa nhận ý muốn rồi nêu lý do. Các câu kia sai thì hoặc mâu thuẫn."
+          },
+          {
+            "partner": {
+              "speaker": "하나",
+              "text": "아, 그래요? 아쉽네요. 그럼 다음 주는 어때요?",
+              "reading": "A, geuraeyo? Aswimneyo. Geureom daeum juneun eottaeyo?",
+              "vi": "Vậy à? Tiếc quá. Thế tuần sau thì sao?"
+            },
+            "options": [
+              "다음 주는 괜찮았어요. 연락했어요.",
+              "다음 주는 아쉽네요.",
+              "다음 주는 괜찮을 것 같아요. 제가 연락드릴게요."
+            ],
+            "answer": 2,
+            "why_vi": "Sau khi từ chối nên đưa ra phương án khác để giữ quan hệ. Các câu kia sai thì hoặc không trả lời câu hỏi."
+          },
+          {
+            "partner": {
+              "speaker": "하나",
+              "text": "맛있는 파스타 집을 찾았는데 같이 가요.",
+              "reading": "Masinneun paseuta jibeul chajanneunde gachi gayo.",
+              "vi": "Em tìm được quán mì Ý ngon, mình cùng đi nhé."
+            },
+            "options": [
+              "싫어요. 파스타는 부담스러워요.",
+              "좋아요. 어디에 있는지 알려 주실 수 있을까요?",
+              "좋아요. 어디로 갔는지 알아요."
+            ],
+            "answer": 1,
+            "why_vi": "Nhận lời và nhờ gửi địa điểm bằng câu lịch sự. Từ chối phũ hoặc nói về việc đã đi đều lệch tình huống."
+          },
+          {
+            "partner": {
+              "speaker": "하나",
+              "text": "그럼 위치는 문자로 보내 드릴게요. 편한 시간에 답장 주세요.",
+              "reading": "Geureom wichineun munjaro bonae deurilgeyo. Pyeonhan sigane dapjang juseyo.",
+              "vi": "Vậy em sẽ nhắn địa điểm qua tin nhắn. Anh trả lời lúc nào tiện nhé."
+            },
+            "options": [
+              "네, 감사합니다. 확인하고 답장 드릴게요.",
+              "네, 문자로 거절했어요.",
+              "아니요, 답장이 부담스러워요."
+            ],
+            "answer": 0,
+            "why_vi": "Cảm ơn và hứa sẽ trả lời là đúng nhất. Các câu còn lại không hợp với việc bạn vừa nhận lời."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "선약",
+        "answers": [
+          "선약",
+          "seonyak"
+        ],
+        "display": "선약 (seonyak)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "가고 싶기는 한데 그날 선약이 있어요.",
+        "reading": "Gago sipgineun hande geunal seonyagi isseoyo.",
+        "vi": "Tôi muốn đi lắm nhưng hôm đó có hẹn trước."
+      }
+    ]
+  },
+  {
+    "title": "Kể lại chuyến du lịch",
+    "objectives_vi": "Kể về chuyến đi của mình: lịch trình, nơi ở, cảnh đẹp và cảm nhận, dùng các cấu trúc hồi tưởng tự nhiên.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "여행지",
+        "reading": "yeohaengji",
+        "meaning_vi": "điểm du lịch",
+        "pos": "danh từ",
+        "example": {
+          "text": "제주도는 한국에서 인기 있는 여행지예요.",
+          "reading": "Jejudoneun hangugeseo ingi inneun yeohaengjiyeyo.",
+          "vi": "Jeju là điểm du lịch được ưa chuộng ở Hàn Quốc."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "경치",
+        "reading": "gyeongchi",
+        "meaning_vi": "phong cảnh",
+        "pos": "danh từ",
+        "example": {
+          "text": "산 위에서 보는 경치가 정말 아름다웠어요.",
+          "reading": "San wieseo boneun gyeongchiga jeongmal areumdawosseoyo.",
+          "vi": "Phong cảnh nhìn từ trên núi đẹp thật sự."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "일정",
+        "reading": "iljeong",
+        "meaning_vi": "lịch trình",
+        "pos": "danh từ",
+        "example": {
+          "text": "이번 여행 일정은 삼박 사일이에요.",
+          "reading": "Ibeon yeohaeng iljeongeun sambak sairieyo.",
+          "vi": "Lịch trình chuyến đi này là bốn ngày ba đêm."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "숙소",
+        "reading": "sukso",
+        "meaning_vi": "chỗ ở, nơi lưu trú",
+        "pos": "danh từ",
+        "example": {
+          "text": "숙소가 바다 바로 앞에 있었어요.",
+          "reading": "Suksoga bada baro ape isseosseoyo.",
+          "vi": "Chỗ ở nằm ngay trước biển."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "기억에 남다",
+        "reading": "gieoge namda",
+        "meaning_vi": "đáng nhớ, còn đọng lại",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "그 여행이 가장 기억에 남아요.",
+          "reading": "Geu yeohaengi gajang gieoge namayo.",
+          "vi": "Chuyến đi đó là chuyến tôi nhớ nhất."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "붐비다",
+        "reading": "bumbida",
+        "meaning_vi": "đông đúc",
+        "pos": "động từ",
+        "example": {
+          "text": "성수기라서 어디나 붐볐어요.",
+          "reading": "Seongsugiraseo eodina bumbyeosseoyo.",
+          "vi": "Vì đang mùa cao điểm nên đâu cũng đông."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "기억에 남다",
+        "reading": "gieoge namda",
+        "vi": "đáng nhớ"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "여행지",
+            "right": "điểm du lịch"
+          },
+          {
+            "left": "경치",
+            "right": "phong cảnh"
+          },
+          {
+            "left": "일정",
+            "right": "lịch trình"
+          },
+          {
+            "left": "숙소",
+            "right": "chỗ ở"
+          },
+          {
+            "left": "기억에 남다",
+            "right": "đáng nhớ"
+          },
+          {
+            "left": "붐비다",
+            "right": "đông đúc"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "경치가 정말 아름다웠어요.",
+        "options": [
+          "Phong cảnh khá bình thường.",
+          "Lịch trình rất chặt chẽ.",
+          "Phong cảnh thật sự rất đẹp."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "꼭",
+        "options": [
+          "꼭",
+          "곡",
+          "콕"
+        ],
+        "answer": 0,
+        "hint_vi": "ㄱ thường, nhẹ (곡 = bài hát); ㄲ căng, siết cổ họng, không hơi (꼭 = nhất định); ㅋ bật hơi mạnh (콕 = chọc, bấm nhẹ)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V/A-더라고요",
+        "reading": "-deoragoyo",
+        "usage_vi": "Kể lại điều bản thân đã trực tiếp thấy, nghe hoặc cảm nhận trong quá khứ, có chút bất ngờ hoặc phát hiện. Giọng thân mật khi trò chuyện.",
+        "examples": [
+          {
+            "text": "제주도에 가 보니까 바람이 정말 세더라고요.",
+            "reading": "Jejudoe ga bonikka barami jeongmal sedeoragoyo.",
+            "vi": "Đến Jeju mới thấy gió mạnh thật."
+          },
+          {
+            "text": "숙소에서 보는 일출이 정말 멋있더라고요.",
+            "reading": "Suksoeseo boneun ilchuri jeongmal meositdeoragoyo.",
+            "vi": "Cảnh bình minh nhìn từ chỗ ở đẹp thật."
+          },
+          {
+            "text": "성수기라서 그런지 사람이 정말 많더라고요.",
+            "reading": "Seongsugiraseo geureonji sarami jeongmal manteoragoyo.",
+            "vi": "Chắc vì mùa cao điểm nên người đông thật."
+          }
+        ],
+        "note_vi": "Chủ ngữ thường là cảnh vật hoặc người khác, không phải 'tôi' làm hành động chủ động (✗ 제가 갔더라고요). Không dùng với hành động đã làm có chủ ý của bản thân, trừ khi tả cảm giác (저는 정말 피곤하더라고요)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V/A-(으)ㄴ/는 편이다",
+        "reading": "-(eu)n/neun pyeonida",
+        "usage_vi": "Thuộc loại, khá là, thiên về. Dùng để nhận định xu hướng chung mà không khẳng định tuyệt đối. Tính từ dùng -(으)ㄴ 편이다, động từ dùng -는 편이다.",
+        "examples": [
+          {
+            "text": "이 숙소는 가격이 싼 편이에요.",
+            "reading": "I suksoneun gagyeogi ssan pyeonieyo.",
+            "vi": "Chỗ ở này giá khá rẻ."
+          },
+          {
+            "text": "저는 여행 갈 때 일찍 일어나는 편이에요.",
+            "reading": "Jeoneun yeohaeng gal ttae iljjik ireonaneun pyeonieyo.",
+            "vi": "Khi đi du lịch tôi thường dậy sớm."
+          },
+          {
+            "text": "음식이 입에 잘 맞는 편이라서 걱정 없었어요.",
+            "reading": "Eumsigi ibe jal manneun pyeoniraseo geokjeong eopseosseoyo.",
+            "vi": "Đồ ăn khá hợp khẩu vị nên tôi không lo gì."
+          }
+        ],
+        "note_vi": "Với động từ, thường kèm 잘, 많이, 자주 (많이 먹는 편이에요). Quá khứ dùng -(으)ㄴ 편이었어요. Đây là cách nói mềm và khiêm tốn, tránh khẳng định 'luôn luôn' hoặc 'chắc chắn'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "숙소에서 보는 일출이 정말 멋있",
+        "after": ".",
+        "vi": "Cảnh bình minh nhìn từ chỗ ở đẹp thật.",
+        "options": [
+          "는 편이에요",
+          "을 텐데요",
+          "으니까요",
+          "더라고요"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "이 숙소는 가격이 싼 ",
+        "after": ".",
+        "vi": "Chỗ ở này giá khá rẻ.",
+        "options": [
+          "줄이에요",
+          "편이에요",
+          "탓이에요",
+          "경우에요"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Đến Jeju mới thấy gió rất mạnh.",
+        "tokens": [
+          "정말",
+          "제주도는",
+          "세더라고요.",
+          "바람이"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Khi đi du lịch tôi thường dậy sớm.",
+        "tokens": [
+          "일찍",
+          "저는",
+          "편이에요.",
+          "갈",
+          "여행",
+          "일어나는",
+          "때"
+        ],
+        "answer": [
+          1,
+          4,
+          3,
+          6,
+          0,
+          5,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Chuyện chuyến đi Jeju",
+        "lines": [
+          {
+            "speaker": "태호",
+            "text": "유리 씨, 지난 연휴에 제주도에 다녀오셨어요?",
+            "reading": "Yuri ssi, jinan yeonhyue Jejudoe danyeoosyeosseoyo?",
+            "vi": "Yuri, kỳ nghỉ vừa rồi chị đi Jeju về à?"
+          },
+          {
+            "speaker": "유리",
+            "text": "네, 삼박 사일 동안 다녀왔어요. 경치가 정말 아름답더라고요.",
+            "reading": "Ne, sambak sail dongan danyeowasseoyo. Gyeongchiga jeongmal areumdapdeoragoyo.",
+            "vi": "Vâng, em đi bốn ngày ba đêm. Phong cảnh đẹp thật."
+          },
+          {
+            "speaker": "태호",
+            "text": "일정은 어떻게 짰어요?",
+            "reading": "Iljeongeun eotteoke jjasseoyo?",
+            "vi": "Chị sắp xếp lịch trình thế nào?"
+          },
+          {
+            "speaker": "유리",
+            "text": "첫날은 해안 도로를 드라이브하고 둘째 날은 한라산에 올랐어요.",
+            "reading": "Cheonnareun haean dororeul deuraibeuhago duljjae nareun hallasane ollasseoyo.",
+            "vi": "Ngày đầu em lái xe dọc đường ven biển, ngày thứ hai leo núi Hallasan."
+          },
+          {
+            "speaker": "태호",
+            "text": "숙소는 어땠어요?",
+            "reading": "Suksoneun eottaesseoyo?",
+            "vi": "Chỗ ở thế nào?"
+          },
+          {
+            "speaker": "유리",
+            "text": "바다 바로 앞이라서 조용한 편이었어요. 그런데 성수기라서 그런지 관광지는 많이 붐비더라고요.",
+            "reading": "Bada baro apiraseo joyonghan pyeonieosseoyo. Geureonde seongsugiraseo geureonji gwangwangjineun mani bumbideoragoyo.",
+            "vi": "Ngay trước biển nên khá yên tĩnh. Nhưng chắc vì mùa cao điểm nên các điểm tham quan đông lắm."
+          },
+          {
+            "speaker": "태호",
+            "text": "맞아요. 연휴에는 어디나 사람이 많죠. 음식은 어땠어요?",
+            "reading": "Majayo. Yeonhyueneun eodina sarami manchyo. Eumsigeun eottaesseoyo?",
+            "vi": "Đúng rồi. Kỳ nghỉ thì đâu cũng đông. Đồ ăn thế nào?"
+          },
+          {
+            "speaker": "유리",
+            "text": "흑돼지가 특히 맛있었어요. 지금도 그 맛이 기억에 남아요.",
+            "reading": "Heukdwaejiga teuki masisseosseoyo. Jigeumdo geu masi gieoge namayo.",
+            "vi": "Thịt heo đen đặc biệt ngon. Đến giờ em vẫn nhớ vị đó."
+          },
+          {
+            "speaker": "태호",
+            "text": "와, 부럽네요. 저도 다음 휴가에 가 봐야겠어요.",
+            "reading": "Wa, bureomneyo. Jeodo daeum hyugae ga bwayagesseoyo.",
+            "vi": "Ồ, ghen tị quá. Kỳ nghỉ tới tôi cũng phải đi thử."
+          },
+          {
+            "speaker": "유리",
+            "text": "꼭 가 보세요. 사진도 많이 찍어 왔으니까 나중에 보여 드릴게요.",
+            "reading": "Kkok ga boseyo. Sajindo mani jjigeo wasseunikka najunge boyeo deurilgeyo.",
+            "vi": "Nhất định anh nên đi thử. Em chụp nhiều ảnh nên lát nữa sẽ cho anh xem."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Yuri đã đi chơi bao lâu?",
+            "options": [
+              "Hai ngày một đêm",
+              "Bốn ngày ba đêm",
+              "Một tuần"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ngày thứ hai Yuri làm gì?",
+            "options": [
+              "Leo núi Hallasan",
+              "Lái xe dọc bờ biển",
+              "Nghỉ ở chỗ ở"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Yuri nhận xét thế nào về chỗ ở?",
+            "options": [
+              "Khá yên tĩnh vì ngay trước biển",
+              "Đông đúc và ồn ào",
+              "Rất đắt tiền"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Điều gì khiến Yuri nhớ nhất?",
+            "options": [
+              "Hải sản sống",
+              "Mì lạnh",
+              "Thịt heo đen"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn đến nơi và thấy gió rất mạnh, muốn kể lại với bạn như một phát hiện. Bạn nói:",
+        "options": [
+          "가 보니까 바람이 정말 세더라고요.",
+          "가 보니까 바람이 정말 셀 것 같아요.",
+          "가 보면 바람이 정말 세더라고요."
+        ],
+        "answer": 0,
+        "explain_vi": "-더라고요 dùng để kể điều đã trực tiếp trải nghiệm trong quá khứ. -(으)ㄹ 것 같아요 là phỏng đoán tương lai, còn 가 보면 là điều kiện giả định nên không hợp với -더라고요."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn nói thói quen chung của mình là dậy sớm khi đi du lịch. Bạn nói:",
+        "options": [
+          "저는 여행 갈 때 일찍 일어나더라고요.",
+          "저는 여행 갈 때 일찍 일어나는 편이에요.",
+          "저는 여행 갈 때 일찍 일어날 것 같아요."
+        ],
+        "answer": 1,
+        "explain_vi": "-는 편이에요 nói về xu hướng chung. -더라고요 không dùng cho hành động chủ động của chính mình, còn -(으)ㄹ 것 같아요 là phỏng đoán."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Kể về chuyến đi Busan",
+        "role_vi": "Bạn là Yuri, vừa đi Busan về và đang trả lời đồng nghiệp",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "동료",
+              "text": "부산 여행은 어땠어요?",
+              "reading": "Busan yeohaengeun eottaesseoyo?",
+              "vi": "Chuyến đi Busan thế nào?"
+            },
+            "options": [
+              "정말 좋았어요. 경치가 멋있더라고요.",
+              "정말 좋을 거예요. 경치가 멋있을 텐데요.",
+              "정말 좋아요. 경치가 멋있어서 갈 거예요."
+            ],
+            "answer": 0,
+            "why_vi": "Kể lại trải nghiệm đã qua nên dùng thì quá khứ và -더라고요. Hai câu kia nói về tương lai nên không khớp."
+          },
+          {
+            "partner": {
+              "speaker": "동료",
+              "text": "일정은 어땠어요? 힘들지 않았어요?",
+              "reading": "Iljeongeun eottaesseoyo? Himdeulji anasseoyo?",
+              "vi": "Lịch trình thế nào? Không mệt à?"
+            },
+            "options": [
+              "일정이 빡빡하더라고요. 제가 계획했더라고요.",
+              "일정이 빡빡하지 않은 것 같을 텐데요.",
+              "일정이 빡빡하지 않은 편이어서 괜찮았어요."
+            ],
+            "answer": 2,
+            "why_vi": "-(으)ㄴ 편이어서 là cách trả lời mềm mỏng. Câu có 제가 계획했더라고요 sai vì -더라고요 không đi với hành động chủ động của mình."
+          },
+          {
+            "partner": {
+              "speaker": "동료",
+              "text": "숙소는 어땠어요?",
+              "reading": "Suksoneun eottaesseoyo?",
+              "vi": "Chỗ ở thế nào?"
+            },
+            "options": [
+              "가격이 싼 편이 되더라고요.",
+              "가격이 싼 편이었는데 깨끗하더라고요.",
+              "가격이 싸면 깨끗할 텐데요."
+            ],
+            "answer": 1,
+            "why_vi": "Nhận xét tổng quát bằng -(으)ㄴ 편이었는데 rồi bổ sung phát hiện bằng -더라고요 là tự nhiên nhất."
+          },
+          {
+            "partner": {
+              "speaker": "동료",
+              "text": "가장 기억에 남는 게 뭐예요?",
+              "reading": "Gajang gieoge namneun ge mwoyeyo?",
+              "vi": "Điều bạn nhớ nhất là gì?"
+            },
+            "options": [
+              "해운대에서 본 일출이 가장 기억에 남아요.",
+              "해운대에서 본 일출이 가장 비싸요.",
+              "해운대에서 일출을 볼 텐데 기억에 남아요."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời trực tiếp bằng cụm 기억에 남아요. Các câu khác dùng sai từ hoặc sai thì."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "경치",
+        "answers": [
+          "경치",
+          "gyeongchi"
+        ],
+        "display": "경치 (gyeongchi)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "가 보니까 바람이 정말 세더라고요.",
+        "reading": "Ga bonikka barami jeongmal sedeoragoyo.",
+        "vi": "Đến nơi mới thấy gió mạnh thật."
+      }
+    ]
+  },
+  {
+    "title": "Xử lý sự cố: mất đồ, lỡ chuyến, gọi trợ giúp",
+    "objectives_vi": "Báo mất đồ, nói về chuyến bị lỡ hoặc trễ, thuật lại lời người khác và nhờ giúp đỡ trong tình huống khẩn.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "분실물",
+        "reading": "bunsilmul",
+        "meaning_vi": "đồ thất lạc",
+        "pos": "danh từ",
+        "example": {
+          "text": "분실물 센터가 어디에 있어요?",
+          "reading": "Bunsilmul senteoga eodie isseoyo?",
+          "vi": "Trung tâm đồ thất lạc ở đâu ạ?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "잃어버리다",
+        "reading": "ireobeorida",
+        "meaning_vi": "làm mất",
+        "pos": "động từ",
+        "example": {
+          "text": "지하철에서 지갑을 잃어버렸어요.",
+          "reading": "Jihacheoreseo jigabeul ireobeoryeosseoyo.",
+          "vi": "Tôi làm mất ví trên tàu điện ngầm."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "놓치다",
+        "reading": "nochida",
+        "meaning_vi": "lỡ (chuyến), bỏ lỡ",
+        "pos": "động từ",
+        "example": {
+          "text": "버스를 놓쳐서 비행기를 못 탔어요.",
+          "reading": "Beoseureul nochyeoseo bihaenggireul mot tasseoyo.",
+          "vi": "Tôi lỡ xe buýt nên không kịp chuyến bay."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "신고하다",
+        "reading": "singohada",
+        "meaning_vi": "trình báo, khai báo",
+        "pos": "động từ",
+        "example": {
+          "text": "경찰서에 도난 신고를 했어요.",
+          "reading": "Gyeongchalseoe donan singoreul haesseoyo.",
+          "vi": "Tôi đã đến đồn cảnh sát trình báo bị trộm."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "연락처",
+        "reading": "yeollakcheo",
+        "meaning_vi": "thông tin liên lạc",
+        "pos": "danh từ",
+        "example": {
+          "text": "연락처를 남겨 주세요.",
+          "reading": "Yeollakcheoreul namgyeo juseyo.",
+          "vi": "Xin hãy để lại thông tin liên lạc."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "지연되다",
+        "reading": "jiyeondoeda",
+        "meaning_vi": "bị trễ, bị hoãn",
+        "pos": "động từ",
+        "example": {
+          "text": "비행기가 한 시간 지연됐어요.",
+          "reading": "Bihaenggiga han sigan jiyeondwaesseoyo.",
+          "vi": "Chuyến bay bị trễ một tiếng."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "잃어버리다",
+        "reading": "ireobeorida",
+        "vi": "làm mất"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "분실물",
+            "right": "đồ thất lạc"
+          },
+          {
+            "left": "잃어버리다",
+            "right": "làm mất"
+          },
+          {
+            "left": "놓치다",
+            "right": "lỡ chuyến"
+          },
+          {
+            "left": "신고하다",
+            "right": "trình báo"
+          },
+          {
+            "left": "연락처",
+            "right": "thông tin liên lạc"
+          },
+          {
+            "left": "지연되다",
+            "right": "bị trễ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "지갑을 잃어버렸어요.",
+        "options": [
+          "Tôi đã tìm thấy ví.",
+          "Tôi đã quên mang ví.",
+          "Tôi đã làm mất ví."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "글",
+        "options": [
+          "글",
+          "굴",
+          "걸"
+        ],
+        "answer": 0,
+        "hint_vi": "ㅡ môi dẹt, như 'ư' (글 = chữ viết); ㅜ chu môi, như 'u' (굴 = hang, hàu); ㅓ miệng mở, gần 'ơ' (걸 = treo, bước)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V/A-(ㄴ/는)다고 하다",
+        "reading": "-(n/neun)dago hada",
+        "usage_vi": "Thuật lại lời người khác (câu trần thuật). Động từ: -ㄴ/는다고, tính từ: -다고, danh từ: -(이)라고, quá khứ: -았/었다고, tương lai: -(으)ㄹ 거라고 hoặc -겠다고.",
+        "examples": [
+          {
+            "text": "직원이 분실물 센터는 이 층에 있다고 했어요.",
+            "reading": "Jigwoni bunsilmul senteoneun i cheunge itdago haesseoyo.",
+            "vi": "Nhân viên nói trung tâm đồ thất lạc ở tầng hai."
+          },
+          {
+            "text": "기차가 삼십 분 늦게 출발한다고 해요.",
+            "reading": "Gichaga samsip bun neutge chulbalhandago haeyo.",
+            "vi": "Họ nói tàu sẽ khởi hành muộn ba mươi phút."
+          },
+          {
+            "text": "경찰이 내일까지 연락을 주겠다고 했어요.",
+            "reading": "Gyeongchari naeilkkaji yeollageul jugetdago haesseoyo.",
+            "vi": "Cảnh sát nói sẽ liên lạc cho tôi trước ngày mai."
+          }
+        ],
+        "note_vi": "Khi thuật lại phải đổi ngôi (tôi thành anh ấy, nhân viên...) và hạ cấp lời nói về dạng -다. Với câu hỏi dùng -(느)냐고 하다, mệnh lệnh dùng -(으)라고 하다, rủ rê dùng -자고 하다. Văn viết trang trọng hay rút thành -ㄴ/는다고 합니다."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V/A-(으)ㄹ까 봐",
+        "reading": "-(eu)lkka bwa",
+        "usage_vi": "Sợ rằng, lo rằng điều gì đó sẽ xảy ra, nên làm hành động đề phòng hoặc thấy lo lắng. Vế sau là hành động hoặc cảm xúc của người nói.",
+        "examples": [
+          {
+            "text": "비행기를 놓칠까 봐 일찍 공항에 갔어요.",
+            "reading": "Bihaenggireul nochilkka bwa iljjik gonghange gasseoyo.",
+            "vi": "Vì sợ lỡ chuyến bay nên tôi ra sân bay sớm."
+          },
+          {
+            "text": "지갑을 또 잃어버릴까 봐 걱정이에요.",
+            "reading": "Jigabeul tto ireobeorilkka bwa geokjeongieyo.",
+            "vi": "Tôi lo lại làm mất ví."
+          },
+          {
+            "text": "늦을까 봐 택시를 탔어요.",
+            "reading": "Neujeulkka bwa taeksireul tasseoyo.",
+            "vi": "Vì sợ bị muộn nên tôi đã đi taxi."
+          }
+        ],
+        "note_vi": "Vế sau không dùng mệnh lệnh hoặc đề nghị (✗ 늦을까 봐 택시를 타세요). Với việc đã có thể xảy ra rồi, dùng -았/었을까 봐 (lo là đã...). Đừng nhầm với -(으)ㄹ까요? là câu hỏi."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "직원이 분실물 센터는 이 층에 ",
+        "after": " 했어요.",
+        "vi": "Nhân viên nói trung tâm đồ thất lạc ở tầng hai.",
+        "options": [
+          "있을까 봐",
+          "있으라고",
+          "있더라도",
+          "있다고"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "비행기를 ",
+        "after": " 일찍 나왔어요.",
+        "vi": "Vì sợ lỡ chuyến bay nên tôi ra đường sớm.",
+        "options": [
+          "놓친다고",
+          "놓칠까 봐",
+          "놓치려고",
+          "놓쳤더니"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Vì sợ lỡ chuyến bay nên tôi ra sân bay sớm.",
+        "tokens": [
+          "일찍",
+          "갔어요.",
+          "비행기를",
+          "봐",
+          "공항에",
+          "놓칠까"
+        ],
+        "answer": [
+          2,
+          5,
+          3,
+          0,
+          4,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Họ nói tàu sẽ khởi hành muộn ba mươi phút.",
+        "tokens": [
+          "늦게",
+          "해요.",
+          "기차가",
+          "분",
+          "출발한다고",
+          "삼십"
+        ],
+        "answer": [
+          2,
+          5,
+          3,
+          0,
+          4,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Ở trung tâm đồ thất lạc",
+        "lines": [
+          {
+            "speaker": "리나",
+            "text": "안녕하세요. 어제 지하철에서 가방을 잃어버렸는데요.",
+            "reading": "Annyeonghaseyo. Eoje jihacheoreseo gabangeul ireobeoryeonneundeyo.",
+            "vi": "Xin chào. Hôm qua tôi làm mất ba lô trên tàu điện ngầm."
+          },
+          {
+            "speaker": "직원",
+            "text": "어느 노선에서 몇 시쯤 두고 내리셨어요?",
+            "reading": "Eoneu noseoneseo myeot sijjeum dugo naerisyeosseoyo?",
+            "vi": "Chị để quên ở tuyến nào, khoảng mấy giờ ạ?"
+          },
+          {
+            "speaker": "리나",
+            "text": "이호선이고, 저녁 여덟 시쯤이었어요. 시청역에서 내렸어요.",
+            "reading": "Ihoseonigo, jeonyeok yeodeol sijjeumieosseoyo. Sicheongyeogeseo naeryeosseoyo.",
+            "vi": "Tuyến số 2, khoảng tám giờ tối. Tôi xuống ở ga Sicheong."
+          },
+          {
+            "speaker": "직원",
+            "text": "가방 색깔과 안에 든 물건을 말씀해 주시겠어요?",
+            "reading": "Gabang saekkalgwa ane deun mulgeoneul malsseumhae jusigesseoyo?",
+            "vi": "Chị cho biết màu ba lô và đồ bên trong được không ạ?"
+          },
+          {
+            "speaker": "리나",
+            "text": "검은색 백팩이에요. 안에 노트북하고 여권이 있어요.",
+            "reading": "Geomeunsaek baekpaegieyo. Ane noteubukago yeogwoni isseoyo.",
+            "vi": "Ba lô màu đen. Bên trong có laptop và hộ chiếu."
+          },
+          {
+            "speaker": "직원",
+            "text": "잠시만요. 확인해 보니 비슷한 가방이 들어왔다고 해요. 시청역에서 보관하고 있다고 합니다.",
+            "reading": "Jamsimanyo. Hwaginhae boni biseutan gabangi deureowattago haeyo. Sicheongyeogeseo bogwanhago itdago hamnida.",
+            "vi": "Xin chờ chút. Tôi kiểm tra thì có người báo đã nhận được ba lô tương tự. Họ nói đang giữ ở ga Sicheong."
+          },
+          {
+            "speaker": "리나",
+            "text": "정말요? 다행이에요. 여권이 없으면 비행기를 못 탈까 봐 정말 걱정했어요.",
+            "reading": "Jeongmallyo? Dahaengieyo. Yeogwoni eopseumyeon bihaenggireul mot talkka bwa jeongmal geokjeonghaesseoyo.",
+            "vi": "Thật ạ? May quá. Tôi đã lo nếu không có hộ chiếu thì sẽ không lên máy bay được."
+          },
+          {
+            "speaker": "직원",
+            "text": "신분증을 가지고 시청역으로 가시면 돼요. 가기 전에 이 서류에 연락처를 남겨 주세요.",
+            "reading": "Sinbunjeungeul gajigo sicheongyeogeuro gasimyeon dwaeyo. Gagi jeone i seoryue yeollakcheoreul namgyeo juseyo.",
+            "vi": "Chị mang giấy tờ tùy thân đến ga Sicheong là được. Trước khi đi hãy để lại thông tin liên lạc vào giấy này."
+          },
+          {
+            "speaker": "리나",
+            "text": "알겠습니다. 그런데 오늘은 시간이 안 돼서 내일 가도 괜찮을까요?",
+            "reading": "Algetseumnida. Geureonde oneureun sigani an dwaeseo naeil gado gwaenchaneulkkayo?",
+            "vi": "Tôi hiểu rồi. Nhưng hôm nay tôi không có thời gian, mai đi có được không ạ?"
+          },
+          {
+            "speaker": "직원",
+            "text": "네, 보관 기간이 일주일이니까 걱정하지 마세요.",
+            "reading": "Ne, bogwan gigani iljuirinikka geokjeonghaji maseyo.",
+            "vi": "Được ạ, thời hạn lưu giữ là một tuần nên chị đừng lo."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Rina làm mất gì và ở đâu?",
+            "options": [
+              "Ví trên xe buýt",
+              "Ba lô trên tàu điện ngầm",
+              "Điện thoại ở sân bay"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Bên trong ba lô có gì?",
+            "options": [
+              "Laptop và hộ chiếu",
+              "Ví và thẻ",
+              "Quần áo và sách"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Chiếc ba lô đang được giữ ở đâu?",
+            "options": [
+              "Ga Sicheong",
+              "Đồn cảnh sát",
+              "Sân bay"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Thời hạn lưu giữ đồ là bao lâu?",
+            "options": [
+              "Ba ngày",
+              "Một tháng",
+              "Một tuần"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Nhân viên nói ví của bạn đang ở đồn cảnh sát, bạn thuật lại cho bạn mình. Bạn nói:",
+        "options": [
+          "직원이 지갑이 경찰서에 있다고 했어요.",
+          "직원이 지갑이 경찰서에 있을까 봐 했어요.",
+          "직원이 지갑이 경찰서에 있으라고 했어요."
+        ],
+        "answer": 0,
+        "explain_vi": "-다고 하다 dùng để thuật lại lời nói. -(으)ㄹ까 봐 diễn tả nỗi lo, còn -(으)라고 là thuật lại mệnh lệnh."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn giải thích rằng mình ra sân bay sớm vì lo bị lỡ chuyến. Bạn nói:",
+        "options": [
+          "비행기를 놓치려고 일찍 나왔어요.",
+          "비행기를 놓칠까 봐 일찍 나왔어요.",
+          "비행기를 놓친다고 일찍 나왔어요."
+        ],
+        "answer": 1,
+        "explain_vi": "-(으)ㄹ까 봐 = vì sợ rằng. 놓치려고 nghĩa là 'định làm lỡ' nên sai nghĩa, còn -ㄴ다고 là thuật lại lời nói."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Lỡ tàu ở nhà ga",
+        "role_vi": "Bạn là Rina, vừa lỡ chuyến tàu đi Busan và đang hỏi ở quầy",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "직원",
+              "text": "어떻게 도와드릴까요?",
+              "reading": "Eotteoke dowadeurilkkayo?",
+              "vi": "Tôi có thể giúp gì ạ?"
+            },
+            "options": [
+              "기차를 놓쳐서 그러는데 다음 기차가 언제 있어요?",
+              "기차를 놓칠까 봐 지금 탈 수 있어요.",
+              "기차가 있다고 했어요."
+            ],
+            "answer": 0,
+            "why_vi": "Nêu rõ lý do và câu hỏi cần giải quyết. Các câu kia dùng sai ngữ pháp hoặc không trả lời tình huống."
+          },
+          {
+            "partner": {
+              "speaker": "직원",
+              "text": "다음 기차는 한 시간 뒤에 출발해요. 그런데 오늘은 좌석이 없을 수도 있어요.",
+              "reading": "Daeum gichaneun han sigan dwie chulbalhaeyo. Geureonde oneureun jwaseogi eopseul sudo isseoyo.",
+              "vi": "Chuyến tiếp theo khởi hành sau một giờ. Nhưng hôm nay có thể hết chỗ ngồi."
+            },
+            "options": [
+              "그럼 좌석이 없으니까 표를 취소했어요.",
+              "그럼 기차가 지연됐다고 했어요.",
+              "그럼 일단 표를 알아봐 주실 수 있을까요?"
+            ],
+            "answer": 2,
+            "why_vi": "Nhờ nhân viên kiểm tra vé bằng câu lịch sự. Các câu kia lệch ngữ cảnh."
+          },
+          {
+            "partner": {
+              "speaker": "직원",
+              "text": "지금 확인해 보겠습니다. 잠시만 기다려 주세요.",
+              "reading": "Jigeum hwaginhae bogetseumnida. Jamsiman gidaryeo juseyo.",
+              "vi": "Tôi sẽ kiểm tra ngay. Xin chờ một chút."
+            },
+            "options": [
+              "네, 이미 기다렸다고 했어요.",
+              "네, 기다릴게요. 혹시 환불도 가능한지 알 수 있을까요?",
+              "아니요, 기다릴까 봐 걱정했어요."
+            ],
+            "answer": 1,
+            "why_vi": "Đồng ý chờ và hỏi thêm một cách lịch sự. Các câu kia sai nghĩa."
+          },
+          {
+            "partner": {
+              "speaker": "직원",
+              "text": "환불은 수수료가 있다고 합니다. 지금 변경하시면 무료예요.",
+              "reading": "Hwanbureun susuryoga itdago hamnida. Jigeum byeongyeonghasimyeon muryoyeyo.",
+              "vi": "Họ nói hoàn vé sẽ mất phí. Nếu đổi vé ngay bây giờ thì miễn phí."
+            },
+            "options": [
+              "그럼 변경해 주세요. 감사합니다.",
+              "그럼 환불해 주세요. 무료라고 하셨으니까요.",
+              "그럼 변경하지 마세요. 수수료가 있을까 봐요."
+            ],
+            "answer": 0,
+            "why_vi": "Chọn đổi vé miễn phí là hợp lý nhất. Câu 1 mâu thuẫn vì hoàn vé có phí, câu 2 nói ngược với ý định."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "놓치다",
+        "answers": [
+          "놓치다",
+          "nochida"
+        ],
+        "display": "놓치다 (nochida)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "비행기를 놓칠까 봐 일찍 공항에 갔어요.",
+        "reading": "Bihaenggireul nochilkka bwa iljjik gonghange gasseoyo.",
+        "vi": "Vì sợ lỡ chuyến bay nên tôi ra sân bay sớm."
+      }
+    ]
+  }
+]

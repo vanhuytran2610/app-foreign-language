@@ -1,0 +1,1882 @@
+[
+  {
+    "title": "Xử lý phàn nàn về món ăn",
+    "objectives_vi": "Nghe phàn nàn về món nguội, chưa chín, quá mặn hoặc có vật lạ; xin lỗi trang trọng, cam kết khắc phục và đề xuất đổi món.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "불만",
+        "reading": "bulman",
+        "meaning_vi": "điều bất mãn, phàn nàn",
+        "pos": "danh từ",
+        "example": {
+          "text": "불만 사항이 있으시면 말씀해 주세요.",
+          "reading": "Bulman sahangi isseusimyeon malsseumhae juseyo.",
+          "vi": "Nếu quý khách có điều chưa hài lòng, xin cho tôi biết ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "식다",
+        "reading": "sikda",
+        "meaning_vi": "nguội",
+        "pos": "động từ",
+        "example": {
+          "text": "국이 식어서 다시 데워 드리겠습니다.",
+          "reading": "Gugi sigeoseo dasi dewo deurigetseumnida.",
+          "vi": "Canh bị nguội nên tôi xin hâm nóng lại cho quý khách ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "덜 익다",
+        "reading": "deol ikda",
+        "meaning_vi": "chưa chín tới",
+        "pos": "động từ",
+        "example": {
+          "text": "고기가 덜 익었네요. 다시 구워 드릴게요.",
+          "reading": "Gogiga deol igeonneyo. Dasi guwo deurilgeyo.",
+          "vi": "Thịt chưa chín tới rồi ạ. Tôi sẽ nướng lại cho quý khách."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "이물질",
+        "reading": "imuljil",
+        "meaning_vi": "vật lạ (lẫn trong thức ăn)",
+        "pos": "danh từ",
+        "example": {
+          "text": "이물질이 들어가 있어서 정말 죄송합니다.",
+          "reading": "Imuljiri deureoga isseoseo jeongmal joesonghamnida.",
+          "vi": "Trong món có lẫn vật lạ, thành thật xin lỗi quý khách."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "짜다",
+        "reading": "jjada",
+        "meaning_vi": "mặn",
+        "pos": "tính từ",
+        "example": {
+          "text": "조금 짠 것 같으세요?",
+          "reading": "Jogeum jjan geot gateuseyo?",
+          "vi": "Quý khách thấy hơi mặn phải không ạ?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "교환",
+        "reading": "gyohwan",
+        "meaning_vi": "đổi (món, hàng)",
+        "pos": "danh từ",
+        "example": {
+          "text": "다른 메뉴로 교환해 드리겠습니다.",
+          "reading": "Dareun menyuro gyohwanhae deurigetseumnida.",
+          "vi": "Tôi xin đổi sang món khác cho quý khách ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "이물질",
+        "reading": "imuljil",
+        "vi": "vật lạ"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "불만",
+            "right": "phàn nàn"
+          },
+          {
+            "left": "식다",
+            "right": "nguội"
+          },
+          {
+            "left": "덜 익다",
+            "right": "chưa chín tới"
+          },
+          {
+            "left": "이물질",
+            "right": "vật lạ"
+          },
+          {
+            "left": "짜다",
+            "right": "mặn"
+          },
+          {
+            "left": "교환",
+            "right": "đổi món"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "국이 너무 식었어요.",
+        "options": [
+          "Canh mặn quá.",
+          "Canh quá cay.",
+          "Canh có vật lạ.",
+          "Canh nguội quá rồi."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "짜",
+        "options": [
+          "짜",
+          "자",
+          "차"
+        ],
+        "answer": 1,
+        "hint_vi": "ㅈ thường (자): nhẹ; ㅉ căng (짜 – mặn): siết cổ họng, âm cứng và ngắn; ㅊ bật hơi (차): luồng hơi mạnh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-도록 하겠습니다",
+        "reading": "-dorok hagetseumnida",
+        "usage_vi": "Cách cam kết hành động trang trọng, rất hay dùng khi xin lỗi và hứa khắc phục với khách.",
+        "examples": [
+          {
+            "text": "바로 확인하도록 하겠습니다.",
+            "reading": "Baro hwaginhadorok hagetseumnida.",
+            "vi": "Tôi xin phép kiểm tra ngay ạ."
+          },
+          {
+            "text": "다시는 이런 일이 없도록 하겠습니다.",
+            "reading": "Dasineun ireon iri eopdorok hagetseumnida.",
+            "vi": "Chúng tôi sẽ không để việc này xảy ra lần nữa."
+          },
+          {
+            "text": "주방에 전달해서 바로 조치하도록 하겠습니다.",
+            "reading": "Jubange jeondalhaeseo baro jochihadorok hagetseumnida.",
+            "vi": "Tôi sẽ báo bếp và xử lý ngay ạ."
+          }
+        ],
+        "note_vi": "Trang trọng hơn '-겠습니다' đơn thuần vì có sắc thái 'tôi sẽ cố gắng sắp xếp để việc đó xảy ra'. Trong khẩu ngữ trang trọng với khách, rất hợp với lời xin lỗi."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "A/V-(으)ㄴ/는 것 같다",
+        "reading": "-(eu)n/neun geot gatda",
+        "usage_vi": "'Hình như, có vẻ ...' — suy đoán nguyên nhân hoặc nói giảm để không phủ nhận lời khách.",
+        "examples": [
+          {
+            "text": "조리 과정에서 문제가 있었던 것 같습니다.",
+            "reading": "Jori gwajeongeseo munjega isseotdeon geot gatseumnida.",
+            "vi": "Có vẻ đã có vấn đề trong khâu chế biến ạ."
+          },
+          {
+            "text": "국이 조금 식은 것 같네요.",
+            "reading": "Gugi jogeum sigeun geot ganneyo.",
+            "vi": "Có vẻ canh hơi nguội rồi ạ."
+          },
+          {
+            "text": "입맛에는 조금 짠 것 같아서 다시 만들어 드리겠습니다.",
+            "reading": "Immaseneun jogeum jjan geot gataseo dasi mandeureo deurigetseumnida.",
+            "vi": "Có vẻ hơi mặn so với khẩu vị của quý khách nên tôi xin làm lại ạ."
+          }
+        ],
+        "note_vi": "Tính từ/quá khứ: -(으)ㄴ 것 같다; động từ hiện tại: -는 것 같다; tương lai/suy đoán: -(으)ㄹ 것 같다. Dùng khi nhận lỗi: 문제가 있었던 것 같습니다 nghe mềm hơn là phủ nhận hay đổ lỗi."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "바로 확인하",
+        "after": " 하겠습니다.",
+        "vi": "Tôi xin phép kiểm tra ngay ạ.",
+        "options": [
+          "려고",
+          "지만",
+          "도록"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "고기가 덜 익은 ",
+        "after": " 같습니다.",
+        "vi": "Có vẻ thịt chưa chín tới ạ.",
+        "options": [
+          "것",
+          "데",
+          "수"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi sẽ không để việc này xảy ra lần nữa.",
+        "tokens": [
+          "하겠습니다.",
+          "다시는",
+          "없도록",
+          "이런",
+          "일이"
+        ],
+        "answer": [
+          1,
+          3,
+          4,
+          2,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi xin đổi sang món khác cho quý khách ạ.",
+        "tokens": [
+          "메뉴로",
+          "드리겠습니다.",
+          "교환해",
+          "다른"
+        ],
+        "answer": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Bít tết chưa chín",
+        "lines": [
+          {
+            "speaker": "Khách",
+            "text": "저기요, 이 스테이크가 덜 익은 것 같은데요.",
+            "reading": "Jeogiyo, i seuteikeuga deol igeun geot gateundeyo.",
+            "vi": "Anh/chị ơi, bít tết này hình như chưa chín tới."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "불편을 드려서 정말 죄송합니다. 바로 확인해 보겠습니다.",
+            "reading": "Bulpyeoneul deuryeoseo jeongmal joesonghamnida. Baro hwaginhae bogetseumnida.",
+            "vi": "Thành thật xin lỗi đã gây bất tiện. Tôi xin kiểm tra ngay."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "아, 안쪽이 아직 덜 익었네요. 다시 구워 드리겠습니다.",
+            "reading": "A, anjjogi ajik deol igeonneyo. Dasi guwo deurigetseumnida.",
+            "vi": "À, bên trong vẫn chưa chín. Tôi xin nướng lại cho quý khách."
+          },
+          {
+            "speaker": "Khách",
+            "text": "시간이 얼마나 걸려요? 일행은 벌써 다 먹었거든요.",
+            "reading": "Sigani eolmana geollyeoyo? Ilhaengeun beolsseo da meogeotgeodeunyo.",
+            "vi": "Mất bao lâu? Nhóm tôi ăn xong hết rồi."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "죄송합니다. 8분 정도 걸리는데, 그동안 샐러드를 서비스로 드리도록 하겠습니다.",
+            "reading": "Joesonghamnida. Pal bun jeongdo geollineunde, geudongan saelleodeureul seobiseuro deuridorok hagetseumnida.",
+            "vi": "Xin lỗi quý khách. Mất khoảng 8 phút, trong lúc đó chúng tôi xin tặng salad."
+          },
+          {
+            "speaker": "Khách",
+            "text": "아니요, 그냥 다른 메뉴로 바꿔 주세요. 이건 먹고 싶지 않아요.",
+            "reading": "Aniyo, geunyang dareun menyuro bakkwo juseyo. Igeon meokgo sipji anayo.",
+            "vi": "Thôi, đổi sang món khác giúp tôi. Tôi không muốn ăn món này."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "알겠습니다. 어떤 메뉴로 교환해 드릴까요?",
+            "reading": "Algetseumnida. Eotteon menyuro gyohwanhae deurilkkayo?",
+            "vi": "Vâng. Quý khách muốn đổi sang món nào ạ?"
+          },
+          {
+            "speaker": "Khách",
+            "text": "그럼 연어 스테이크로 할게요.",
+            "reading": "Geureom yeoneo seuteikeuro halgeyo.",
+            "vi": "Vậy tôi lấy bít tết cá hồi."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 연어 스테이크로 교환해 드리겠습니다. 이 스테이크는 계산서에서 빼 드리도록 하겠습니다.",
+            "reading": "Ne, yeoneo seuteikeuro gyohwanhae deurigetseumnida. I seuteikeuneun gyesanseoeseo ppae deuridorok hagetseumnida.",
+            "vi": "Vâng, tôi xin đổi sang bít tết cá hồi. Phần bít tết này sẽ được trừ khỏi hóa đơn ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "네, 고맙습니다.",
+            "reading": "Ne, gomapseumnida.",
+            "vi": "Vâng, cảm ơn."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Món của khách có vấn đề gì?",
+            "options": [
+              "Bít tết bị cháy",
+              "Bít tết quá mặn",
+              "Bít tết chưa chín tới"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Khách chọn cách giải quyết nào?",
+            "options": [
+              "Đổi sang món khác",
+              "Nướng lại món cũ",
+              "Hoàn tiền"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nhà hàng xử lý món cũ như thế nào?",
+            "options": [
+              "Tính nửa giá",
+              "Trừ khỏi hóa đơn",
+              "Tặng khách mang về"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách nói canh bị nguội. Bạn nói:",
+        "options": [
+          "손님이 늦게 드셔서 식은 거예요.",
+          "원래 이 국은 미지근하게 나와요.",
+          "그럼 주문을 취소하시겠어요?",
+          "국이 식은 것 같네요. 죄송합니다. 바로 다시 데워 드리도록 하겠습니다."
+        ],
+        "answer": 3,
+        "explain_vi": "Nhận có thể là lỗi bên mình (것 같네요), xin lỗi và cam kết khắc phục ngay. Đổ lỗi cho khách hay biện minh đều làm khách bực hơn."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách phát hiện có sợi tóc trong món. Bạn nói:",
+        "options": [
+          "그 부분만 빼고 드시면 돼요.",
+          "저희 주방은 위생에 문제가 없는데요.",
+          "정말 죄송합니다. 새 음식으로 바로 교환해 드리고 주방에 즉시 전달하도록 하겠습니다.",
+          "어디서 들어갔는지 모르겠어요."
+        ],
+        "answer": 2,
+        "explain_vi": "Vật lạ trong món là lỗi nghiêm trọng: xin lỗi rõ ràng, đổi món ngay và báo bếp. Không bảo khách bỏ phần đó hoặc chối trách nhiệm."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Món quá mặn",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "이거 너무 짠데요.",
+              "reading": "Igeo neomu jjandeyo.",
+              "vi": "Món này mặn quá."
+            },
+            "options": [
+              "원래 간이 센 음식이에요.",
+              "죄송합니다. 간이 맞지 않았던 것 같습니다. 어떻게 해 드릴까요?",
+              "물을 좀 드시면 괜찮아요."
+            ],
+            "answer": 1,
+            "why_vi": "Xin lỗi, nhận định nguyên nhân mềm mỏng rồi hỏi khách muốn xử lý thế nào."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "새로 만들어 주세요. 근데 빨리요.",
+              "reading": "Saero mandeureo juseyo. Geunde ppalliyo.",
+              "vi": "Làm món mới giúp tôi. Mà nhanh nhé."
+            },
+            "options": [
+              "네, 최대한 빨리 다시 조리하도록 하겠습니다.",
+              "다시 만드는 데 시간이 오래 걸려요.",
+              "손님, 조금만 참아 주세요."
+            ],
+            "answer": 0,
+            "why_vi": "Cam kết xử lý nhanh bằng -도록 하겠습니다; đừng nhấn mạnh việc sẽ mất thời gian."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "음료도 아직 안 나왔어요.",
+              "reading": "Eumnyodo ajik an nawasseoyo.",
+              "vi": "Đồ uống cũng chưa ra."
+            },
+            "options": [
+              "음료도 확인해서 바로 가져다 드리겠습니다. 불편하게 해서 죄송합니다.",
+              "음료는 주문하신 적이 없는 것 같은데요.",
+              "지금 바빠서 어쩔 수 없어요."
+            ],
+            "answer": 0,
+            "why_vi": "Nhận thêm lỗi, xử lý ngay. Nghi ngờ khách chưa gọi món là cách nói đổ lỗi."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "다음부터는 신경 써 주세요.",
+              "reading": "Daeumbuteoneun singyeong sseo juseyo.",
+              "vi": "Từ lần sau chú ý hơn nhé."
+            },
+            "options": [
+              "네, 알겠어요.",
+              "네, 말씀하신 부분을 주방에 전달해서 다시는 이런 일이 없도록 하겠습니다.",
+              "저희도 노력하고 있어요."
+            ],
+            "answer": 1,
+            "why_vi": "Lặp lại góp ý của khách và cam kết cải thiện bằng -도록 하겠습니다."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "교환",
+        "answers": [
+          "교환",
+          "gyohwan"
+        ],
+        "display": "교환 (gyohwan)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "다시는 이런 일이 없도록 하겠습니다.",
+        "reading": "Dasineun ireon iri eopdorok hagetseumnida.",
+        "vi": "Chúng tôi sẽ không để việc này xảy ra lần nữa ạ."
+      }
+    ]
+  },
+  {
+    "title": "Món ra chậm & nhầm order",
+    "objectives_vi": "Xin lỗi và giải thích khi món ra chậm hoặc nhầm order, đưa ra thời gian cụ thể và cách bù đắp cho khách.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "지연",
+        "reading": "jiyeon",
+        "meaning_vi": "chậm trễ",
+        "pos": "danh từ",
+        "example": {
+          "text": "음식이 지연되어 정말 죄송합니다.",
+          "reading": "Eumsigi jiyeondoeeo jeongmal joesonghamnida.",
+          "vi": "Món ăn bị chậm, thành thật xin lỗi quý khách ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "착오",
+        "reading": "chago",
+        "meaning_vi": "sự nhầm lẫn, sai sót",
+        "pos": "danh từ",
+        "example": {
+          "text": "주문 과정에서 착오가 있었습니다.",
+          "reading": "Jumun gwajeongeseo chagoga isseotseumnida.",
+          "vi": "Đã có sự nhầm lẫn trong quá trình nhận order ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "양해",
+        "reading": "yanghae",
+        "meaning_vi": "sự thông cảm, lượng thứ",
+        "pos": "danh từ",
+        "example": {
+          "text": "양해해 주셔서 감사합니다.",
+          "reading": "Yanghaehae jusyeoseo gamsahamnida.",
+          "vi": "Cảm ơn quý khách đã thông cảm ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "서두르다",
+        "reading": "seodureuda",
+        "meaning_vi": "vội, đẩy nhanh",
+        "pos": "động từ",
+        "example": {
+          "text": "최대한 서둘러 드리겠습니다.",
+          "reading": "Choedaehan seodulleo deurigetseumnida.",
+          "vi": "Chúng tôi sẽ cố gắng nhanh nhất có thể ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "대신",
+        "reading": "daesin",
+        "meaning_vi": "thay vào đó, thay cho",
+        "pos": "phó từ",
+        "example": {
+          "text": "대신 다른 메뉴를 서비스로 드리겠습니다.",
+          "reading": "Daesin dareun menyureul seobiseuro deurigetseumnida.",
+          "vi": "Thay vào đó, chúng tôi xin tặng quý khách món khác ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "대기",
+        "reading": "daegi",
+        "meaning_vi": "chờ (hàng đợi)",
+        "pos": "danh từ",
+        "example": {
+          "text": "현재 대기 시간이 20분 정도입니다.",
+          "reading": "Hyeonjae daegi sigani isip bun jeongdoimnida.",
+          "vi": "Hiện thời gian chờ khoảng 20 phút ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "양해",
+        "reading": "yanghae",
+        "vi": "thông cảm"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "지연",
+            "right": "chậm trễ"
+          },
+          {
+            "left": "착오",
+            "right": "nhầm lẫn"
+          },
+          {
+            "left": "양해",
+            "right": "thông cảm"
+          },
+          {
+            "left": "서두르다",
+            "right": "đẩy nhanh"
+          },
+          {
+            "left": "대신",
+            "right": "thay vào đó"
+          },
+          {
+            "left": "대기",
+            "right": "chờ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "주문이 잘못 들어갔습니다.",
+        "options": [
+          "Order đã được nhập.",
+          "Món đã ra rồi.",
+          "Bàn đã được đổi.",
+          "Order bị nhập nhầm."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "깨",
+        "options": [
+          "깨",
+          "개",
+          "캐"
+        ],
+        "answer": 1,
+        "hint_vi": "ㄱ thường (개 – con chó): nhẹ; ㄲ căng (깨 – mè): siết cổ họng, âm cứng; ㅋ bật hơi (캐): có luồng hơi mạnh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-다 보니",
+        "reading": "-da boni",
+        "usage_vi": "'Làm ... nên (dẫn đến) ...' — giải thích nguyên nhân khách quan một cách nhẹ nhàng, không đổ lỗi.",
+        "examples": [
+          {
+            "text": "주문이 몰리다 보니 조금 늦어졌습니다.",
+            "reading": "Jumuni mollida boni jogeum neujeojyeotseumnida.",
+            "vi": "Do order dồn lại nhiều nên hơi chậm một chút ạ."
+          },
+          {
+            "text": "손님이 많다 보니 확인이 늦었습니다.",
+            "reading": "Sonnimi manta boni hwagini neujeotseumnida.",
+            "vi": "Do khách đông nên việc kiểm tra bị chậm ạ."
+          },
+          {
+            "text": "주문을 받다 보니 착오가 생긴 것 같습니다.",
+            "reading": "Jumuneul batda boni chagoga saenggin geot gatseumnida.",
+            "vi": "Có vẻ trong lúc nhận order đã phát sinh nhầm lẫn ạ."
+          }
+        ],
+        "note_vi": "Dùng một lần để giải thích ngắn gọn, ngay sau lời xin lỗi. Giải thích dài dòng sẽ nghe như viện cớ."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "A/V-(으)ㄹ 텐데",
+        "reading": "-(eu)l tende",
+        "usage_vi": "'Chắc là ... nên ...' — suy đoán trạng thái của khách rồi bày tỏ sự cảm thông hoặc lo lắng.",
+        "examples": [
+          {
+            "text": "시장하실 텐데 오래 기다리게 해서 죄송합니다.",
+            "reading": "Sijanghasil tende orae gidarige haeseo joesonghamnida.",
+            "vi": "Chắc quý khách đã đói, xin lỗi vì để quý khách chờ lâu ạ."
+          },
+          {
+            "text": "많이 기다리셨을 텐데 먼저 음료부터 드리겠습니다.",
+            "reading": "Mani gidarisyeosseul tende meonjeo eumnyobuteo deurigetseumnida.",
+            "vi": "Chắc quý khách đã chờ lâu, tôi xin mang đồ uống ra trước ạ."
+          },
+          {
+            "text": "곧 나올 텐데 조금만 더 기다려 주시겠어요?",
+            "reading": "Got naol tende jogeumman deo gidaryeo jusigesseoyo?",
+            "vi": "Món sắp ra rồi, quý khách vui lòng đợi thêm chút nữa nhé?"
+          }
+        ],
+        "note_vi": "Dùng -(으)ㄹ 텐데 để đặt mình vào vị trí khách trước khi xin lỗi hoặc đề nghị. Dạng quá khứ: -았/었을 텐데."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "주문이 몰리",
+        "after": " 조금 늦어졌습니다.",
+        "vi": "Do order dồn lại nhiều nên hơi chậm một chút ạ.",
+        "options": [
+          "는데",
+          "지만",
+          "다 보니"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "시장하실 ",
+        "after": " 오래 기다리게 해서 죄송합니다.",
+        "vi": "Chắc quý khách đã đói, xin lỗi vì để quý khách chờ lâu ạ.",
+        "options": [
+          "텐데",
+          "것도",
+          "수도"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Đã có sự nhầm lẫn trong quá trình nhận order ạ.",
+        "tokens": [
+          "있었습니다.",
+          "과정에서",
+          "주문",
+          "착오가"
+        ],
+        "answer": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Chắc quý khách đã chờ lâu nên chúng tôi rất xin lỗi.",
+        "tokens": [
+          "기다리셨을",
+          "텐데",
+          "죄송합니다.",
+          "많이"
+        ],
+        "answer": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Chờ lâu và giao nhầm đồ uống",
+        "lines": [
+          {
+            "speaker": "Khách",
+            "text": "저기요, 주문한 지 40분이 지났는데 음식이 아직 안 나와요.",
+            "reading": "Jeogiyo, jumunhan ji sasip buni jinanneunde eumsigi ajik an nawayo.",
+            "vi": "Anh/chị ơi, gọi món đã 40 phút mà món vẫn chưa ra."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "정말 죄송합니다. 바로 확인해 보겠습니다.",
+            "reading": "Jeongmal joesonghamnida. Baro hwaginhae bogetseumnida.",
+            "vi": "Thành thật xin lỗi. Tôi xin kiểm tra ngay."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "확인해 보니 주문이 주방에 제대로 전달되지 않았습니다. 저희 착오입니다.",
+            "reading": "Hwaginhae boni jumuni jubange jedaero jeondaldoeji anatseumnida. Jeohui chagoimnida.",
+            "vi": "Kiểm tra thì order chưa được chuyển đúng cho bếp. Đó là sai sót của chúng tôi."
+          },
+          {
+            "speaker": "Khách",
+            "text": "그럼 얼마나 더 기다려야 해요? 아이들이 배고파하는데요.",
+            "reading": "Geureom eolmana deo gidaryeoya haeyo? Aideuri baegopahaneundeyo.",
+            "vi": "Vậy phải chờ thêm bao lâu? Bọn trẻ đang đói."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "많이 기다리셨을 텐데 정말 죄송합니다. 지금 바로 만들면 10분 안에 나가도록 하겠습니다.",
+            "reading": "Mani gidarisyeosseul tende jeongmal joesonghamnida. Jigeum baro mandeulmyeon sip bun ane nagadorok hagetseumnida.",
+            "vi": "Chắc quý khách đã chờ lâu, thành thật xin lỗi. Nếu làm ngay bây giờ, chúng tôi sẽ cho ra trong vòng 10 phút."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "우선 아이들이 드실 수 있게 튀김 요리를 먼저 가져다 드리겠습니다.",
+            "reading": "Useon aideuri deusil su itge twigim yorireul meonjeo gajyeoda deurigetseumnida.",
+            "vi": "Trước hết, chúng tôi xin mang món chiên ra trước để các bé có thể ăn."
+          },
+          {
+            "speaker": "Khách",
+            "text": "알겠어요. 그런데 음료는 시킨 것과 다르게 나왔어요.",
+            "reading": "Algesseoyo. Geureonde eumnyoneun sikin geotgwa dareuge nawasseoyo.",
+            "vi": "Được rồi. Nhưng đồ uống ra không giống món tôi gọi."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "그것도 주문 착오인 것 같습니다. 바로 맞는 음료로 바꿔 드리겠습니다.",
+            "reading": "Geugeotdo jumun chagoin geot gatseumnida. Baro manneun eumnyoro bakkwo deurigetseumnida.",
+            "vi": "Cái đó cũng có vẻ là nhầm order. Tôi sẽ đổi ngay sang đồ uống đúng ạ."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "불편을 드려 죄송하니 이번 식사의 디저트는 서비스로 준비하겠습니다.",
+            "reading": "Bulpyeoneul deuryeo joesonghani ibeon siksaui dijeoteuneun seobiseuro junbihagetseumnida.",
+            "vi": "Vì đã gây bất tiện, chúng tôi xin tặng món tráng miệng cho bữa ăn này ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "그렇게까지 해 주시니 고맙네요. 기다릴게요.",
+            "reading": "Geureokekkaji hae jusini gomamneyo. Gidarilgeyo.",
+            "vi": "Anh/chị làm đến vậy thì tôi cảm ơn. Tôi sẽ đợi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nguyên nhân chính khiến món ra chậm là gì?",
+            "options": [
+              "Bếp thiếu nguyên liệu",
+              "Khách đến quá đông",
+              "Order không được chuyển đúng cho bếp"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Nhà hàng mang gì ra trước cho các bé?",
+            "options": [
+              "Món chiên",
+              "Món canh",
+              "Tráng miệng"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nhà hàng bồi thường như thế nào?",
+            "options": [
+              "Giảm giá 50%",
+              "Tặng món tráng miệng",
+              "Miễn phí toàn bộ"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách giục lần thứ hai. Nguyên nhân là nhà hàng đang rất đông. Bạn nói:",
+        "options": [
+          "손님이 많아서 어쩔 수 없어요.",
+          "다른 테이블도 기다리고 계세요.",
+          "주방에 말해 볼게요.",
+          "주문이 몰리다 보니 늦어졌습니다. 정말 죄송합니다. 5분 안에 나가도록 서두르겠습니다."
+        ],
+        "answer": 3,
+        "explain_vi": "Giải thích ngắn bằng -다 보니, xin lỗi và hứa mốc thời gian cụ thể. Các câu còn lại viện cớ hoặc quá mơ hồ."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn nhận ra mình mang nhầm món cho khách. Bạn nói:",
+        "options": [
+          "주문서에는 이렇게 적혀 있는데요.",
+          "이것도 맛있으니 그냥 드셔 보세요.",
+          "저희 착오로 다른 메뉴가 나갔습니다. 바로 주문하신 메뉴로 다시 준비해 드리겠습니다.",
+          "다시 말씀해 주시겠어요?"
+        ],
+        "answer": 2,
+        "explain_vi": "Nhận lỗi rõ ràng (저희 착오) và đưa giải pháp ngay. Đừng đẩy trách nhiệm sang khách hoặc ép khách ăn món sai."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Món ra chậm",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "아직도 음식이 안 나오네요.",
+              "reading": "Ajikdo eumsigi an naoneyo.",
+              "vi": "Vẫn chưa thấy món ra nhỉ."
+            },
+            "options": [
+              "다른 곳도 다 늦어요.",
+              "죄송합니다. 확인해 보니 조리가 조금 지연되고 있습니다.",
+              "조금만 더 기다리세요."
+            ],
+            "answer": 1,
+            "why_vi": "Xin lỗi và báo đúng tình hình (조리가 지연되고 있습니다). Không so sánh với nơi khác."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "언제쯤 나와요?",
+              "reading": "Eonjejjeum nawayo?",
+              "vi": "Khoảng khi nào thì ra?"
+            },
+            "options": [
+              "5분 정도 걸릴 것 같습니다. 주방에 다시 요청하겠습니다.",
+              "곧 나올 거예요.",
+              "정확히는 모르겠어요."
+            ],
+            "answer": 0,
+            "why_vi": "Đưa mốc thời gian cụ thể và hành động (hỏi lại bếp). 'Sắp ra' hay 'không biết' không giúp khách yên tâm."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "배고픈데 뭐 먼저 줄 수 있어요?",
+              "reading": "Baegopeunde mwo meonjeo jul su isseoyo?",
+              "vi": "Tôi đói rồi, có gì ra trước được không?"
+            },
+            "options": [
+              "시장하실 텐데 샐러드와 빵을 먼저 가져다 드리겠습니다.",
+              "그럼 메뉴를 다시 고르세요.",
+              "먼저 주문하신 음식은 취소할 수 없어요."
+            ],
+            "answer": 0,
+            "why_vi": "Đặt mình vào vị trí khách (-(으)ㄹ 텐데) và chủ động đưa món ra trước."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "알겠어요. 대신 이번엔 빨리 부탁해요.",
+              "reading": "Algesseoyo. Daesin ibeonen ppalli butakaeyo.",
+              "vi": "Được rồi. Nhưng lần này làm nhanh giúp nhé."
+            },
+            "options": [
+              "그건 저도 약속할 수 없어요.",
+              "음식이 나오면 바로 가져다 드리겠습니다. 양해해 주셔서 감사합니다.",
+              "다음에는 미리 예약하세요."
+            ],
+            "answer": 1,
+            "why_vi": "Cảm ơn sự thông cảm và hứa phục vụ ngay khi món sẵn sàng."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "착오",
+        "answers": [
+          "착오",
+          "chago"
+        ],
+        "display": "착오 (chago)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "많이 기다리셨을 텐데 정말 죄송합니다.",
+        "reading": "Mani gidarisyeosseul tende jeongmal joesonghamnida.",
+        "vi": "Chắc quý khách đã chờ lâu, thành thật xin lỗi ạ."
+      }
+    ]
+  },
+  {
+    "title": "Đặt tiệc & thực đơn đoàn",
+    "objectives_vi": "Tư vấn khách đặt tiệc: ngân sách, thực đơn theo suất, phòng riêng, tiền đặt cọc và điều kiện thay đổi hoặc hủy.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "단체",
+        "reading": "danche",
+        "meaning_vi": "đoàn, tập thể",
+        "pos": "danh từ",
+        "example": {
+          "text": "단체 손님은 예약이 필수입니다.",
+          "reading": "Danche sonnimeun yeyagi pilsuimnida.",
+          "vi": "Khách đoàn bắt buộc phải đặt chỗ trước ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "코스",
+        "reading": "koseu",
+        "meaning_vi": "thực đơn theo lượt (course)",
+        "pos": "danh từ",
+        "example": {
+          "text": "점심 코스는 한 분에 3만 원입니다.",
+          "reading": "Jeomsim koseuneun han bune samman wonimnida.",
+          "vi": "Thực đơn course bữa trưa là 30.000 won một người ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "예산",
+        "reading": "yesan",
+        "meaning_vi": "ngân sách",
+        "pos": "danh từ",
+        "example": {
+          "text": "예산이 어느 정도 되세요?",
+          "reading": "Yesani eoneu jeongdo doeseyo?",
+          "vi": "Ngân sách của quý khách khoảng bao nhiêu ạ?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "예약금",
+        "reading": "yeyakgeum",
+        "meaning_vi": "tiền đặt cọc",
+        "pos": "danh từ",
+        "example": {
+          "text": "예약금은 인원수에 따라 달라집니다.",
+          "reading": "Yeyakgeumeun inwonsue ttara dallajimnida.",
+          "vi": "Tiền đặt cọc thay đổi tùy theo số người ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "인당",
+        "reading": "indang",
+        "meaning_vi": "mỗi người, tính theo đầu người",
+        "pos": "danh từ",
+        "example": {
+          "text": "1인당 4만 원 코스가 있습니다.",
+          "reading": "Irindang saman won koseuga itseumnida.",
+          "vi": "Có thực đơn course 40.000 won mỗi người ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "모임",
+        "reading": "moim",
+        "meaning_vi": "buổi họp mặt, buổi tiệc",
+        "pos": "danh từ",
+        "example": {
+          "text": "어떤 모임이신가요?",
+          "reading": "Eotteon moimisingayo?",
+          "vi": "Đó là buổi họp mặt nào vậy ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "예약금",
+        "reading": "yeyakgeum",
+        "vi": "tiền đặt cọc"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "단체",
+            "right": "đoàn"
+          },
+          {
+            "left": "코스",
+            "right": "thực đơn course"
+          },
+          {
+            "left": "예산",
+            "right": "ngân sách"
+          },
+          {
+            "left": "예약금",
+            "right": "tiền đặt cọc"
+          },
+          {
+            "left": "인당",
+            "right": "mỗi người"
+          },
+          {
+            "left": "모임",
+            "right": "buổi họp mặt"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "일인당 오만 원이에요.",
+        "options": [
+          "Năm nghìn won mỗi người.",
+          "Năm mươi nghìn won cho cả bàn.",
+          "Năm người một bàn.",
+          "Năm mươi nghìn won mỗi người."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "빵",
+        "options": [
+          "빵",
+          "방",
+          "팡"
+        ],
+        "answer": 1,
+        "hint_vi": "ㅂ thường (방 – phòng): nhẹ; ㅃ căng (빵 – bánh mì): siết cổ họng, âm cứng; ㅍ bật hơi (팡): có luồng hơi mạnh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-(으)려면",
+        "reading": "-(eu)ryeomyeon",
+        "usage_vi": "'Nếu muốn ... thì ...' — nêu điều kiện cần để đạt một mục đích.",
+        "examples": [
+          {
+            "text": "예약하시려면 예약금이 필요합니다.",
+            "reading": "Yeyakasiryeomyeon yeyakgeumi piryohamnida.",
+            "vi": "Nếu muốn đặt chỗ thì cần đặt cọc ạ."
+          },
+          {
+            "text": "단체 룸을 이용하시려면 일주일 전에 말씀해 주세요.",
+            "reading": "Danche rumeul iyonghasiryeomyeon iljuil jeone malsseumhae juseyo.",
+            "vi": "Muốn dùng phòng riêng cho đoàn, xin cho chúng tôi biết trước một tuần ạ."
+          },
+          {
+            "text": "코스로 드시려면 최소 4인 이상이어야 합니다.",
+            "reading": "Koseuro deusiryeomyeon choeso sain isangieoya hamnida.",
+            "vi": "Muốn dùng thực đơn course thì cần tối thiểu 4 người ạ."
+          }
+        ],
+        "note_vi": "Vế đầu chỉ ý định/mục đích (không dùng thì quá khứ); vế sau là điều kiện cần thiết. Với khách dùng -(으)시려면."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "N-일/V-(으)ㄹ 경우(에는)",
+        "reading": "-il / -(eu)l gyeongu(eneun)",
+        "usage_vi": "'Trong trường hợp ...' — nêu chính sách, quy định, ngoại lệ một cách trang trọng.",
+        "examples": [
+          {
+            "text": "20명 이상일 경우에는 예약금이 필요합니다.",
+            "reading": "Isimmyeong isangil gyeongueneun yeyakgeumi piryohamnida.",
+            "vi": "Trong trường hợp từ 20 người trở lên cần đặt cọc ạ."
+          },
+          {
+            "text": "취소하실 경우 3일 전까지 알려 주세요.",
+            "reading": "Chwisohasil gyeongu samil jeonkkaji allyeo juseyo.",
+            "vi": "Nếu hủy, xin báo trước 3 ngày ạ."
+          },
+          {
+            "text": "인원이 변경될 경우 미리 연락 주시기 바랍니다.",
+            "reading": "Inwoni byeongyeongdoel gyeongu miri yeollak jusigi baramnida.",
+            "vi": "Nếu số người thay đổi, xin vui lòng liên hệ trước ạ."
+          }
+        ],
+        "note_vi": "Trang trọng hơn -(으)면, rất hay gặp trong quy định đặt chỗ, hủy chỗ. '-기 바랍니다' là cách đề nghị văn viết/trang trọng."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "예약하시",
+        "after": " 예약금이 필요합니다.",
+        "vi": "Nếu muốn đặt chỗ thì cần đặt cọc ạ.",
+        "options": [
+          "니까",
+          "는데",
+          "려면"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "취소하실 ",
+        "after": " 3일 전까지 알려 주세요.",
+        "vi": "Nếu hủy, xin báo trước 3 ngày ạ.",
+        "options": [
+          "경우",
+          "때문",
+          "중에"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Nếu muốn đặt chỗ cho đoàn thì cần đặt cọc ạ.",
+        "tokens": [
+          "필요합니다.",
+          "단체",
+          "예약금이",
+          "예약을",
+          "하시려면"
+        ],
+        "answer": [
+          1,
+          3,
+          4,
+          2,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Nếu số người thay đổi, xin vui lòng liên hệ trước ạ.",
+        "tokens": [
+          "변경될",
+          "주시기",
+          "미리",
+          "경우",
+          "바랍니다.",
+          "연락",
+          "인원이"
+        ],
+        "answer": [
+          6,
+          0,
+          3,
+          2,
+          5,
+          1,
+          4
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Đặt tiệc công ty",
+        "lines": [
+          {
+            "speaker": "Khách",
+            "text": "다음 주 금요일에 회식을 하려고 하는데 30명 예약할 수 있을까요?",
+            "reading": "Daeum ju geumyoire hoesigeul haryeogo haneunde samsimmyeong yeyakal su isseulkkayo?",
+            "vi": "Thứ sáu tuần sau tôi muốn tổ chức tiệc công ty, đặt cho 30 người được không?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 가능합니다. 단체 손님은 룸으로 안내해 드립니다. 몇 시에 오실 예정이세요?",
+            "reading": "Ne, ganeunghamnida. Danche sonnimeun rumeuro annaehae deurimnida. Myeot sie osil yejeongiseyo?",
+            "vi": "Vâng, được ạ. Khách đoàn sẽ được dẫn vào phòng riêng. Quý khách dự định đến lúc mấy giờ ạ?"
+          },
+          {
+            "speaker": "Khách",
+            "text": "일곱 시요. 예산은 한 사람당 오만 원 정도 생각하고 있어요.",
+            "reading": "Ilgop siyo. Yesaneun han saramdang oman won jeongdo saenggakago isseoyo.",
+            "vi": "Bảy giờ. Ngân sách tôi nghĩ khoảng 50.000 won một người."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "그 예산이면 한우 코스가 좋겠습니다. 인당 오만 원으로 준비해 드릴 수 있습니다.",
+            "reading": "Geu yesanimyeon hanu koseuga joketseumnida. Indang oman woneuro junbihae deuril su itseumnida.",
+            "vi": "Với ngân sách đó thì course bò Hanwoo là hợp lý. Chúng tôi có thể chuẩn bị với giá 50.000 won mỗi người ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "음식 알레르기가 있는 분이 두 명 있는데 괜찮을까요?",
+            "reading": "Eumsik allereugiga inneun buni du myeong inneunde gwaenchaneulkkayo?",
+            "vi": "Có hai người bị dị ứng thực phẩm, có ổn không?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "그런 경우에는 미리 알려 주시면 해당 메뉴를 따로 준비하도록 하겠습니다.",
+            "reading": "Geureon gyeongueneun miri allyeo jusimyeon haedang menyureul ttaro junbihadorok hagetseumnida.",
+            "vi": "Trường hợp đó, nếu quý khách báo trước, chúng tôi sẽ chuẩn bị riêng món tương ứng ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "예약금은 얼마예요?",
+            "reading": "Yeyakgeumeun eolmayeyo?",
+            "vi": "Tiền đặt cọc là bao nhiêu?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "총 금액의 이십 퍼센트이고, 예약하시려면 3일 안에 입금해 주셔야 합니다.",
+            "reading": "Chong geumaegui isip peosenteuigo, yeyakasiryeomyeon samil ane ipgeumhae jusyeoya hamnida.",
+            "vi": "Là 20% tổng số tiền, và muốn đặt chỗ thì quý khách cần chuyển khoản trong vòng 3 ngày ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "알겠어요. 인원이 바뀔 경우에는 어떻게 하면 돼요?",
+            "reading": "Algesseoyo. Inwoni bakkwil gyeongueneun eotteoke hamyeon dwaeyo?",
+            "vi": "Tôi hiểu rồi. Nếu số người thay đổi thì làm thế nào?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "이틀 전까지 연락 주시면 인원 변경이 가능합니다. 성함과 연락처를 알려 주시겠어요?",
+            "reading": "Iteul jeonkkaji yeollak jusimyeon inwon byeongyeongi ganeunghamnida. Seonghamgwa yeollakcheoreul allyeo jusigesseoyo?",
+            "vi": "Nếu liên hệ trước hai ngày thì có thể đổi số người. Quý khách cho tôi xin quý danh và số liên lạc nhé?"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách đặt chỗ cho bao nhiêu người?",
+            "options": [
+              "20 người",
+              "13 người",
+              "30 người"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Ngân sách của khách khoảng bao nhiêu mỗi người?",
+            "options": [
+              "50.000 won",
+              "30.000 won",
+              "100.000 won"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Tiền đặt cọc là bao nhiêu?",
+            "options": [
+              "Toàn bộ số tiền",
+              "20% tổng số tiền",
+              "10% tổng số tiền"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi cần gì để đặt phòng riêng cho 12 người. Bạn nói:",
+        "options": [
+          "룸은 오시면 자리가 있는지 보고 안내해 드려요.",
+          "룸은 비싸요.",
+          "그냥 오시면 돼요.",
+          "룸을 이용하시려면 일주일 전까지 예약하시고, 10인 이상이어야 합니다."
+        ],
+        "answer": 3,
+        "explain_vi": "Nêu điều kiện cụ thể (-(으)시려면): đặt trước một tuần và từ 10 người trở lên. Các câu khác không trả lời đúng câu hỏi."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách đoàn 30 người hỏi có giảm giá không. Chính sách không giảm giá nhưng có tặng đồ uống. Bạn nói:",
+        "options": [
+          "할인은 절대 안 됩니다.",
+          "사장님께 말하면 될 거예요.",
+          "단체 할인은 어렵지만 20명 이상일 경우 음료를 서비스로 드리고 있습니다.",
+          "다른 식당에 가 보세요."
+        ],
+        "answer": 2,
+        "explain_vi": "Từ chối lịch sự nhưng nêu ưu đãi thay thế theo điều kiện (-일 경우). Từ chối cụt lủn hay đẩy khách đi là sai."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Tư vấn thực đơn đoàn",
+        "role_vi": "Bạn là nhân viên nhận đặt tiệc",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "어떤 코스가 있어요?",
+              "reading": "Eotteon koseuga isseoyo?",
+              "vi": "Có những course nào?"
+            },
+            "options": [
+              "제일 비싼 코스를 하세요.",
+              "3만 원, 4만 원, 5만 원 코스가 있습니다. 예산을 알려 주시면 맞춰 드리겠습니다.",
+              "메뉴판을 보세요."
+            ],
+            "answer": 1,
+            "why_vi": "Giới thiệu các mức giá và hỏi ngân sách để tư vấn đúng."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "메뉴를 한 번에 다 나오게 할 수 있어요?",
+              "reading": "Menyureul han beone da naoge hal su isseoyo?",
+              "vi": "Có thể cho ra hết món một lượt không?"
+            },
+            "options": [
+              "코스는 순서대로 나오는데, 요청하시면 요리를 한꺼번에 내도록 하겠습니다.",
+              "안 돼요. 코스는 그렇게 안 해요.",
+              "다른 식당에서도 그렇게 해요."
+            ],
+            "answer": 0,
+            "why_vi": "Giải thích cách làm thông thường rồi vẫn đáp ứng yêu cầu bằng -도록 하겠습니다."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "아이들도 몇 명 있는데 아이 메뉴가 있나요?",
+              "reading": "Aideuldo myeot myeong inneunde ai menyuga innayo?",
+              "vi": "Có mấy bé nữa, có thực đơn cho trẻ em không?"
+            },
+            "options": [
+              "네, 어린이 코스가 있습니다. 인원수를 알려 주시면 따로 준비하겠습니다.",
+              "아이 메뉴는 없어요.",
+              "어른 코스를 나눠 드세요."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời có và hỏi số lượng để chuẩn bị riêng."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "그럼 예약할게요.",
+              "reading": "Geureom yeyakalgeyo.",
+              "vi": "Vậy tôi đặt nhé."
+            },
+            "options": [
+              "예약금은 현장에서 내세요.",
+              "감사합니다. 날짜와 인원, 연락처를 다시 한번 확인하겠습니다.",
+              "그럼 오시면 말씀해 주세요."
+            ],
+            "answer": 1,
+            "why_vi": "Xác nhận lại thông tin đặt chỗ (ngày, số người, liên lạc) để tránh sai sót."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "예약금",
+        "answers": [
+          "예약금",
+          "yeyakgeum"
+        ],
+        "display": "예약금 (yeyakgeum)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "단체 예약을 하시려면 예약금이 필요합니다.",
+        "reading": "Danche yeyageul hasiryeomyeon yeyakgeumi piryohamnida.",
+        "vi": "Nếu muốn đặt chỗ cho đoàn thì cần đặt cọc ạ."
+      }
+    ]
+  },
+  {
+    "title": "Tình huống đặc biệt: trẻ em, người khuyết tật, khách say",
+    "objectives_vi": "Hỗ trợ gia đình có trẻ nhỏ, khách đi xe lăn và từ chối khéo khách say rượu mà vẫn giữ an toàn và thể diện cho khách.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "아기 의자",
+        "reading": "agi uija",
+        "meaning_vi": "ghế ăn cho em bé",
+        "pos": "danh từ",
+        "example": {
+          "text": "아기 의자 갖다 드릴까요?",
+          "reading": "Agi uija gatda deurilkkayo?",
+          "vi": "Tôi mang ghế ăn cho em bé đến nhé?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "휠체어",
+        "reading": "hwilcheeo",
+        "meaning_vi": "xe lăn",
+        "pos": "danh từ",
+        "example": {
+          "text": "휠체어 이용하시는 분은 이쪽 입구가 편해요.",
+          "reading": "Hwilcheeo iyonghasineun buneun ijjok ipguga pyeonhaeyo.",
+          "vi": "Quý khách đi xe lăn thì lối vào bên này thuận tiện hơn ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "거동",
+        "reading": "geodong",
+        "meaning_vi": "việc đi lại, vận động",
+        "pos": "danh từ",
+        "example": {
+          "text": "거동이 불편하신 분은 말씀해 주세요.",
+          "reading": "Geodongi bulpyeonhasin buneun malsseumhae juseyo.",
+          "vi": "Quý khách nào đi lại không thuận tiện xin cho chúng tôi biết ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "유아",
+        "reading": "yua",
+        "meaning_vi": "trẻ nhỏ",
+        "pos": "danh từ",
+        "example": {
+          "text": "유아 손님을 위한 식기도 준비되어 있습니다.",
+          "reading": "Yua sonnimeul wihan sikgido junbidoeeo itseumnida.",
+          "vi": "Chúng tôi cũng có bát đĩa dành cho trẻ nhỏ ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "취하다",
+        "reading": "chwihada",
+        "meaning_vi": "say (rượu)",
+        "pos": "động từ",
+        "example": {
+          "text": "많이 취하신 것 같아서 걱정됩니다.",
+          "reading": "Mani chwihasin geot gataseo geokjeongdoemnida.",
+          "vi": "Quý khách có vẻ đã say nhiều nên chúng tôi lo lắng ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "턱",
+        "reading": "teok",
+        "meaning_vi": "bậc, gờ (ở cửa)",
+        "pos": "danh từ",
+        "example": {
+          "text": "입구에 턱이 있으니 조심하세요.",
+          "reading": "Ipgue teogi isseunikka josimhaseyo.",
+          "vi": "Ở cửa vào có bậc nên xin quý khách cẩn thận ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "휠체어",
+        "reading": "hwilcheeo",
+        "vi": "xe lăn"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "아기 의자",
+            "right": "ghế ăn em bé"
+          },
+          {
+            "left": "휠체어",
+            "right": "xe lăn"
+          },
+          {
+            "left": "거동",
+            "right": "đi lại"
+          },
+          {
+            "left": "유아",
+            "right": "trẻ nhỏ"
+          },
+          {
+            "left": "취하다",
+            "right": "say"
+          },
+          {
+            "left": "턱",
+            "right": "bậc, gờ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "아기 의자 필요하세요?",
+        "options": [
+          "Quý khách cần thêm đũa không ạ?",
+          "Quý khách cần xem thực đơn không ạ?",
+          "Quý khách cần chỗ để xe không ạ?",
+          "Quý khách cần ghế ăn cho em bé không ạ?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "거",
+        "options": [
+          "고",
+          "거",
+          "그"
+        ],
+        "answer": 1,
+        "hint_vi": "ㅓ (거): miệng mở vừa, môi không tròn; ㅗ (고): môi tròn, nhô ra; ㅡ (그): môi dẹt, răng gần khép."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㄹ까 봐",
+        "reading": "-(eu)lkka bwa",
+        "usage_vi": "'Vì sợ/lo rằng ...' — giải thích lý do chủ động giúp đỡ hoặc phòng ngừa.",
+        "examples": [
+          {
+            "text": "넘어지실까 봐 입구까지 모셔다 드리겠습니다.",
+            "reading": "Neomeojisilkka bwa ipgukkaji mosyeoda deurigetseumnida.",
+            "vi": "Vì sợ quý khách bị ngã, tôi xin đưa quý khách đến tận cửa ạ."
+          },
+          {
+            "text": "아이가 뜨거운 국물에 데일까 봐 그릇을 멀리 놓아 드릴게요.",
+            "reading": "Aiga tteugeoun gungmure deilkka bwa geureuseul meolli noa deurilgeyo.",
+            "vi": "Sợ bé bị bỏng vì nước canh nóng nên tôi để bát ra xa ạ."
+          },
+          {
+            "text": "위험하실까 봐 택시를 불러 드릴까요?",
+            "reading": "Wiheomhasilkka bwa taeksireul bulleo deurilkkayo?",
+            "vi": "Sợ quý khách gặp nguy hiểm, tôi gọi taxi cho quý khách nhé?"
+          }
+        ],
+        "note_vi": "Vế sau thường là hành động phòng ngừa hoặc giúp đỡ. Không dùng đuôi mệnh lệnh/đề nghị tới khách ở vế sau theo kiểu '-(으)세요' khi vế đầu nói về lo lắng của chính mình."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㄹ 수 있도록",
+        "reading": "-(eu)l su itdorok",
+        "usage_vi": "'Để có thể ...' — nêu mục đích của một sự chuẩn bị, rất tự nhiên trong dịch vụ.",
+        "examples": [
+          {
+            "text": "편하게 이용하실 수 있도록 입구 쪽 자리를 준비했습니다.",
+            "reading": "Pyeonhage iyonghasil su itdorok ipgu jjok jarireul junbihaetseumnida.",
+            "vi": "Chúng tôi đã chuẩn bị chỗ gần cửa để quý khách sử dụng thuận tiện ạ."
+          },
+          {
+            "text": "아이가 안전하게 앉을 수 있도록 아기 의자를 가져다 드리겠습니다.",
+            "reading": "Aiga anjeonhage anjeul su itdorok agi uijareul gajyeoda deurigetseumnida.",
+            "vi": "Để bé ngồi an toàn, tôi xin mang ghế ăn cho em bé ạ."
+          },
+          {
+            "text": "다른 손님들도 편히 식사하실 수 있도록 조용히 해 주시겠어요?",
+            "reading": "Dareun sonnimdeuldo pyeonhi siksahasil su itdorok joyonghi hae jusigesseoyo?",
+            "vi": "Để các quý khách khác cũng dùng bữa thoải mái, quý khách vui lòng giữ yên lặng giúp nhé?"
+          }
+        ],
+        "note_vi": "-도록 diễn tả mục đích hoặc mức độ; thêm -(으)ㄹ 수 있도록 làm lời nói nghe lịch sự, nhấn vào lợi ích của khách. Kết hợp được với 해 주시겠어요? để nhắc khéo."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "넘어지실",
+        "after": " 입구까지 모셔다 드리겠습니다.",
+        "vi": "Vì sợ quý khách bị ngã, tôi xin đưa quý khách đến tận cửa ạ.",
+        "options": [
+          "지만",
+          "는데",
+          "까 봐"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "편하게 이용하실 수 ",
+        "after": " 자리를 준비했습니다.",
+        "vi": "Chúng tôi đã chuẩn bị chỗ để quý khách sử dụng thuận tiện ạ.",
+        "options": [
+          "있도록",
+          "있다고",
+          "있어도"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Để bé ngồi an toàn, tôi xin mang ghế ăn cho em bé ạ.",
+        "tokens": [
+          "안전하게",
+          "의자를",
+          "가져다",
+          "있도록",
+          "아이가",
+          "드리겠습니다.",
+          "수",
+          "앉을",
+          "아기"
+        ],
+        "answer": [
+          4,
+          0,
+          7,
+          6,
+          3,
+          8,
+          1,
+          2,
+          5
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Vì sợ quý khách bị ngã, tôi xin đưa quý khách đến tận cửa ạ.",
+        "tokens": [
+          "봐",
+          "모셔다",
+          "드리겠습니다.",
+          "넘어지실까",
+          "입구까지"
+        ],
+        "answer": [
+          3,
+          0,
+          4,
+          1,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Gia đình có ông cụ đi xe lăn và em bé",
+        "lines": [
+          {
+            "speaker": "Khách",
+            "text": "안녕하세요. 휠체어를 타신 할아버지와 아기랑 같이 왔는데 자리가 있을까요?",
+            "reading": "Annyeonghaseyo. Hwilcheeoreul tasin harabeojiwa agirang gachi wanneunde jariga isseulkkayo?",
+            "vi": "Xin chào. Tôi đi cùng ông cụ ngồi xe lăn và em bé, có chỗ không ạ?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "어서 오세요. 이쪽 창가 자리는 휠체어가 편하게 들어갈 수 있도록 테이블 간격이 넓습니다.",
+            "reading": "Eoseo oseyo. Ijjok changga jarineun hwilcheeoga pyeonhage deureogal su itdorok teibeul gangyeogi neolseumnida.",
+            "vi": "Xin mời vào. Bàn cạnh cửa sổ bên này có khoảng cách rộng để xe lăn vào thuận tiện ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "입구에 턱이 있던데 들어갈 수 있을까요?",
+            "reading": "Ipgue teogi itdeonde deureogal su isseulkkayo?",
+            "vi": "Ở cửa có bậc, xe lăn vào được không?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 옆에 경사로가 있어서 휠체어로도 들어오실 수 있습니다. 제가 도와 드리겠습니다.",
+            "reading": "Ne, yeope gyeongsaroga isseoseo hwilcheeorodo deureoosil su itseumnida. Jega dowa deurigetseumnida.",
+            "vi": "Vâng, bên cạnh có đường dốc nên xe lăn vào được. Tôi sẽ giúp quý khách ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "감사합니다. 아기 의자도 부탁드려요.",
+            "reading": "Gamsahamnida. Agi uijado butakdeuryeoyo.",
+            "vi": "Cảm ơn. Nhờ anh/chị mang giúp ghế cho em bé nữa."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 아기가 안전하게 앉을 수 있도록 벨트가 있는 의자를 가져다 드리겠습니다.",
+            "reading": "Ne, agiga anjeonhage anjeul su itdorok belteuga inneun uijareul gajyeoda deurigetseumnida.",
+            "vi": "Vâng, để bé ngồi an toàn, tôi xin mang loại ghế có dây đai đến ạ."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "그리고 국물이 뜨거우니까 아이가 데일까 봐 안쪽에 놓아 드릴게요.",
+            "reading": "Geurigo gungmuri tteugeounikka aiga deilkka bwa anjjoge noa deurilgeyo.",
+            "vi": "Và vì nước canh nóng, sợ bé bị bỏng nên tôi sẽ để vào phía trong ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "세심하게 챙겨 주셔서 고마워요.",
+            "reading": "Sesimhage chaenggyeo jusyeoseo gomawoyo.",
+            "vi": "Cảm ơn anh/chị đã chu đáo."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "별말씀을요. 편안히 식사하세요. 필요하신 게 있으면 언제든지 불러 주세요.",
+            "reading": "Byeolmalsseumeullyo. Pyeonanhi siksahaseyo. Piryohasin ge isseumyeon eonjedeunji bulleo juseyo.",
+            "vi": "Không có gì ạ. Chúc quý khách dùng bữa thoải mái. Cần gì xin cứ gọi tôi ạ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách đi cùng những ai?",
+            "options": [
+              "Hai em bé",
+              "Một người bạn",
+              "Ông cụ ngồi xe lăn và em bé"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vì sao nhân viên chọn bàn cạnh cửa sổ?",
+            "options": [
+              "Khoảng cách bàn rộng, xe lăn đi lại dễ",
+              "Bàn đó yên tĩnh nhất",
+              "Bàn đó gần bếp"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao nhân viên để món canh ở phía trong?",
+            "options": [
+              "Để dọn dẹp dễ hơn",
+              "Sợ em bé bị bỏng",
+              "Khách yêu cầu"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Chồng khách đã say và muốn gọi thêm rượu. Bạn nói:",
+        "options": [
+          "너무 취하셨어요. 더 이상 안 팔아요.",
+          "그럼 한 병만 더 드릴게요.",
+          "다른 손님에게 방해되니까 나가 주세요.",
+          "많이 취하신 것 같아서 걱정됩니다. 죄송하지만 오늘은 물이나 차를 권해 드려도 될까요?"
+        ],
+        "answer": 3,
+        "explain_vi": "Nói quan tâm đến sức khỏe và an toàn của khách, từ chối khéo bằng cách đề xuất đồ uống thay thế. Câu thẳng thừng hoặc đuổi khách làm mất thể diện."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Một em bé chạy nhảy gần nơi bưng nước canh nóng. Bạn nói với phụ huynh:",
+        "options": [
+          "아이 좀 조용히 시키세요.",
+          "이럴 거면 오지 마세요.",
+          "아이가 뛰다가 다칠까 봐 걱정됩니다. 보호자분께서 함께 있어 주시겠어요?",
+          "아이는 식당에서 뛰면 안 돼요."
+        ],
+        "answer": 2,
+        "explain_vi": "Nêu lo lắng về an toàn của bé (-(으)ㄹ까 봐) và nhờ phụ huynh phối hợp. Chê trách hay cấm đoán trực tiếp khiến phụ huynh phật ý."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Xử lý khách say",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách say",
+              "text": "야, 여기 소주 더 가져와!",
+              "reading": "Ya, yeogi soju deo gajyeowa!",
+              "vi": "Này, mang thêm soju ra đây!"
+            },
+            "options": [
+              "알겠어요. 바로 가져올게요.",
+              "손님, 많이 취하신 것 같아서 걱정됩니다. 물을 먼저 가져다 드릴까요?",
+              "큰 소리 내지 마세요."
+            ],
+            "answer": 1,
+            "why_vi": "Giữ bình tĩnh, bày tỏ quan tâm và đề nghị nước thay vì tranh cãi."
+          },
+          {
+            "partner": {
+              "speaker": "Khách say",
+              "text": "내가 안 취했어! 술 더 줘!",
+              "reading": "Naega an chwihaesseo! Sul deo jwo!",
+              "vi": "Tôi không say! Cho thêm rượu!"
+            },
+            "options": [
+              "알겠습니다. 하지만 안전을 위해 더 이상은 드리기 어렵습니다. 대신 따뜻한 차를 드리겠습니다.",
+              "취했으니까 집에 가세요.",
+              "그럼 마지막으로 한 병만 드릴게요."
+            ],
+            "answer": 0,
+            "why_vi": "Không cãi lại, nêu lý do an toàn rồi đưa phương án thay thế (따뜻한 차)."
+          },
+          {
+            "partner": {
+              "speaker": "Khách say",
+              "text": "그럼 계산해 줘.",
+              "reading": "Geureom gyesanhae jwo.",
+              "vi": "Vậy tính tiền đi."
+            },
+            "options": [
+              "네, 바로 계산서 가져다 드리겠습니다. 귀가하실 때 택시를 불러 드릴까요?",
+              "운전해서 가시면 안 돼요.",
+              "계산은 내일 하세요."
+            ],
+            "answer": 0,
+            "why_vi": "Hoàn tất thanh toán nhanh và chủ động hỏi về phương tiện về nhà an toàn."
+          },
+          {
+            "partner": {
+              "speaker": "Khách say",
+              "text": "택시? 그래, 불러 줘.",
+              "reading": "Taeksi? Geurae, bulleo jwo.",
+              "vi": "Taxi à? Ừ, gọi đi."
+            },
+            "options": [
+              "택시비는 따로 내세요.",
+              "네, 안전하게 가실 수 있도록 바로 호출하겠습니다.",
+              "그럼 먼저 나가서 기다리세요."
+            ],
+            "answer": 1,
+            "why_vi": "Xác nhận hành động ngay với mục đích rõ ràng (-(으)ㄹ 수 있도록)."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "휠체어",
+        "answers": [
+          "휠체어",
+          "hwilcheeo"
+        ],
+        "display": "휠체어 (hwilcheeo)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "편하게 이용하실 수 있도록 도와 드리겠습니다.",
+        "reading": "Pyeonhage iyonghasil su itdorok dowa deurigetseumnida.",
+        "vi": "Chúng tôi sẽ hỗ trợ để quý khách sử dụng thuận tiện ạ."
+      }
+    ]
+  }
+]

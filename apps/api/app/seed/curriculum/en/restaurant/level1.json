@@ -1,0 +1,1602 @@
+[
+  {
+    "title": "Chào đón & xếp bàn",
+    "objectives_vi": "Chào khách khi vào nhà hàng, hỏi số người, hỏi chỗ ngồi mong muốn và dẫn khách đến bàn bằng tiếng Anh.",
+    "est_minutes": 10,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "welcome",
+        "reading": "/ˈwelkəm/",
+        "meaning_vi": "chào mừng",
+        "pos": "thán từ",
+        "example": {
+          "text": "Good evening, welcome to Riverside Grill.",
+          "vi": "Chào buổi tối, chào mừng quý khách đến với nhà hàng Riverside Grill."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "table",
+        "reading": "/ˈteɪbl/",
+        "meaning_vi": "cái bàn",
+        "pos": "danh từ",
+        "example": {
+          "text": "Your table is ready.",
+          "vi": "Bàn của quý khách đã sẵn sàng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "seat",
+        "reading": "/siːt/",
+        "meaning_vi": "chỗ ngồi, ghế",
+        "pos": "danh từ",
+        "example": {
+          "text": "Please take a seat.",
+          "vi": "Mời quý khách ngồi."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "window",
+        "reading": "/ˈwɪndoʊ/",
+        "meaning_vi": "cửa sổ",
+        "pos": "danh từ",
+        "example": {
+          "text": "This table is by the window.",
+          "vi": "Bàn này ở cạnh cửa sổ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "this way",
+        "reading": "/ðɪs weɪ/",
+        "meaning_vi": "lối này, hướng này",
+        "pos": "cụm từ",
+        "example": {
+          "text": "This way, please.",
+          "vi": "Mời quý khách đi lối này."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "outside",
+        "reading": "/ˌaʊtˈsaɪd/",
+        "meaning_vi": "bên ngoài, ngoài trời",
+        "pos": "trạng từ",
+        "example": {
+          "text": "Inside or outside?",
+          "vi": "Quý khách muốn ngồi trong nhà hay ngoài trời ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "table",
+        "reading": "/ˈteɪbl/",
+        "vi": "cái bàn"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "welcome",
+            "right": "chào mừng"
+          },
+          {
+            "left": "table",
+            "right": "cái bàn"
+          },
+          {
+            "left": "seat",
+            "right": "chỗ ngồi"
+          },
+          {
+            "left": "window",
+            "right": "cửa sổ"
+          },
+          {
+            "left": "this way",
+            "right": "lối này"
+          },
+          {
+            "left": "outside",
+            "right": "ngoài trời"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "A table for two?",
+        "options": [
+          "Bàn cho bốn người ạ?",
+          "Bàn cho hai người ạ?",
+          "Bàn cạnh cửa sổ ạ?",
+          "Bàn ngoài trời ạ?"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "Please take a seat.",
+        "options": [
+          "Mời quý khách đi lối này.",
+          "Bàn của quý khách đã sẵn sàng.",
+          "Chào mừng quý khách.",
+          "Mời quý khách ngồi."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "seat",
+        "options": [
+          "sit",
+          "seat"
+        ],
+        "answer": 1,
+        "hint_vi": "seat /siːt/ có âm i dài, kéo hơi lâu và căng môi sang hai bên; sit /sɪt/ có âm i ngắn, thả lỏng và bật nhanh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "How many people? — A table for + số người",
+        "usage_vi": "Hỏi khách đi mấy người và xác nhận loại bàn cần xếp.",
+        "examples": [
+          {
+            "text": "How many people, please?",
+            "vi": "Quý khách đi mấy người ạ?"
+          },
+          {
+            "text": "A table for two?",
+            "vi": "Bàn cho hai người phải không ạ?"
+          },
+          {
+            "text": "A table for four, please.",
+            "vi": "Cho tôi một bàn bốn người."
+          }
+        ],
+        "note_vi": "‘people’ đã là số nhiều, không thêm -s. Dùng ‘a table for + số’, không nói ‘a table of two’."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Please + động từ nguyên mẫu / Động từ …, please.",
+        "usage_vi": "Câu mời, hướng dẫn khách một cách lịch sự: mời ngồi, mời đi theo, mời đợi.",
+        "examples": [
+          {
+            "text": "Please follow me.",
+            "vi": "Mời quý khách đi theo tôi."
+          },
+          {
+            "text": "Come this way, please.",
+            "vi": "Mời quý khách đi lối này."
+          },
+          {
+            "text": "Please wait here for a moment.",
+            "vi": "Quý khách vui lòng đợi ở đây một lát."
+          }
+        ],
+        "note_vi": "Động từ giữ nguyên mẫu, không thêm ‘to’ hay ‘-ing’. Luôn thêm ‘please’ và nói giọng nhẹ nhàng; thiếu ‘please’ nghe như ra lệnh."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Good evening. A table",
+        "after": "two?",
+        "vi": "Chào buổi tối. Quý khách cần bàn cho hai người phải không ạ?",
+        "options": [
+          "to",
+          "in",
+          "for",
+          "at"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Please",
+        "after": "me.",
+        "vi": "Mời quý khách đi theo tôi.",
+        "options": [
+          "follow",
+          "follows",
+          "following"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Quý khách đi mấy người ạ?",
+        "tokens": [
+          "people,",
+          "How",
+          "please?",
+          "many"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "At the entrance",
+        "lines": [
+          {
+            "speaker": "Host",
+            "text": "Good evening. Welcome to Riverside Grill.",
+            "vi": "Chào buổi tối. Chào mừng quý khách đến với Riverside Grill."
+          },
+          {
+            "speaker": "Emma",
+            "text": "Hi. A table for three, please.",
+            "vi": "Chào bạn. Cho tôi một bàn ba người."
+          },
+          {
+            "speaker": "Host",
+            "text": "Sure. Inside or outside?",
+            "vi": "Vâng ạ. Quý khách muốn ngồi trong nhà hay ngoài trời?"
+          },
+          {
+            "speaker": "Emma",
+            "text": "Inside, by the window, please.",
+            "vi": "Trong nhà, cạnh cửa sổ nhé."
+          },
+          {
+            "speaker": "Host",
+            "text": "No problem. This way, please.",
+            "vi": "Không vấn đề gì ạ. Mời quý khách đi lối này."
+          },
+          {
+            "speaker": "Host",
+            "text": "Here's your table. Please take a seat.",
+            "vi": "Bàn của quý khách đây ạ. Mời quý khách ngồi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách đi mấy người?",
+            "options": [
+              "Hai người",
+              "Ba người",
+              "Bốn người"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Khách muốn ngồi ở đâu?",
+            "options": [
+              "Ngoài trời",
+              "Gần quầy bar",
+              "Trong nhà, cạnh cửa sổ"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một nhóm khách vừa bước vào nhà hàng lúc 7 giờ tối. Bạn chào họ:",
+        "options": [
+          "Goodbye. Have a nice evening.",
+          "Here's your bill.",
+          "Good evening. Welcome!",
+          "Is everything OK?"
+        ],
+        "answer": 2,
+        "explain_vi": "Khách vừa đến thì chào ‘Good evening’ (sau khoảng 5 giờ chiều) kèm ‘Welcome’. ‘Goodbye’ và ‘bill’ dùng khi khách ra về."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bàn đã dọn xong. Bạn muốn dẫn khách đến bàn:",
+        "options": [
+          "Wait outside.",
+          "This way, please.",
+          "How many people?",
+          "Goodbye!"
+        ],
+        "answer": 1,
+        "explain_vi": "‘This way, please.’ là câu chuẩn khi dẫn khách đi; vừa nói vừa đưa tay chỉ hướng."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Seating a couple",
+        "role_vi": "Bạn là nhân viên đón khách (host)",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Hello. Do you have a table for two?",
+              "vi": "Chào bạn. Còn bàn cho hai người không?"
+            },
+            "options": [
+              "Yes, of course. Inside or outside?",
+              "No. Goodbye.",
+              "Two coffees, please."
+            ],
+            "answer": 0,
+            "why_vi": "Xác nhận còn bàn rồi hỏi ngay khách muốn ngồi trong hay ngoài để xếp chỗ."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Outside, please.",
+              "vi": "Cho chúng tôi ngồi ngoài trời nhé."
+            },
+            "options": [
+              "Here's your bill.",
+              "Sure. Please follow me.",
+              "A table for four?"
+            ],
+            "answer": 1,
+            "why_vi": "Khách đã chọn chỗ, bạn mời khách đi theo mình đến bàn."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Thank you. This table is nice.",
+              "vi": "Cảm ơn bạn. Bàn này đẹp quá."
+            },
+            "options": [
+              "How many people?",
+              "Please wait outside.",
+              "You're welcome. Please take a seat."
+            ],
+            "answer": 2,
+            "why_vi": "Đáp lại lời cảm ơn bằng ‘You're welcome’ và mời khách ngồi."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "this way",
+        "answers": [
+          "this way"
+        ],
+        "display": "this way",
+        "hint_vi": "Hai từ: ‘this’ (này) + ‘way’ (lối, hướng)."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Good evening. A table for two? This way, please.",
+        "vi": "Chào buổi tối. Bàn cho hai người phải không ạ? Mời quý khách đi lối này."
+      }
+    ]
+  },
+  {
+    "title": "Món ăn & đồ uống cơ bản",
+    "objectives_vi": "Gọi tên các món ăn, đồ uống cơ bản; mời khách dùng đồ uống và cho khách biết nhà hàng có hay không có món nào.",
+    "est_minutes": 10,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "chicken",
+        "reading": "/ˈtʃɪkɪn/",
+        "meaning_vi": "thịt gà",
+        "pos": "danh từ",
+        "example": {
+          "text": "We have chicken and beef today.",
+          "vi": "Hôm nay chúng tôi có gà và bò."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "beef",
+        "reading": "/biːf/",
+        "meaning_vi": "thịt bò",
+        "pos": "danh từ",
+        "example": {
+          "text": "The beef is from Australia.",
+          "vi": "Thịt bò này nhập từ Úc."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "fish",
+        "reading": "/fɪʃ/",
+        "meaning_vi": "cá",
+        "pos": "danh từ",
+        "example": {
+          "text": "The fish is very fresh today.",
+          "vi": "Hôm nay cá rất tươi."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "rice",
+        "reading": "/raɪs/",
+        "meaning_vi": "cơm, gạo",
+        "pos": "danh từ",
+        "example": {
+          "text": "The chicken comes with rice.",
+          "vi": "Món gà có kèm cơm."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "soup",
+        "reading": "/suːp/",
+        "meaning_vi": "món súp, canh",
+        "pos": "danh từ",
+        "example": {
+          "text": "Today's soup is tomato soup.",
+          "vi": "Súp hôm nay là súp cà chua."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "juice",
+        "reading": "/dʒuːs/",
+        "meaning_vi": "nước ép trái cây",
+        "pos": "danh từ",
+        "example": {
+          "text": "We have orange juice and mango juice.",
+          "vi": "Chúng tôi có nước cam và nước xoài."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "drink",
+        "reading": "/drɪŋk/",
+        "meaning_vi": "đồ uống; uống",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "What would you like to drink?",
+          "vi": "Quý khách muốn uống gì ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "juice",
+        "reading": "/dʒuːs/",
+        "vi": "nước ép trái cây"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "chicken",
+            "right": "thịt gà"
+          },
+          {
+            "left": "beef",
+            "right": "thịt bò"
+          },
+          {
+            "left": "fish",
+            "right": "cá"
+          },
+          {
+            "left": "rice",
+            "right": "cơm"
+          },
+          {
+            "left": "soup",
+            "right": "súp"
+          },
+          {
+            "left": "juice",
+            "right": "nước ép"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "beef",
+        "options": [
+          "thịt gà",
+          "cá",
+          "thịt bò",
+          "cơm"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "soup",
+        "options": [
+          "soap",
+          "soup"
+        ],
+        "answer": 1,
+        "hint_vi": "soup /suːp/: môi tròn, âm ‘u’ dài, không đổi khẩu hình; soap /soʊp/: âm ‘ô’ trượt sang ‘u’. Nhớ bật nhẹ âm p ở cuối."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Would you like + danh từ?",
+        "usage_vi": "Mời khách dùng món, đồ uống một cách lịch sự.",
+        "examples": [
+          {
+            "text": "Would you like some water?",
+            "vi": "Quý khách dùng chút nước nhé?"
+          },
+          {
+            "text": "Would you like rice or bread?",
+            "vi": "Quý khách dùng cơm hay bánh mì ạ?"
+          },
+          {
+            "text": "Would you like a drink?",
+            "vi": "Quý khách có muốn uống gì không ạ?"
+          }
+        ],
+        "note_vi": "‘Would you like…?’ lịch sự hơn nhiều so với ‘Do you want…?’. Khách thường đáp ‘Yes, please.’ hoặc ‘No, thank you.’"
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "We have … / We don't have … / Do you have …?",
+        "usage_vi": "Thì hiện tại đơn để nói nhà hàng có hoặc không có món gì.",
+        "examples": [
+          {
+            "text": "We have chicken, beef and fish.",
+            "vi": "Chúng tôi có gà, bò và cá."
+          },
+          {
+            "text": "Do you have apple juice? — Yes, we do.",
+            "vi": "Ở đây có nước táo không? — Dạ có ạ."
+          },
+          {
+            "text": "Sorry, we don't have beef today.",
+            "vi": "Xin lỗi, hôm nay chúng tôi không có bò."
+          }
+        ],
+        "note_vi": "Với ‘we’ dùng ‘have / don't have’. Người Việt hay quên ‘do’ khi hỏi (‘You have juice?’) hoặc nói ‘we not have’ — phải là ‘we don't have’."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Would you",
+        "after": "some water?",
+        "vi": "Quý khách dùng chút nước nhé?",
+        "options": [
+          "likes",
+          "like",
+          "liking"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Sorry, we",
+        "after": "have beef today.",
+        "vi": "Xin lỗi, hôm nay chúng tôi không có bò.",
+        "options": [
+          "doesn't",
+          "aren't",
+          "not",
+          "don't"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Quý khách muốn uống gì ạ?",
+        "tokens": [
+          "like",
+          "What",
+          "to drink?",
+          "you",
+          "would"
+        ],
+        "answer": [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Drinks and soup",
+        "lines": [
+          {
+            "speaker": "Waiter",
+            "text": "Hello. What would you like to drink?",
+            "vi": "Xin chào. Quý khách muốn uống gì ạ?"
+          },
+          {
+            "speaker": "David",
+            "text": "Do you have apple juice?",
+            "vi": "Ở đây có nước táo không?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Sorry, we don't. We have orange juice and mango juice.",
+            "vi": "Xin lỗi, chúng tôi không có. Chúng tôi có nước cam và nước xoài."
+          },
+          {
+            "speaker": "David",
+            "text": "Mango juice, please. What's the soup today?",
+            "vi": "Cho tôi nước xoài. Súp hôm nay là súp gì vậy?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "It's chicken soup.",
+            "vi": "Là súp gà ạ."
+          },
+          {
+            "speaker": "David",
+            "text": "Great. One chicken soup, please.",
+            "vi": "Tuyệt. Cho tôi một súp gà."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách gọi đồ uống gì?",
+            "options": [
+              "Nước táo",
+              "Nước xoài",
+              "Nước cam"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Súp hôm nay là súp gì?",
+            "options": [
+              "Súp gà",
+              "Súp cá",
+              "Súp bò"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nhà hàng không có loại nước nào?",
+            "options": [
+              "Nước cam",
+              "Nước xoài",
+              "Nước táo"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi nhà hàng có món cá không. Hôm nay có cá rất tươi. Bạn trả lời:",
+        "options": [
+          "Yes, we do. The fish is very fresh today.",
+          "No, thank you.",
+          "Yes, please.",
+          "Here you are."
+        ],
+        "answer": 0,
+        "explain_vi": "Câu hỏi ‘Do you have…?’ trả lời ‘Yes, we do.’ rồi thêm thông tin hấp dẫn. ‘Yes, please’ là câu của người nhận lời mời, không phải câu trả lời."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách vừa ngồi xuống. Bạn muốn mời khách gọi đồ uống:",
+        "options": [
+          "Are you hungry?",
+          "Is that beef?",
+          "Goodbye!",
+          "What would you like to drink?"
+        ],
+        "answer": 3,
+        "explain_vi": "Thông thường nhân viên lấy order đồ uống trước, bằng câu lịch sự ‘What would you like to drink?’."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Helping a guest choose",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Excuse me, what's this dish?",
+              "vi": "Xin lỗi, món này là món gì vậy?"
+            },
+            "options": [
+              "It's ten o'clock.",
+              "It's beef with rice.",
+              "It's by the window."
+            ],
+            "answer": 1,
+            "why_vi": "Khách hỏi về món ăn, bạn nói món đó gồm gì."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "I don't eat beef. Do you have chicken?",
+              "vi": "Tôi không ăn bò. Có món gà không?"
+            },
+            "options": [
+              "Yes, we do. We have chicken with rice.",
+              "No, thank you.",
+              "Yes, please."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời ‘Yes, we do’ và gợi ý món gà cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "OK, chicken with rice, please.",
+              "vi": "Được, cho tôi cơm gà."
+            },
+            "options": [
+              "Please take a seat.",
+              "This way, please.",
+              "Sure. Would you like a drink?"
+            ],
+            "answer": 2,
+            "why_vi": "Ghi nhận món rồi mời khách gọi thêm đồ uống."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Yes, an orange juice, please.",
+              "vi": "Có, cho tôi một ly nước cam."
+            },
+            "options": [
+              "Sorry, we're closed.",
+              "Sure. One orange juice.",
+              "You're welcome."
+            ],
+            "answer": 1,
+            "why_vi": "Nhắc lại món khách gọi để xác nhận là thói quen tốt của nhân viên phục vụ."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "juice",
+        "answers": [
+          "juice"
+        ],
+        "display": "juice",
+        "hint_vi": "Âm đầu /dʒ/ viết là j, âm cuối /s/ viết là -ce."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "What would you like to drink?",
+        "vi": "Quý khách muốn uống gì ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Thực đơn, số lượng & giá",
+    "objectives_vi": "Đưa thực đơn, giới thiệu món đặc biệt trong ngày, trả lời khách hỏi giá và nói đúng số lượng món.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "menu",
+        "reading": "/ˈmenjuː/",
+        "meaning_vi": "thực đơn",
+        "pos": "danh từ",
+        "example": {
+          "text": "Here's the menu.",
+          "vi": "Thực đơn đây ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "price",
+        "reading": "/praɪs/",
+        "meaning_vi": "giá tiền",
+        "pos": "danh từ",
+        "example": {
+          "text": "The prices are on the menu.",
+          "vi": "Giá có ghi trong thực đơn ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "dollar",
+        "reading": "/ˈdɑːlər/",
+        "meaning_vi": "đô la",
+        "pos": "danh từ",
+        "example": {
+          "text": "The soup is eight dollars.",
+          "vi": "Món súp giá tám đô."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "dish",
+        "reading": "/dɪʃ/",
+        "meaning_vi": "món ăn",
+        "pos": "danh từ",
+        "example": {
+          "text": "This dish is very popular.",
+          "vi": "Món này được khách rất thích."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "each",
+        "reading": "/iːtʃ/",
+        "meaning_vi": "mỗi cái, mỗi phần",
+        "pos": "trạng từ",
+        "example": {
+          "text": "The dumplings are two dollars each.",
+          "vi": "Há cảo giá hai đô mỗi cái."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "special",
+        "reading": "/ˈspeʃl/",
+        "meaning_vi": "món đặc biệt (trong ngày)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Today's special is grilled fish.",
+          "vi": "Món đặc biệt hôm nay là cá nướng."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "menu",
+        "reading": "/ˈmenjuː/",
+        "vi": "thực đơn"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "menu",
+            "right": "thực đơn"
+          },
+          {
+            "left": "price",
+            "right": "giá tiền"
+          },
+          {
+            "left": "dollar",
+            "right": "đô la"
+          },
+          {
+            "left": "dish",
+            "right": "món ăn"
+          },
+          {
+            "left": "each",
+            "right": "mỗi cái"
+          },
+          {
+            "left": "special",
+            "right": "món đặc biệt trong ngày"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "How much is it?",
+        "options": [
+          "Món này là món gì?",
+          "Quý khách muốn uống gì?",
+          "Món này giá bao nhiêu?",
+          "Quý khách đi mấy người?"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "It's twelve dollars.",
+        "options": [
+          "20 đô",
+          "12 đô",
+          "2 đô",
+          "120 đô"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "fifteen",
+        "options": [
+          "fifteen",
+          "fifty"
+        ],
+        "answer": 0,
+        "hint_vi": "fifteen /ˌfɪfˈtiːn/ nhấn vào âm sau, ‘teen’ kéo dài và có âm n ở cuối; fifty /ˈfɪfti/ nhấn vào âm đầu, ‘ty’ ngắn và nhẹ."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "How much is/are …? — It's / They're + giá",
+        "usage_vi": "Hỏi và trả lời về giá món ăn, đồ uống.",
+        "examples": [
+          {
+            "text": "How much is the steak? — It's twenty-four dollars.",
+            "vi": "Món bít tết giá bao nhiêu? — Hai mươi bốn đô ạ."
+          },
+          {
+            "text": "How much are the dumplings? — They're two dollars each.",
+            "vi": "Há cảo giá bao nhiêu? — Hai đô mỗi cái ạ."
+          },
+          {
+            "text": "The mango juice is four fifty.",
+            "vi": "Nước xoài giá bốn đô năm mươi xu."
+          }
+        ],
+        "note_vi": "Dùng ‘is / It's’ cho một món, ‘are / They're’ cho danh từ số nhiều. Giá $4.50 thường đọc gọn là ‘four fifty’."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Số lượng + danh từ số nhiều (-s / -es)",
+        "usage_vi": "Gọi và xác nhận số lượng món: từ hai trở lên thì danh từ thêm -s hoặc -es.",
+        "examples": [
+          {
+            "text": "Two coffees and one tea, please.",
+            "vi": "Cho hai cà phê và một trà."
+          },
+          {
+            "text": "So that's three specials.",
+            "vi": "Vậy là ba phần món đặc biệt ạ."
+          },
+          {
+            "text": "We have five dishes with chicken.",
+            "vi": "Chúng tôi có năm món làm từ gà."
+          }
+        ],
+        "note_vi": "Người Việt hay quên -s: phải nói ‘two coffees’, không nói ‘two coffee’. Từ tận cùng -sh, -ch, -s thêm -es: dish → dishes, sandwich → sandwiches."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "How much",
+        "after": "the fish?",
+        "vi": "Món cá giá bao nhiêu?",
+        "options": [
+          "are",
+          "is",
+          "be",
+          "does"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Two",
+        "after": "and one tea, please.",
+        "vi": "Cho hai cà phê và một trà.",
+        "options": [
+          "coffees",
+          "coffee",
+          "a coffee"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Món bò giá hai mươi đô.",
+        "tokens": [
+          "twenty",
+          "The beef",
+          "dollars.",
+          "is"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Asking about prices",
+        "lines": [
+          {
+            "speaker": "Sarah",
+            "text": "Excuse me, can I see the menu?",
+            "vi": "Xin lỗi, cho tôi xem thực đơn được không?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Of course. Here you are. Today's special is grilled fish.",
+            "vi": "Dạ được ạ. Thực đơn đây. Món đặc biệt hôm nay là cá nướng."
+          },
+          {
+            "speaker": "Sarah",
+            "text": "How much is it?",
+            "vi": "Món đó giá bao nhiêu?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "It's eighteen dollars. It comes with rice and salad.",
+            "vi": "Mười tám đô ạ. Có kèm cơm và salad."
+          },
+          {
+            "speaker": "Sarah",
+            "text": "And how much are the dumplings?",
+            "vi": "Còn há cảo giá bao nhiêu?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "They're two fifty each.",
+            "vi": "Hai đô năm mươi một cái ạ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Món đặc biệt hôm nay là gì?",
+            "options": [
+              "Gà nướng",
+              "Cá nướng",
+              "Bò nướng"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Món đặc biệt giá bao nhiêu?",
+            "options": [
+              "$80",
+              "$8",
+              "$18"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Mỗi cái há cảo giá bao nhiêu?",
+            "options": [
+              "$2.50",
+              "$2.15",
+              "$5.50"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hỏi giá món súp. Súp giá 7 đô. Bạn trả lời:",
+        "options": [
+          "It's seven o'clock.",
+          "For seven people?",
+          "Table seven, please.",
+          "It's seven dollars."
+        ],
+        "answer": 3,
+        "explain_vi": "Nói giá: ‘It's + số + dollars’. ‘o'clock’ chỉ dùng cho giờ."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách gọi hai phần há cảo. Bạn xác nhận lại:",
+        "options": [
+          "Two dollars, please.",
+          "Two dumplings. Sure.",
+          "A table for two?",
+          "At two o'clock."
+        ],
+        "answer": 1,
+        "explain_vi": "Nhắc lại số lượng và tên món (nhớ thêm -s) để khách biết bạn ghi đúng."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Explaining the menu",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Hi. Can we see the menu, please?",
+              "vi": "Chào bạn. Cho chúng tôi xem thực đơn nhé?"
+            },
+            "options": [
+              "Sure. Here you are.",
+              "Sure. It's ten dollars.",
+              "Sure. A table for two."
+            ],
+            "answer": 0,
+            "why_vi": "‘Here you are’ dùng khi đưa đồ cho khách."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "What's today's special?",
+              "vi": "Món đặc biệt hôm nay là gì vậy?"
+            },
+            "options": [
+              "It's on the second floor.",
+              "Today is Monday.",
+              "It's grilled chicken with rice."
+            ],
+            "answer": 2,
+            "why_vi": "Khách hỏi món đặc biệt, bạn nêu tên món và món ăn kèm."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "How much is it?",
+              "vi": "Món đó giá bao nhiêu?"
+            },
+            "options": [
+              "It's chicken.",
+              "It's fifteen dollars.",
+              "It's by the window."
+            ],
+            "answer": 1,
+            "why_vi": "Câu hỏi ‘How much’ cần trả lời bằng giá tiền."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Great. Two specials, please.",
+              "vi": "Tuyệt. Cho hai phần đặc biệt nhé."
+            },
+            "options": [
+              "Here's the bill.",
+              "No, thank you.",
+              "Sure. Two specials. Anything to drink?"
+            ],
+            "answer": 2,
+            "why_vi": "Xác nhận số lượng rồi hỏi thêm đồ uống."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "menu",
+        "answers": [
+          "menu"
+        ],
+        "display": "menu",
+        "hint_vi": "Đọc là /ˈmenjuː/, nhấn âm đầu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Today's special is grilled fish. It's eighteen dollars.",
+        "vi": "Món đặc biệt hôm nay là cá nướng. Giá mười tám đô ạ."
+      }
+    ]
+  },
+  {
+    "title": "Dụng cụ ăn uống & yêu cầu đơn giản",
+    "objectives_vi": "Gọi tên dụng cụ ăn uống, hiểu yêu cầu đơn giản của khách và đáp lại khi mang đồ đến bàn.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "fork",
+        "reading": "/fɔːrk/",
+        "meaning_vi": "cái nĩa",
+        "pos": "danh từ",
+        "example": {
+          "text": "Here's a clean fork.",
+          "vi": "Đây là nĩa sạch ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "knife",
+        "reading": "/naɪf/",
+        "meaning_vi": "con dao",
+        "pos": "danh từ",
+        "example": {
+          "text": "Here's a knife for your steak.",
+          "vi": "Đây là dao để quý khách cắt bít tết."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "spoon",
+        "reading": "/spuːn/",
+        "meaning_vi": "cái thìa, muỗng",
+        "pos": "danh từ",
+        "example": {
+          "text": "You need a spoon for the soup.",
+          "vi": "Quý khách cần thìa để ăn súp ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "chopsticks",
+        "reading": "/ˈtʃɑːpstɪks/",
+        "meaning_vi": "đôi đũa",
+        "pos": "danh từ (số nhiều)",
+        "example": {
+          "text": "Do you need chopsticks?",
+          "vi": "Quý khách có cần đũa không ạ?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "napkin",
+        "reading": "/ˈnæpkɪn/",
+        "meaning_vi": "khăn ăn",
+        "pos": "danh từ",
+        "example": {
+          "text": "Can I have some napkins, please?",
+          "vi": "Cho tôi xin vài tờ khăn ăn nhé?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "glass",
+        "reading": "/ɡlæs/",
+        "meaning_vi": "cái ly, cốc",
+        "pos": "danh từ",
+        "example": {
+          "text": "Here's a glass of water.",
+          "vi": "Ly nước của quý khách đây ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "knife",
+        "reading": "/naɪf/",
+        "vi": "con dao"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "fork",
+            "right": "cái nĩa"
+          },
+          {
+            "left": "knife",
+            "right": "con dao"
+          },
+          {
+            "left": "spoon",
+            "right": "cái thìa"
+          },
+          {
+            "left": "chopsticks",
+            "right": "đôi đũa"
+          },
+          {
+            "left": "napkin",
+            "right": "khăn ăn"
+          },
+          {
+            "left": "glass",
+            "right": "cái ly"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "spoon",
+        "options": [
+          "con dao",
+          "cái nĩa",
+          "cái thìa",
+          "đôi đũa"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "Can I have a napkin, please?",
+        "options": [
+          "Cho tôi xin một tờ khăn ăn nhé?",
+          "Cho tôi xin thêm nước nhé?",
+          "Cho tôi xin một cái nĩa nhé?",
+          "Cho tôi xem thực đơn nhé?"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "glass",
+        "options": [
+          "grass",
+          "glass"
+        ],
+        "answer": 1,
+        "hint_vi": "glass /ɡlæs/: đầu lưỡi chạm lợi trên khi nói l; grass /ɡræs/: lưỡi cong lên, không chạm vòm miệng khi nói r."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Can I have …? / Can you bring …? — Sure. / Of course.",
+        "usage_vi": "Hiểu yêu cầu của khách và đáp lại ngắn gọn, lịch sự.",
+        "examples": [
+          {
+            "text": "Can I have a clean fork? — Of course.",
+            "vi": "Cho tôi xin cái nĩa sạch được không? — Dạ được ạ."
+          },
+          {
+            "text": "Can you bring some chopsticks? — Sure, one moment.",
+            "vi": "Bạn mang giúp đôi đũa được không? — Vâng, xin đợi một chút."
+          },
+          {
+            "text": "Can I help you?",
+            "vi": "Tôi có thể giúp gì cho quý khách?"
+          }
+        ],
+        "note_vi": "Sau ‘can’ là động từ nguyên mẫu (không ‘to’, không ‘-s’). ‘Can I help you?’ là câu nhân viên dùng để chủ động hỗ trợ khách."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Here's + danh từ số ít / Here are + danh từ số nhiều",
+        "usage_vi": "Nói khi đưa đồ cho khách.",
+        "examples": [
+          {
+            "text": "Here's your knife.",
+            "vi": "Dao của quý khách đây ạ."
+          },
+          {
+            "text": "Here are your chopsticks.",
+            "vi": "Đũa của quý khách đây ạ."
+          },
+          {
+            "text": "Here are some napkins.",
+            "vi": "Khăn ăn đây ạ."
+          }
+        ],
+        "note_vi": "‘chopsticks’ luôn ở dạng số nhiều nên dùng ‘Here are’. Nếu không muốn nghĩ số ít hay nhiều, nói ‘Here you are.’"
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Here",
+        "after": "your chopsticks.",
+        "vi": "Đũa của quý khách đây ạ.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "I have a clean spoon, please?",
+        "vi": "Cho tôi xin một cái thìa sạch nhé?",
+        "options": [
+          "Can",
+          "Do",
+          "Am",
+          "Is"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi có thể giúp gì cho quý khách?",
+        "tokens": [
+          "help",
+          "Can",
+          "you?",
+          "I"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "A request at the table",
+        "lines": [
+          {
+            "speaker": "Mark",
+            "text": "Excuse me. Can I have a fork, please?",
+            "vi": "Xin lỗi. Cho tôi xin một cái nĩa nhé?"
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Of course. Do you need a knife too?",
+            "vi": "Dạ được ạ. Quý khách có cần dao luôn không?"
+          },
+          {
+            "speaker": "Mark",
+            "text": "Yes, please. And can I have some napkins?",
+            "vi": "Có, cảm ơn. Cho tôi xin thêm vài tờ khăn ăn nữa."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Sure. One moment, please.",
+            "vi": "Vâng ạ. Xin quý khách đợi một chút."
+          },
+          {
+            "speaker": "Waiter",
+            "text": "Here you are: a knife, a fork and some napkins.",
+            "vi": "Đây ạ: một con dao, một cái nĩa và khăn ăn."
+          },
+          {
+            "speaker": "Mark",
+            "text": "Thank you very much.",
+            "vi": "Cảm ơn bạn nhiều."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Khách nhận được những gì?",
+            "options": [
+              "Đũa và thìa",
+              "Ly nước và khăn ăn",
+              "Dao, nĩa và khăn ăn"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Ai hỏi khách có cần dao không?",
+            "options": [
+              "Khách",
+              "Nhân viên phục vụ",
+              "Đầu bếp"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách làm rơi thìa xuống sàn. Bạn mang thìa mới tới và nói:",
+        "options": [
+          "Can I have a spoon?",
+          "Here's a clean spoon.",
+          "Do you need a table?",
+          "Here's the menu."
+        ],
+        "answer": 1,
+        "explain_vi": "Đưa đồ cho khách dùng ‘Here's…’. ‘Can I have…?’ là câu khách dùng để xin, không phải câu của nhân viên."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách nước ngoài gọi phở nhưng có vẻ không quen dùng đũa. Bạn hỏi:",
+        "options": [
+          "Do you need a fork and spoon?",
+          "Can I have a fork?",
+          "Here are my chopsticks.",
+          "How much is it?"
+        ],
+        "answer": 0,
+        "explain_vi": "Chủ động hỏi khách có cần nĩa và thìa không là cách phục vụ chu đáo."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A guest needs help",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Excuse me!",
+              "vi": "Bạn ơi!"
+            },
+            "options": [
+              "Yes, I'm fine.",
+              "Yes? Can I help you?",
+              "Two dollars, please."
+            ],
+            "answer": 1,
+            "why_vi": "Khách gọi thì bạn đến bàn và hỏi ‘Can I help you?’."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "My glass is dirty.",
+              "vi": "Ly của tôi bị bẩn."
+            },
+            "options": [
+              "I'm sorry. Here's a clean glass.",
+              "Yes, it is.",
+              "Can I have a glass?"
+            ],
+            "answer": 0,
+            "why_vi": "Xin lỗi trước, rồi đổi ngay ly sạch cho khách."
+          },
+          {
+            "partner": {
+              "speaker": "Guest",
+              "text": "Thanks. Can we have some more napkins?",
+              "vi": "Cảm ơn. Cho chúng tôi thêm ít khăn ăn nhé?"
+            },
+            "options": [
+              "No, you can't.",
+              "Here's the menu.",
+              "Sure. Here you are."
+            ],
+            "answer": 2,
+            "why_vi": "Đáp ‘Sure’ và đưa khăn ăn cho khách."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "napkin",
+        "answers": [
+          "napkin"
+        ],
+        "display": "napkin",
+        "hint_vi": "Hai âm tiết: nap-kin."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I'm sorry. Here's a clean glass.",
+        "vi": "Tôi xin lỗi. Đây là ly sạch ạ."
+      }
+    ]
+  }
+]

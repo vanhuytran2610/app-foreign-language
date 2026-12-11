@@ -1,0 +1,1858 @@
+[
+  {
+    "title": "Làm rõ yêu cầu với khách hàng nước ngoài",
+    "objectives_vi": "Hỏi chi tiết và xác nhận lại yêu cầu của khách hàng Trung Quốc (也就是说…, 您的意思是…); mô tả yêu cầu nhiều mặt bằng 既…又….",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "确认",
+        "reading": "quèrèn",
+        "meaning_vi": "xác nhận",
+        "pos": "động từ",
+        "example": {
+          "text": "我想跟您确认一下需求的细节。",
+          "reading": "Wǒ xiǎng gēn nín quèrèn yíxià xūqiú de xìjié.",
+          "vi": "Tôi muốn xác nhận với anh/chị một số chi tiết của yêu cầu."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "原型",
+        "reading": "yuánxíng",
+        "meaning_vi": "bản mẫu (prototype)",
+        "pos": "danh từ",
+        "example": {
+          "text": "原型图已经发到您的邮箱了。",
+          "reading": "Yuánxíngtú yǐjīng fā dào nín de yóuxiāng le.",
+          "vi": "Bản vẽ prototype đã được gửi vào hộp thư của anh/chị."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "细节",
+        "reading": "xìjié",
+        "meaning_vi": "chi tiết",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个细节文档里没有写。",
+          "reading": "Zhège xìjié wéndàng lǐ méiyǒu xiě.",
+          "vi": "Chi tiết này tài liệu không ghi."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "验收",
+        "reading": "yànshōu",
+        "meaning_vi": "nghiệm thu",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "验收标准是什么？",
+          "reading": "Yànshōu biāozhǔn shì shénme?",
+          "vi": "Tiêu chí nghiệm thu là gì?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "场景",
+        "reading": "chǎngjǐng",
+        "meaning_vi": "tình huống sử dụng (use case)",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个功能主要用在什么场景？",
+          "reading": "Zhège gōngnéng zhǔyào yòng zài shénme chǎngjǐng?",
+          "vi": "Chức năng này chủ yếu dùng trong tình huống nào?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "期望",
+        "reading": "qīwàng",
+        "meaning_vi": "mong đợi, kỳ vọng",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "您期望的效果是什么样的？",
+          "reading": "Nín qīwàng de xiàoguǒ shì shénme yàng de?",
+          "vi": "Anh/chị mong muốn kết quả như thế nào?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "场景",
+        "reading": "chǎngjǐng",
+        "vi": "tình huống sử dụng"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "确认",
+            "right": "xác nhận"
+          },
+          {
+            "left": "原型",
+            "right": "bản mẫu (prototype)"
+          },
+          {
+            "left": "细节",
+            "right": "chi tiết"
+          },
+          {
+            "left": "验收",
+            "right": "nghiệm thu"
+          },
+          {
+            "left": "场景",
+            "right": "tình huống sử dụng (use case)"
+          },
+          {
+            "left": "期望",
+            "right": "mong đợi, kỳ vọng"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "验收",
+        "options": [
+          "xác nhận",
+          "nghiệm thu",
+          "bản mẫu",
+          "chi tiết"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "我想跟您确认一下需求的细节。",
+        "options": [
+          "Tôi muốn gửi anh/chị bản prototype.",
+          "Tôi muốn thay đổi yêu cầu.",
+          "Tôi muốn hỏi tiêu chí nghiệm thu.",
+          "Tôi muốn xác nhận với anh/chị một số chi tiết của yêu cầu."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "确",
+        "audio_text": "确",
+        "options": [
+          "quē",
+          "qué",
+          "quě",
+          "què"
+        ],
+        "answer": 3,
+        "hint_vi": "Thanh 4 (`): đi thẳng từ cao xuống. q bật hơi mạnh, vần ue (thực chất là üe) tròn môi rồi mở ra."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "也就是说… / 您的意思是…，对吗？",
+        "reading": "yě jiù shì shuō … / nín de yìsi shì …, duì ma?",
+        "usage_vi": "Diễn đạt lại để xác nhận đã hiểu đúng yêu cầu — kỹ năng quan trọng nhất khi làm rõ yêu cầu với khách.",
+        "examples": [
+          {
+            "text": "也就是说，用户不登录也能下单，对吗？",
+            "reading": "Yě jiù shì shuō, yònghù bù dēnglù yě néng xiàdān, duì ma?",
+            "vi": "Tức là người dùng không đăng nhập cũng đặt hàng được, đúng không ạ?"
+          },
+          {
+            "text": "您的意思是先上线手机版，对吗？",
+            "reading": "Nín de yìsi shì xiān shàngxiàn shǒujī bǎn, duì ma?",
+            "vi": "Ý anh/chị là go-live bản di động trước, đúng không ạ?"
+          },
+          {
+            "text": "也就是说，验收以前还要再改一次原型。",
+            "reading": "Yě jiù shì shuō, yànshōu yǐqián hái yào zài gǎi yí cì yuánxíng.",
+            "vi": "Tức là trước khi nghiệm thu còn phải sửa prototype thêm một lần."
+          }
+        ],
+        "note_vi": "Đừng chỉ nói 我明白了 rồi tự hiểu theo ý mình. Nhắc lại bằng 也就是说… / 您的意思是… để khách xác nhận, tránh làm sai yêu cầu. Thêm 对吗？ cuối câu cho mềm."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "既…又…",
+        "reading": "jì … yòu …",
+        "usage_vi": "\"Vừa… vừa…\" — mô tả yêu cầu có hai đặc điểm cùng lúc.",
+        "examples": [
+          {
+            "text": "客户希望系统既安全又好用。",
+            "reading": "Kèhù xīwàng xìtǒng jì ānquán yòu hǎoyòng.",
+            "vi": "Khách hàng muốn hệ thống vừa an toàn vừa dễ dùng."
+          },
+          {
+            "text": "这个页面既要简单，又要信息完整。",
+            "reading": "Zhège yèmiàn jì yào jiǎndān, yòu yào xìnxī wánzhěng.",
+            "vi": "Trang này vừa phải đơn giản, vừa phải đầy đủ thông tin."
+          },
+          {
+            "text": "新方案既省时间又省成本。",
+            "reading": "Xīn fāng'àn jì shěng shíjiān yòu shěng chéngběn.",
+            "vi": "Phương án mới vừa tiết kiệm thời gian vừa tiết kiệm chi phí."
+          }
+        ],
+        "note_vi": "既 và 又 đứng trước động từ/tính từ, hai vế phải cùng loại. Không dùng 既…又… để nối hai danh từ (nói 既有A又有B)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "，用户不登录也能下单，对吗？",
+        "vi": "Tức là người dùng không đăng nhập cũng đặt hàng được, đúng không ạ?",
+        "options": [
+          "也就是说",
+          "虽然",
+          "因为"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "客户希望系统",
+        "after": "安全又好用。",
+        "vi": "Khách hàng muốn hệ thống vừa an toàn vừa dễ dùng.",
+        "options": [
+          "也",
+          "就",
+          "既"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Ý anh/chị là go-live bản di động trước, đúng không ạ?",
+        "tokens": [
+          "对吗？",
+          "上线",
+          "手机版，",
+          "先",
+          "是",
+          "您的意思"
+        ],
+        "answer": [
+          5,
+          4,
+          3,
+          1,
+          2,
+          0
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Làm rõ yêu cầu chức năng hội viên",
+        "lines": [
+          {
+            "speaker": "Nam",
+            "text": "赵总，您好。关于会员功能，我想跟您确认几个细节。",
+            "reading": "Zhào zǒng, nín hǎo. Guānyú huìyuán gōngnéng, wǒ xiǎng gēn nín quèrèn jǐ ge xìjié.",
+            "vi": "Chào giám đốc Triệu. Về chức năng hội viên, tôi muốn xác nhận với anh vài chi tiết."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "好的，你说。",
+            "reading": "Hǎo de, nǐ shuō.",
+            "vi": "Được, cậu nói đi."
+          },
+          {
+            "speaker": "Nam",
+            "text": "第一，会员主要用在什么场景？",
+            "reading": "Dì-yī, huìyuán zhǔyào yòng zài shénme chǎngjǐng?",
+            "vi": "Thứ nhất, hội viên chủ yếu dùng trong tình huống nào ạ?"
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "主要是线上下单的时候打折。",
+            "reading": "Zhǔyào shì xiànshàng xiàdān de shíhou dǎzhé.",
+            "vi": "Chủ yếu là giảm giá khi đặt hàng online."
+          },
+          {
+            "speaker": "Nam",
+            "text": "也就是说，线下门店暂时不用支持，对吗？",
+            "reading": "Yě jiù shì shuō, xiànxià méndiàn zànshí búyòng zhīchí, duì ma?",
+            "vi": "Tức là cửa hàng offline tạm thời chưa cần hỗ trợ, đúng không ạ?"
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "对，门店明年再说。",
+            "reading": "Duì, méndiàn míngnián zàishuō.",
+            "vi": "Đúng, cửa hàng thì sang năm tính."
+          },
+          {
+            "speaker": "Nam",
+            "text": "第二，您期望会员页面是什么样的？",
+            "reading": "Dì-èr, nín qīwàng huìyuán yèmiàn shì shénme yàng de?",
+            "vi": "Thứ hai, anh mong muốn trang hội viên trông như thế nào?"
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "既要简单，又要让用户一眼看到优惠。",
+            "reading": "Jì yào jiǎndān, yòu yào ràng yònghù yì yǎn kàn dào yōuhuì.",
+            "vi": "Vừa phải đơn giản, vừa phải để người dùng nhìn là thấy ngay ưu đãi."
+          },
+          {
+            "speaker": "Nam",
+            "text": "明白了。我们周五前把原型发给您，您看一下有没有问题。",
+            "reading": "Míngbai le. Wǒmen zhōuwǔ qián bǎ yuánxíng fā gěi nín, nín kàn yíxià yǒu méiyǒu wèntí.",
+            "vi": "Tôi hiểu rồi. Trước thứ Sáu chúng tôi sẽ gửi prototype, anh xem giúp có vấn đề gì không."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "好。验收标准也请写进文档里。",
+            "reading": "Hǎo. Yànshōu biāozhǔn yě qǐng xiě jìn wéndàng lǐ.",
+            "vi": "Được. Tiêu chí nghiệm thu cũng ghi vào tài liệu nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Chức năng hội viên chủ yếu dùng trong tình huống nào?",
+            "options": [
+              "Tích điểm tại cửa hàng",
+              "Đăng nhập nhanh",
+              "Giảm giá khi đặt hàng online"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Cửa hàng offline thì sao?",
+            "options": [
+              "Tạm thời chưa cần hỗ trợ",
+              "Phải làm ngay đợt này",
+              "Đã có sẵn chức năng"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Khi nào nhóm của Nam gửi prototype?",
+            "options": [
+              "Trước thứ Sáu",
+              "Thứ Hai tuần sau",
+              "Sang năm"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hàng nói: \"Mỗi tuần phải xuất được báo cáo.\" Bạn muốn hỏi rõ là hệ thống tự xuất hay người dùng tự bấm:",
+        "options": [
+          "好的，我明白了。",
+          "您的意思是系统每周自动导出，还是用户手动导出？",
+          "导出功能很简单，没问题。",
+          "每周导出太麻烦了。"
+        ],
+        "answer": 1,
+        "explain_vi": "Hỏi lại bằng 您的意思是… kèm hai khả năng để khách chọn, tránh hiểu sai."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Yêu cầu của khách còn mơ hồ, chưa có tiêu chí nghiệm thu. Bạn hỏi lịch sự:",
+        "options": [
+          "请问这个功能的验收标准是什么？",
+          "你们的需求太乱了。",
+          "验收以后再说吧。",
+          "我们自己定验收标准吧。"
+        ],
+        "answer": 0,
+        "explain_vi": "Tiêu chí nghiệm thu phải thống nhất từ đầu; hỏi bằng 请问 cho lịch sự."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Làm rõ yêu cầu bổ sung",
+        "role_vi": "Bạn là Nam, trưởng nhóm phát triển phía Việt Nam",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "我们想在订单页面加一个导出功能。",
+              "reading": "Wǒmen xiǎng zài dìngdān yèmiàn jiā yí ge dǎochū gōngnéng.",
+              "vi": "Chúng tôi muốn thêm chức năng xuất dữ liệu ở trang đơn hàng."
+            },
+            "options": [
+              "没问题，明天就上线。",
+              "这个功能不在合同里，我们不做。",
+              "好的，请问主要在什么场景下使用？"
+            ],
+            "answer": 2,
+            "why_vi": "Hỏi tình huống sử dụng trước khi cam kết."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "财务每个月要导出订单做对账。",
+              "reading": "Cáiwù měi ge yuè yào dǎochū dìngdān zuò duìzhàng.",
+              "vi": "Bộ phận tài chính mỗi tháng cần xuất đơn hàng để đối soát."
+            },
+            "options": [
+              "也就是说，按月导出就可以，对吗？",
+              "财务的工作我们不了解。",
+              "那每天导出一次吧。"
+            ],
+            "answer": 0,
+            "why_vi": "Diễn đạt lại để xác nhận phạm vi."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "对，格式最好是表格。",
+              "reading": "Duì, géshì zuìhǎo shì biǎogé.",
+              "vi": "Đúng, định dạng tốt nhất là bảng tính."
+            },
+            "options": [
+              "表格不好看，换一个吧。",
+              "明白，我们先做个原型给您确认。",
+              "格式无所谓。"
+            ],
+            "answer": 1,
+            "why_vi": "Đề xuất prototype để khách duyệt."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "好，大概什么时候能做好？",
+              "reading": "Hǎo, dàgài shénme shíhou néng zuò hǎo?",
+              "vi": "Được, khoảng khi nào làm xong?"
+            },
+            "options": [
+              "马上就好。",
+              "我们评估一下，明天给您准确的时间。",
+              "这要问产品经理。"
+            ],
+            "answer": 1,
+            "why_vi": "Hứa thời hạn sau khi ước lượng, không hứa vội."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "确认",
+        "answers": [
+          "确认",
+          "queren",
+          "que ren"
+        ],
+        "display": "确认 (quèrèn)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "也就是说，线下门店暂时不用支持，对吗？",
+        "reading": "Yě jiù shì shuō, xiànxià méndiàn zànshí búyòng zhīchí, duì ma?",
+        "vi": "Tức là cửa hàng offline tạm thời chưa cần hỗ trợ, đúng không ạ?"
+      }
+    ]
+  },
+  {
+    "title": "Xử lý sự cố production",
+    "objectives_vi": "Phối hợp xử lý sự cố trên môi trường production: đọc log, khoanh vùng, rollback; trình bày nguyên nhân bằng 由于…导致… và quy trình bằng 一旦…就….",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "故障",
+        "reading": "gùzhàng",
+        "meaning_vi": "sự cố (hệ thống), lỗi hỏng",
+        "pos": "danh từ",
+        "example": {
+          "text": "线上出现了严重故障。",
+          "reading": "Xiànshàng chūxiàn le yánzhòng gùzhàng.",
+          "vi": "Trên production đã xảy ra sự cố nghiêm trọng."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "日志",
+        "reading": "rìzhì",
+        "meaning_vi": "log, nhật ký hệ thống",
+        "pos": "danh từ",
+        "example": {
+          "text": "先查一下服务器日志。",
+          "reading": "Xiān chá yíxià fúwùqì rìzhì.",
+          "vi": "Trước tiên kiểm tra log của máy chủ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "回滚",
+        "reading": "huígǔn",
+        "meaning_vi": "rollback (quay lại phiên bản trước)",
+        "pos": "động từ",
+        "example": {
+          "text": "如果十分钟内修不好，就回滚版本。",
+          "reading": "Rúguǒ shí fēnzhōng nèi xiū bu hǎo, jiù huígǔn bǎnběn.",
+          "vi": "Nếu trong mười phút không sửa được thì rollback phiên bản."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "排查",
+        "reading": "páichá",
+        "meaning_vi": "điều tra, khoanh vùng (lỗi)",
+        "pos": "động từ",
+        "example": {
+          "text": "我们正在排查原因。",
+          "reading": "Wǒmen zhèngzài páichá yuányīn.",
+          "vi": "Chúng tôi đang điều tra nguyên nhân."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "恢复",
+        "reading": "huīfù",
+        "meaning_vi": "khôi phục, trở lại bình thường",
+        "pos": "động từ",
+        "example": {
+          "text": "服务已经恢复正常了。",
+          "reading": "Fúwù yǐjīng huīfù zhèngcháng le.",
+          "vi": "Dịch vụ đã hoạt động bình thường trở lại."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "告警",
+        "reading": "gàojǐng",
+        "meaning_vi": "cảnh báo (alert)",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "半夜收到了告警短信。",
+          "reading": "Bànyè shōudào le gàojǐng duǎnxìn.",
+          "vi": "Nửa đêm nhận được tin nhắn cảnh báo."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "日志",
+        "reading": "rìzhì",
+        "vi": "log"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "故障",
+            "right": "sự cố (hệ thống), lỗi hỏng"
+          },
+          {
+            "left": "日志",
+            "right": "log, nhật ký hệ thống"
+          },
+          {
+            "left": "回滚",
+            "right": "rollback (quay lại phiên bản trước)"
+          },
+          {
+            "left": "排查",
+            "right": "điều tra, khoanh vùng (lỗi)"
+          },
+          {
+            "left": "恢复",
+            "right": "khôi phục, trở lại bình thường"
+          },
+          {
+            "left": "告警",
+            "right": "cảnh báo (alert)"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "回滚",
+        "options": [
+          "khôi phục",
+          "rollback",
+          "cảnh báo",
+          "log"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "服务已经恢复正常了。",
+        "options": [
+          "Dịch vụ vẫn đang bị lỗi.",
+          "Dịch vụ đã được rollback.",
+          "Dịch vụ sắp được nâng cấp.",
+          "Dịch vụ đã hoạt động bình thường trở lại."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "滚",
+        "audio_text": "滚",
+        "options": [
+          "gūn",
+          "gún",
+          "gǔn",
+          "gùn"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3: hạ giọng thấp. 回滚 là huí-gǔn: thanh 2 đi lên rồi thanh 3 trầm xuống."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "一旦…就…",
+        "reading": "yídàn … jiù …",
+        "usage_vi": "\"Một khi… thì (ngay)…\" — nêu hậu quả hoặc quy trình xử lý khi tình huống xấu xảy ra.",
+        "examples": [
+          {
+            "text": "一旦发现故障，就要马上通知值班人员。",
+            "reading": "Yídàn fāxiàn gùzhàng, jiù yào mǎshàng tōngzhī zhíbān rényuán.",
+            "vi": "Một khi phát hiện sự cố thì phải báo ngay cho người trực."
+          },
+          {
+            "text": "数据库一旦宕机，整个系统就会受影响。",
+            "reading": "Shùjùkù yídàn dàngjī, zhěnggè xìtǒng jiù huì shòu yǐngxiǎng.",
+            "vi": "Cơ sở dữ liệu mà sập thì cả hệ thống đều bị ảnh hưởng."
+          },
+          {
+            "text": "一旦错误率超过百分之五，就自动回滚。",
+            "reading": "Yídàn cuòwùlǜ chāoguò bǎi fēn zhī wǔ, jiù zìdòng huígǔn.",
+            "vi": "Một khi tỉ lệ lỗi vượt quá 5% thì tự động rollback."
+          }
+        ],
+        "note_vi": "一旦 đọc yídàn (一 trước thanh 4). Khác 如果: 一旦 nhấn mạnh hễ điều (thường là xấu) xảy ra thì hệ quả đến ngay. Không dùng cho việc tích cực bình thường."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "由于…，导致…",
+        "reading": "yóuyú …, dǎozhì …",
+        "usage_vi": "Trình bày nguyên nhân dẫn đến hậu quả xấu — văn phong báo cáo sự cố.",
+        "examples": [
+          {
+            "text": "由于配置错误，导致支付接口无法访问。",
+            "reading": "Yóuyú pèizhì cuòwù, dǎozhì zhīfù jiēkǒu wúfǎ fǎngwèn.",
+            "vi": "Do cấu hình sai nên API thanh toán không truy cập được."
+          },
+          {
+            "text": "由于流量突然增加，导致服务器负载过高。",
+            "reading": "Yóuyú liúliàng tūrán zēngjiā, dǎozhì fúwùqì fùzài guò gāo.",
+            "vi": "Do lưu lượng tăng đột ngột nên máy chủ bị quá tải."
+          },
+          {
+            "text": "这次故障是由于证书过期导致的。",
+            "reading": "Zhè cì gùzhàng shì yóuyú zhèngshū guòqī dǎozhì de.",
+            "vi": "Sự cố lần này là do chứng chỉ hết hạn gây ra."
+          }
+        ],
+        "note_vi": "导致 chỉ đi với kết quả xấu (导致故障, 导致延期); kết quả tốt dùng 使/让. Trong báo cáo, 由于 trang trọng hơn 因为."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "发现故障，就要马上通知值班人员。",
+        "vi": "Một khi phát hiện sự cố thì phải báo ngay cho người trực.",
+        "options": [
+          "一旦",
+          "虽然",
+          "不但"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "由于配置错误，",
+        "after": "支付接口无法访问。",
+        "vi": "Do cấu hình sai nên API thanh toán không truy cập được.",
+        "options": [
+          "以便",
+          "而且",
+          "导致"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Một khi tỉ lệ lỗi vượt quá 5% thì tự động rollback.",
+        "tokens": [
+          "一旦",
+          "百分之五，",
+          "超过",
+          "自动",
+          "回滚。",
+          "错误率",
+          "就"
+        ],
+        "answer": [
+          0,
+          5,
+          2,
+          1,
+          6,
+          3,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Sự cố thanh toán sau lần go-live buổi tối",
+        "lines": [
+          {
+            "speaker": "Trương Vĩ",
+            "text": "阮文南，刚才收到告警，支付接口报错率很高。",
+            "reading": "Ruǎn Wénnán, gāngcái shōudào gàojǐng, zhīfù jiēkǒu bàocuòlǜ hěn gāo.",
+            "vi": "Nam, vừa nhận cảnh báo: tỉ lệ lỗi của API thanh toán rất cao."
+          },
+          {
+            "speaker": "Nam",
+            "text": "收到，我马上排查。",
+            "reading": "Shōudào, wǒ mǎshàng páichá.",
+            "vi": "Rõ, em kiểm tra ngay."
+          },
+          {
+            "speaker": "Nam",
+            "text": "日志显示，大部分请求都超时了。",
+            "reading": "Rìzhì xiǎnshì, dà bùfen qǐngqiú dōu chāoshí le.",
+            "vi": "Log cho thấy phần lớn request đều bị timeout."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "是不是跟今晚的上线有关？",
+            "reading": "Shì bu shì gēn jīnwǎn de shàngxiàn yǒuguān?",
+            "vi": "Có liên quan tới đợt go-live tối nay không?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "很有可能。新版本改了数据库连接的配置。",
+            "reading": "Hěn yǒu kěnéng. Xīn bǎnběn gǎi le shùjùkù liánjiē de pèizhì.",
+            "vi": "Rất có thể. Phiên bản mới đã sửa cấu hình kết nối cơ sở dữ liệu."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "影响大吗？",
+            "reading": "Yǐngxiǎng dà ma?",
+            "vi": "Ảnh hưởng có lớn không?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "大约百分之三十的用户付不了款。",
+            "reading": "Dàyuē bǎi fēn zhī sānshí de yònghù fù bu liǎo kuǎn.",
+            "vi": "Khoảng 30% người dùng không thanh toán được."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "那先回滚吧，一旦影响扩大就麻烦了。",
+            "reading": "Nà xiān huígǔn ba, yídàn yǐngxiǎng kuòdà jiù máfan le.",
+            "vi": "Vậy rollback trước đi, ảnh hưởng mà lan rộng thì phiền to."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好，我现在回滚。……回滚完成，服务已经恢复了。",
+            "reading": "Hǎo, wǒ xiànzài huígǔn. …… Huígǔn wánchéng, fúwù yǐjīng huīfù le.",
+            "vi": "Vâng, em rollback ngay. … Rollback xong, dịch vụ đã trở lại bình thường."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "辛苦了。明天写一份故障报告，把原因和改进措施写清楚。",
+            "reading": "Xīnkǔ le. Míngtiān xiě yí fèn gùzhàng bàogào, bǎ yuányīn hé gǎijìn cuòshī xiě qīngchu.",
+            "vi": "Vất vả rồi. Mai viết một bản báo cáo sự cố, ghi rõ nguyên nhân và biện pháp cải thiện."
+          },
+          {
+            "speaker": "Nam",
+            "text": "没问题。",
+            "reading": "Méi wèntí.",
+            "vi": "Không vấn đề gì ạ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Sự cố được phát hiện qua đâu?",
+            "options": [
+              "Khách hàng gọi điện",
+              "Tester báo lỗi",
+              "Cảnh báo tự động"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Bao nhiêu người dùng bị ảnh hưởng?",
+            "options": [
+              "Khoảng 30%",
+              "Khoảng 3%",
+              "Toàn bộ người dùng"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Cuối cùng sự cố được xử lý thế nào?",
+            "options": [
+              "Rollback phiên bản",
+              "Sửa cấu hình trực tiếp trên production",
+              "Khởi động lại máy chủ"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn viết báo cáo sự cố và cần nêu nguyên nhân: cấu hình sai khiến API thanh toán không truy cập được.",
+        "options": [
+          "虽然配置错误，但是支付接口无法访问。",
+          "由于配置错误，导致支付接口无法访问。",
+          "一旦配置错误，支付接口就很好用。",
+          "配置错误被支付接口访问了。"
+        ],
+        "answer": 1,
+        "explain_vi": "由于 + nguyên nhân, 导致 + hậu quả xấu: đúng văn phong báo cáo sự cố."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Sự cố chưa rõ nguyên nhân, khách hàng gọi hỏi tình hình. Bạn trả lời:",
+        "options": [
+          "我们正在排查原因，一有进展马上通知您。",
+          "我们也不知道怎么回事。",
+          "这不是我们的问题。",
+          "系统没有故障，是您的网络问题。"
+        ],
+        "answer": 0,
+        "explain_vi": "Cho khách biết đang xử lý và cam kết cập nhật; không đổ lỗi khi chưa rõ nguyên nhân."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Báo cáo sự cố cho khách hàng",
+        "role_vi": "Bạn là Nam, kỹ sư trực sự cố",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "我们的用户说付不了款，怎么回事？",
+              "reading": "Wǒmen de yònghù shuō fù bu liǎo kuǎn, zěnme huí shì?",
+              "vi": "Người dùng của chúng tôi nói không thanh toán được, chuyện gì vậy?"
+            },
+            "options": [
+              "是用户自己的问题。",
+              "我不太清楚，明天再说吧。",
+              "非常抱歉，我们已经发现了这个故障，正在紧急处理。"
+            ],
+            "answer": 2,
+            "why_vi": "Xin lỗi, xác nhận đã nắm sự cố và đang xử lý."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "什么时候能恢复？",
+              "reading": "Shénme shíhou néng huīfù?",
+              "vi": "Khi nào khôi phục được?"
+            },
+            "options": [
+              "我们准备先回滚版本，预计十分钟内恢复。",
+              "不知道，可能要几天。",
+              "恢复以后你就知道了。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa giải pháp và thời gian dự kiến."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "原因是什么？",
+              "reading": "Yuányīn shì shénme?",
+              "vi": "Nguyên nhân là gì?"
+            },
+            "options": [
+              "是测试的错。",
+              "初步判断是新版本的配置错误导致的，具体原因还在排查。",
+              "原因很复杂，说了你也不懂。"
+            ],
+            "answer": 1,
+            "why_vi": "Nêu nhận định ban đầu một cách thận trọng, không đổ lỗi."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "处理完以后，给我一份报告。",
+              "reading": "Chǔlǐ wán yǐhòu, gěi wǒ yí fèn bàogào.",
+              "vi": "Xử lý xong thì gửi tôi một bản báo cáo."
+            },
+            "options": [
+              "报告没必要吧。",
+              "好的，明天上午把故障报告发给您。",
+              "好，下个月给您。"
+            ],
+            "answer": 1,
+            "why_vi": "Cam kết thời hạn gửi báo cáo cụ thể."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "日志",
+        "answers": [
+          "日志",
+          "rizhi",
+          "ri zhi"
+        ],
+        "display": "日志 (rìzhì)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "由于配置错误，导致支付接口无法访问，我们已经回滚了版本。",
+        "reading": "Yóuyú pèizhì cuòwù, dǎozhì zhīfù jiēkǒu wúfǎ fǎngwèn, wǒmen yǐjīng huígǔn le bǎnběn.",
+        "vi": "Do cấu hình sai nên API thanh toán không truy cập được, chúng tôi đã rollback phiên bản."
+      }
+    ]
+  },
+  {
+    "title": "Đàm phán phạm vi & deadline",
+    "objectives_vi": "Thương lượng phạm vi công việc và hạn chót với khách hàng: thừa nhận rồi nêu khó khăn (虽然…但是…), từ chối khéo và đề xuất phương án (恐怕…, 能否…).",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "范围",
+        "reading": "fànwéi",
+        "meaning_vi": "phạm vi",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个需求超出了合同范围。",
+          "reading": "Zhège xūqiú chāochū le hétong fànwéi.",
+          "vi": "Yêu cầu này vượt ra ngoài phạm vi hợp đồng."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "截止日期",
+        "reading": "jiézhǐ rìqī",
+        "meaning_vi": "hạn chót (deadline)",
+        "pos": "danh từ",
+        "example": {
+          "text": "截止日期是月底。",
+          "reading": "Jiézhǐ rìqī shì yuèdǐ.",
+          "vi": "Hạn chót là cuối tháng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "延期",
+        "reading": "yánqī",
+        "meaning_vi": "lùi hạn, trễ hạn",
+        "pos": "động từ",
+        "example": {
+          "text": "项目可能要延期一周。",
+          "reading": "Xiàngmù kěnéng yào yánqī yì zhōu.",
+          "vi": "Dự án có thể phải lùi một tuần."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "风险",
+        "reading": "fēngxiǎn",
+        "meaning_vi": "rủi ro",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个方案的风险比较大。",
+          "reading": "Zhège fāng'àn de fēngxiǎn bǐjiào dà.",
+          "vi": "Phương án này rủi ro khá lớn."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "资源",
+        "reading": "zīyuán",
+        "meaning_vi": "nguồn lực",
+        "pos": "danh từ",
+        "example": {
+          "text": "我们的人手和资源都有限。",
+          "reading": "Wǒmen de rénshǒu hé zīyuán dōu yǒuxiàn.",
+          "vi": "Nhân sự và nguồn lực của chúng tôi đều có hạn."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "方案",
+        "reading": "fāng'àn",
+        "meaning_vi": "phương án",
+        "pos": "danh từ",
+        "example": {
+          "text": "我们准备了两个方案，请您选择。",
+          "reading": "Wǒmen zhǔnbèi le liǎng ge fāng'àn, qǐng nín xuǎnzé.",
+          "vi": "Chúng tôi đã chuẩn bị hai phương án, mời anh/chị chọn."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "截止日期",
+        "reading": "jiézhǐ rìqī",
+        "vi": "hạn chót"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "范围",
+            "right": "phạm vi"
+          },
+          {
+            "left": "截止日期",
+            "right": "hạn chót (deadline)"
+          },
+          {
+            "left": "延期",
+            "right": "lùi hạn, trễ hạn"
+          },
+          {
+            "left": "风险",
+            "right": "rủi ro"
+          },
+          {
+            "left": "资源",
+            "right": "nguồn lực"
+          },
+          {
+            "left": "方案",
+            "right": "phương án"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "风险",
+        "options": [
+          "phạm vi",
+          "rủi ro",
+          "nguồn lực",
+          "phương án"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "项目可能要延期一周。",
+        "options": [
+          "Dự án sẽ xong sớm một tuần.",
+          "Dự án cần thêm một người.",
+          "Dự án đã xong được một tuần.",
+          "Dự án có thể phải lùi một tuần."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "延",
+        "audio_text": "延",
+        "options": [
+          "yān",
+          "yán",
+          "yǎn",
+          "yàn"
+        ],
+        "answer": 1,
+        "hint_vi": "Thanh 2 (´): giọng đi lên. 延期 là yán-qī: lên rồi giữ cao đều."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "虽然…，但是…",
+        "reading": "suīrán …, dànshì …",
+        "usage_vi": "\"Tuy… nhưng…\" — thừa nhận ý của đối phương rồi nêu khó khăn; rất cần khi thương lượng.",
+        "examples": [
+          {
+            "text": "虽然时间很紧，但是我们会尽力。",
+            "reading": "Suīrán shíjiān hěn jǐn, dànshì wǒmen huì jìnlì.",
+            "vi": "Tuy thời gian rất gấp nhưng chúng tôi sẽ cố gắng hết sức."
+          },
+          {
+            "text": "虽然这个需求很重要，但是超出了这次的范围。",
+            "reading": "Suīrán zhège xūqiú hěn zhòngyào, dànshì chāochū le zhè cì de fànwéi.",
+            "vi": "Tuy yêu cầu này rất quan trọng nhưng nó vượt ra ngoài phạm vi đợt này."
+          },
+          {
+            "text": "我们虽然可以加班，但是质量风险会增加。",
+            "reading": "Wǒmen suīrán kěyǐ jiābān, dànshì zhìliàng fēngxiǎn huì zēngjiā.",
+            "vi": "Chúng tôi tuy có thể tăng ca nhưng rủi ro về chất lượng sẽ tăng."
+          }
+        ],
+        "note_vi": "Tiếng Trung dùng cả cặp 虽然…但是/可是…, khác tiếng Anh (although không đi với but). 虽然 đứng trước hoặc sau chủ ngữ đều được."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "恐怕… / 能否…？",
+        "reading": "kǒngpà … / néngfǒu …?",
+        "usage_vi": "Nói khéo, gián tiếp: \"e rằng…\" / \"liệu có thể…\" — giảm độ cứng khi từ chối hoặc đề nghị với khách hàng.",
+        "examples": [
+          {
+            "text": "恐怕月底以前很难全部完成。",
+            "reading": "Kǒngpà yuèdǐ yǐqián hěn nán quánbù wánchéng.",
+            "vi": "E rằng khó hoàn thành toàn bộ trước cuối tháng."
+          },
+          {
+            "text": "能否把截止日期推迟一周？",
+            "reading": "Néngfǒu bǎ jiézhǐ rìqī tuīchí yì zhōu?",
+            "vi": "Liệu có thể lùi hạn chót thêm một tuần không?"
+          },
+          {
+            "text": "恐怕我们需要再增加一名开发人员。",
+            "reading": "Kǒngpà wǒmen xūyào zài zēngjiā yì míng kāifā rényuán.",
+            "vi": "E rằng chúng tôi cần thêm một lập trình viên."
+          }
+        ],
+        "note_vi": "Nói thẳng 不行 / 做不了 với khách dễ gây mất lòng. Hãy dùng 恐怕 + khó khăn, rồi đưa phương án thay thế. 能否 trang trọng hơn 能不能."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "虽然时间很紧，",
+        "after": "我们会尽力。",
+        "vi": "Tuy thời gian rất gấp nhưng chúng tôi sẽ cố gắng hết sức.",
+        "options": [
+          "但是",
+          "所以",
+          "而且"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "月底以前很难全部完成。",
+        "vi": "E rằng khó hoàn thành toàn bộ trước cuối tháng.",
+        "options": [
+          "只要",
+          "由于",
+          "恐怕"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Liệu có thể lùi hạn chót thêm một tuần không?",
+        "tokens": [
+          "截止日期",
+          "推迟",
+          "能否",
+          "一周？",
+          "把"
+        ],
+        "answer": [
+          2,
+          4,
+          0,
+          1,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Thương lượng phạm vi và hạn chót",
+        "lines": [
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "月底上线没问题吧？",
+            "reading": "Yuèdǐ shàngxiàn méi wèntí ba?",
+            "vi": "Cuối tháng go-live không vấn đề gì chứ?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "赵总，我们评估了一下，恐怕月底以前很难全部完成。",
+            "reading": "Zhào zǒng, wǒmen pínggū le yíxià, kǒngpà yuèdǐ yǐqián hěn nán quánbù wánchéng.",
+            "vi": "Thưa anh Triệu, chúng tôi đã đánh giá, e rằng khó hoàn thành toàn bộ trước cuối tháng."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "为什么？需求没有变啊。",
+            "reading": "Wèishénme? Xūqiú méiyǒu biàn a.",
+            "vi": "Tại sao? Yêu cầu có thay đổi đâu."
+          },
+          {
+            "speaker": "Nam",
+            "text": "虽然主要需求没变，但是上周新加了报表和导出两个功能。",
+            "reading": "Suīrán zhǔyào xūqiú méi biàn, dànshì shàng zhōu xīn jiā le bàobiǎo hé dǎochū liǎng ge gōngnéng.",
+            "vi": "Tuy yêu cầu chính không đổi nhưng tuần trước đã thêm hai chức năng báo cáo và xuất dữ liệu."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "那你们加人不行吗？",
+            "reading": "Nà nǐmen jiā rén bù xíng ma?",
+            "vi": "Vậy các anh thêm người không được à?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "现在加人，新人熟悉项目也要时间，风险反而更大。",
+            "reading": "Xiànzài jiā rén, xīnrén shúxī xiàngmù yě yào shíjiān, fēngxiǎn fǎn'ér gèng dà.",
+            "vi": "Giờ mà thêm người thì người mới cũng cần thời gian làm quen dự án, rủi ro ngược lại còn lớn hơn."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "那你们有什么方案？",
+            "reading": "Nà nǐmen yǒu shénme fāng'àn?",
+            "vi": "Vậy các anh có phương án gì?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "第一，月底先上线核心功能，报表下个迭代再做；第二，整体延期一周。",
+            "reading": "Dì-yī, yuèdǐ xiān shàngxiàn héxīn gōngnéng, bàobiǎo xià ge diédài zài zuò; dì-èr, zhěngtǐ yánqī yì zhōu.",
+            "vi": "Một là cuối tháng go-live chức năng cốt lõi trước, báo cáo để sprint sau; hai là lùi toàn bộ một tuần."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "月底的日期不能变，就按第一个方案吧。",
+            "reading": "Yuèdǐ de rìqī bù néng biàn, jiù àn dì-yī ge fāng'àn ba.",
+            "vi": "Mốc cuối tháng không đổi được, cứ theo phương án một."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好的，我今天把调整后的范围和排期发给您确认。",
+            "reading": "Hǎo de, wǒ jīntiān bǎ tiáozhěng hòu de fànwéi hé páiqī fā gěi nín quèrèn.",
+            "vi": "Vâng, hôm nay tôi sẽ gửi phạm vi và lịch đã điều chỉnh để anh xác nhận."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao khó kịp cuối tháng?",
+            "options": [
+              "Thiếu máy chủ",
+              "Nhóm có người nghỉ việc",
+              "Tuần trước thêm hai chức năng mới"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vì sao Nam không muốn thêm người?",
+            "options": [
+              "Người mới cần thời gian làm quen, rủi ro lớn hơn",
+              "Không có ngân sách",
+              "Không còn chỗ ngồi"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Khách hàng chọn phương án nào?",
+            "options": [
+              "Cuối tháng go-live phần cốt lõi, báo cáo làm sau",
+              "Lùi toàn bộ một tuần",
+              "Thêm người vào dự án"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hàng muốn thêm tính năng mới nhưng không đổi hạn chót. Bạn từ chối khéo và đề xuất:",
+        "options": [
+          "不行，我们做不了。",
+          "这个功能虽然很有价值，但是恐怕这次时间不够，能否放到下个版本？",
+          "好的，我们都做，没问题。",
+          "你们的需求总是变，太麻烦了。"
+        ],
+        "answer": 1,
+        "explain_vi": "Ghi nhận giá trị (虽然…), nêu khó khăn gián tiếp (恐怕…) và đưa phương án (能否…)."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Đàm phán thời hạn bàn giao",
+        "role_vi": "Bạn là Nam, quản lý dự án phía Việt Nam",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "这个功能下周五能交付吗？",
+              "reading": "Zhège gōngnéng xià zhōuwǔ néng jiāofù ma?",
+              "vi": "Chức năng này thứ Sáu tuần sau bàn giao được không?"
+            },
+            "options": [
+              "恐怕有点困难，我们评估下来需要两周。",
+              "能，肯定没问题。",
+              "下周五我休息。"
+            ],
+            "answer": 0,
+            "why_vi": "Nói thật khó khăn một cách khéo léo thay vì hứa suông."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "两周太长了，我们等不了。",
+              "reading": "Liǎng zhōu tài cháng le, wǒmen děng bu liǎo.",
+              "vi": "Hai tuần lâu quá, chúng tôi không đợi được."
+            },
+            "options": [
+              "那您找别的公司吧。",
+              "两周不长啊。",
+              "理解。那能否先交付核心部分，剩下的下周再交？"
+            ],
+            "answer": 2,
+            "why_vi": "Thể hiện thông cảm và đưa phương án chia giai đoạn."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "核心部分包括哪些？",
+              "reading": "Héxīn bùfen bāokuò nǎxiē?",
+              "vi": "Phần cốt lõi gồm những gì?"
+            },
+            "options": [
+              "包括下单和支付，报表下周补上。",
+              "包括所有功能。",
+              "这个我也不清楚。"
+            ],
+            "answer": 0,
+            "why_vi": "Xác định phạm vi rõ ràng."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "好吧，就这么办。",
+              "reading": "Hǎo ba, jiù zhème bàn.",
+              "vi": "Thôi được, cứ làm vậy."
+            },
+            "options": [
+              "早就该这样了。",
+              "谢谢您的理解，我会把调整后的计划发给您确认。",
+              "好吧，那报表我们不做了。"
+            ],
+            "answer": 1,
+            "why_vi": "Cảm ơn và chốt bằng văn bản."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "风险",
+        "answers": [
+          "风险",
+          "fengxian",
+          "feng xian"
+        ],
+        "display": "风险 (fēngxiǎn)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "虽然时间很紧，但是我们会尽力，能否先上线核心功能？",
+        "reading": "Suīrán shíjiān hěn jǐn, dànshì wǒmen huì jìnlì, néngfǒu xiān shàngxiàn héxīn gōngnéng?",
+        "vi": "Tuy thời gian rất gấp nhưng chúng tôi sẽ cố hết sức; liệu có thể go-live phần cốt lõi trước không?"
+      }
+    ]
+  },
+  {
+    "title": "Bảo mật & sự cố an ninh",
+    "objectives_vi": "Trao đổi về lỗ hổng, tấn công, rò rỉ dữ liệu và biện pháp bảo mật; nêu điều kiện bằng 只要…就… và cảnh báo hậu quả bằng 否则.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "漏洞",
+        "reading": "lòudòng",
+        "meaning_vi": "lỗ hổng (bảo mật)",
+        "pos": "danh từ",
+        "example": {
+          "text": "安全团队发现了一个高危漏洞。",
+          "reading": "Ānquán tuánduì fāxiàn le yí ge gāowēi lòudòng.",
+          "vi": "Đội bảo mật phát hiện một lỗ hổng mức nguy hiểm cao."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "攻击",
+        "reading": "gōngjī",
+        "meaning_vi": "tấn công",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "昨晚网站受到了攻击。",
+          "reading": "Zuówǎn wǎngzhàn shòudào le gōngjī.",
+          "vi": "Tối qua website bị tấn công."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "泄露",
+        "reading": "xièlòu",
+        "meaning_vi": "rò rỉ (dữ liệu)",
+        "pos": "động từ",
+        "example": {
+          "text": "用户数据可能被泄露了。",
+          "reading": "Yònghù shùjù kěnéng bèi xièlòu le.",
+          "vi": "Dữ liệu người dùng có thể đã bị rò rỉ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "补丁",
+        "reading": "bǔdīng",
+        "meaning_vi": "bản vá (patch)",
+        "pos": "danh từ",
+        "example": {
+          "text": "今晚要给所有服务器打补丁。",
+          "reading": "Jīnwǎn yào gěi suǒyǒu fúwùqì dǎ bǔdīng.",
+          "vi": "Tối nay phải cài bản vá cho tất cả máy chủ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "加密",
+        "reading": "jiāmì",
+        "meaning_vi": "mã hóa",
+        "pos": "động từ",
+        "example": {
+          "text": "密码必须加密以后再保存。",
+          "reading": "Mìmǎ bìxū jiāmì yǐhòu zài bǎocún.",
+          "vi": "Mật khẩu bắt buộc phải mã hóa rồi mới lưu."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "防火墙",
+        "reading": "fánghuǒqiáng",
+        "meaning_vi": "tường lửa",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个端口被防火墙挡住了。",
+          "reading": "Zhège duānkǒu bèi fánghuǒqiáng dǎngzhù le.",
+          "vi": "Cổng này bị tường lửa chặn rồi."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "防火墙",
+        "reading": "fánghuǒqiáng",
+        "vi": "tường lửa"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "漏洞",
+            "right": "lỗ hổng (bảo mật)"
+          },
+          {
+            "left": "攻击",
+            "right": "tấn công"
+          },
+          {
+            "left": "泄露",
+            "right": "rò rỉ (dữ liệu)"
+          },
+          {
+            "left": "补丁",
+            "right": "bản vá (patch)"
+          },
+          {
+            "left": "加密",
+            "right": "mã hóa"
+          },
+          {
+            "left": "防火墙",
+            "right": "tường lửa"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "补丁",
+        "options": [
+          "lỗ hổng",
+          "bản vá",
+          "tường lửa",
+          "mã hóa"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "用户数据可能被泄露了。",
+        "options": [
+          "Dữ liệu người dùng đã được mã hóa.",
+          "Dữ liệu người dùng bị xóa mất.",
+          "Dữ liệu người dùng đã được sao lưu.",
+          "Dữ liệu người dùng có thể đã bị rò rỉ."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "漏",
+        "audio_text": "漏",
+        "options": [
+          "lōu",
+          "lóu",
+          "lǒu",
+          "lòu"
+        ],
+        "answer": 3,
+        "hint_vi": "Thanh 4 (`): đi thẳng xuống. 漏洞 là lòu-dòng, hai thanh 4 liên tiếp: âm đầu cao hơn, âm sau dứt khoát."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "只要…就…",
+        "reading": "zhǐyào … jiù …",
+        "usage_vi": "\"Chỉ cần… là…\" — nêu điều kiện đủ; hay dùng khi giải thích rủi ro hoặc biện pháp bảo mật.",
+        "examples": [
+          {
+            "text": "只要打上补丁，这个漏洞就不能被利用了。",
+            "reading": "Zhǐyào dǎ shàng bǔdīng, zhège lòudòng jiù bù néng bèi lìyòng le.",
+            "vi": "Chỉ cần cài bản vá là lỗ hổng này không bị khai thác được nữa."
+          },
+          {
+            "text": "只要点了钓鱼链接，账号就可能被盗。",
+            "reading": "Zhǐyào diǎn le diàoyú liànjiē, zhànghào jiù kěnéng bèi dào.",
+            "vi": "Chỉ cần bấm vào link lừa đảo là tài khoản có thể bị đánh cắp."
+          },
+          {
+            "text": "只要数据加密了，就算泄露也很难被读取。",
+            "reading": "Zhǐyào shùjù jiāmì le, jiùsuàn xièlòu yě hěn nán bèi dúqǔ.",
+            "vi": "Chỉ cần dữ liệu được mã hóa thì dù bị rò rỉ cũng khó bị đọc."
+          }
+        ],
+        "note_vi": "只要…就… = điều kiện đủ (chỉ cần vậy là được); 只有…才… = điều kiện cần duy nhất (chỉ khi… mới…). Người Việt hay lẫn hai cấu trúc này."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "…，否则…",
+        "reading": "…, fǒuzé …",
+        "usage_vi": "\"…, nếu không thì…\" — cảnh báo hậu quả, giọng nghiêm túc.",
+        "examples": [
+          {
+            "text": "请马上修改密码，否则账号可能被盗。",
+            "reading": "Qǐng mǎshàng xiūgǎi mìmǎ, fǒuzé zhànghào kěnéng bèi dào.",
+            "vi": "Hãy đổi mật khẩu ngay, nếu không tài khoản có thể bị đánh cắp."
+          },
+          {
+            "text": "这个漏洞必须今天修复，否则风险太大。",
+            "reading": "Zhège lòudòng bìxū jīntiān xiūfù, fǒuzé fēngxiǎn tài dà.",
+            "vi": "Lỗ hổng này phải vá trong hôm nay, nếu không rủi ro quá lớn."
+          },
+          {
+            "text": "敏感数据要加密，否则不符合安全规范。",
+            "reading": "Mǐngǎn shùjù yào jiāmì, fǒuzé bù fúhé ānquán guīfàn.",
+            "vi": "Dữ liệu nhạy cảm phải được mã hóa, nếu không sẽ không đạt quy chuẩn bảo mật."
+          }
+        ],
+        "note_vi": "否则 đứng đầu vế sau, sau dấu phẩy. Văn nói có thể dùng 要不然 / 不然, ý giống nhau nhưng thân mật hơn."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "打上补丁，这个漏洞就不能被利用了。",
+        "vi": "Chỉ cần cài bản vá là lỗ hổng này không bị khai thác được nữa.",
+        "options": [
+          "只要",
+          "只有",
+          "虽然"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "请马上修改密码，",
+        "after": "账号可能被盗。",
+        "vi": "Hãy đổi mật khẩu ngay, nếu không tài khoản có thể bị đánh cắp.",
+        "options": [
+          "而且",
+          "所以",
+          "否则"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Lỗ hổng này phải vá trong hôm nay, nếu không rủi ro quá lớn.",
+        "tokens": [
+          "这个漏洞",
+          "今天",
+          "风险",
+          "太大。",
+          "修复，",
+          "否则",
+          "必须"
+        ],
+        "answer": [
+          0,
+          6,
+          1,
+          4,
+          5,
+          2,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Phát hiện tấn công dò mật khẩu",
+        "lines": [
+          {
+            "speaker": "Lưu Dương",
+            "text": "阮工，我们发现有人在尝试攻击登录接口。",
+            "reading": "Ruǎn gōng, wǒmen fāxiàn yǒu rén zài chángshì gōngjī dēnglù jiēkǒu.",
+            "vi": "Anh Nam, chúng tôi phát hiện có người đang thử tấn công API đăng nhập."
+          },
+          {
+            "speaker": "Nam",
+            "text": "什么样的攻击？",
+            "reading": "Shénme yàng de gōngjī?",
+            "vi": "Tấn công kiểu gì?"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "一个地址在一分钟里试了几千次密码。",
+            "reading": "Yí ge dìzhǐ zài yì fēnzhōng lǐ shì le jǐ qiān cì mìmǎ.",
+            "vi": "Một địa chỉ đã thử mấy nghìn lần mật khẩu trong một phút."
+          },
+          {
+            "speaker": "Nam",
+            "text": "有账号被登录成功吗？",
+            "reading": "Yǒu zhànghào bèi dēnglù chénggōng ma?",
+            "vi": "Có tài khoản nào bị đăng nhập thành công không?"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "目前没有发现，但是登录接口没有限制失败次数，这是一个漏洞。",
+            "reading": "Mùqián méiyǒu fāxiàn, dànshì dēnglù jiēkǒu méiyǒu xiànzhì shībài cìshù, zhè shì yí ge lòudòng.",
+            "vi": "Hiện chưa phát hiện, nhưng API đăng nhập không giới hạn số lần thất bại, đây là một lỗ hổng."
+          },
+          {
+            "speaker": "Nam",
+            "text": "明白。我先在防火墙上把这个地址封掉。",
+            "reading": "Míngbai. Wǒ xiān zài fánghuǒqiáng shang bǎ zhège dìzhǐ fēng diào.",
+            "vi": "Hiểu rồi. Trước tiên tôi chặn địa chỉ này trên tường lửa."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "好。另外，只要连续失败五次，就应该锁定账号。",
+            "reading": "Hǎo. Lìngwài, zhǐyào liánxù shībài wǔ cì, jiù yīnggāi suǒdìng zhànghào.",
+            "vi": "Được. Ngoài ra, chỉ cần thất bại năm lần liên tiếp là nên khóa tài khoản."
+          },
+          {
+            "speaker": "Nam",
+            "text": "同意，我今天就把补丁写好，晚上上线。",
+            "reading": "Tóngyì, wǒ jīntiān jiù bǎ bǔdīng xiě hǎo, wǎnshang shàngxiàn.",
+            "vi": "Đồng ý, hôm nay tôi viết xong bản vá, tối go-live."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "用户数据有没有泄露的风险？",
+            "reading": "Yònghù shùjù yǒu méiyǒu xièlòu de fēngxiǎn?",
+            "vi": "Dữ liệu người dùng có nguy cơ bị rò rỉ không?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "密码都是加密保存的，风险不大。不过最好通知相关用户修改密码。",
+            "reading": "Mìmǎ dōu shì jiāmì bǎocún de, fēngxiǎn bú dà. Búguò zuìhǎo tōngzhī xiāngguān yònghù xiūgǎi mìmǎ.",
+            "vi": "Mật khẩu đều được lưu dạng mã hóa nên rủi ro không lớn. Nhưng tốt nhất nên báo người dùng liên quan đổi mật khẩu."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "好，我来写通知，你负责修复。",
+            "reading": "Hǎo, wǒ lái xiě tōngzhī, nǐ fùzé xiūfù.",
+            "vi": "Được, tôi viết thông báo, anh phụ trách vá lỗi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Kẻ tấn công đã làm gì?",
+            "options": [
+              "Gửi email lừa đảo",
+              "Xóa dữ liệu",
+              "Thử hàng nghìn mật khẩu trong một phút"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Lỗ hổng ở đây là gì?",
+            "options": [
+              "API đăng nhập không giới hạn số lần thất bại",
+              "Mật khẩu không được mã hóa",
+              "Tường lửa bị tắt"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao rủi ro rò rỉ không lớn?",
+            "options": [
+              "Mật khẩu được lưu dạng mã hóa",
+              "Chưa ai vào được hệ thống",
+              "Đã đổi máy chủ mới"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp chưa cài bản vá bảo mật cho máy tính. Bạn nhắc nghiêm túc:",
+        "options": [
+          "补丁不重要，以后再说。",
+          "请今天把补丁打上，否则电脑可能被攻击。",
+          "只有打补丁，电脑才很慢。",
+          "你的电脑已经被泄露了。"
+        ],
+        "answer": 1,
+        "explain_vi": "Yêu cầu hành động + 否则 + hậu quả: lời nhắc rõ ràng, nghiêm túc."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Thông báo sự cố bảo mật cho khách hàng",
+        "role_vi": "Bạn là Nam, phụ trách kỹ thuật dự án",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "听说你们系统被攻击了？",
+              "reading": "Tīngshuō nǐmen xìtǒng bèi gōngjī le?",
+              "vi": "Nghe nói hệ thống của các anh bị tấn công?"
+            },
+            "options": [
+              "是的，昨晚有人尝试暴力破解登录接口，我们已经及时处理了。",
+              "没有的事，您听错了。",
+              "攻击很正常，不用担心。"
+            ],
+            "answer": 0,
+            "why_vi": "Minh bạch thông tin và cho biết đã xử lý."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "用户数据泄露了吗？",
+              "reading": "Yònghù shùjù xièlòu le ma?",
+              "vi": "Dữ liệu người dùng có bị rò rỉ không?"
+            },
+            "options": [
+              "泄露了也没关系。",
+              "这个问题请问安全部门。",
+              "目前没有发现泄露，而且密码都是加密保存的。"
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời dựa trên dữ kiện và nêu biện pháp bảo vệ."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "以后怎么防止？",
+              "reading": "Yǐhòu zěnme fángzhǐ?",
+              "vi": "Sau này phòng tránh thế nào?"
+            },
+            "options": [
+              "我们已经打了补丁，只要连续失败五次，账号就会被锁定。",
+              "以后让用户自己小心。",
+              "以后再看吧。"
+            ],
+            "answer": 0,
+            "why_vi": "Nêu biện pháp kỹ thuật cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "好，请给我一份书面说明。",
+              "reading": "Hǎo, qǐng gěi wǒ yí fèn shūmiàn shuōmíng.",
+              "vi": "Được, gửi tôi một bản giải trình bằng văn bản."
+            },
+            "options": [
+              "书面说明没有必要。",
+              "好的，今天下班前发给您。",
+              "您自己看日志吧。"
+            ],
+            "answer": 1,
+            "why_vi": "Cam kết gửi văn bản trong thời hạn rõ ràng."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "加密",
+        "answers": [
+          "加密",
+          "jiami",
+          "jia mi"
+        ],
+        "display": "加密 (jiāmì)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "只要连续失败五次，账号就会被锁定。",
+        "reading": "Zhǐyào liánxù shībài wǔ cì, zhànghào jiù huì bèi suǒdìng.",
+        "vi": "Chỉ cần thất bại năm lần liên tiếp, tài khoản sẽ bị khóa."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1818 @@
+[
+  {
+    "title": "Lập kế hoạch sprint & ước lượng",
+    "objectives_vi": "Tham gia họp lập kế hoạch sprint: nói về yêu cầu, độ ưu tiên, ước lượng khối lượng (大概…左右) và sắp xếp task bằng câu 把.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "迭代",
+        "reading": "diédài",
+        "meaning_vi": "vòng lặp phát triển (sprint)",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个迭代有两周时间。",
+          "reading": "Zhège diédài yǒu liǎng zhōu shíjiān.",
+          "vi": "Sprint này kéo dài hai tuần."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "需求",
+        "reading": "xūqiú",
+        "meaning_vi": "yêu cầu (nghiệp vụ), requirement",
+        "pos": "danh từ",
+        "example": {
+          "text": "产品经理今天会把新需求发给我们。",
+          "reading": "Chǎnpǐn jīnglǐ jīntiān huì bǎ xīn xūqiú fā gěi wǒmen.",
+          "vi": "Hôm nay quản lý sản phẩm sẽ gửi yêu cầu mới cho chúng ta."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "工作量",
+        "reading": "gōngzuòliàng",
+        "meaning_vi": "khối lượng công việc",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个需求的工作量比较大。",
+          "reading": "Zhège xūqiú de gōngzuòliàng bǐjiào dà.",
+          "vi": "Khối lượng công việc của yêu cầu này khá lớn."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "评估",
+        "reading": "pínggū",
+        "meaning_vi": "đánh giá, ước lượng",
+        "pos": "động từ",
+        "example": {
+          "text": "你先评估一下需要几天。",
+          "reading": "Nǐ xiān pínggū yíxià xūyào jǐ tiān.",
+          "vi": "Bạn ước lượng trước xem cần mấy ngày."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "优先级",
+        "reading": "yōuxiānjí",
+        "meaning_vi": "mức độ ưu tiên",
+        "pos": "danh từ",
+        "example": {
+          "text": "支付功能的优先级最高。",
+          "reading": "Zhīfù gōngnéng de yōuxiānjí zuì gāo.",
+          "vi": "Chức năng thanh toán có độ ưu tiên cao nhất."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "排期",
+        "reading": "páiqī",
+        "meaning_vi": "xếp lịch, lên lịch làm",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "这个功能还没排期。",
+          "reading": "Zhège gōngnéng hái méi páiqī.",
+          "vi": "Chức năng này chưa được xếp lịch."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "人天",
+        "reading": "réntiān",
+        "meaning_vi": "ngày công (man-day)",
+        "pos": "danh từ",
+        "example": {
+          "text": "我估计要五个人天。",
+          "reading": "Wǒ gūjì yào wǔ ge réntiān.",
+          "vi": "Tôi ước tính mất năm ngày công."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "优先级",
+        "reading": "yōuxiānjí",
+        "vi": "mức độ ưu tiên"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "迭代",
+            "right": "sprint"
+          },
+          {
+            "left": "需求",
+            "right": "yêu cầu"
+          },
+          {
+            "left": "工作量",
+            "right": "khối lượng công việc"
+          },
+          {
+            "left": "评估",
+            "right": "ước lượng"
+          },
+          {
+            "left": "优先级",
+            "right": "mức độ ưu tiên"
+          },
+          {
+            "left": "人天",
+            "right": "ngày công"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "优先级",
+        "options": [
+          "khối lượng công việc",
+          "mức độ ưu tiên",
+          "ước lượng",
+          "xếp lịch"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "这个需求的工作量比较大。",
+        "options": [
+          "Yêu cầu này có độ ưu tiên cao.",
+          "Yêu cầu này đã được xếp lịch.",
+          "Yêu cầu này không cần làm nữa.",
+          "Khối lượng công việc của yêu cầu này khá lớn."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "迭",
+        "audio_text": "迭",
+        "options": [
+          "diē",
+          "dié",
+          "diě",
+          "diè"
+        ],
+        "answer": 1,
+        "hint_vi": "Thanh 2 (´): giọng đi lên như dấu sắc. 迭代 đọc dié-dài: lên rồi xuống, đừng đọc cả hai thành thanh 4."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "把 + tân ngữ + động từ + 到 / 给 …",
+        "reading": "bǎ … dào / gěi …",
+        "usage_vi": "Đưa tân ngữ lên trước để nhấn mạnh việc xử lý nó: chuyển cái gì đến đâu, giao cái gì cho ai.",
+        "examples": [
+          {
+            "text": "我们把这个需求放到下个迭代吧。",
+            "reading": "Wǒmen bǎ zhège xūqiú fàng dào xià ge diédài ba.",
+            "vi": "Chúng ta chuyển yêu cầu này sang sprint sau nhé."
+          },
+          {
+            "text": "请把任务分给小陈。",
+            "reading": "Qǐng bǎ rènwu fēn gěi Xiǎo Chén.",
+            "vi": "Hãy giao task cho Tiểu Trần."
+          },
+          {
+            "text": "我已经把评估结果发给你了。",
+            "reading": "Wǒ yǐjīng bǎ pínggū jiéguǒ fā gěi nǐ le.",
+            "vi": "Tôi đã gửi kết quả ước lượng cho bạn rồi."
+          }
+        ],
+        "note_vi": "Sau động từ trong câu 把 phải có thành phần khác (到…, 给…, 完, 好, 了…): không dừng ở 把需求放. Phủ định đặt trước 把: 没把…, 别把…."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "大概 + số lượng + 左右",
+        "reading": "dàgài … zuǒyòu",
+        "usage_vi": "Ước lượng khoảng chừng — dùng rất nhiều khi ước lượng thời gian, ngày công.",
+        "examples": [
+          {
+            "text": "这个功能大概要三天左右。",
+            "reading": "Zhège gōngnéng dàgài yào sān tiān zuǒyòu.",
+            "vi": "Chức năng này mất khoảng ba ngày."
+          },
+          {
+            "text": "我评估了一下，大概五个人天。",
+            "reading": "Wǒ pínggū le yíxià, dàgài wǔ ge réntiān.",
+            "vi": "Tôi ước lượng rồi, khoảng năm ngày công."
+          },
+          {
+            "text": "测试大概需要两天时间。",
+            "reading": "Cèshì dàgài xūyào liǎng tiān shíjiān.",
+            "vi": "Kiểm thử cần khoảng hai ngày."
+          }
+        ],
+        "note_vi": "左右 đứng SAU số lượng (三天左右), ngược với tiếng Việt \"khoảng ba ngày\". Có thể dùng riêng 大概 hoặc 左右, dùng cả hai vẫn tự nhiên."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我们",
+        "after": "这个需求放到下个迭代吧。",
+        "vi": "Chúng ta chuyển yêu cầu này sang sprint sau nhé.",
+        "options": [
+          "把",
+          "被",
+          "对"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "这个功能大概要三天",
+        "after": "。",
+        "vi": "Chức năng này mất khoảng ba ngày.",
+        "options": [
+          "以前",
+          "多少",
+          "左右"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hãy giao task này cho Tiểu Trần.",
+        "tokens": [
+          "把",
+          "小陈。",
+          "这个任务",
+          "分给",
+          "请"
+        ],
+        "answer": [
+          4,
+          0,
+          2,
+          3,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Họp lập kế hoạch sprint",
+        "lines": [
+          {
+            "speaker": "Trương Vĩ",
+            "text": "今天我们排一下下个迭代的任务。",
+            "reading": "Jīntiān wǒmen pái yíxià xià ge diédài de rènwu.",
+            "vi": "Hôm nay chúng ta xếp task cho sprint tới."
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "这次有三个需求，支付功能的优先级最高。",
+            "reading": "Zhè cì yǒu sān ge xūqiú, zhīfù gōngnéng de yōuxiānjí zuì gāo.",
+            "vi": "Lần này có ba yêu cầu, chức năng thanh toán ưu tiên cao nhất."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "阮文南，你评估一下支付功能的工作量吧。",
+            "reading": "Ruǎn Wénnán, nǐ pínggū yíxià zhīfù gōngnéng de gōngzuòliàng ba.",
+            "vi": "Nam, em ước lượng khối lượng của chức năng thanh toán nhé."
+          },
+          {
+            "speaker": "Nam",
+            "text": "后端大概要五个人天左右，还要加两天测试。",
+            "reading": "Hòuduān dàgài yào wǔ ge réntiān zuǒyòu, hái yào jiā liǎng tiān cèshì.",
+            "vi": "Back-end khoảng năm ngày công, cộng thêm hai ngày kiểm thử."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "前端要三天，页面不太复杂。",
+            "reading": "Qiánduān yào sān tiān, yèmiàn bú tài fùzá.",
+            "vi": "Front-end cần ba ngày, giao diện không phức tạp lắm."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "好。那报表功能呢？",
+            "reading": "Hǎo. Nà bàobiǎo gōngnéng ne?",
+            "vi": "Được. Còn chức năng báo cáo?"
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "报表不太急，可以把它放到下个迭代。",
+            "reading": "Bàobiǎo bú tài jí, kěyǐ bǎ tā fàng dào xià ge diédài.",
+            "vi": "Báo cáo không gấp lắm, có thể chuyển sang sprint sau."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "同意。我把任务分好以后发到群里。",
+            "reading": "Tóngyì. Wǒ bǎ rènwu fēn hǎo yǐhòu fā dào qún lǐ.",
+            "vi": "Đồng ý. Anh chia task xong sẽ gửi vào nhóm chat."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好的，没问题。",
+            "reading": "Hǎo de, méi wèntí.",
+            "vi": "Vâng, không vấn đề gì."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Yêu cầu nào có độ ưu tiên cao nhất?",
+            "options": [
+              "Chức năng báo cáo",
+              "Trang đăng nhập",
+              "Chức năng thanh toán"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Nam ước lượng phần back-end mất bao lâu?",
+            "options": [
+              "Khoảng năm ngày công",
+              "Khoảng ba ngày",
+              "Khoảng hai ngày"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Chức năng báo cáo được xử lý thế nào?",
+            "options": [
+              "Chuyển sang sprint sau",
+              "Làm ngay trong sprint này",
+              "Hủy bỏ"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Trưởng nhóm hỏi task này mất bao lâu. Bạn ước tính khoảng bốn ngày công:",
+        "options": [
+          "四个人天以后就开始。",
+          "我评估了一下，大概四个人天左右。",
+          "我不知道，你问别人吧。",
+          "这个任务的优先级很高。"
+        ],
+        "answer": 1,
+        "explain_vi": "大概…左右 để đưa ra con số ước lượng; nói rõ đơn vị 人天."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Ước lượng công việc với trưởng nhóm",
+        "role_vi": "Bạn là Nam, lập trình viên back-end",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "用户中心这个需求，你看要多长时间？",
+              "reading": "Yònghù zhōngxīn zhège xūqiú, nǐ kàn yào duō cháng shíjiān?",
+              "vi": "Yêu cầu \"Trung tâm người dùng\" này, em thấy mất bao lâu?"
+            },
+            "options": [
+              "我先评估一下，下午告诉你。",
+              "很简单，一个小时就够了。",
+              "这个需求不是我的。"
+            ],
+            "answer": 0,
+            "why_vi": "Ước lượng cẩn thận trước khi hứa; trả lời vội dễ sai."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "好，大概的也可以。",
+              "reading": "Hǎo, dàgài de yě kěyǐ.",
+              "vi": "Được, con số sơ bộ cũng được."
+            },
+            "options": [
+              "不知道，可能一天，可能一个月。",
+              "六个人天以前。",
+              "大概六个人天左右，包括联调。"
+            ],
+            "answer": 2,
+            "why_vi": "Đưa con số ước lượng cụ thể, nói rõ đã gồm thời gian tích hợp (联调)."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "时间有点紧，能不能先做核心功能？",
+              "reading": "Shíjiān yǒudiǎn jǐn, néng bu néng xiān zuò héxīn gōngnéng?",
+              "vi": "Thời gian hơi gấp, làm chức năng cốt lõi trước được không?"
+            },
+            "options": [
+              "可以，我们把登录和注册放到这个迭代。",
+              "不能，我只做全部功能。",
+              "核心功能是什么意思？"
+            ],
+            "answer": 0,
+            "why_vi": "Linh hoạt đề xuất phạm vi cho sprint này."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "好，就这么定了。",
+              "reading": "Hǎo, jiù zhème dìng le.",
+              "vi": "Được, quyết vậy nhé."
+            },
+            "options": [
+              "好的，下个月再说吧。",
+              "好的，我今天把排期发给你。",
+              "你定吧，我不管。"
+            ],
+            "answer": 1,
+            "why_vi": "Chốt lại bằng hành động cụ thể: gửi lịch làm."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "需求",
+        "answers": [
+          "需求",
+          "xuqiu",
+          "xu qiu"
+        ],
+        "display": "需求 (xūqiú)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我评估了一下，这个需求大概要五个人天左右。",
+        "reading": "Wǒ pínggū le yíxià, zhège xūqiú dàgài yào wǔ ge réntiān zuǒyòu.",
+        "vi": "Tôi đã ước lượng, yêu cầu này mất khoảng năm ngày công."
+      }
+    ]
+  },
+  {
+    "title": "Review code & góp ý",
+    "objectives_vi": "Nhờ review và góp ý code: nói kết quả hành động bằng bổ ngữ kết quả (看完, 写错, 看懂) và góp ý nhẹ nhàng bằng 最好….",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "代码审查",
+        "reading": "dàimǎ shěnchá",
+        "meaning_vi": "review code",
+        "pos": "danh từ",
+        "example": {
+          "text": "提交以前要做代码审查。",
+          "reading": "Tíjiāo yǐqián yào zuò dàimǎ shěnchá.",
+          "vi": "Trước khi gửi phải review code."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "提交",
+        "reading": "tíjiāo",
+        "meaning_vi": "commit, gửi (code)",
+        "pos": "động từ",
+        "example": {
+          "text": "我刚提交了代码，你帮我看看。",
+          "reading": "Wǒ gāng tíjiāo le dàimǎ, nǐ bāng wǒ kànkan.",
+          "vi": "Tôi vừa commit code, bạn xem giúp tôi nhé."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "合并",
+        "reading": "hébìng",
+        "meaning_vi": "merge, hợp nhất",
+        "pos": "động từ",
+        "example": {
+          "text": "审查通过以后才能合并。",
+          "reading": "Shěnchá tōngguò yǐhòu cái néng hébìng.",
+          "vi": "Review đạt rồi mới được merge."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "分支",
+        "reading": "fēnzhī",
+        "meaning_vi": "nhánh (branch)",
+        "pos": "danh từ",
+        "example": {
+          "text": "请在新分支上开发。",
+          "reading": "Qǐng zài xīn fēnzhī shang kāifā.",
+          "vi": "Hãy phát triển trên nhánh mới."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "命名",
+        "reading": "mìngmíng",
+        "meaning_vi": "đặt tên; cách đặt tên",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "这个变量的命名不太清楚。",
+          "reading": "Zhège biànliàng de mìngmíng bú tài qīngchu.",
+          "vi": "Tên biến này chưa rõ ràng lắm."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "注释",
+        "reading": "zhùshì",
+        "meaning_vi": "chú thích (comment trong code)",
+        "pos": "danh từ",
+        "example": {
+          "text": "这段代码最好加个注释。",
+          "reading": "Zhè duàn dàimǎ zuìhǎo jiā ge zhùshì.",
+          "vi": "Đoạn code này nên thêm chú thích."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "注释",
+        "reading": "zhùshì",
+        "vi": "chú thích"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "代码审查",
+            "right": "review code"
+          },
+          {
+            "left": "提交",
+            "right": "commit, gửi (code)"
+          },
+          {
+            "left": "合并",
+            "right": "merge, hợp nhất"
+          },
+          {
+            "left": "分支",
+            "right": "nhánh (branch)"
+          },
+          {
+            "left": "命名",
+            "right": "đặt tên; cách đặt tên"
+          },
+          {
+            "left": "注释",
+            "right": "chú thích (comment trong code)"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "合并",
+        "options": [
+          "nhánh (branch)",
+          "merge (hợp nhất)",
+          "đặt tên",
+          "chú thích"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "这个变量的命名不太清楚。",
+        "options": [
+          "Biến này chưa có chú thích.",
+          "Biến này không được dùng tới.",
+          "Code này chưa được merge.",
+          "Tên biến này chưa rõ ràng lắm."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "并",
+        "audio_text": "并",
+        "options": [
+          "bīng",
+          "bíng",
+          "bǐng",
+          "bìng"
+        ],
+        "answer": 3,
+        "hint_vi": "Thanh 4 (`): đi thẳng xuống, dứt khoát. b không bật hơi (khác p). Vần ing kết thúc bằng âm mũi \"ng\"."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Bổ ngữ kết quả: động từ + 完 / 好 / 错 / 懂",
+        "reading": "… wán / hǎo / cuò / dǒng",
+        "usage_vi": "Nói kết quả của hành động: làm xong, làm ổn, làm sai, hiểu được….",
+        "examples": [
+          {
+            "text": "我看完你的代码了。",
+            "reading": "Wǒ kàn wán nǐ de dàimǎ le.",
+            "vi": "Tôi xem xong code của bạn rồi."
+          },
+          {
+            "text": "这个变量名写错了。",
+            "reading": "Zhège biànliàngmíng xiě cuò le.",
+            "vi": "Tên biến này viết sai rồi."
+          },
+          {
+            "text": "这段逻辑我没看懂。",
+            "reading": "Zhè duàn luójí wǒ méi kàn dǒng.",
+            "vi": "Đoạn logic này tôi xem chưa hiểu."
+          }
+        ],
+        "note_vi": "Phủ định bổ ngữ kết quả dùng 没: 没看懂, 没改完 (không dùng 不). 看 chỉ là \"xem\", 看懂 mới là \"xem hiểu\"."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "最好 + động từ",
+        "reading": "zuìhǎo …",
+        "usage_vi": "Góp ý nhẹ nhàng: \"tốt nhất là nên…\" — lịch sự hơn ra lệnh.",
+        "examples": [
+          {
+            "text": "这里最好加个注释。",
+            "reading": "Zhèlǐ zuìhǎo jiā ge zhùshì.",
+            "vi": "Chỗ này nên thêm chú thích."
+          },
+          {
+            "text": "你最好把这个函数拆开。",
+            "reading": "Nǐ zuìhǎo bǎ zhège hánshù chāi kāi.",
+            "vi": "Bạn nên tách hàm này ra."
+          },
+          {
+            "text": "合并以前最好再跑一下测试。",
+            "reading": "Hébìng yǐqián zuìhǎo zài pǎo yíxià cèshì.",
+            "vi": "Trước khi merge nên chạy lại test."
+          }
+        ],
+        "note_vi": "Khi review nên góp ý bằng 最好…, 建议…, 是不是可以… thay vì 你错了, để đồng nghiệp dễ tiếp nhận."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "这段逻辑我没看",
+        "after": "。",
+        "vi": "Đoạn logic này tôi xem chưa hiểu.",
+        "options": [
+          "懂",
+          "了",
+          "着"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "这里",
+        "after": "加个注释。",
+        "vi": "Chỗ này nên thêm chú thích.",
+        "options": [
+          "最后",
+          "最多",
+          "最好"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi xem xong code của bạn rồi.",
+        "tokens": [
+          "了。",
+          "我",
+          "你的",
+          "代码",
+          "看完"
+        ],
+        "answer": [
+          1,
+          4,
+          2,
+          3,
+          0
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Trước khi merge nên chạy lại test.",
+        "tokens": [
+          "最好",
+          "再",
+          "以前",
+          "跑一下",
+          "合并",
+          "测试。"
+        ],
+        "answer": [
+          4,
+          2,
+          0,
+          1,
+          3,
+          5
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Review code mô-đun đăng nhập",
+        "lines": [
+          {
+            "speaker": "Lý Minh",
+            "text": "阮工，我提交了登录模块的代码，你帮我审查一下吧。",
+            "reading": "Ruǎn gōng, wǒ tíjiāo le dēnglù mókuài de dàimǎ, nǐ bāng wǒ shěnchá yíxià ba.",
+            "vi": "Anh Nam, em đã commit code mô-đun đăng nhập, anh review giúp em nhé."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好，我看完了。整体写得不错。",
+            "reading": "Hǎo, wǒ kàn wán le. Zhěngtǐ xiě de búcuò.",
+            "vi": "Được, anh xem xong rồi. Nhìn chung viết khá tốt."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "谢谢！有什么问题吗？",
+            "reading": "Xièxie! Yǒu shénme wèntí ma?",
+            "vi": "Cảm ơn anh! Có vấn đề gì không ạ?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "有两个小问题。第一，这个变量的命名不太清楚。",
+            "reading": "Yǒu liǎng ge xiǎo wèntí. Dì-yī, zhège biànliàng de mìngmíng bú tài qīngchu.",
+            "vi": "Có hai vấn đề nhỏ. Thứ nhất, tên biến này chưa rõ lắm."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "好，我改成更清楚的名字。",
+            "reading": "Hǎo, wǒ gǎi chéng gèng qīngchu de míngzi.",
+            "vi": "Vâng, em sẽ đổi thành tên rõ ràng hơn."
+          },
+          {
+            "speaker": "Nam",
+            "text": "第二，这段逻辑比较复杂，最好加个注释。",
+            "reading": "Dì-èr, zhè duàn luójí bǐjiào fùzá, zuìhǎo jiā ge zhùshì.",
+            "vi": "Thứ hai, đoạn logic này khá phức tạp, nên thêm chú thích."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "明白，我今天改完再提交。",
+            "reading": "Míngbai, wǒ jīntiān gǎi wán zài tíjiāo.",
+            "vi": "Em hiểu, hôm nay em sửa xong sẽ commit lại."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好的，改好以后我就帮你合并到主分支。",
+            "reading": "Hǎo de, gǎi hǎo yǐhòu wǒ jiù bāng nǐ hébìng dào zhǔ fēnzhī.",
+            "vi": "Được, sửa xong anh sẽ merge vào nhánh chính cho em."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "太好了，谢谢阮工！",
+            "reading": "Tài hǎo le, xièxie Ruǎn gōng!",
+            "vi": "Tốt quá, cảm ơn anh Nam!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nam nhận xét chung về code thế nào?",
+            "options": [
+              "Có nhiều lỗi nghiêm trọng",
+              "Chưa xem xong",
+              "Viết khá tốt"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vấn đề thứ hai là gì?",
+            "options": [
+              "Logic phức tạp, nên thêm chú thích",
+              "Tên biến chưa rõ",
+              "Chưa chạy test"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Sửa xong, code sẽ được xử lý thế nào?",
+            "options": [
+              "Merge vào nhánh chính",
+              "Xóa nhánh đi",
+              "Gửi cho khách hàng"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn review code và thấy một hàm quá dài. Bạn góp ý lịch sự:",
+        "options": [
+          "你的代码写错了，重写吧。",
+          "这个函数有点长，最好拆开。",
+          "这个函数很长，很好。",
+          "我看不懂，你自己改吧。"
+        ],
+        "answer": 1,
+        "explain_vi": "Nêu vấn đề nhẹ nhàng (有点长) và gợi ý giải pháp bằng 最好."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Phản hồi khi được nhờ review",
+        "role_vi": "Bạn là Nam, người review code",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Lý Minh",
+              "text": "阮工，我的代码提交了，你有时间看一下吗？",
+              "reading": "Ruǎn gōng, wǒ de dàimǎ tíjiāo le, nǐ yǒu shíjiān kàn yíxià ma?",
+              "vi": "Anh Nam, em commit code rồi, anh có thời gian xem không?"
+            },
+            "options": [
+              "有，我下午看完给你回复。",
+              "没时间，你自己合并吧。",
+              "提交是什么意思？"
+            ],
+            "answer": 0,
+            "why_vi": "Nhận lời và hẹn thời gian phản hồi; tự merge khi chưa review là sai quy trình."
+          },
+          {
+            "partner": {
+              "speaker": "Lý Minh",
+              "text": "有什么问题吗？",
+              "reading": "Yǒu shénme wèntí ma?",
+              "vi": "Có vấn đề gì không anh?"
+            },
+            "options": [
+              "问题太多了，我不想说。",
+              "没有问题，我也没看。",
+              "整体不错，就是有几个命名不太清楚。"
+            ],
+            "answer": 2,
+            "why_vi": "Khen trước, góp ý sau — cách review mang tính xây dựng."
+          },
+          {
+            "partner": {
+              "speaker": "Lý Minh",
+              "text": "哪个命名？",
+              "reading": "Nǎge mìngmíng?",
+              "vi": "Tên nào ạ?"
+            },
+            "options": [
+              "比如这个变量，最好写清楚是用户列表。",
+              "全部都不好。",
+              "我忘了。"
+            ],
+            "answer": 0,
+            "why_vi": "Chỉ ra ví dụ cụ thể và cách sửa."
+          },
+          {
+            "partner": {
+              "speaker": "Lý Minh",
+              "text": "好的，我改好再提交。",
+              "reading": "Hǎo de, wǒ gǎi hǎo zài tíjiāo.",
+              "vi": "Vâng, em sửa xong rồi commit lại."
+            },
+            "options": [
+              "不用改了，直接上线吧。",
+              "行，改好以后我帮你合并。",
+              "你最好别提交了。"
+            ],
+            "answer": 1,
+            "why_vi": "Xác nhận bước tiếp theo: sửa xong thì merge."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "分支",
+        "answers": [
+          "分支",
+          "fenzhi",
+          "fen zhi"
+        ],
+        "display": "分支 (fēnzhī)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "这段逻辑比较复杂，最好加个注释。",
+        "reading": "Zhè duàn luójí bǐjiào fùzá, zuìhǎo jiā ge zhùshì.",
+        "vi": "Đoạn logic này khá phức tạp, nên thêm chú thích."
+      }
+    ]
+  },
+  {
+    "title": "Giải thích kiến trúc & quy trình triển khai",
+    "objectives_vi": "Giải thích kiến trúc hệ thống, các môi trường và quy trình deploy; dùng câu bị động 被 và bổ ngữ xu hướng (推上去, 拉下来).",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "架构",
+        "reading": "jiàgòu",
+        "meaning_vi": "kiến trúc (hệ thống)",
+        "pos": "danh từ",
+        "example": {
+          "text": "我们的系统用的是微服务架构。",
+          "reading": "Wǒmen de xìtǒng yòng de shì wēi fúwù jiàgòu.",
+          "vi": "Hệ thống của chúng tôi dùng kiến trúc microservice."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "服务器",
+        "reading": "fúwùqì",
+        "meaning_vi": "máy chủ (server)",
+        "pos": "danh từ",
+        "example": {
+          "text": "我们有三台服务器。",
+          "reading": "Wǒmen yǒu sān tái fúwùqì.",
+          "vi": "Chúng tôi có ba máy chủ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "部署",
+        "reading": "bùshǔ",
+        "meaning_vi": "triển khai (deploy)",
+        "pos": "động từ",
+        "example": {
+          "text": "新版本今晚部署。",
+          "reading": "Xīn bǎnběn jīnwǎn bùshǔ.",
+          "vi": "Phiên bản mới sẽ được triển khai tối nay."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "环境",
+        "reading": "huánjìng",
+        "meaning_vi": "môi trường (dev, test, production)",
+        "pos": "danh từ",
+        "example": {
+          "text": "请先在测试环境验证一下。",
+          "reading": "Qǐng xiān zài cèshì huánjìng yànzhèng yíxià.",
+          "vi": "Hãy kiểm chứng trên môi trường test trước."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "上线",
+        "reading": "shàngxiàn",
+        "meaning_vi": "đưa lên production, go-live",
+        "pos": "động từ",
+        "example": {
+          "text": "这个功能下周五上线。",
+          "reading": "Zhège gōngnéng xià zhōuwǔ shàngxiàn.",
+          "vi": "Chức năng này go-live vào thứ Sáu tuần sau."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "模块",
+        "reading": "mókuài",
+        "meaning_vi": "mô-đun",
+        "pos": "danh từ",
+        "example": {
+          "text": "系统分成五个模块。",
+          "reading": "Xìtǒng fēnchéng wǔ ge mókuài.",
+          "vi": "Hệ thống được chia thành năm mô-đun."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "服务器",
+        "reading": "fúwùqì",
+        "vi": "máy chủ"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "架构",
+            "right": "kiến trúc (hệ thống)"
+          },
+          {
+            "left": "服务器",
+            "right": "máy chủ (server)"
+          },
+          {
+            "left": "部署",
+            "right": "triển khai (deploy)"
+          },
+          {
+            "left": "环境",
+            "right": "môi trường (dev, test, production)"
+          },
+          {
+            "left": "上线",
+            "right": "đưa lên production, go-live"
+          },
+          {
+            "left": "模块",
+            "right": "mô-đun"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "部署",
+        "options": [
+          "kiến trúc",
+          "triển khai",
+          "môi trường",
+          "mô-đun"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "这个功能下周五上线。",
+        "options": [
+          "Chức năng này được kiểm thử vào thứ Sáu.",
+          "Chức năng này phải xong trước thứ Năm.",
+          "Chức năng này đã go-live tuần trước.",
+          "Chức năng này go-live vào thứ Sáu tuần sau."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "署",
+        "audio_text": "署",
+        "options": [
+          "shū",
+          "shú",
+          "shǔ",
+          "shù"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3: hạ giọng thấp. 部署 là bù-shǔ (thanh 4 + thanh 3); sh uốn lưỡi, không đọc thành \"x\"."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "A + 被 (+ B) + động từ + thành phần khác",
+        "reading": "… bèi …",
+        "usage_vi": "Câu bị động: nhấn mạnh đối tượng chịu tác động. Trong IT hay dùng khi code, dịch vụ, dữ liệu bị deploy, bị xóa, bị khởi động lại….",
+        "examples": [
+          {
+            "text": "新代码已经被部署到测试环境了。",
+            "reading": "Xīn dàimǎ yǐjīng bèi bùshǔ dào cèshì huánjìng le.",
+            "vi": "Code mới đã được triển khai lên môi trường test."
+          },
+          {
+            "text": "这个服务被别人重启了。",
+            "reading": "Zhège fúwù bèi biérén chóngqǐ le.",
+            "vi": "Dịch vụ này bị người khác khởi động lại rồi."
+          },
+          {
+            "text": "测试数据被删掉了。",
+            "reading": "Cèshì shùjù bèi shān diào le.",
+            "vi": "Dữ liệu test bị xóa mất rồi."
+          }
+        ],
+        "note_vi": "被 thường mang sắc thái không mong muốn; việc trung tính có thể bỏ 被: 代码已经部署了. Giống câu 把, sau động từ phải có thành phần khác (了, 到…, 掉…)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Bổ ngữ xu hướng: động từ + 上去 / 下来 / 出来",
+        "reading": "… shàngqu / xiàlai / chūlai",
+        "usage_vi": "Chỉ hướng của hành động. Dân IT Trung Quốc dùng nhiều: đẩy code lên, kéo code về, tách mô-đun ra….",
+        "examples": [
+          {
+            "text": "我把代码推上去了。",
+            "reading": "Wǒ bǎ dàimǎ tuī shàngqu le.",
+            "vi": "Tôi đã push code lên rồi."
+          },
+          {
+            "text": "你先把最新的代码拉下来。",
+            "reading": "Nǐ xiān bǎ zuì xīn de dàimǎ lā xiàlai.",
+            "vi": "Bạn pull code mới nhất về trước đã."
+          },
+          {
+            "text": "我们把支付模块拆出来，单独部署。",
+            "reading": "Wǒmen bǎ zhīfù mókuài chāi chūlai, dāndú bùshǔ.",
+            "vi": "Chúng ta tách mô-đun thanh toán ra, triển khai riêng."
+          }
+        ],
+        "note_vi": "推上去 = push, 拉下来 = pull. 来 chỉ hướng về phía người nói, 去 chỉ hướng ra xa. Phần 上去/下来 thường đọc nhẹ."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "新代码已经",
+        "after": "部署到测试环境了。",
+        "vi": "Code mới đã được triển khai lên môi trường test.",
+        "options": [
+          "被",
+          "把",
+          "对"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "你先把最新的代码拉",
+        "after": "。",
+        "vi": "Bạn pull code mới nhất về trước đã.",
+        "options": [
+          "上去",
+          "出去",
+          "下来"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Code mới đã được triển khai lên môi trường test.",
+        "tokens": [
+          "部署到",
+          "新代码",
+          "了。",
+          "测试",
+          "被",
+          "已经",
+          "环境"
+        ],
+        "answer": [
+          1,
+          5,
+          4,
+          0,
+          3,
+          6,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Giải thích quy trình triển khai cho đồng nghiệp mới",
+        "lines": [
+          {
+            "speaker": "Lý Minh",
+            "text": "阮工，我们的系统是怎么部署的？",
+            "reading": "Ruǎn gōng, wǒmen de xìtǒng shì zěnme bùshǔ de?",
+            "vi": "Anh Nam, hệ thống của mình được triển khai thế nào ạ?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "我们有三个环境：开发环境、测试环境和生产环境。",
+            "reading": "Wǒmen yǒu sān ge huánjìng: kāifā huánjìng, cèshì huánjìng hé shēngchǎn huánjìng.",
+            "vi": "Mình có ba môi trường: dev, test và production."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "代码提交以后会自动部署吗？",
+            "reading": "Dàimǎ tíjiāo yǐhòu huì zìdòng bùshǔ ma?",
+            "vi": "Commit code xong có tự động deploy không ạ?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "对。代码被合并到主分支以后，就会被自动部署到测试环境。",
+            "reading": "Duì. Dàimǎ bèi hébìng dào zhǔ fēnzhī yǐhòu, jiù huì bèi zìdòng bùshǔ dào cèshì huánjìng.",
+            "vi": "Đúng. Code được merge vào nhánh chính thì sẽ tự động deploy lên môi trường test."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "那什么时候上线？",
+            "reading": "Nà shénme shíhou shàngxiàn?",
+            "vi": "Vậy khi nào thì go-live ạ?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "测试通过以后，每周四晚上上线。",
+            "reading": "Cèshì tōngguò yǐhòu, měi zhōusì wǎnshang shàngxiàn.",
+            "vi": "Test đạt rồi thì go-live vào tối thứ Năm hằng tuần."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "系统的架构复杂吗？",
+            "reading": "Xìtǒng de jiàgòu fùzá ma?",
+            "vi": "Kiến trúc hệ thống có phức tạp không ạ?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "不太复杂。系统分成五个模块，部署在四台服务器上。",
+            "reading": "Bú tài fùzá. Xìtǒng fēnchéng wǔ ge mókuài, bùshǔ zài sì tái fúwùqì shang.",
+            "vi": "Không phức tạp lắm. Hệ thống chia thành năm mô-đun, chạy trên bốn máy chủ."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "明白了，谢谢！",
+            "reading": "Míngbai le, xièxie!",
+            "vi": "Em hiểu rồi, cảm ơn anh!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Hệ thống có mấy môi trường?",
+            "options": [
+              "Hai",
+              "Bốn",
+              "Ba"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Khi nào code tự động được deploy lên môi trường test?",
+            "options": [
+              "Sau khi được merge vào nhánh chính",
+              "Ngay khi viết xong",
+              "Mỗi tối thứ Năm"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Hệ thống chạy trên bao nhiêu máy chủ?",
+            "options": [
+              "Bốn",
+              "Năm",
+              "Ba"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp hỏi code đã lên môi trường test chưa. Code vừa được triển khai xong. Bạn trả lời:",
+        "options": [
+          "代码还没写完。",
+          "已经被部署到测试环境了。",
+          "代码已经上线三个月了。",
+          "测试环境被删掉了。"
+        ],
+        "answer": 1,
+        "explain_vi": "被部署到测试环境 = đã được triển khai lên môi trường test."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Giải thích lịch go-live cho khách hàng",
+        "role_vi": "Bạn là Nam, kỹ sư back-end, trao đổi với khách hàng",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách hàng",
+              "text": "新功能什么时候能上线？",
+              "reading": "Xīn gōngnéng shénme shíhou néng shàngxiàn?",
+              "vi": "Khi nào tính năng mới go-live được?"
+            },
+            "options": [
+              "测试通过以后，下周四晚上上线。",
+              "新功能已经被删掉了。",
+              "我也不知道，你问别人吧。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa mốc thời gian cụ thể kèm điều kiện."
+          },
+          {
+            "partner": {
+              "speaker": "Khách hàng",
+              "text": "为什么要等到下周？",
+              "reading": "Wèishénme yào děng dào xià zhōu?",
+              "vi": "Sao phải đợi đến tuần sau?"
+            },
+            "options": [
+              "因为我下周才有空。",
+              "因为服务器太贵了。",
+              "因为还要在测试环境验证一下，这样比较安全。"
+            ],
+            "answer": 2,
+            "why_vi": "Giải thích lý do chuyên môn, không lấy lý do cá nhân."
+          },
+          {
+            "partner": {
+              "speaker": "Khách hàng",
+              "text": "上线的时候系统会停吗？",
+              "reading": "Shàngxiàn de shíhou xìtǒng huì tíng ma?",
+              "vi": "Lúc go-live hệ thống có phải dừng không?"
+            },
+            "options": [
+              "不会，我们会分批部署，用户感觉不到。",
+              "会，停一个星期。",
+              "系统一直都停着。"
+            ],
+            "answer": 0,
+            "why_vi": "Trấn an khách: triển khai theo từng đợt nên người dùng không bị ảnh hưởng."
+          },
+          {
+            "partner": {
+              "speaker": "Khách hàng",
+              "text": "好的，那上线以后通知我。",
+              "reading": "Hǎo de, nà shàngxiàn yǐhòu tōngzhī wǒ.",
+              "vi": "Được, vậy go-live xong thì báo tôi."
+            },
+            "options": [
+              "好的，你自己看吧。",
+              "没问题，一上线我就通知您。",
+              "上线以后不用通知。"
+            ],
+            "answer": 1,
+            "why_vi": "Cam kết thông báo, dùng 您 với khách hàng."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "环境",
+        "answers": [
+          "环境",
+          "huanjing",
+          "huan jing"
+        ],
+        "display": "环境 (huánjìng)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "代码被合并到主分支以后，就会被自动部署到测试环境。",
+        "reading": "Dàimǎ bèi hébìng dào zhǔ fēnzhī yǐhòu, jiù huì bèi zìdòng bùshǔ dào cèshì huánjìng.",
+        "vi": "Code được merge vào nhánh chính thì sẽ tự động deploy lên môi trường test."
+      }
+    ]
+  },
+  {
+    "title": "Cơ sở dữ liệu & API",
+    "objectives_vi": "Trao đổi về cơ sở dữ liệu, truy vấn và API: đánh giá tốc độ bằng bổ ngữ 得, liệt kê thêm bằng 除了…以外，还….",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "数据库",
+        "reading": "shùjùkù",
+        "meaning_vi": "cơ sở dữ liệu",
+        "pos": "danh từ",
+        "example": {
+          "text": "用户信息都存在数据库里。",
+          "reading": "Yònghù xìnxī dōu cún zài shùjùkù lǐ.",
+          "vi": "Thông tin người dùng đều lưu trong cơ sở dữ liệu."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "接口",
+        "reading": "jiēkǒu",
+        "meaning_vi": "API, giao diện lập trình",
+        "pos": "danh từ",
+        "example": {
+          "text": "前端调用后端的接口。",
+          "reading": "Qiánduān diàoyòng hòuduān de jiēkǒu.",
+          "vi": "Front-end gọi API của back-end."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "查询",
+        "reading": "cháxún",
+        "meaning_vi": "truy vấn, tra cứu",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "这个查询太慢了。",
+          "reading": "Zhège cháxún tài màn le.",
+          "vi": "Truy vấn này chậm quá."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "字段",
+        "reading": "zìduàn",
+        "meaning_vi": "trường (dữ liệu), field",
+        "pos": "danh từ",
+        "example": {
+          "text": "用户表里要加一个字段。",
+          "reading": "Yònghù biǎo lǐ yào jiā yí ge zìduàn.",
+          "vi": "Bảng người dùng cần thêm một trường."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "请求",
+        "reading": "qǐngqiú",
+        "meaning_vi": "request (yêu cầu gửi tới server)",
+        "pos": "danh từ",
+        "example": {
+          "text": "每秒有一千个请求。",
+          "reading": "Měi miǎo yǒu yìqiān ge qǐngqiú.",
+          "vi": "Mỗi giây có một nghìn request."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "返回",
+        "reading": "fǎnhuí",
+        "meaning_vi": "trả về",
+        "pos": "động từ",
+        "example": {
+          "text": "接口返回了一个错误。",
+          "reading": "Jiēkǒu fǎnhuí le yí ge cuòwù.",
+          "vi": "API trả về một lỗi."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "数据库",
+        "reading": "shùjùkù",
+        "vi": "cơ sở dữ liệu"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "数据库",
+            "right": "cơ sở dữ liệu"
+          },
+          {
+            "left": "接口",
+            "right": "API, giao diện lập trình"
+          },
+          {
+            "left": "查询",
+            "right": "truy vấn, tra cứu"
+          },
+          {
+            "left": "字段",
+            "right": "trường (dữ liệu), field"
+          },
+          {
+            "left": "请求",
+            "right": "request (yêu cầu gửi tới server)"
+          },
+          {
+            "left": "返回",
+            "right": "trả về"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "字段",
+        "options": [
+          "truy vấn",
+          "trường dữ liệu",
+          "trả về",
+          "cơ sở dữ liệu"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "接口返回了一个错误。",
+        "options": [
+          "API bị gọi hai lần.",
+          "Truy vấn này chậm quá.",
+          "Cơ sở dữ liệu bị hỏng.",
+          "API trả về một lỗi."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "询",
+        "audio_text": "询",
+        "options": [
+          "xūn",
+          "xún",
+          "xǔn",
+          "xùn"
+        ],
+        "answer": 1,
+        "hint_vi": "Thanh 2 (´): giọng đi lên. x đọc như \"x\" nhẹ với mặt lưỡi; vần un sau x thực chất là ün, môi tròn như \"uy\"."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Động từ + 得 + lời đánh giá",
+        "reading": "… de …",
+        "usage_vi": "Bổ ngữ trình độ: đánh giá mức độ, kết quả của hành động — chạy nhanh/chậm, thiết kế rõ ràng….",
+        "examples": [
+          {
+            "text": "这个接口返回得很慢。",
+            "reading": "Zhège jiēkǒu fǎnhuí de hěn màn.",
+            "vi": "API này trả về rất chậm."
+          },
+          {
+            "text": "新查询跑得比以前快多了。",
+            "reading": "Xīn cháxún pǎo de bǐ yǐqián kuài duō le.",
+            "vi": "Truy vấn mới chạy nhanh hơn trước nhiều."
+          },
+          {
+            "text": "他的接口设计得很清楚。",
+            "reading": "Tā de jiēkǒu shèjì de hěn qīngchu.",
+            "vi": "API của anh ấy thiết kế rất rõ ràng."
+          }
+        ],
+        "note_vi": "得 nối động từ với lời đánh giá; khác 的 (đứng trước danh từ) và 地 (đứng trước động từ). Có tân ngữ thì lặp động từ: 他写代码写得很快."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "除了…以外，还 / 都…",
+        "reading": "chúle … yǐwài, hái / dōu …",
+        "usage_vi": "\"Ngoài… ra, còn…\" — liệt kê thêm khi giải thích API, dữ liệu.",
+        "examples": [
+          {
+            "text": "除了用户名以外，接口还返回手机号。",
+            "reading": "Chúle yònghùmíng yǐwài, jiēkǒu hái fǎnhuí shǒujīhào.",
+            "vi": "Ngoài tên người dùng, API còn trả về số điện thoại."
+          },
+          {
+            "text": "除了查询以外，我们还要做导出功能。",
+            "reading": "Chúle cháxún yǐwài, wǒmen hái yào zuò dǎochū gōngnéng.",
+            "vi": "Ngoài tra cứu, chúng ta còn phải làm chức năng xuất dữ liệu."
+          },
+          {
+            "text": "除了这两个字段以外，其他都不需要。",
+            "reading": "Chúle zhè liǎng ge zìduàn yǐwài, qítā dōu bù xūyào.",
+            "vi": "Trừ hai trường này ra, những trường khác đều không cần."
+          }
+        ],
+        "note_vi": "除了…以外 + 还/也 = \"ngoài ra còn\" (cộng thêm); 除了…以外 + 都 = \"trừ… ra\" (loại trừ). Người Việt hay nhầm hai nghĩa này."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "这个接口返回",
+        "after": "很慢。",
+        "vi": "API này trả về rất chậm.",
+        "options": [
+          "得",
+          "的",
+          "地"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "除了用户名以外，接口",
+        "after": "返回手机号。",
+        "vi": "Ngoài tên người dùng, API còn trả về số điện thoại.",
+        "options": [
+          "就",
+          "才",
+          "还"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Truy vấn mới chạy nhanh hơn trước nhiều.",
+        "tokens": [
+          "快",
+          "以前",
+          "多了。",
+          "比",
+          "新查询",
+          "跑得"
+        ],
+        "answer": [
+          4,
+          5,
+          3,
+          1,
+          0,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Front-end và back-end bàn về API chậm",
+        "lines": [
+          {
+            "speaker": "Lý Minh",
+            "text": "阮工，用户列表的接口返回得很慢。",
+            "reading": "Ruǎn gōng, yònghù lièbiǎo de jiēkǒu fǎnhuí de hěn màn.",
+            "vi": "Anh Nam, API danh sách người dùng trả về rất chậm."
+          },
+          {
+            "speaker": "Nam",
+            "text": "大概要多长时间？",
+            "reading": "Dàgài yào duō cháng shíjiān?",
+            "vi": "Khoảng bao lâu?"
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "每次请求都要三秒多。",
+            "reading": "Měi cì qǐngqiú dōu yào sān miǎo duō.",
+            "vi": "Mỗi request đều mất hơn ba giây."
+          },
+          {
+            "speaker": "Nam",
+            "text": "我看看……是数据库查询的问题，这个字段没有加索引。",
+            "reading": "Wǒ kànkan…… shì shùjùkù cháxún de wèntí, zhège zìduàn méiyǒu jiā suǒyǐn.",
+            "vi": "Để anh xem… là do truy vấn cơ sở dữ liệu, trường này chưa đánh index."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "加了索引会快多少？",
+            "reading": "Jiā le suǒyǐn huì kuài duōshao?",
+            "vi": "Thêm index thì nhanh hơn bao nhiêu?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "应该能在两百毫秒以内返回。",
+            "reading": "Yīnggāi néng zài liǎngbǎi háomiǎo yǐnèi fǎnhuí.",
+            "vi": "Chắc sẽ trả về trong vòng 200 mili giây."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "太好了。另外，接口能不能多返回一个手机号？",
+            "reading": "Tài hǎo le. Lìngwài, jiēkǒu néng bu néng duō fǎnhuí yí ge shǒujīhào?",
+            "vi": "Tốt quá. Ngoài ra, API có thể trả thêm số điện thoại không?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "可以。除了手机号以外，你还需要别的字段吗？",
+            "reading": "Kěyǐ. Chúle shǒujīhào yǐwài, nǐ hái xūyào bié de zìduàn ma?",
+            "vi": "Được. Ngoài số điện thoại, em còn cần trường nào khác không?"
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "不用了，就这些。",
+            "reading": "Búyòng le, jiù zhèxiē.",
+            "vi": "Không cần nữa, chỉ vậy thôi."
+          },
+          {
+            "speaker": "Nam",
+            "text": "好，我下午改好，再更新一下接口文档。",
+            "reading": "Hǎo, wǒ xiàwǔ gǎi hǎo, zài gēngxīn yíxià jiēkǒu wéndàng.",
+            "vi": "Được, chiều nay anh sửa xong rồi cập nhật tài liệu API."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao API bị chậm?",
+            "options": [
+              "Mạng chậm",
+              "Front-end gọi quá nhiều lần",
+              "Trường dữ liệu chưa được đánh index"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Sau khi sửa, API dự kiến trả về trong bao lâu?",
+            "options": [
+              "Dưới 200 mili giây",
+              "Khoảng 3 giây",
+              "Dưới 2 giây"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Lý Minh muốn API trả thêm thông tin gì?",
+            "options": [
+              "Số điện thoại",
+              "Email",
+              "Địa chỉ"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Lập trình viên front-end hỏi API có trả về email không. Có: ngoài tên người dùng, API còn trả về email. Bạn trả lời:",
+        "options": [
+          "除了用户名以外，都不返回。",
+          "除了用户名以外，还返回邮箱。",
+          "邮箱字段被删掉了。",
+          "接口返回得很好看。"
+        ],
+        "answer": 1,
+        "explain_vi": "除了…以外，还… = ngoài… ra còn…; câu dùng 都不 lại mang nghĩa loại trừ."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trao đổi về truy vấn chậm",
+        "role_vi": "Bạn là Nam, kỹ sư back-end",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "数据库这两天压力很大，你知道为什么吗？",
+              "reading": "Shùjùkù zhè liǎng tiān yālì hěn dà, nǐ zhīdào wèishénme ma?",
+              "vi": "Hai hôm nay cơ sở dữ liệu tải rất nặng, em biết vì sao không?"
+            },
+            "options": [
+              "可能是订单查询的问题，我正在查。",
+              "数据库压力大是正常的，不用管。",
+              "我不知道数据库在哪里。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa ra giả thuyết và cho biết đang kiểm tra."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "那个查询跑得多慢？",
+              "reading": "Nàge cháxún pǎo de duō màn?",
+              "vi": "Truy vấn đó chạy chậm cỡ nào?"
+            },
+            "options": [
+              "跑得很高兴。",
+              "那个查询是昨天写的。",
+              "每次大概五秒，因为没有用上索引。"
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời bằng số liệu cụ thể và nguyên nhân."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "什么时候能修好？",
+              "reading": "Shénme shíhou néng xiū hǎo?",
+              "vi": "Khi nào sửa xong?"
+            },
+            "options": [
+              "今天下班以前能修好，明天上线。",
+              "修不好，你们自己修吧。",
+              "我修好过。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa ra mốc thời gian rõ ràng."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "接口",
+        "answers": [
+          "接口",
+          "jiekou",
+          "jie kou"
+        ],
+        "display": "接口 (jiēkǒu)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "这个字段没有加索引，所以接口返回得很慢。",
+        "reading": "Zhège zìduàn méiyǒu jiā suǒyǐn, suǒyǐ jiēkǒu fǎnhuí de hěn màn.",
+        "vi": "Trường này chưa đánh index nên API trả về rất chậm."
+      }
+    ]
+  }
+]

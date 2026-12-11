@@ -1,0 +1,12 @@
+{
+  "name": "polyglot",
+  "private": true,
+  "workspaces": ["packages/shared", "apps/web", "apps/admin"],
+  "scripts": {
+    "dev:web": "npm run dev -w apps/web",
+    "dev:admin": "npm run dev -w apps/admin",
+    "build": "npm run build -w apps/web && npm run build -w apps/admin",
+    "typecheck": "npm run typecheck -w apps/web && npm run typecheck -w apps/admin",
+    "test": "npm run test -w packages/shared"
+  }
+}

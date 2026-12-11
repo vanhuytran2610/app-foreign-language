@@ -1,0 +1,1681 @@
+[
+  {
+    "title": "Nghe & gọi điện thoại công việc",
+    "objectives_vi": "Nghe máy, hỏi ai đang gọi, nối máy, nhận lời nhắn và hẹn gọi lại một cách lịch sự bằng Could / Would.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "speaking",
+        "reading": "/ˈspiːkɪŋ/",
+        "meaning_vi": "(tôi) đang nghe máy, (tôi là … ) đây",
+        "pos": "cách nói qua điện thoại",
+        "example": {
+          "text": "Good morning, Green Leaf Trading. Linh speaking.",
+          "vi": "Chào buổi sáng, công ty Green Leaf Trading, Linh nghe máy ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "hold on",
+        "reading": "/ˌhoʊld ˈɑːn/",
+        "meaning_vi": "chờ máy một chút",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Hold on a moment, please.",
+          "vi": "Xin vui lòng chờ máy một chút."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "put through",
+        "reading": "/ˌpʊt ˈθruː/",
+        "meaning_vi": "nối máy",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "I'll put you through to the sales department.",
+          "vi": "Tôi sẽ nối máy cho anh/chị tới phòng Kinh doanh."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "take a message",
+        "reading": "/ˌteɪk ə ˈmesɪdʒ/",
+        "meaning_vi": "ghi lại lời nhắn",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "She's in a meeting. Can I take a message?",
+          "vi": "Chị ấy đang họp. Tôi ghi lại lời nhắn cho anh/chị nhé?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "call back",
+        "reading": "/ˌkɔːl ˈbæk/",
+        "meaning_vi": "gọi lại",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Could you ask him to call me back?",
+          "vi": "Anh/chị nhắn anh ấy gọi lại cho tôi được không?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "extension",
+        "reading": "/ɪkˈstenʃn/",
+        "meaning_vi": "số máy lẻ",
+        "pos": "danh từ",
+        "example": {
+          "text": "My extension is 214.",
+          "vi": "Số máy lẻ của tôi là 214."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "extension",
+        "reading": "/ɪkˈstenʃn/",
+        "vi": "số máy lẻ (nhấn âm giữa: ịc-XTEN-shần)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "hold on",
+            "right": "chờ máy"
+          },
+          {
+            "left": "put through",
+            "right": "nối máy"
+          },
+          {
+            "left": "take a message",
+            "right": "ghi lời nhắn"
+          },
+          {
+            "left": "call back",
+            "right": "gọi lại"
+          },
+          {
+            "left": "extension",
+            "right": "số máy lẻ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Can I take a message?",
+        "options": [
+          "Tôi gọi lại sau nhé?",
+          "Tôi nối máy cho anh nhé?",
+          "Tôi ghi lại lời nhắn được không?",
+          "Anh chờ máy một chút nhé?"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "hold",
+        "options": [
+          "hole",
+          "hold",
+          "home"
+        ],
+        "answer": 1,
+        "hint_vi": "hold /hoʊld/ kết thúc bằng /ld/: lưỡi chạm lợi trên rồi bật nhẹ âm d; hole /hoʊl/ dừng ở âm l; home /hoʊm/ khép môi ở âm m."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Could I speak to …, please? / Could you + V…?",
+        "usage_vi": "Hỏi gặp ai đó và nhờ người kia làm gì qua điện thoại một cách lịch sự.",
+        "examples": [
+          {
+            "text": "Could I speak to Mr. Green, please?",
+            "vi": "Cho tôi nói chuyện với ông Green được không ạ?"
+          },
+          {
+            "text": "Could you repeat that, please?",
+            "vi": "Anh/chị nhắc lại giúp tôi được không?"
+          },
+          {
+            "text": "Could you speak a little more slowly?",
+            "vi": "Anh/chị nói chậm hơn một chút được không?"
+          }
+        ],
+        "note_vi": "'Could' lịch sự hơn 'Can'. Tránh nói 'I want to speak to…' với khách hoặc đối tác vì nghe khá cộc."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Would you like to + V? / Would you like me to + V?",
+        "usage_vi": "Mời hoặc đề nghị giúp người gọi đến một cách lịch sự.",
+        "examples": [
+          {
+            "text": "Would you like to leave a message?",
+            "vi": "Anh/chị có muốn để lại lời nhắn không?"
+          },
+          {
+            "text": "Would you like to hold?",
+            "vi": "Anh/chị có muốn chờ máy không?"
+          },
+          {
+            "text": "Would you like me to put you through to his assistant?",
+            "vi": "Anh/chị có muốn tôi nối máy tới trợ lý của ông ấy không?"
+          }
+        ],
+        "note_vi": "Sau 'Would you like' dùng 'to + V', không dùng V-ing: 'Would you like to leave…', không nói 'Would you like leaving…'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Would you like",
+        "after": "leave a message?",
+        "vi": "Anh/chị có muốn để lại lời nhắn không?",
+        "options": [
+          "leaving",
+          "to",
+          "for"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "I speak to Ms. Clark, please?",
+        "vi": "Cho tôi nói chuyện với chị Clark được không ạ?",
+        "options": [
+          "Do",
+          "Would",
+          "Could",
+          "Am"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Xin vui lòng chờ máy một chút.",
+        "tokens": [
+          "a",
+          "Hold",
+          "please.",
+          "on",
+          "moment,"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi sẽ nhắn cô ấy gọi lại cho anh.",
+        "tokens": [
+          "call",
+          "I'll",
+          "back.",
+          "her",
+          "you",
+          "ask",
+          "to"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          6,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Taking a message",
+        "lines": [
+          {
+            "speaker": "Linh",
+            "text": "Good morning, Green Leaf Trading. Linh speaking.",
+            "vi": "Chào buổi sáng, công ty Green Leaf Trading, Linh nghe máy ạ."
+          },
+          {
+            "speaker": "Mark",
+            "text": "Hi, this is Mark Evans from Blue Sky Logistics. Could I speak to Ms. Clark, please?",
+            "vi": "Chào chị, tôi là Mark Evans từ công ty Blue Sky Logistics. Cho tôi nói chuyện với chị Clark được không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "I'm sorry, she's in a meeting right now. Would you like to leave a message?",
+            "vi": "Xin lỗi anh, chị ấy đang họp. Anh có muốn để lại lời nhắn không ạ?"
+          },
+          {
+            "speaker": "Mark",
+            "text": "Yes, please. Could you ask her to call me back this afternoon?",
+            "vi": "Có. Chị nhắn chị ấy gọi lại cho tôi chiều nay được không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Of course. Could I have your number, please?",
+            "vi": "Dạ được. Anh cho em xin số điện thoại ạ?"
+          },
+          {
+            "speaker": "Mark",
+            "text": "It's 555-0148, extension 32.",
+            "vi": "Số 555-0148, máy lẻ 32."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Thank you, Mr. Evans. I'll give her the message.",
+            "vi": "Cảm ơn anh Evans. Em sẽ chuyển lời nhắn cho chị ấy."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Mark Evans muốn nói chuyện với ai?",
+            "options": [
+              "Linh",
+              "Chị Clark",
+              "Ông Green"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Mark muốn chị Clark làm gì?",
+            "options": [
+              "Gọi lại cho anh ấy chiều nay",
+              "Gửi email cho anh ấy",
+              "Đến văn phòng của anh ấy"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Số máy lẻ của Mark là bao nhiêu?",
+            "options": [
+              "148",
+              "23",
+              "32"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một đối tác gọi đến muốn gặp trưởng phòng, nhưng anh ấy đang đi ăn trưa. Bạn nói:",
+        "options": [
+          "He's not here. Call later.",
+          "I'm sorry, he's at lunch right now. Would you like to leave a message?",
+          "Hold on. Goodbye."
+        ],
+        "answer": 1,
+        "explain_vi": "Xin lỗi, nói lý do ngắn gọn và đề nghị ghi lời nhắn. 'Call later' nghe cộc lốc với đối tác."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Đường truyền kém, bạn nghe không rõ tên người gọi. Bạn nói:",
+        "options": [
+          "Sorry, the line isn't very clear. Could you repeat your name, please?",
+          "What? Say it again.",
+          "Can I take a message?"
+        ],
+        "answer": 0,
+        "explain_vi": "Xin lỗi, giải thích lý do và nhờ nhắc lại bằng 'Could you…, please?'. 'What? Say it again.' rất thiếu lịch sự."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Putting a call through",
+        "role_vi": "Bạn là nhân viên lễ tân nhận cuộc gọi",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Caller",
+              "text": "Hello, could I speak to someone in the sales department?",
+              "vi": "Xin chào, cho tôi nói chuyện với ai đó ở phòng Kinh doanh được không?"
+            },
+            "options": [
+              "Of course. May I ask who's calling?",
+              "Sorry, I'm busy.",
+              "Yes, I work in Accounting."
+            ],
+            "answer": 0,
+            "why_vi": "Trước khi nối máy, lễ tân lịch sự hỏi tên người gọi: 'May I ask who's calling?'."
+          },
+          {
+            "partner": {
+              "speaker": "Caller",
+              "text": "This is Helen Park from Sunrise Foods.",
+              "vi": "Tôi là Helen Park từ công ty Sunrise Foods."
+            },
+            "options": [
+              "Helen who?",
+              "Sunrise Foods isn't here.",
+              "Thank you, Ms. Park. Hold on, please. I'll put you through."
+            ],
+            "answer": 2,
+            "why_vi": "Cảm ơn, gọi tên khách, nhờ chờ máy và nói sẽ nối máy."
+          },
+          {
+            "partner": {
+              "speaker": "Caller",
+              "text": "Hello? Are you still there?",
+              "vi": "A lô? Bạn còn ở đó không?"
+            },
+            "options": [
+              "Yes. Goodbye.",
+              "Yes, sorry to keep you waiting. The sales team is in a meeting. Would you like to leave a message?",
+              "Please call the sales team."
+            ],
+            "answer": 1,
+            "why_vi": "Xin lỗi vì để khách chờ, giải thích tình hình và đề nghị ghi lời nhắn."
+          },
+          {
+            "partner": {
+              "speaker": "Caller",
+              "text": "Yes. Please ask Mr. Brown to call me back. My number is 555-0172.",
+              "vi": "Vâng. Nhờ bạn nhắn ông Brown gọi lại cho tôi. Số của tôi là 555-0172."
+            },
+            "options": [
+              "OK, call back.",
+              "Mr. Brown is the sales manager.",
+              "Could you hold on, please?",
+              "Sure. That's 555-0172. I'll ask him to call you back."
+            ],
+            "answer": 3,
+            "why_vi": "Nhắc lại số điện thoại để kiểm tra và hứa chuyển lời nhắn."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "extension",
+        "answers": [
+          "extension"
+        ],
+        "display": "extension"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I'm sorry, she's in a meeting. Would you like to leave a message?",
+        "vi": "Xin lỗi, chị ấy đang họp. Anh/chị có muốn để lại lời nhắn không?"
+      }
+    ]
+  },
+  {
+    "title": "Nhờ việc & đề nghị giúp đỡ đồng nghiệp",
+    "objectives_vi": "Nhờ đồng nghiệp giúp, hỏi mượn đồ, chủ động đề nghị giúp người khác và nhận lời hoặc từ chối khéo.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "favor",
+        "reading": "/ˈfeɪvər/",
+        "meaning_vi": "việc nhờ vả, sự giúp đỡ",
+        "pos": "danh từ",
+        "example": {
+          "text": "Could you do me a favor?",
+          "vi": "Bạn giúp tôi một việc được không?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "borrow",
+        "reading": "/ˈbɑːroʊ/",
+        "meaning_vi": "mượn (của ai)",
+        "pos": "động từ",
+        "example": {
+          "text": "Can I borrow your charger?",
+          "vi": "Tôi mượn sạc của bạn được không?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "lend",
+        "reading": "/lend/",
+        "meaning_vi": "cho (ai) mượn",
+        "pos": "động từ",
+        "example": {
+          "text": "Could you lend me your laptop for an hour?",
+          "vi": "Bạn cho tôi mượn laptop một tiếng được không?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "give someone a hand",
+        "reading": "/ɡɪv ə ˈhænd/",
+        "meaning_vi": "giúp ai một tay",
+        "pos": "thành ngữ",
+        "example": {
+          "text": "Can you give me a hand with these boxes?",
+          "vi": "Bạn giúp tôi một tay với mấy thùng này được không?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "print out",
+        "reading": "/ˌprɪnt ˈaʊt/",
+        "meaning_vi": "in ra",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Could you print out the sales report for me?",
+          "vi": "Bạn in giúp tôi bản báo cáo doanh số được không?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "No problem.",
+        "reading": "/ˌnoʊ ˈprɑːbləm/",
+        "meaning_vi": "Không vấn đề gì. / Được thôi.",
+        "pos": "cụm từ giao tiếp",
+        "example": {
+          "text": "No problem. I'll do it right now.",
+          "vi": "Được thôi. Tôi làm ngay đây."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "borrow",
+        "reading": "/ˈbɑːroʊ/",
+        "vi": "mượn (âm cuối 'âu', không đọc là 'bô-râu')"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "favor",
+            "right": "việc nhờ vả"
+          },
+          {
+            "left": "borrow",
+            "right": "mượn"
+          },
+          {
+            "left": "lend",
+            "right": "cho mượn"
+          },
+          {
+            "left": "give someone a hand",
+            "right": "giúp một tay"
+          },
+          {
+            "left": "print out",
+            "right": "in ra"
+          },
+          {
+            "left": "No problem.",
+            "right": "Được thôi."
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Could you do me a favor?",
+        "options": [
+          "Tôi giúp bạn nhé?",
+          "Bạn cho tôi mượn cái này nhé?",
+          "Bạn có rảnh không?",
+          "Bạn giúp tôi một việc được không?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "lend",
+        "options": [
+          "lent",
+          "land",
+          "lend"
+        ],
+        "answer": 2,
+        "hint_vi": "lend /lend/ kết thúc bằng /nd/, âm d rung nhẹ; lent /lent/ (quá khứ của lend) kết thúc bằng /t/ bật hơi; land /lænd/ mở miệng rộng hơn, gần 'e-a'."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Can I borrow + đồ vật? / Could you lend me + đồ vật?",
+        "usage_vi": "borrow = mượn của người khác; lend = cho người khác mượn. Người mượn là chủ ngữ của 'borrow'.",
+        "examples": [
+          {
+            "text": "Can I borrow your pen?",
+            "vi": "Tôi mượn bút của bạn được không?"
+          },
+          {
+            "text": "Could you lend me your calculator?",
+            "vi": "Bạn cho tôi mượn máy tính cầm tay được không?"
+          },
+          {
+            "text": "I borrowed this charger from Kevin.",
+            "vi": "Tôi mượn cái sạc này của Kevin."
+          }
+        ],
+        "note_vi": "Vì tiếng Việt chỉ có 'mượn', người Việt hay nói sai 'Can you borrow me your pen?'. Đúng là 'Can I borrow your pen?' hoặc 'Can you lend me your pen?'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Shall I + V? / I'll + V",
+        "usage_vi": "Chủ động đề nghị giúp. Nhận lời: 'That would be great, thanks!' Từ chối: 'Thanks, but I'm fine.'",
+        "examples": [
+          {
+            "text": "Shall I print it out for you?",
+            "vi": "Tôi in nó ra giúp bạn nhé?"
+          },
+          {
+            "text": "I'll carry these boxes for you.",
+            "vi": "Để tôi mang mấy thùng này giúp bạn."
+          },
+          {
+            "text": "Do you want me to call IT?",
+            "vi": "Bạn có muốn tôi gọi bộ phận IT không?"
+          }
+        ],
+        "note_vi": "'I'll' dùng khi quyết định giúp ngay lúc nói; khi nói nên dùng dạng rút gọn 'I'll' cho tự nhiên. 'Shall I…?' hỏi ý người kia trước khi giúp."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Could you",
+        "after": "me your stapler?",
+        "vi": "Bạn cho tôi mượn cái dập ghim được không?",
+        "options": [
+          "borrow",
+          "lend",
+          "give a hand"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "I print it out for you?",
+        "vi": "Tôi in nó ra giúp bạn nhé?",
+        "options": [
+          "Do",
+          "Am",
+          "Shall",
+          "Will"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Bạn giúp tôi một tay được không?",
+        "tokens": [
+          "me",
+          "Could",
+          "hand?",
+          "give",
+          "a",
+          "you"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi mượn sạc của bạn được không?",
+        "tokens": [
+          "borrow",
+          "charger?",
+          "Can",
+          "your",
+          "I"
+        ],
+        "answer": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "A busy afternoon",
+        "lines": [
+          {
+            "speaker": "Megan",
+            "text": "Minh, could you do me a favor?",
+            "vi": "Minh ơi, em giúp chị một việc được không?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "Sure. What do you need?",
+            "vi": "Dạ được ạ. Chị cần gì ạ?"
+          },
+          {
+            "speaker": "Megan",
+            "text": "I have a client meeting at 3, and the printer on my floor isn't working. Could you print out the contracts for me?",
+            "vi": "Chị có cuộc họp với khách lúc 3 giờ mà máy in ở tầng chị bị hỏng. Em in giúp chị mấy bản hợp đồng được không?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "No problem. Shall I bring them to the meeting room?",
+            "vi": "Không vấn đề gì ạ. Em mang chúng đến phòng họp nhé?"
+          },
+          {
+            "speaker": "Megan",
+            "text": "That would be great. Oh, and can I borrow your laptop charger? I left mine at home.",
+            "vi": "Thế thì tốt quá. À, chị mượn sạc laptop của em được không? Chị để quên của chị ở nhà."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Of course. Here you are.",
+            "vi": "Dạ được. Của chị đây."
+          },
+          {
+            "speaker": "Megan",
+            "text": "Thanks, Minh. You're a lifesaver!",
+            "vi": "Cảm ơn Minh. Em đúng là cứu tinh của chị!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao Megan nhờ Minh in hợp đồng?",
+            "options": [
+              "Cô ấy không biết dùng máy in",
+              "Cô ấy đang nghỉ trưa",
+              "Máy in ở tầng của cô ấy bị hỏng"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Megan mượn Minh cái gì?",
+            "options": [
+              "Laptop",
+              "Sạc laptop",
+              "Dập ghim"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một đồng nghiệp đang ôm chồng tài liệu nặng đi về phía phòng họp. Bạn đề nghị giúp:",
+        "options": [
+          "Can you give me a hand?",
+          "Could you lend me your folder?",
+          "Shall I carry some of those for you?"
+        ],
+        "answer": 2,
+        "explain_vi": "'Shall I…?' là cách chủ động đề nghị giúp. 'Can you give me a hand?' là nhờ người khác giúp mình."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp hỏi mượn laptop nhưng bạn đang cần dùng để họp. Bạn từ chối khéo:",
+        "options": [
+          "Sorry, I need it for a meeting now. You can use it after 4, though.",
+          "No. It's my laptop.",
+          "Sure, here you are."
+        ],
+        "answer": 0,
+        "explain_vi": "Từ chối khéo: xin lỗi, nêu lý do và đưa ra phương án khác."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Asking a colleague for help",
+        "role_vi": "Bạn là Linh, đang cần đồng nghiệp xem giúp bài thuyết trình",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Chris",
+              "text": "Hi Linh. You look busy!",
+              "vi": "Chào Linh. Trông em bận quá!"
+            },
+            "options": [
+              "Yes, I'm busy. Goodbye.",
+              "I am! Could you do me a favor, Chris?",
+              "No problem."
+            ],
+            "answer": 1,
+            "why_vi": "Linh đang cần giúp, nên mở lời nhờ bằng 'Could you do me a favor?'."
+          },
+          {
+            "partner": {
+              "speaker": "Chris",
+              "text": "Sure. What is it?",
+              "vi": "Được chứ. Việc gì thế?"
+            },
+            "options": [
+              "Could you check these slides for me? The presentation is at 2.",
+              "Can you lend me your slides?",
+              "Shall I check your slides?"
+            ],
+            "answer": 0,
+            "why_vi": "Nói rõ việc cần nhờ và thời hạn để đồng nghiệp biết mức độ gấp."
+          },
+          {
+            "partner": {
+              "speaker": "Chris",
+              "text": "OK. Do you want me to fix the charts too?",
+              "vi": "Được. Em có muốn anh sửa luôn mấy biểu đồ không?"
+            },
+            "options": [
+              "No problem.",
+              "Shall I fix the charts?",
+              "Yes, please. That would be great."
+            ],
+            "answer": 2,
+            "why_vi": "Chris đề nghị giúp thêm; nhận lời bằng 'Yes, please. That would be great.'"
+          },
+          {
+            "partner": {
+              "speaker": "Chris",
+              "text": "Done! The slides look good now.",
+              "vi": "Xong rồi! Slide trông ổn rồi đấy."
+            },
+            "options": [
+              "You're welcome.",
+              "Thanks so much, Chris. I owe you one!",
+              "Could you do me a favor?"
+            ],
+            "answer": 1,
+            "why_vi": "'I owe you one' nghĩa là 'Tôi nợ bạn một lần', cách cảm ơn thân mật giữa đồng nghiệp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "favor",
+        "answers": [
+          "favor",
+          "favour"
+        ],
+        "display": "favor"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Could you do me a favor and print out this report?",
+        "vi": "Bạn giúp tôi một việc, in bản báo cáo này ra được không?"
+      }
+    ]
+  },
+  {
+    "title": "Đặt lịch họp & phòng họp",
+    "objectives_vi": "Đặt phòng họp, hỏi về thiết bị, mời người tham dự, dời lịch họp và nói về kế hoạch bằng 'be going to'.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "book",
+        "reading": "/bʊk/",
+        "meaning_vi": "đặt (phòng, chỗ)",
+        "pos": "động từ",
+        "example": {
+          "text": "Can you book a meeting room for 10 a.m.?",
+          "vi": "Bạn đặt giúp một phòng họp lúc 10 giờ sáng được không?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "projector",
+        "reading": "/prəˈdʒektər/",
+        "meaning_vi": "máy chiếu",
+        "pos": "danh từ",
+        "example": {
+          "text": "Is there a projector in Room 3?",
+          "vi": "Phòng 3 có máy chiếu không?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "agenda",
+        "reading": "/əˈdʒendə/",
+        "meaning_vi": "chương trình họp, nội dung họp",
+        "pos": "danh từ",
+        "example": {
+          "text": "I'll send you the agenda before the meeting.",
+          "vi": "Tôi sẽ gửi bạn chương trình họp trước buổi họp."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "attend",
+        "reading": "/əˈtend/",
+        "meaning_vi": "tham dự",
+        "pos": "động từ",
+        "example": {
+          "text": "Ten people are going to attend the meeting.",
+          "vi": "Mười người sẽ tham dự cuộc họp."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "reschedule",
+        "reading": "/ˌriːˈskedʒuːl/",
+        "meaning_vi": "dời lịch, đổi lịch",
+        "pos": "động từ",
+        "example": {
+          "text": "Can we reschedule the meeting to Tuesday?",
+          "vi": "Chúng ta dời cuộc họp sang thứ Ba được không?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "invite",
+        "reading": "/ɪnˈvaɪt/",
+        "meaning_vi": "mời",
+        "pos": "động từ",
+        "example": {
+          "text": "Please invite the design team too.",
+          "vi": "Vui lòng mời cả nhóm thiết kế nữa."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "agenda",
+        "reading": "/əˈdʒendə/",
+        "vi": "chương trình họp (đọc 'ơ-GIEN-đơ', không đọc 'a-gien-đa')"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "book",
+            "right": "đặt (phòng)"
+          },
+          {
+            "left": "projector",
+            "right": "máy chiếu"
+          },
+          {
+            "left": "agenda",
+            "right": "chương trình họp"
+          },
+          {
+            "left": "attend",
+            "right": "tham dự"
+          },
+          {
+            "left": "reschedule",
+            "right": "dời lịch"
+          },
+          {
+            "left": "invite",
+            "right": "mời"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Can we reschedule the meeting?",
+        "options": [
+          "Chúng ta hủy cuộc họp nhé?",
+          "Chúng ta dời cuộc họp được không?",
+          "Cuộc họp bắt đầu lúc mấy giờ?",
+          "Ai sẽ tham dự cuộc họp?"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "three",
+        "options": [
+          "tree",
+          "free",
+          "three"
+        ],
+        "answer": 2,
+        "hint_vi": "three /θriː/: đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi; free /friː/: răng trên chạm môi dưới; tree /triː/: đầu lưỡi chạm lợi trên."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "be going to + V",
+        "usage_vi": "Nói về kế hoạch đã quyết định từ trước.",
+        "examples": [
+          {
+            "text": "We're going to meet the client on Friday at 10.",
+            "vi": "Chúng tôi sẽ gặp khách hàng lúc 10 giờ thứ Sáu."
+          },
+          {
+            "text": "Mr. Lee is going to present the new budget.",
+            "vi": "Ông Lee sẽ trình bày ngân sách mới."
+          },
+          {
+            "text": "Are you going to attend the training?",
+            "vi": "Bạn có định dự buổi đào tạo không?"
+          }
+        ],
+        "note_vi": "Đừng quên động từ 'be': 'We're going to meet', không nói 'We going to meet'. Khi nói nhanh người bản xứ đọc là 'gonna', nhưng trong email thì viết 'going to'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "I'd like to book + phòng + for / from … to …",
+        "usage_vi": "Đặt phòng họp và nói khoảng thời gian cần dùng.",
+        "examples": [
+          {
+            "text": "I'd like to book Meeting Room A for Monday morning.",
+            "vi": "Tôi muốn đặt phòng họp A vào sáng thứ Hai."
+          },
+          {
+            "text": "Is Room 3 free from 2 to 4 p.m.?",
+            "vi": "Phòng 3 có trống từ 2 đến 4 giờ chiều không?"
+          },
+          {
+            "text": "We need it for about two hours.",
+            "vi": "Chúng tôi cần dùng khoảng hai tiếng."
+          }
+        ],
+        "note_vi": "'I'd like to' (= I would like to) lịch sự hơn 'I want to'. Dùng 'from … to …' cho khoảng giờ và 'for' cho thời lượng."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "We're",
+        "after": "to meet the new client on Thursday.",
+        "vi": "Chúng tôi sẽ gặp khách hàng mới vào thứ Năm.",
+        "options": [
+          "go",
+          "going",
+          "went"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "I'd like to",
+        "after": "Room 3 for Monday afternoon.",
+        "vi": "Tôi muốn đặt phòng 3 vào chiều thứ Hai.",
+        "options": [
+          "booking",
+          "booked",
+          "books",
+          "book"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi sẽ họp vào sáng thứ Sáu.",
+        "tokens": [
+          "have",
+          "We're",
+          "Friday",
+          "going",
+          "meeting",
+          "morning.",
+          "to",
+          "on",
+          "a"
+        ],
+        "answer": [
+          1,
+          3,
+          6,
+          0,
+          8,
+          4,
+          7,
+          2,
+          5
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Phòng 3 có máy chiếu không?",
+        "tokens": [
+          "in",
+          "there",
+          "3?",
+          "Is",
+          "projector",
+          "Room",
+          "a"
+        ],
+        "answer": [
+          3,
+          1,
+          6,
+          4,
+          0,
+          5,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Booking a room",
+        "lines": [
+          {
+            "speaker": "Linh",
+            "text": "Hi James. I'd like to book a meeting room for Thursday afternoon.",
+            "vi": "Chào anh James. Em muốn đặt một phòng họp vào chiều thứ Năm."
+          },
+          {
+            "speaker": "James",
+            "text": "Sure. How many people are going to attend?",
+            "vi": "Được. Sẽ có bao nhiêu người tham dự?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "About eight. We're going to meet a new client.",
+            "vi": "Khoảng tám người ạ. Bọn em sẽ gặp một khách hàng mới."
+          },
+          {
+            "speaker": "James",
+            "text": "Room 3 is free from 2 to 4. It has a projector and a big screen.",
+            "vi": "Phòng 3 trống từ 2 đến 4 giờ. Phòng có máy chiếu và màn hình lớn."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Perfect. Can I book it from 2 to 3:30?",
+            "vi": "Tuyệt quá. Em đặt từ 2 giờ đến 3 giờ 30 được không?"
+          },
+          {
+            "speaker": "James",
+            "text": "Done. Do you need anything else?",
+            "vi": "Xong rồi. Em còn cần gì nữa không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Yes. Could you order some coffee and water for the meeting?",
+            "vi": "Có ạ. Anh đặt giúp em ít cà phê và nước cho buổi họp được không?"
+          },
+          {
+            "speaker": "James",
+            "text": "No problem. I'll send you a confirmation email.",
+            "vi": "Không vấn đề gì. Anh sẽ gửi em email xác nhận."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Bao nhiêu người sẽ tham dự cuộc họp?",
+            "options": [
+              "Khoảng 4 người",
+              "Khoảng 8 người",
+              "Khoảng 18 người"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Linh đặt phòng 3 trong khoảng thời gian nào?",
+            "options": [
+              "Từ 2 giờ đến 3 giờ 30",
+              "Từ 2 giờ đến 4 giờ",
+              "Từ 3 giờ 30 đến 4 giờ"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Phòng 3 có gì?",
+            "options": [
+              "Cà phê và nước",
+              "Máy in và bảng trắng",
+              "Máy chiếu và màn hình lớn"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn có hẹn khám bệnh vào thứ Hai nên muốn dời cuộc họp với đồng nghiệp sang thứ Ba. Bạn nói:",
+        "options": [
+          "The meeting is on Monday. See you there.",
+          "Sorry, I have a doctor's appointment on Monday. Can we reschedule to Tuesday?",
+          "Can you book a projector for Tuesday?"
+        ],
+        "answer": 1,
+        "explain_vi": "Xin lỗi, nêu lý do ngắn gọn rồi đề nghị dời lịch bằng 'Can we reschedule to…?'."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Planning a team meeting",
+        "role_vi": "Bạn là Linh, trợ lý của quản lý Daniel",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Daniel",
+              "text": "Linh, I'm going to have a meeting with the marketing team next week.",
+              "vi": "Linh, tuần sau anh sẽ họp với nhóm marketing."
+            },
+            "options": [
+              "I'm going to attend.",
+              "Is there a projector?",
+              "OK. Which day is good for you?"
+            ],
+            "answer": 2,
+            "why_vi": "Trợ lý cần hỏi ngày giờ trước khi đặt lịch."
+          },
+          {
+            "partner": {
+              "speaker": "Daniel",
+              "text": "Wednesday morning, if possible. And we need a projector.",
+              "vi": "Sáng thứ Tư nếu được. Và mình cần máy chiếu."
+            },
+            "options": [
+              "Sorry, I'm busy on Wednesday.",
+              "OK. I'll book Room 2. It has a projector.",
+              "Can you book Room 2?"
+            ],
+            "answer": 1,
+            "why_vi": "Trợ lý chủ động đặt phòng có máy chiếu; không nhờ ngược lại quản lý đặt phòng."
+          },
+          {
+            "partner": {
+              "speaker": "Daniel",
+              "text": "Great. Can you send the invitation to everyone?",
+              "vi": "Tốt. Em gửi lời mời cho mọi người nhé?"
+            },
+            "options": [
+              "Sure. Shall I attach the agenda too?",
+              "Yes, I'm going to attend.",
+              "No, I'm not invited."
+            ],
+            "answer": 0,
+            "why_vi": "Nhận việc và đề nghị đính kèm chương trình họp, thể hiện sự chủ động."
+          },
+          {
+            "partner": {
+              "speaker": "Daniel",
+              "text": "Yes, please. Oh, and Ms. Taylor can't come on Wednesday.",
+              "vi": "Ừ, nhờ em. À, chị Taylor không đến được vào thứ Tư."
+            },
+            "options": [
+              "OK, I'll cancel the projector.",
+              "Ms. Taylor is the sales manager.",
+              "Shall I reschedule the meeting to Thursday, then?",
+              "That's OK. Let's not invite her."
+            ],
+            "answer": 2,
+            "why_vi": "Một người quan trọng không đến được thì trợ lý nên đề nghị dời lịch thay vì bỏ qua người đó."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "agenda",
+        "answers": [
+          "agenda"
+        ],
+        "display": "agenda"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I'd like to book a meeting room for Thursday afternoon.",
+        "vi": "Tôi muốn đặt một phòng họp vào chiều thứ Năm."
+      }
+    ]
+  },
+  {
+    "title": "Viết email ngắn thường ngày",
+    "objectives_vi": "Đọc và viết email ngắn trong công việc: mở đầu, nêu mục đích, đính kèm, chuyển tiếp, kết thư; dùng thì quá khứ đơn để nói việc đã làm.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "attachment",
+        "reading": "/əˈtætʃmənt/",
+        "meaning_vi": "tệp đính kèm",
+        "pos": "danh từ",
+        "example": {
+          "text": "Please see the attachment for the price list.",
+          "vi": "Vui lòng xem bảng giá trong tệp đính kèm."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "reply",
+        "reading": "/rɪˈplaɪ/",
+        "meaning_vi": "trả lời (thư, email)",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "Sorry, I didn't reply to your email yesterday.",
+          "vi": "Xin lỗi, hôm qua tôi chưa trả lời email của bạn."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "forward",
+        "reading": "/ˈfɔːrwərd/",
+        "meaning_vi": "chuyển tiếp (email)",
+        "pos": "động từ",
+        "example": {
+          "text": "Could you forward me Kevin's email?",
+          "vi": "Bạn chuyển tiếp cho tôi email của Kevin được không?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "subject line",
+        "reading": "/ˈsʌbdʒɪkt laɪn/",
+        "meaning_vi": "dòng tiêu đề email",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Write a clear subject line, like \"Meeting on Friday\".",
+          "vi": "Hãy viết dòng tiêu đề rõ ràng, ví dụ \"Meeting on Friday\"."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "cc",
+        "reading": "/ˌsiː ˈsiː/",
+        "meaning_vi": "gửi đồng thời cho ai (để họ cùng biết)",
+        "pos": "động từ",
+        "example": {
+          "text": "Please cc me on your email to the client.",
+          "vi": "Khi gửi email cho khách hàng, nhớ cc cho tôi nhé."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "Best regards",
+        "reading": "/ˌbest rɪˈɡɑːrdz/",
+        "meaning_vi": "Trân trọng (câu kết thư)",
+        "pos": "cụm từ",
+        "example": {
+          "text": "Thanks for your help. Best regards, Linh",
+          "vi": "Cảm ơn sự giúp đỡ của anh/chị. Trân trọng, Linh"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "attachment",
+        "reading": "/əˈtætʃmənt/",
+        "vi": "tệp đính kèm (nhấn âm thứ hai: ơ-TÉT-chừn)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "attachment",
+            "right": "tệp đính kèm"
+          },
+          {
+            "left": "reply",
+            "right": "trả lời"
+          },
+          {
+            "left": "forward",
+            "right": "chuyển tiếp"
+          },
+          {
+            "left": "subject line",
+            "right": "dòng tiêu đề"
+          },
+          {
+            "left": "Best regards",
+            "right": "Trân trọng"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "I forwarded the email to you.",
+        "options": [
+          "Tôi đã trả lời email của bạn.",
+          "Tôi sẽ gửi email cho bạn.",
+          "Tôi chưa đọc email của bạn.",
+          "Tôi đã chuyển tiếp email cho bạn."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "sent",
+        "options": [
+          "sand",
+          "send",
+          "sent"
+        ],
+        "answer": 2,
+        "hint_vi": "sent /sent/ (quá khứ của send) kết thúc bằng /t/ bật hơi, không rung; send /send/ kết thúc bằng /d/ rung nhẹ; sand /sænd/ mở miệng rộng hơn."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Quá khứ đơn: V-ed / động từ bất quy tắc (send → sent, get → got)",
+        "usage_vi": "Nói việc đã làm xong ở một thời điểm trong quá khứ (yesterday, this morning, last week).",
+        "examples": [
+          {
+            "text": "I sent the report yesterday.",
+            "vi": "Tôi đã gửi báo cáo hôm qua."
+          },
+          {
+            "text": "Did you get my email? — Yes, I did. I replied this morning.",
+            "vi": "Bạn nhận được email của tôi chưa? — Rồi. Tôi đã trả lời sáng nay."
+          },
+          {
+            "text": "I didn't see the attachment.",
+            "vi": "Tôi không thấy tệp đính kèm."
+          }
+        ],
+        "note_vi": "Câu hỏi và phủ định dùng did / didn't + động từ nguyên mẫu: 'Did you send…?', không nói 'Did you sent…?'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "I'm writing about … / Please find … attached. / Let me know if …",
+        "usage_vi": "Các mẫu câu cố định trong email công việc ngắn.",
+        "examples": [
+          {
+            "text": "Hi Kevin, I'm writing about the meeting on Friday.",
+            "vi": "Chào Kevin, mình viết email về cuộc họp thứ Sáu."
+          },
+          {
+            "text": "Please find the report attached.",
+            "vi": "Vui lòng xem báo cáo được đính kèm."
+          },
+          {
+            "text": "Let me know if you have any questions.",
+            "vi": "Nếu có câu hỏi gì, bạn cứ cho tôi biết nhé."
+          }
+        ],
+        "note_vi": "Email nội bộ thường mở đầu bằng 'Hi + tên' và kết bằng 'Thanks,' hoặc 'Best regards,'. 'Dear + Mr./Ms. + họ' trang trọng hơn, dùng với khách hàng hoặc người chưa quen."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "I",
+        "after": "the file to you yesterday.",
+        "vi": "Hôm qua tôi đã gửi tệp cho bạn.",
+        "options": [
+          "send",
+          "sent",
+          "sending",
+          "sends"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Did you",
+        "after": "my email?",
+        "vi": "Bạn có nhận được email của tôi không?",
+        "options": [
+          "getting",
+          "got",
+          "get"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Vui lòng xem báo cáo được đính kèm.",
+        "tokens": [
+          "report",
+          "Please",
+          "attached.",
+          "the",
+          "find"
+        ],
+        "answer": [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi không nhận được tệp đính kèm.",
+        "tokens": [
+          "attachment.",
+          "get",
+          "I",
+          "the",
+          "didn't"
+        ],
+        "answer": [
+          2,
+          4,
+          1,
+          3,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "The missing file",
+        "lines": [
+          {
+            "speaker": "Kevin",
+            "text": "Hi Linh, did you send the price list to Sunrise Foods?",
+            "vi": "Chào Linh, em gửi bảng giá cho Sunrise Foods chưa?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Yes, I sent it yesterday afternoon.",
+            "vi": "Rồi ạ, em gửi chiều hôm qua."
+          },
+          {
+            "speaker": "Kevin",
+            "text": "Hmm, they called this morning. They didn't get the attachment.",
+            "vi": "Ừm, sáng nay họ gọi điện. Họ không nhận được tệp đính kèm."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Oh no! I forgot to attach it. I'm so sorry.",
+            "vi": "Ôi không! Em quên đính kèm. Em xin lỗi anh."
+          },
+          {
+            "speaker": "Kevin",
+            "text": "Don't worry. Can you send it again and cc me?",
+            "vi": "Không sao. Em gửi lại và cc cho anh nhé?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Sure. I'll forward my first email and add the file.",
+            "vi": "Vâng. Em sẽ chuyển tiếp email đầu tiên và thêm tệp vào."
+          },
+          {
+            "speaker": "Kevin",
+            "text": "Great. And write \"Updated price list\" in the subject line.",
+            "vi": "Tốt. Và em ghi \"Updated price list\" ở dòng tiêu đề nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Linh đã gửi email cho Sunrise Foods khi nào?",
+            "options": [
+              "Sáng nay",
+              "Chiều hôm qua",
+              "Sáng hôm qua"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vấn đề là gì?",
+            "options": [
+              "Khách hàng không đọc email",
+              "Linh gửi nhầm người",
+              "Email thiếu tệp đính kèm"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Kevin nhờ Linh làm gì?",
+            "options": [
+              "Gửi lại và cc cho anh ấy",
+              "Gọi điện cho khách hàng",
+              "Viết email cho quản lý"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn viết email đầu tiên cho một khách hàng mà bạn chưa từng gặp, ông Lewis. Câu mở đầu phù hợp là:",
+        "options": [
+          "Hey there!",
+          "Hi buddy,",
+          "Dear Mr. Lewis,"
+        ],
+        "answer": 2,
+        "explain_vi": "Với khách hàng chưa quen, dùng 'Dear + Mr./Ms. + họ'. 'Hey there' và 'Hi buddy' quá suồng sã."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn trả lời email của đồng nghiệp muộn một ngày. Câu mở đầu phù hợp là:",
+        "options": [
+          "Please find attached.",
+          "Sorry for the late reply.",
+          "Best regards."
+        ],
+        "answer": 1,
+        "explain_vi": "'Sorry for the late reply' là câu xin lỗi trả lời muộn rất phổ biến trong email."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Checking an email",
+        "role_vi": "Bạn là Minh, nhân viên kinh doanh",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Minh, did you reply to the client's email?",
+              "vi": "Minh, em trả lời email của khách chưa?"
+            },
+            "options": [
+              "Yes, I reply tomorrow.",
+              "Yes, I replied this morning and cc'd you.",
+              "Best regards."
+            ],
+            "answer": 1,
+            "why_vi": "Việc đã làm xong dùng quá khứ đơn: 'I replied'. 'I reply tomorrow' sai cả thì lẫn ý."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Hmm, I didn't get it. Can you check?",
+              "vi": "Ừm, chị không nhận được. Em kiểm tra giúp chị nhé?"
+            },
+            "options": [
+              "Sorry, I typed the wrong address. I'll forward it to you now.",
+              "I didn't send it.",
+              "Please find attached."
+            ],
+            "answer": 0,
+            "why_vi": "Xin lỗi, giải thích nguyên nhân và đề nghị chuyển tiếp ngay."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Thanks. Did you attach the new price list?",
+              "vi": "Cảm ơn em. Em có đính kèm bảng giá mới không?"
+            },
+            "options": [
+              "No, I didn't reply.",
+              "Yes, I attach.",
+              "Yes, I did. It's in the attachment."
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời câu hỏi 'Did you…?' bằng 'Yes, I did.' rồi nói thêm thông tin."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "attachment",
+        "answers": [
+          "attachment"
+        ],
+        "display": "attachment"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Please find the report attached, and let me know if you have any questions.",
+        "vi": "Vui lòng xem báo cáo được đính kèm, và nếu có câu hỏi gì thì cứ cho tôi biết."
+      }
+    ]
+  }
+]

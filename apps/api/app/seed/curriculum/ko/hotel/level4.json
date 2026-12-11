@@ -1,0 +1,1894 @@
+[
+ {
+  "title": "Xử lý phàn nàn về phòng",
+  "objectives_vi": "Tiếp nhận và xử lý phàn nàn về tiếng ồn, thiết bị hỏng, mùi và vệ sinh; xin lỗi chân thành, hiểu cách khách kể nguyên nhân bằng -(으)ㄴ/는 바람에, -더라고요 và hứa xử lý ngay.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "소음",
+    "reading": "soeum",
+    "meaning_vi": "tiếng ồn",
+    "pos": "danh từ",
+    "example": {
+     "text": "옆 방 소음 때문에 잠을 못 잤어요.",
+     "reading": "Yeop bang soeum ttaemune jameul mot jasseoyo.",
+     "vi": "Vì tiếng ồn phòng bên nên tôi không ngủ được."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "고장 나다",
+    "reading": "gojang nada",
+    "meaning_vi": "bị hỏng",
+    "pos": "động từ",
+    "example": {
+     "text": "에어컨이 고장 났어요.",
+     "reading": "Eeokeoni gojang nasseoyo.",
+     "vi": "Máy lạnh bị hỏng rồi."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "냄새",
+    "reading": "naemsae",
+    "meaning_vi": "mùi",
+    "pos": "danh từ",
+    "example": {
+     "text": "방에서 담배 냄새가 나요.",
+     "reading": "Bangeseo dambae naemsaega nayo.",
+     "vi": "Trong phòng có mùi thuốc lá."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "얼룩",
+    "reading": "eolluk",
+    "meaning_vi": "vết bẩn",
+    "pos": "danh từ",
+    "example": {
+     "text": "시트에 얼룩이 있어서 교체해 드리겠습니다.",
+     "reading": "Siteue eollugi isseoseo gyochehae deurigetseumnida.",
+     "vi": "Ga giường có vết bẩn nên tôi sẽ thay cho quý khách."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "불편을 끼치다",
+    "reading": "bulpyeoneul kkichida",
+    "meaning_vi": "gây bất tiện",
+    "pos": "cụm động từ",
+    "example": {
+     "text": "불편을 끼쳐 드려서 죄송합니다.",
+     "reading": "Bulpyeoneul kkichyeo deuryeoseo joesonghamnida.",
+     "vi": "Chúng tôi xin lỗi vì đã gây bất tiện cho quý khách."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "조치하다",
+    "reading": "jochihada",
+    "meaning_vi": "xử lý, có biện pháp",
+    "pos": "động từ",
+    "example": {
+     "text": "바로 조치하겠습니다.",
+     "reading": "Baro jochihagetseumnida.",
+     "vi": "Tôi sẽ xử lý ngay."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "불편을 끼쳐",
+    "reading": "bulpyeoneul kkichyeo",
+    "vi": "끼쳐 đọc [끼처]: ㅕ sau ㅊ đọc gần như ㅓ. ㄲ ở đầu là âm căng, siết cổ họng."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "소음",
+      "right": "tiếng ồn"
+     },
+     {
+      "left": "고장 나다",
+      "right": "bị hỏng"
+     },
+     {
+      "left": "냄새",
+      "right": "mùi"
+     },
+     {
+      "left": "얼룩",
+      "right": "vết bẩn"
+     },
+     {
+      "left": "불편을 끼치다",
+      "right": "gây bất tiện"
+     },
+     {
+      "left": "조치하다",
+      "right": "xử lý, có biện pháp"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "소음",
+    "options": [
+     "mùi",
+     "vết bẩn",
+     "xử lý",
+     "tiếng ồn"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "에어컨이 고장 났어요.",
+    "options": [
+     "Máy lạnh bị hỏng rồi.",
+     "Máy lạnh quá lạnh.",
+     "Máy lạnh có mùi lạ.",
+     "Tôi tắt máy lạnh rồi."
+    ],
+    "answer": 0
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "포",
+    "options": [
+     "보",
+     "뽀",
+     "포"
+    ],
+    "answer": 2,
+    "hint_vi": "ㅍ bật hơi mạnh (đặt tay trước miệng sẽ thấy luồng hơi). ㅃ căng, không hơi. ㅂ thường nằm giữa, nhẹ."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄴ/는 바람에",
+    "reading": "-(eu)n/neun barame",
+    "usage_vi": "Vì ... (một sự việc bất ngờ) nên dẫn đến kết quả xấu. Thường dùng với động từ. Quá khứ dùng -(으)ㄴ 바람에, hiện tại -는 바람에.",
+    "examples": [
+     {
+      "text": "옆 방에서 파티를 하는 바람에 잠을 못 잤어요.",
+      "reading": "Yeop bangeseo patireul haneun barame jameul mot jasseoyo.",
+      "vi": "Vì phòng bên mở tiệc nên tôi không ngủ được."
+     },
+     {
+      "text": "에어컨이 고장 나는 바람에 밤새 더웠어요.",
+      "reading": "Eeokeoni gojang naneun barame bamsae deowosseoyo.",
+      "vi": "Máy lạnh bị hỏng nên cả đêm nóng."
+     },
+     {
+      "text": "점검이 늦어진 바람에 불편을 끼쳐 드렸습니다.",
+      "reading": "Jeomgeomi neujeojin barame bulpyeoneul kkichyeo deuryeotseumnida.",
+      "vi": "Vì việc kiểm tra bị chậm nên chúng tôi đã gây bất tiện cho quý khách."
+     }
+    ],
+    "note_vi": "Chỉ dùng cho kết quả tiêu cực hoặc không mong muốn. Vế sau không đi với mệnh lệnh hay rủ rê. Khác với -(으)니까 (cấp 3) là có thể nêu lý do tích cực."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-더라고요",
+    "reading": "-deoragoyo",
+    "usage_vi": "Kể lại điều bản thân đã trực tiếp thấy, nghe, cảm nhận (và người nghe chưa biết). Khách hay dùng khi phàn nàn. Nhân viên cần nhận ra mẫu này.",
+    "examples": [
+     {
+      "text": "방에 들어가 보니까 에어컨이 안 되더라고요.",
+      "reading": "Bange deureoga bonikka eeokeoni an doedeoragoyo.",
+      "vi": "Vào phòng xem thì thấy máy lạnh không chạy."
+     },
+     {
+      "text": "밤에 옆 방 소리가 크게 들리더라고요.",
+      "reading": "Bame yeop bang soriga keuge deullideoragoyo.",
+      "vi": "Ban đêm tôi nghe tiếng phòng bên rất to."
+     },
+     {
+      "text": "욕실에서 냄새가 나더라고요.",
+      "reading": "Yoksireseo naemsaega nadeoragoyo.",
+      "vi": "Tôi thấy trong phòng tắm có mùi."
+     }
+    ],
+    "note_vi": "-더라고요 diễn tả trải nghiệm vừa mới thấy. Nếu nghe thấy khách nói câu này, đáp lại bằng 그러셨군요, 정말 죄송합니다. Không dùng để nói về hành động có chủ ý của chính mình."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "옆 방에서 파티를 하",
+    "after": " 바람에 잠을 못 잤어요.",
+    "vi": "Vì phòng bên mở tiệc nên tôi không ngủ được.",
+    "options": [
+     "은",
+     "을",
+     "는"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "방에 들어가 보니까 에어컨이 안 되",
+    "after": "라고요.",
+    "vi": "Vào phòng xem thì thấy máy lạnh không chạy.",
+    "options": [
+     "는",
+     "더",
+     "았"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Vì máy lạnh bị hỏng nên đêm qua tôi không ngủ được.",
+    "tokens": [
+     "잠을",
+     "못",
+     "잤어요.",
+     "에어컨이",
+     "고장",
+     "나는",
+     "바람에"
+    ],
+    "answer": [
+     3,
+     4,
+     5,
+     6,
+     0,
+     1,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Xin lỗi vì đã gây bất tiện cho quý khách.",
+    "tokens": [
+     "끼쳐",
+     "불편을",
+     "드려서",
+     "죄송합니다."
+    ],
+    "answer": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Khách phàn nàn về tiếng ồn và máy lạnh",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "저기요, 팔백십이호인데요. 어젯밤에 한숨도 못 잤어요.",
+      "reading": "Jeogiyo, palbaeksibihoindeyo. Eojetbame hansumdo mot jasseoyo.",
+      "vi": "Xin lỗi, phòng 812 đây. Tối qua tôi không chợp mắt được chút nào."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "정말 죄송합니다, 손님. 무슨 일이 있으셨습니까?",
+      "reading": "Jeongmal joesonghamnida, sonnim. Museun iri isseusyeotseumnikka?",
+      "vi": "Thật sự xin lỗi quý khách. Có chuyện gì đã xảy ra ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "옆 방에서 밤늦게까지 파티를 하는 바람에 소음이 너무 심했어요.",
+      "reading": "Yeop bangeseo bamneutgekkaji patireul haneun barame soeumi neomu simhaesseoyo.",
+      "vi": "Phòng bên mở tiệc đến khuya nên tiếng ồn quá lớn."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "불편을 끼쳐 드려서 정말 죄송합니다. 바로 확인하고 조치하겠습니다.",
+      "reading": "Bulpyeoneul kkichyeo deuryeoseo jeongmal joesonghamnida. Baro hwaginhago jochihagetseumnida.",
+      "vi": "Chúng tôi thành thật xin lỗi vì đã gây bất tiện. Tôi sẽ kiểm tra và xử lý ngay."
+     },
+     {
+      "speaker": "Khách",
+      "text": "그리고 에어컨도 고장 나 있더라고요. 방이 너무 더웠어요.",
+      "reading": "Geurigo eeokeondo gojang na itdeoragoyo. Bangi neomu deowosseoyo.",
+      "vi": "Còn nữa, máy lạnh cũng hỏng. Phòng nóng quá."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "에어컨은 지금 바로 수리 직원을 보내 드리겠습니다.",
+      "reading": "Eeokeoneun jigeum baro suri jigwoneul bonae deurigetseumnida.",
+      "vi": "Về máy lạnh, tôi sẽ cử nhân viên sửa chữa đến ngay bây giờ."
+     },
+     {
+      "speaker": "Khách",
+      "text": "수리하는 동안 방에서 기다려야 해요?",
+      "reading": "Surihaneun dongan bangeseo gidaryeoya haeyo?",
+      "vi": "Trong lúc sửa, tôi phải chờ trong phòng à?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "아니요, 수리하는 동안 로비에서 음료를 드시면서 쉬세요.",
+      "reading": "Aniyo, surihaneun dongan robieseo eumnyoreul deusimyeonseo swiseyo.",
+      "vi": "Không ạ, trong lúc sửa xin quý khách nghỉ ở sảnh và dùng đồ uống."
+     },
+     {
+      "speaker": "Khách",
+      "text": "알겠어요. 빨리 해 주세요.",
+      "reading": "Algesseoyo. Ppalli hae juseyo.",
+      "vi": "Tôi hiểu rồi. Làm nhanh giúp tôi."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 십오 분 안에 끝내겠습니다. 다시 한번 사과드립니다.",
+      "reading": "Ne, sibo bun ane kkeunnaegetseumnida. Dasi hanbeon sagwadeurimnida.",
+      "vi": "Vâng, chúng tôi sẽ xong trong mười lăm phút. Một lần nữa xin lỗi quý khách."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Vì sao khách không ngủ được?",
+      "options": [
+       "Máy lạnh quá lạnh",
+       "Bị mất điện",
+       "Giường không thoải mái",
+       "Phòng bên mở tiệc ồn ào"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Thiết bị nào bị hỏng?",
+      "options": [
+       "Máy lạnh",
+       "Tủ lạnh",
+       "Vòi sen",
+       "Tivi"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Trong lúc sửa chữa, nhân viên đề nghị gì?",
+      "options": [
+       "Chuyển sang khách sạn khác",
+       "Ở lại chờ trong phòng",
+       "Được miễn phí tiền phòng",
+       "Nghỉ ở sảnh và dùng đồ uống"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách phàn nàn phòng bên quá ồn. Bạn đáp:",
+    "options": [
+     "그 방은 조용한 편인데요.",
+     "불편을 끼쳐 드려서 죄송합니다. 바로 조치하겠습니다.",
+     "소음은 저희 책임이 아닙니다."
+    ],
+    "answer": 1,
+    "explain_vi": "Phải xin lỗi trước và hứa xử lý ngay. Hai câu kia phản bác hoặc chối trách nhiệm, làm khách bực hơn."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Tiếp nhận phàn nàn ở quầy",
+    "role_vi": "Bạn là lễ tân đang nghe khách phàn nàn",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "방이 너무 지저분해요! 시트에 얼룩도 있고요.",
+       "reading": "Bangi neomu jijeobunhaeyo! Siteue eollukdo itgoyo.",
+       "vi": "Phòng bẩn quá! Ga giường còn có vết bẩn nữa."
+      },
+      "options": [
+       "정말 죄송합니다. 바로 시트를 교체해 드리겠습니다.",
+       "어제는 깨끗했는데요.",
+       "시트는 원래 그래요."
+      ],
+      "answer": 0,
+      "why_vi": "Xin lỗi và đưa giải pháp cụ thể (thay ga). Hai câu kia đổ lỗi hoặc coi thường khách."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "그리고 욕실에서 냄새가 나더라고요.",
+       "reading": "Geurigo yoksireseo naemsaega nadeoragoyo.",
+       "vi": "Và trong phòng tắm có mùi nữa."
+      },
+      "options": [
+       "냄새는 괜찮을 것 같은데요.",
+       "확인해 보겠습니다. 불편을 끼쳐 드려서 죄송합니다.",
+       "다른 손님은 아무 말도 안 했어요."
+      ],
+      "answer": 1,
+      "why_vi": "Ghi nhận và hứa kiểm tra. Hai câu kia phủ nhận lời khách."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "솔직히 기분이 좋지 않네요.",
+       "reading": "Soljiki gibuni jochi anneyo.",
+       "vi": "Thành thật mà nói tôi không vui chút nào."
+      },
+      "options": [
+       "그럼 다른 호텔로 가세요.",
+       "저한테 화내지 마세요.",
+       "불편하셨죠? 말씀해 주셔서 감사합니다. 즉시 조치하겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Đồng cảm với khách, cảm ơn vì góp ý và hứa xử lý ngay."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "얼마나 걸려요?",
+       "reading": "Eolmana geollyeoyo?",
+       "vi": "Mất bao lâu ạ?"
+      },
+      "options": [
+       "삼십 분 안에 새 방을 준비해 드리겠습니다.",
+       "글쎄요, 잘 모르겠어요.",
+       "한 시간 이상 걸릴 수도 있어요."
+      ],
+      "answer": 0,
+      "why_vi": "Cho khách một mốc thời gian cụ thể để họ yên tâm."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "소음",
+    "answers": [
+     "소음",
+     "soeum"
+    ],
+    "display": "소음 (soeum)",
+    "hint_vi": "tiếng ồn"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "불편을 끼쳐 드려서 정말 죄송합니다.",
+    "reading": "Bulpyeoneul kkichyeo deuryeoseo jeongmal joesonghamnida.",
+    "vi": "Chúng tôi thành thật xin lỗi vì đã gây bất tiện cho quý khách."
+   }
+  ]
+ },
+ {
+  "title": "Overbooking & đổi phòng",
+  "objectives_vi": "Giải thích khi khách sạn hết phòng do overbooking: xin lỗi, đề xuất phòng ở khách sạn lân cận, nâng hạng và đền bù, dùng -(으)ㄹ 수밖에 없다 và -(으)ㄴ/는 대신(에).",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "만실",
+    "reading": "mansil",
+    "meaning_vi": "hết phòng",
+    "pos": "danh từ",
+    "example": {
+     "text": "오늘은 객실이 만실입니다.",
+     "reading": "Oneureun gaeksiri mansirimnida.",
+     "vi": "Hôm nay các phòng đã hết."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "오버부킹",
+    "reading": "obeobuking",
+    "meaning_vi": "đặt quá số phòng (overbooking)",
+    "pos": "danh từ",
+    "example": {
+     "text": "오버부킹 때문에 객실을 준비해 드리지 못했습니다.",
+     "reading": "Obeobuking ttaemune gaeksireul junbihae deuriji motaetseumnida.",
+     "vi": "Vì overbooking nên chúng tôi không chuẩn bị được phòng cho quý khách."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "업그레이드",
+    "reading": "eopgeureideu",
+    "meaning_vi": "nâng hạng",
+    "pos": "danh từ",
+    "example": {
+     "text": "더 높은 등급으로 업그레이드해 드리겠습니다.",
+     "reading": "Deo nopeun deunggeubeuro eopgeureideuhae deurigetseumnida.",
+     "vi": "Chúng tôi xin nâng cấp lên hạng cao hơn cho quý khách."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "인근",
+    "reading": "ingeun",
+    "meaning_vi": "lân cận, gần đó",
+    "pos": "danh từ",
+    "example": {
+     "text": "인근 호텔에 객실을 준비해 놓았습니다.",
+     "reading": "Ingeun hotere gaeksireul junbihae noatseumnida.",
+     "vi": "Chúng tôi đã chuẩn bị sẵn phòng ở khách sạn lân cận."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "보상",
+    "reading": "bosang",
+    "meaning_vi": "bồi thường, đền bù",
+    "pos": "danh từ",
+    "example": {
+     "text": "불편에 대한 보상으로 조식을 무료로 드리겠습니다.",
+     "reading": "Bulpyeone daehan bosangeuro josigeul muryoro deurigetseumnida.",
+     "vi": "Để đền bù cho sự bất tiện, chúng tôi xin tặng bữa sáng miễn phí."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "양해",
+    "reading": "yanghae",
+    "meaning_vi": "sự thông cảm",
+    "pos": "danh từ",
+    "example": {
+     "text": "양해를 부탁드립니다.",
+     "reading": "Yanghaereul butakdeurimnida.",
+     "vi": "Xin quý khách thông cảm."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "업그레이드",
+    "reading": "eopgeureideu",
+    "vi": "업그레이드 đọc [업끄레이드]: ㅂ cuối khép môi không bật hơi, ㄱ sau đó đọc căng; ㅡ ngắn."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "만실",
+      "right": "hết phòng"
+     },
+     {
+      "left": "오버부킹",
+      "right": "đặt quá số phòng (overbooking)"
+     },
+     {
+      "left": "업그레이드",
+      "right": "nâng hạng"
+     },
+     {
+      "left": "인근",
+      "right": "lân cận, gần đó"
+     },
+     {
+      "left": "보상",
+      "right": "bồi thường, đền bù"
+     },
+     {
+      "left": "양해",
+      "right": "sự thông cảm"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "만실",
+    "options": [
+     "nâng hạng",
+     "đền bù",
+     "hết phòng",
+     "thông cảm"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "오버부킹 때문에 객실이 부족합니다.",
+    "options": [
+     "Vì overbooking nên phòng bị thiếu.",
+     "Vì có đoàn khách nên phòng bị thiếu.",
+     "Chúng tôi xin tặng bữa sáng miễn phí.",
+     "Khách sạn lân cận còn phòng."
+    ],
+    "answer": 0
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "뜨",
+    "options": [
+     "드",
+     "뜨",
+     "트"
+    ],
+    "answer": 1,
+    "hint_vi": "ㄸ căng: siết cổ họng, không có hơi. ㅌ bật hơi. ㄷ thường nhẹ. Hãy nghe độ căng của âm đầu."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄹ 수밖에 없다",
+    "reading": "-(eu)l subakke eopda",
+    "usage_vi": "Chỉ còn cách, đành phải. Dùng để giải thích lý do bất khả kháng khi xin lỗi hoặc báo tin không tốt.",
+    "examples": [
+     {
+      "text": "오늘은 만실이라서 다른 호텔로 안내해 드릴 수밖에 없습니다.",
+      "reading": "Oneureun mansiriraseo dareun hotello annaehae deuril subakke eopseumnida.",
+      "vi": "Hôm nay hết phòng nên chúng tôi đành phải giới thiệu khách sạn khác."
+     },
+     {
+      "text": "예약이 겹쳐서 객실을 바꿔 드릴 수밖에 없었습니다.",
+      "reading": "Yeyagi gyeopchyeoseo gaeksireul bakkwo deuril subakke eopseotseumnida.",
+      "vi": "Vì trùng đặt phòng nên chúng tôi đành phải đổi phòng cho quý khách."
+     },
+     {
+      "text": "성수기라서 요금이 오를 수밖에 없습니다.",
+      "reading": "Seongsugiraseo yogeumi oreul subakke eopseumnida.",
+      "vi": "Vì là mùa cao điểm nên giá đành phải tăng."
+     }
+    ],
+    "note_vi": "Đi với động từ, nghĩa là 'không có lựa chọn khác'. Đừng lạm dụng vì nghe như đổ lỗi hoàn cảnh; luôn kèm lời xin lỗi và phương án thay thế."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄴ/는 대신(에)",
+    "reading": "-(eu)n/neun daesin(e)",
+    "usage_vi": "Thay vào đó, đổi lại. Dùng để đưa phương án bù đắp. Động từ hiện tại + -는 대신, tính từ + -(으)ㄴ 대신.",
+    "examples": [
+     {
+      "text": "객실을 바꿔 드리는 대신 조식을 무료로 드리겠습니다.",
+      "reading": "Gaeksireul bakkwo deurineun daesin josigeul muryoro deurigetseumnida.",
+      "vi": "Đổi lại việc phải đổi phòng, chúng tôi xin tặng bữa sáng miễn phí."
+     },
+     {
+      "text": "전망은 별로인 대신 방이 더 넓습니다.",
+      "reading": "Jeonmangeun byeolloin daesin bangi deo neolseumnida.",
+      "vi": "Cảnh nhìn không đẹp lắm nhưng đổi lại phòng rộng hơn."
+     },
+     {
+      "text": "오늘 다른 호텔에서 묵으시는 대신 내일은 업그레이드해 드리겠습니다.",
+      "reading": "Oneul dareun hotereseo mugeusineun daesin naeireun eopgeureideuhae deurigetseumnida.",
+      "vi": "Đêm nay quý khách ở khách sạn khác, đổi lại ngày mai chúng tôi sẽ nâng hạng phòng."
+     }
+    ],
+    "note_vi": "Cẩn thận phân biệt với 대신 là danh từ (thay cho): 제 대신 (thay tôi). Khi đền bù, -는 대신 giúp nối thiệt hại với phần bù đắp một cách tự nhiên."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "오늘은 만실이라서 다른 호텔로 안내해 드릴 ",
+    "after": " 없습니다.",
+    "vi": "Hôm nay hết phòng nên chúng tôi đành phải giới thiệu khách sạn khác.",
+    "options": [
+     "수도",
+     "수밖에",
+     "것이"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "객실을 바꿔 드리는 ",
+    "after": " 조식을 무료로 드리겠습니다.",
+    "vi": "Đổi lại việc phải đổi phòng, chúng tôi xin tặng bữa sáng miễn phí.",
+    "options": [
+     "때문에",
+     "전에",
+     "대신"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Vì hết phòng nên chúng tôi đành phải giới thiệu khách sạn khác.",
+    "tokens": [
+     "드릴",
+     "없습니다.",
+     "다른",
+     "수밖에",
+     "호텔로",
+     "안내해",
+     "만실이라서"
+    ],
+    "answer": [
+     6,
+     2,
+     4,
+     5,
+     0,
+     3,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Đổi lại, chúng tôi xin tặng bữa sáng miễn phí.",
+    "tokens": [
+     "드리겠습니다.",
+     "무료로",
+     "대신",
+     "조식을"
+    ],
+    "answer": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Xin lỗi khách vì overbooking",
+    "lines": [
+     {
+      "speaker": "Nhân viên",
+      "text": "어서 오십시오, 손님. 예약 확인해 드리겠습니다. 성함이 어떻게 되십니까?",
+      "reading": "Eoseo osipsio, sonnim. Yeyak hwaginhae deurigetseumnida. Seonghami eotteoke doesimnikka?",
+      "vi": "Kính chào quý khách. Tôi xin kiểm tra đặt phòng. Quý danh là gì ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "김지훈입니다. 오늘부터 이 박 예약했어요.",
+      "reading": "Gimjihunimnida. Oneulbuteo i bak yeyakaesseoyo.",
+      "vi": "Tôi là Kim Ji-hun. Tôi đã đặt hai đêm từ hôm nay."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 김지훈 님. 정말 죄송합니다. 오늘 오버부킹이 발생해서 객실이 만실입니다.",
+      "reading": "Ne, gimjihun nim. Jeongmal joesonghamnida. Oneul obeobukingi balsaenghaeseo gaeksiri mansirimnida.",
+      "vi": "Vâng, quý khách Kim Ji-hun. Thật sự xin lỗi. Hôm nay xảy ra overbooking nên các phòng đã hết."
+     },
+     {
+      "speaker": "Khách",
+      "text": "뭐라고요? 예약했는데 방이 없다니요?",
+      "reading": "Mworagoyo? Yeyakaenneunde bangi eopdaniyo?",
+      "vi": "Sao cơ? Tôi đã đặt rồi mà lại không có phòng?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "불편을 끼쳐 드려 진심으로 사과드립니다. 인근 호텔에 같은 등급의 객실을 준비해 놓았습니다.",
+      "reading": "Bulpyeoneul kkichyeo deuryeo jinsimeuro sagwadeurimnida. Ingeun hotere gateun deunggeubui gaeksireul junbihae noatseumnida.",
+      "vi": "Chúng tôi thành thật xin lỗi vì đã gây bất tiện. Chúng tôi đã chuẩn bị sẵn phòng cùng hạng ở khách sạn lân cận."
+     },
+     {
+      "speaker": "Khách",
+      "text": "저는 이 호텔에 묵으려고 왔는데요.",
+      "reading": "Jeoneun i hotere mugeuryeogo wanneundeyo.",
+      "vi": "Tôi đến là để ở khách sạn này mà."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "내일부터는 더 높은 등급의 객실로 업그레이드해 드리겠습니다. 오늘 하루는 다른 호텔로 가실 수밖에 없는 점 양해 부탁드립니다.",
+      "reading": "Naeilbuteoneun deo nopeun deunggeubui gaeksillo eopgeureideuhae deurigetseumnida. Oneul haruneun dareun hotello gasil subakke eomneun jeom yanghae butakdeurimnida.",
+      "vi": "Từ ngày mai chúng tôi sẽ nâng cấp lên phòng hạng cao hơn. Đêm nay quý khách đành phải sang khách sạn khác, mong quý khách thông cảm."
+     },
+     {
+      "speaker": "Khách",
+      "text": "교통편은 어떻게 하죠?",
+      "reading": "Gyotongpyeoneun eotteoke hajyo?",
+      "vi": "Còn phương tiện đi lại thì sao?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "택시는 저희가 불러 드리고 비용도 부담하겠습니다. 보상으로 조식도 무료로 드리겠습니다.",
+      "reading": "Taeksineun jeohuiga bulleo deurigo biyongdo budamhagetseumnida. Bosangeuro josikdo muryoro deurigetseumnida.",
+      "vi": "Chúng tôi sẽ gọi taxi và chịu chi phí. Để đền bù, chúng tôi cũng xin tặng bữa sáng miễn phí."
+     },
+     {
+      "speaker": "Khách",
+      "text": "알겠어요. 그럼 그렇게 해 주세요.",
+      "reading": "Algesseoyo. Geureom geureoke hae juseyo.",
+      "vi": "Tôi hiểu rồi. Vậy cứ làm như thế."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Vì sao khách không có phòng?",
+      "options": [
+       "Phòng đang sửa chữa",
+       "Overbooking nên khách sạn hết phòng",
+       "Khách đến quá sớm",
+       "Khách chưa thanh toán"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Khách sạn đã chuẩn bị gì cho đêm nay?",
+      "options": [
+       "Phòng ở sảnh",
+       "Phòng cao cấp tại khách sạn này",
+       "Phòng cùng hạng ở khách sạn lân cận",
+       "Hoàn tiền toàn bộ"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Đêm mai khách được gì?",
+      "options": [
+       "Miễn phí tiền phòng",
+       "Nâng hạng phòng",
+       "Giảm giá nửa tiền",
+       "Không có gì"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách ngạc nhiên vì không có phòng dù đã đặt. Bạn nói:",
+    "options": [
+     "진심으로 사과드립니다. 인근 호텔에 같은 등급의 객실을 준비해 놓았습니다.",
+     "오버부킹은 흔한 일입니다.",
+     "예약 시스템 문제이니 저는 모릅니다."
+    ],
+    "answer": 0,
+    "explain_vi": "Xin lỗi chân thành và đưa ngay phương án thay thế. Hai câu kia coi nhẹ vấn đề hoặc chối trách nhiệm."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Xử lý khách bị hết phòng",
+    "role_vi": "Bạn là lễ tân đang xử lý trường hợp overbooking",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "예약했는데 방이 없다니 말이 됩니까?",
+       "reading": "Yeyakaenneunde bangi eopdani mari doemnikka?",
+       "vi": "Đã đặt mà không có phòng, thế mà nghe được sao?"
+      },
+      "options": [
+       "예약은 보장하지 않습니다.",
+       "정말 죄송합니다. 오늘 객실이 만실이라 불편을 끼쳐 드렸습니다.",
+       "저도 어쩔 수 없어요."
+      ],
+      "answer": 1,
+      "why_vi": "Xin lỗi trước và nhận trách nhiệm. Hai câu kia thiếu thiện chí."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "그럼 저는 어디서 자라는 겁니까?",
+       "reading": "Geureom jeoneun eodiseo jaraneun geomnikka?",
+       "vi": "Vậy tôi biết ngủ ở đâu?"
+      },
+      "options": [
+       "로비에서 주무셔도 됩니다.",
+       "다른 호텔을 직접 찾으셔야 합니다.",
+       "인근 호텔에 같은 등급의 객실을 준비해 놓았습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Đưa ra phương án thay thế đã chuẩn bị sẵn."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "택시는요? 짐도 많은데요.",
+       "reading": "Taeksineunyo? Jimdo maneundeyo.",
+       "vi": "Còn taxi thì sao? Tôi còn nhiều hành lý nữa."
+      },
+      "options": [
+       "택시비는 손님이 내셔야 합니다.",
+       "택시는 저희가 불러 드리고 비용도 부담하겠습니다.",
+       "짐은 저희가 가져다 드릴 수 없습니다."
+      ],
+      "answer": 1,
+      "why_vi": "Chịu chi phí di chuyển cho khách là đền bù hợp lý."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "알겠어요. 보상은 있나요?",
+       "reading": "Algesseoyo. Bosangeun innayo?",
+       "vi": "Tôi hiểu rồi. Có đền bù không?"
+      },
+      "options": [
+       "보상은 따로 없습니다.",
+       "다음에 오시면 생각해 보겠습니다.",
+       "네, 오늘은 다른 호텔에 가시는 대신 조식을 무료로 드리고 내일은 객실을 업그레이드해 드리겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Đưa ra đền bù cụ thể, dùng -는 대신 để nối hai phần."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "만실",
+    "answers": [
+     "만실",
+     "mansil"
+    ],
+    "display": "만실 (mansil)",
+    "hint_vi": "hết phòng"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "오버부킹 때문에 불편을 끼쳐 드려 진심으로 사과드립니다.",
+    "reading": "Obeobuking ttaemune bulpyeoneul kkichyeo deuryeo jinsimeuro sagwadeurimnida.",
+    "vi": "Chúng tôi thành thật xin lỗi vì đã gây bất tiện do overbooking."
+   }
+  ]
+ },
+ {
+  "title": "Khách gặp sự cố: mất đồ, ốm, khẩn cấp",
+  "objectives_vi": "Xử lý khi khách mất đồ, bị ốm hoặc gặp tình huống khẩn cấp: hỏi thông tin, gọi cấp cứu, báo cảnh sát; dùng -다고 하다 để chuyển lời và -자마자 để hứa xử lý nhanh.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "분실물",
+    "reading": "bunsilmul",
+    "meaning_vi": "đồ thất lạc",
+    "pos": "danh từ",
+    "example": {
+     "text": "분실물은 프런트에 보관하고 있습니다.",
+     "reading": "Bunsilmureun peureonteue bogwanhago itseumnida.",
+     "vi": "Đồ thất lạc được giữ ở quầy lễ tân."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "도난",
+    "reading": "donan",
+    "meaning_vi": "trộm cắp, bị mất cắp",
+    "pos": "danh từ",
+    "example": {
+     "text": "도난이 의심되면 경찰에 신고하셔야 합니다.",
+     "reading": "Donani uisimdoemyeon gyeongchare singohasyeoya hamnida.",
+     "vi": "Nếu nghi bị trộm thì phải báo cảnh sát."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "응급",
+    "reading": "eunggeup",
+    "meaning_vi": "khẩn cấp, cấp cứu",
+    "pos": "danh từ",
+    "example": {
+     "text": "응급 상황이니 바로 구급차를 부르겠습니다.",
+     "reading": "Eunggeup sanghwangini baro gugeupchareul bureugetseumnida.",
+     "vi": "Đây là tình huống khẩn cấp nên tôi sẽ gọi xe cứu thương ngay."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "구급차",
+    "reading": "gugeupcha",
+    "meaning_vi": "xe cứu thương",
+    "pos": "danh từ",
+    "example": {
+     "text": "구급차가 오 분 안에 도착합니다.",
+     "reading": "Gugeupchaga o bun ane dochakamnida.",
+     "vi": "Xe cứu thương sẽ đến trong năm phút."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "신고하다",
+    "reading": "singohada",
+    "meaning_vi": "trình báo, báo cáo",
+    "pos": "động từ",
+    "example": {
+     "text": "경찰에 신고해 드리겠습니다.",
+     "reading": "Gyeongchare singohae deurigetseumnida.",
+     "vi": "Tôi sẽ báo cảnh sát giúp quý khách."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "진료",
+    "reading": "jillyo",
+    "meaning_vi": "khám bệnh",
+    "pos": "danh từ",
+    "example": {
+     "text": "가까운 병원에서 진료를 받으실 수 있습니다.",
+     "reading": "Gakkaun byeongwoneseo jillyoreul badeusil su itseumnida.",
+     "vi": "Quý khách có thể được khám ở bệnh viện gần đây."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "응급",
+    "reading": "eunggeup",
+    "vi": "응급 [응급]: ㅇ đầu, ㅂ cuối khép môi không bật hơi. Đọc nối liền 'eung-geup'."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "분실물",
+      "right": "đồ thất lạc"
+     },
+     {
+      "left": "도난",
+      "right": "trộm cắp, bị mất cắp"
+     },
+     {
+      "left": "응급",
+      "right": "khẩn cấp, cấp cứu"
+     },
+     {
+      "left": "구급차",
+      "right": "xe cứu thương"
+     },
+     {
+      "left": "신고하다",
+      "right": "trình báo, báo cáo"
+     },
+     {
+      "left": "진료",
+      "right": "khám bệnh"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "분실물",
+    "options": [
+     "đồ thất lạc",
+     "xe cứu thương",
+     "khám bệnh",
+     "trộm cắp"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "구급차를 부르겠습니다.",
+    "options": [
+     "Tôi sẽ báo cảnh sát.",
+     "Tôi sẽ gọi bác sĩ khám.",
+     "Xe cứu thương đã đến.",
+     "Tôi sẽ gọi xe cứu thương."
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "베",
+    "options": [
+     "배",
+     "베",
+     "바"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅐ miệng mở rộng hơn một chút, ㅔ miệng hẹp hơn, ㅏ mở to. Hai âm ㅐ/ㅔ trong tiếng Hàn hiện đại rất gần nhau, hãy nghe thêm ngữ cảnh."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-다고 하다 (câu gián tiếp)",
+    "reading": "-dago hada",
+    "usage_vi": "Chuyển lời người khác: ... nói rằng ... Động từ -ㄴ/는다고 하다, tính từ -다고 하다, danh từ -(이)라고 하다. Quá khứ: -았/었다고 하다.",
+    "examples": [
+     {
+      "text": "손님께서 지갑을 잃어버리셨다고 합니다.",
+      "reading": "Sonnimkkeseo jigabeul ileobeorisyeotdago hamnida.",
+      "vi": "Quý khách nói rằng đã làm mất ví."
+     },
+     {
+      "text": "의사가 괜찮다고 합니다.",
+      "reading": "Uisaga gwaenchantago hamnida.",
+      "vi": "Bác sĩ nói là không sao."
+     },
+     {
+      "text": "경찰이 곧 도착한다고 합니다.",
+      "reading": "Gyeongchari got dochakandago hamnida.",
+      "vi": "Cảnh sát nói sẽ đến ngay."
+     }
+    ],
+    "note_vi": "Khi báo cáo cho quản lý hoặc đồng nghiệp, dùng -다고 합니다. Với người trên và khách, giữ kính ngữ trong phần trích: 잃어버리셨다고 합니다. Văn nói thường rút gọn thành -대요."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-자마자",
+    "reading": "-jamaja",
+    "usage_vi": "Ngay khi ... thì ... Vế sau diễn ra ngay sau vế trước. Rất hợp để hứa xử lý nhanh.",
+    "examples": [
+     {
+      "text": "분실물이 들어오자마자 연락드리겠습니다.",
+      "reading": "Bunsilmuri deureoojamaja yeollakdeurigetseumnida.",
+      "vi": "Ngay khi có đồ thất lạc được đưa về, tôi sẽ liên lạc với quý khách."
+     },
+     {
+      "text": "구급차가 도착하자마자 병원으로 모시겠습니다.",
+      "reading": "Gugeupchaga dochakajamaja byeongwoneuro mosigetseumnida.",
+      "vi": "Xe cứu thương vừa đến là tôi sẽ đưa quý khách đến bệnh viện."
+     },
+     {
+      "text": "신고하자마자 경찰이 왔습니다.",
+      "reading": "Singohajamaja gyeongchari watseumnida.",
+      "vi": "Vừa báo xong thì cảnh sát đã đến."
+     }
+    ],
+    "note_vi": "Trước -자마자 không gắn thì quá khứ (들어왔자마자 là sai), và chỉ dùng với động từ. Vế sau có thể ở quá khứ hoặc tương lai."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "손님이 지갑을 잃어버렸",
+    "after": " 합니다.",
+    "vi": "Khách nói đã làm mất ví.",
+    "options": [
+     "는다고",
+     "더라고",
+     "다고"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "구급차가 도착하",
+    "after": " 병원으로 모시겠습니다.",
+    "vi": "Xe cứu thương vừa đến là tôi sẽ đưa quý khách đến bệnh viện.",
+    "options": [
+     "자마자",
+     "지만",
+     "더니"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Khách nói đã làm mất ví.",
+    "tokens": [
+     "손님이",
+     "합니다.",
+     "잃어버렸다고",
+     "지갑을"
+    ],
+    "answer": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Xe cứu thương vừa đến là tôi sẽ đưa quý khách đi bệnh viện ngay.",
+    "tokens": [
+     "모시겠습니다.",
+     "병원으로",
+     "도착하자마자",
+     "구급차가",
+     "바로"
+    ],
+    "answer": [
+     3,
+     2,
+     4,
+     1,
+     0
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Khách báo mất ví",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "저기요, 지갑을 잃어버린 것 같아요.",
+      "reading": "Jeogiyo, jigabeul ileobeorin geot gatayo.",
+      "vi": "Xin lỗi, hình như tôi làm mất ví rồi."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "어떤 지갑인지 말씀해 주시겠어요? 마지막으로 언제 보셨습니까?",
+      "reading": "Eotteon jigabinji malsseumhae jusigesseoyo? Majimageuro eonje bosyeotseumnikka?",
+      "vi": "Quý khách cho biết đó là ví thế nào được không ạ? Lần cuối quý khách thấy là khi nào?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "검은색 가죽 지갑이에요. 오늘 아침 식당에서 봤어요.",
+      "reading": "Geomeunsaek gajuk jigabieyo. Oneul achim sikdangeseo bwasseoyo.",
+      "vi": "Ví da màu đen. Sáng nay tôi còn thấy ở nhà hàng."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "식당 직원에게 확인해 보겠습니다. 잠시만 기다려 주세요.",
+      "reading": "Sikdang jigwonege hwaginhae bogetseumnida. Jamsiman gidaryeo juseyo.",
+      "vi": "Tôi sẽ hỏi nhân viên nhà hàng. Xin quý khách chờ một chút."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "확인해 보니 식당에는 분실물이 없다고 합니다.",
+      "reading": "Hwaginhae boni sikdangeneun bunsilmuri eopdago hamnida.",
+      "vi": "Tôi đã hỏi, nhà hàng nói không có đồ thất lạc nào."
+     },
+     {
+      "speaker": "Khách",
+      "text": "어떡하죠? 안에 여권도 있는데요.",
+      "reading": "Eotteokajyo? Ane yeogwondo inneundeyo.",
+      "vi": "Làm sao đây? Trong đó còn có cả hộ chiếu."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "걱정하지 마십시오. 분실물이 들어오자마자 연락드리겠습니다. 경찰에도 신고해 드릴까요?",
+      "reading": "Geokjeonghaji masipsio. Bunsilmuri deureoojamaja yeollakdeurigetseumnida. Gyeongcharedo singohae deurilkkayo?",
+      "vi": "Xin quý khách đừng lo. Ngay khi có đồ thất lạc, chúng tôi sẽ liên lạc. Tôi báo cảnh sát giúp quý khách nhé?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 부탁드려요. 여권이 꼭 필요해요.",
+      "reading": "Ne, butakdeuryeoyo. Yeogwoni kkok piryohaeyo.",
+      "vi": "Vâng, nhờ anh. Tôi rất cần hộ chiếu."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "알겠습니다. 객실 번호와 연락처를 남겨 주세요.",
+      "reading": "Algetseumnida. Gaeksil beonhowa yeollakcheoreul namgyeo juseyo.",
+      "vi": "Vâng ạ. Xin quý khách để lại số phòng và số liên lạc."
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 여기 있어요.",
+      "reading": "Ne, yeogi isseoyo.",
+      "vi": "Vâng, đây ạ."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách làm mất gì?",
+      "options": [
+       "Hộ chiếu",
+       "Ví da màu đen",
+       "Điện thoại",
+       "Chìa khóa phòng"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Nhà hàng cho biết gì?",
+      "options": [
+       "Không có đồ thất lạc",
+       "Đã tìm thấy ví",
+       "Đang kiểm tra",
+       "Ví bị nhân viên giữ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Khi nào khách sạn sẽ liên lạc với khách?",
+      "options": [
+       "Sáng mai",
+       "Ngay khi có đồ thất lạc được đưa về",
+       "Sau khi báo cảnh sát",
+       "Trước khi trả phòng"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Một vị khách đang sốt cao và chóng mặt trong phòng. Bạn nói:",
+    "options": [
+     "병원은 멀어서 택시를 타세요.",
+     "어디가 아파요? 일단 누워 있어요.",
+     "많이 아프세요? 바로 구급차를 부르겠습니다."
+    ],
+    "answer": 2,
+    "explain_vi": "Trong tình huống khẩn cấp phải hành động nhanh: gọi cấp cứu. Hai câu kia kém lịch sự hoặc đẩy trách nhiệm cho khách."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Xử lý khách bị ốm",
+    "role_vi": "Bạn là quản lý ca trực đang hỗ trợ khách bị ốm",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "열이 많이 나고 머리가 아파요.",
+       "reading": "Yeori mani nago meoriga apayo.",
+       "vi": "Tôi sốt cao và đau đầu."
+      },
+      "options": [
+       "많이 힘드시겠어요. 지금 바로 의사를 불러 드리겠습니다.",
+       "감기약은 프런트에서 팔아요.",
+       "열이 나면 물을 마셔요."
+      ],
+      "answer": 0,
+      "why_vi": "Đồng cảm rồi hành động ngay là cách xử lý đúng."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "구급차는 필요 없을 것 같아요.",
+       "reading": "Gugeupchaneun piryo eopseul geot gatayo.",
+       "vi": "Tôi nghĩ không cần xe cứu thương."
+      },
+      "options": [
+       "아니요, 구급차를 타셔야 합니다.",
+       "알겠습니다. 그럼 가까운 병원으로 택시를 불러 드리겠습니다.",
+       "병원에 가지 마세요."
+      ],
+      "answer": 1,
+      "why_vi": "Tôn trọng quyết định của khách và đưa phương án khác."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "베트남어를 못 해서 걱정이에요.",
+       "reading": "Beteunameoreul mot haeseo geokjeongieyo.",
+       "vi": "Tôi không nói được tiếng Việt nên lo quá."
+      },
+      "options": [
+       "통역은 손님이 직접 구하셔야 합니다.",
+       "병원에서는 한국어를 다 합니다.",
+       "걱정하지 마십시오. 직원이 같이 가서 통역해 드리겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Giải quyết nỗi lo bằng cách cử người đi cùng phiên dịch."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "정말 감사합니다.",
+       "reading": "Jeongmal gamsahamnida.",
+       "vi": "Cảm ơn anh rất nhiều."
+      },
+      "options": [
+       "다음에는 조심하세요.",
+       "별말씀을요. 병원에 도착하자마자 연락 주십시오.",
+       "택시비는 따로 내셔야 합니다."
+      ],
+      "answer": 1,
+      "why_vi": "Nhắc khách liên lạc ngay khi tới nơi để hỗ trợ tiếp."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "응급",
+    "answers": [
+     "응급",
+     "eunggeup"
+    ],
+    "display": "응급 (eunggeup)",
+    "hint_vi": "khẩn cấp"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "분실물이 들어오자마자 연락드리겠습니다.",
+    "reading": "Bunsilmuri deureoojamaja yeollakdeurigetseumnida.",
+    "vi": "Ngay khi có đồ thất lạc, chúng tôi sẽ liên lạc với quý khách."
+   }
+  ]
+ },
+ {
+  "title": "Chính sách hủy phòng, phụ phí & hoàn tiền",
+  "objectives_vi": "Giải thích chính sách hủy phòng, phí hủy, thuế và phí dịch vụ, thời gian hoàn tiền; dùng -(으)ㄴ/는 경우(에는) để nêu điều kiện và -도록 하겠습니다 để cam kết.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "취소 수수료",
+    "reading": "chwiso susuryo",
+    "meaning_vi": "phí hủy",
+    "pos": "danh từ",
+    "example": {
+     "text": "체크인 삼 일 전까지는 취소 수수료가 없습니다.",
+     "reading": "Chekeuin sam il jeonkkajineun chwiso susuryoga eopseumnida.",
+     "vi": "Hủy trước ngày nhận phòng ba ngày thì không mất phí."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "환불",
+    "reading": "hwanbul",
+    "meaning_vi": "hoàn tiền",
+    "pos": "danh từ",
+    "example": {
+     "text": "환불은 일주일 정도 걸립니다.",
+     "reading": "Hwanbureun iljuil jeongdo geollimnida.",
+     "vi": "Việc hoàn tiền mất khoảng một tuần."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "부가세",
+    "reading": "bugase",
+    "meaning_vi": "thuế giá trị gia tăng",
+    "pos": "danh từ",
+    "example": {
+     "text": "표시된 요금에는 부가세가 포함되어 있습니다.",
+     "reading": "Pyosidoen yogeumeneun bugasega pohamdoeeo itseumnida.",
+     "vi": "Giá niêm yết đã bao gồm thuế giá trị gia tăng."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "봉사료",
+    "reading": "bongsaryo",
+    "meaning_vi": "phí phục vụ",
+    "pos": "danh từ",
+    "example": {
+     "text": "봉사료 십 퍼센트가 별도로 부과됩니다.",
+     "reading": "Bongsaryo sip peosenteuga byeoldoro bugwadoemnida.",
+     "vi": "Phí phục vụ mười phần trăm được tính riêng."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "규정",
+    "reading": "gyujeong",
+    "meaning_vi": "quy định",
+    "pos": "danh từ",
+    "example": {
+     "text": "호텔 규정에 따라 수수료가 발생합니다.",
+     "reading": "Hotel gyujeonge ttara susuryoga balsaenghamnida.",
+     "vi": "Theo quy định của khách sạn sẽ phát sinh phí."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "성수기",
+    "reading": "seongsugi",
+    "meaning_vi": "mùa cao điểm",
+    "pos": "danh từ",
+    "example": {
+     "text": "성수기에는 취소 규정이 다르게 적용됩니다.",
+     "reading": "Seongsugieneun chwiso gyujeongi dareuge jeogyongdoemnida.",
+     "vi": "Vào mùa cao điểm, quy định hủy được áp dụng khác."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "취소 수수료",
+    "reading": "chwiso susuryo",
+    "vi": "취소 수수료: 취 đọc 'chwi' (ㅊ + ㅟ), 수수료 đọc 'su-su-ryo'. Giữ ㅅ nhẹ, đừng đọc thành ㅆ căng."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "취소 수수료",
+      "right": "phí hủy"
+     },
+     {
+      "left": "환불",
+      "right": "hoàn tiền"
+     },
+     {
+      "left": "부가세",
+      "right": "thuế giá trị gia tăng"
+     },
+     {
+      "left": "봉사료",
+      "right": "phí phục vụ"
+     },
+     {
+      "left": "규정",
+      "right": "quy định"
+     },
+     {
+      "left": "성수기",
+      "right": "mùa cao điểm"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "환불",
+    "options": [
+     "phí hủy",
+     "quy định",
+     "hoàn tiền",
+     "mùa cao điểm"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "체크인 삼 일 전까지는 취소 수수료가 없습니다.",
+    "options": [
+     "Hủy ngày nhận phòng sẽ mất một nửa tiền.",
+     "Hoàn tiền mất ba ngày.",
+     "Phí phục vụ là ba phần trăm.",
+     "Hủy trước ngày nhận phòng ba ngày thì không mất phí."
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "쓰",
+    "options": [
+     "스",
+     "쓰",
+     "츠"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅆ căng: luồng hơi qua kẽ răng, siết chặt, âm sắc dài. ㅅ thường nhẹ hơn. ㅊ bật hơi và có tiếng tắc đầu."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄴ/는 경우(에는)",
+    "reading": "-(eu)n/neun gyeongu(eneun)",
+    "usage_vi": "Trong trường hợp ... Dùng để nêu điều kiện của chính sách. Động từ hiện tại -는 경우, quá khứ và tính từ -(으)ㄴ 경우, danh từ N인 경우.",
+    "examples": [
+     {
+      "text": "체크인 당일에 취소하시는 경우에는 수수료가 발생합니다.",
+      "reading": "Chekeuin dangire chwisohasineun gyeongueneun susuryoga balsaenghamnida.",
+      "vi": "Trường hợp hủy vào đúng ngày nhận phòng thì sẽ phát sinh phí."
+     },
+     {
+      "text": "성수기에 예약하신 경우에는 환불이 어렵습니다.",
+      "reading": "Seongsugie yeyakasin gyeongueneun hwanburi eoryeopseumnida.",
+      "vi": "Trường hợp quý khách đặt vào mùa cao điểm thì việc hoàn tiền sẽ khó."
+     },
+     {
+      "text": "예약자와 투숙객이 다른 경우에는 미리 말씀해 주세요.",
+      "reading": "Yeyakjawa tusukgaegi dareun gyeongueneun miri malsseumhae juseyo.",
+      "vi": "Trường hợp người đặt và người lưu trú khác nhau, xin quý khách báo trước."
+     }
+    ],
+    "note_vi": "-(으)ㄴ/는 경우 nghe trang trọng và rõ ràng hơn -(으)면. Rất phù hợp khi đọc quy định cho khách; đi sau thường là 에는, 에도 hoặc dấu phẩy."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-도록 하겠습니다 / -도록 해 주세요",
+    "reading": "-dorok hagetseumnida",
+    "usage_vi": "Xin cố gắng/đảm bảo sẽ ... (lời cam kết trang trọng); hoặc đề nghị khách ... để đạt mục đích. -도록 còn mang nghĩa 'để cho, sao cho'.",
+    "examples": [
+     {
+      "text": "환불이 일주일 안에 처리되도록 하겠습니다.",
+      "reading": "Hwanburi iljuil ane cheoridoedorok hagetseumnida.",
+      "vi": "Chúng tôi xin đảm bảo việc hoàn tiền được xử lý trong vòng một tuần."
+     },
+     {
+      "text": "취소는 사 일 전까지 하시도록 해 주세요.",
+      "reading": "Chwisoneun sa il jeonkkaji hasidorok hae juseyo.",
+      "vi": "Xin quý khách hủy chậm nhất trước bốn ngày."
+     },
+     {
+      "text": "추가 요금이 발생하지 않도록 안내해 드리겠습니다.",
+      "reading": "Chuga yogeumi balsaenghaji antorok annaehae deurigetseumnida.",
+      "vi": "Chúng tôi sẽ hướng dẫn để không phát sinh phụ phí."
+     }
+    ],
+    "note_vi": "-도록 하겠습니다 là cách hứa lịch sự, trang trọng hơn -겠습니다. Không dùng với việc nằm ngoài khả năng của mình; nếu chưa chắc hãy nói -도록 노력하겠습니다 (sẽ cố gắng)."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "취소하시는 ",
+    "after": " 수수료가 발생합니다.",
+    "vi": "Trường hợp quý khách hủy thì sẽ phát sinh phí.",
+    "options": [
+     "경우에는",
+     "때문에",
+     "동안"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "환불이 일주일 안에 처리되",
+    "after": " 하겠습니다.",
+    "vi": "Chúng tôi xin đảm bảo việc hoàn tiền được xử lý trong vòng một tuần.",
+    "options": [
+     "면서",
+     "도록",
+     "려고"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Trường hợp hủy vào ngày nhận phòng thì phát sinh phí hủy.",
+    "tokens": [
+     "취소하시는",
+     "당일에",
+     "수수료가",
+     "발생합니다.",
+     "경우에는",
+     "체크인"
+    ],
+    "answer": [
+     5,
+     1,
+     0,
+     4,
+     2,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Chúng tôi xin đảm bảo việc hoàn tiền được xử lý trong một tuần.",
+    "tokens": [
+     "일주일",
+     "환불이",
+     "처리되도록",
+     "안에",
+     "하겠습니다."
+    ],
+    "answer": [
+     1,
+     0,
+     3,
+     2,
+     4
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Khách hỏi về việc hủy đặt phòng",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "다음 달 예약을 취소하고 싶은데요. 수수료가 있어요?",
+      "reading": "Daeum dal yeyageul chwisohago sipeundeyo. Susuryoga isseoyo?",
+      "vi": "Tôi muốn hủy đặt phòng tháng sau. Có mất phí không?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "예약 번호를 말씀해 주시겠어요? 확인해 보겠습니다.",
+      "reading": "Yeyak beonhoreul malsseumhae jusigesseoyo? Hwaginhae bogetseumnida.",
+      "vi": "Quý khách cho biết mã đặt phòng được không ạ? Tôi xin kiểm tra."
+     },
+     {
+      "speaker": "Khách",
+      "text": "삼이일사 번이에요.",
+      "reading": "Samiilsa beonieyo.",
+      "vi": "Mã số 3214."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "감사합니다. 성수기 예약은 체크인 칠 일 전까지 취소하시는 경우에는 수수료가 없습니다.",
+      "reading": "Gamsahamnida. Seongsugi yeyageun chekeuin chil il jeonkkaji chwisohasineun gyeongueneun susuryoga eopseumnida.",
+      "vi": "Cảm ơn quý khách. Với đặt phòng mùa cao điểm, nếu hủy trước ngày nhận phòng bảy ngày thì không mất phí."
+     },
+     {
+      "speaker": "Khách",
+      "text": "체크인이 오 일 뒤인데 이미 지났네요. 수수료가 얼마예요?",
+      "reading": "Chekeuini o il dwiinde imi jinanneyo. Susuryoga eolmayeyo?",
+      "vi": "Năm ngày nữa là nhận phòng, vậy là đã quá hạn rồi. Phí là bao nhiêu?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "규정에 따라 첫날 요금의 오십 퍼센트가 부과됩니다. 부가세와 봉사료도 포함된 금액입니다.",
+      "reading": "Gyujeonge ttara cheonnal yogeumui osip peosenteuga bugwadoemnida. Bugasewa bongsaryodo pohamdoen geumaegimnida.",
+      "vi": "Theo quy định, năm mươi phần trăm giá đêm đầu sẽ bị tính. Đó là số tiền đã gồm thuế giá trị gia tăng và phí phục vụ."
+     },
+     {
+      "speaker": "Khách",
+      "text": "너무 비싼 것 같은데요. 사정이 있어서 취소하는 건데 좀 봐 주실 수 없어요?",
+      "reading": "Neomu bissan geot gateundeyo. Sajeongi isseoseo chwisohaneun geonde jom bwa jusil su eopseoyo?",
+      "vi": "Tôi thấy đắt quá. Tôi hủy vì có việc riêng, anh có thể châm chước giúp không?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "불편하신 점 충분히 이해합니다. 매니저와 상의해서 최대한 도와드리도록 하겠습니다.",
+      "reading": "Bulpyeonhasin jeom chungbunhi ihaehamnida. Maenijeowa sanguihaeseo choedaehan dowadeuridorok hagetseumnida.",
+      "vi": "Chúng tôi hiểu sự bất tiện của quý khách. Tôi sẽ bàn với quản lý và cố gắng hỗ trợ hết mức."
+     },
+     {
+      "speaker": "Khách",
+      "text": "부탁드릴게요. 환불은 언제 받을 수 있나요?",
+      "reading": "Butakdeurilgeyo. Hwanbureun eonje badeul su innayo?",
+      "vi": "Nhờ anh. Khi nào tôi nhận được tiền hoàn?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "승인되면 카드 결제 취소까지 일주일 정도 걸립니다.",
+      "reading": "Seungindoemyeon kadeu gyeolje chwisokkaji iljuil jeongdo geollimnida.",
+      "vi": "Nếu được duyệt, việc hủy giao dịch thẻ mất khoảng một tuần."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách muốn làm gì?",
+      "options": [
+       "Đổi sang phòng khác",
+       "Kéo dài thời gian ở",
+       "Hủy đặt phòng tháng sau",
+       "Hỏi giá phòng"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Phí hủy là bao nhiêu?",
+      "options": [
+       "Toàn bộ tiền phòng",
+       "Mười phần trăm tiền phòng",
+       "Không mất phí",
+       "Năm mươi phần trăm giá đêm đầu"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Tiền hoàn mất bao lâu?",
+      "options": [
+       "Khoảng một ngày",
+       "Khoảng một tháng",
+       "Khoảng một tuần",
+       "Ngay lập tức"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách hỏi vì sao mình phải trả phí hủy. Bạn giải thích:",
+    "options": [
+     "호텔 규정에 따라 취소하시는 경우에는 수수료가 발생합니다.",
+     "그냥 수수료를 내세요.",
+     "수수료는 제가 정한 게 아니라서 모릅니다."
+    ],
+    "answer": 0,
+    "explain_vi": "Giải thích dựa vào quy định và dùng -는 경우에는 để nêu điều kiện. Hai câu kia cộc lốc hoặc thiếu chuyên nghiệp."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Giải thích chính sách hủy",
+    "role_vi": "Bạn là nhân viên đặt phòng đang giải thích chính sách hủy",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "예약을 취소하면 돈을 돌려받을 수 있나요?",
+       "reading": "Yeyageul chwisohamyeon doneul dollyeobadeul su innayo?",
+       "vi": "Nếu hủy đặt phòng thì có được hoàn tiền không?"
+      },
+      "options": [
+       "아니요, 환불은 절대 안 됩니다.",
+       "취소하면 안 됩니다.",
+       "네, 체크인 사 일 전까지 취소하시는 경우에는 전액 환불됩니다."
+      ],
+      "answer": 2,
+      "why_vi": "Trả lời điều kiện hoàn tiền rõ ràng bằng -는 경우에는."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "그 이후에는요?",
+       "reading": "Geu ihueneunyo?",
+       "vi": "Còn sau thời hạn đó thì sao?"
+      },
+      "options": [
+       "그 이후에는 취소 수수료가 부과됩니다. 성수기에는 규정이 조금 다릅니다.",
+       "그 이후에는 취소하실 수 없습니다.",
+       "그 이후에도 수수료는 없을 것 같아요."
+      ],
+      "answer": 0,
+      "why_vi": "Nêu đúng phí và lưu ý mùa cao điểm. Hai câu kia sai chính sách."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "부가세는 따로 내야 해요?",
+       "reading": "Bugaseneun ttaro naeya haeyo?",
+       "vi": "Thuế giá trị gia tăng có phải trả riêng không?"
+      },
+      "options": [
+       "네, 체크아웃할 때 따로 내셔야 합니다.",
+       "아니요, 표시된 요금에 부가세와 봉사료가 포함되어 있습니다.",
+       "부가세는 저도 잘 몰라요."
+      ],
+      "answer": 1,
+      "why_vi": "Trả lời thẳng vào câu hỏi và đúng quy định."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "알겠어요. 취소 접수해 주세요.",
+       "reading": "Algesseoyo. Chwiso jeopsuhae juseyo.",
+       "vi": "Tôi hiểu rồi. Làm ơn tiếp nhận hủy giúp tôi."
+      },
+      "options": [
+       "네, 접수하겠습니다. 취소 확인 메일은 오늘 중으로 보내 드리도록 하겠습니다.",
+       "취소는 직접 하세요.",
+       "접수는 내일 가능합니다."
+      ],
+      "answer": 0,
+      "why_vi": "Xác nhận tiếp nhận và cam kết gửi email xác nhận."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "환불",
+    "answers": [
+     "환불",
+     "hwanbul"
+    ],
+    "display": "환불 (hwanbul)",
+    "hint_vi": "hoàn tiền"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "환불이 일주일 안에 처리되도록 하겠습니다.",
+    "reading": "Hwanburi iljuil ane cheoridoedorok hagetseumnida.",
+    "vi": "Chúng tôi xin đảm bảo việc hoàn tiền được xử lý trong vòng một tuần."
+   }
+  ]
+ }
+]

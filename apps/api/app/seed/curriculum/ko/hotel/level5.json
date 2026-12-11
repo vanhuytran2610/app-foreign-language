@@ -1,0 +1,1930 @@
+[
+ {
+  "title": "Upsell nâng hạng phòng & dịch vụ",
+  "objectives_vi": "Gợi ý nâng hạng phòng và dịch vụ một cách tinh tế, không gây áp lực: nêu lợi ích bằng -(으)ㄹ 뿐만 아니라, tận dụng thời điểm bằng -는 김에, báo chênh lệch giá minh bạch.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "스위트룸",
+    "reading": "seuwiteurum",
+    "meaning_vi": "phòng suite",
+    "pos": "danh từ",
+    "example": {
+     "text": "스위트룸은 거실과 침실이 분리되어 있습니다.",
+     "reading": "Seuwiteurumeun geosilgwa chimsiri bullidoeeo itseumnida.",
+     "vi": "Phòng suite có phòng khách và phòng ngủ tách riêng."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "클럽 라운지",
+    "reading": "keulleop raunji",
+    "meaning_vi": "phòng chờ dành cho hạng phòng cao (club lounge)",
+    "pos": "danh từ",
+    "example": {
+     "text": "클럽 라운지에서는 조식과 간단한 음료를 무료로 이용하실 수 있습니다.",
+     "reading": "Keulleop raunjieseoneun josikgwa gandanhan eumnyoreul muryoro iyonghasil su itseumnida.",
+     "vi": "Tại club lounge, quý khách có thể dùng bữa sáng và đồ uống nhẹ miễn phí."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "혜택",
+    "reading": "hyetaek",
+    "meaning_vi": "ưu đãi, quyền lợi",
+    "pos": "danh từ",
+    "example": {
+     "text": "투숙 기간 동안 다양한 혜택이 제공됩니다.",
+     "reading": "Tusuk gigan dongan dayanghan hyetaegi jegongdoemnida.",
+     "vi": "Trong thời gian lưu trú sẽ có nhiều ưu đãi."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "패키지",
+    "reading": "paekiji",
+    "meaning_vi": "gói dịch vụ",
+    "pos": "danh từ",
+    "example": {
+     "text": "스파 패키지를 함께 이용하시면 더 저렴합니다.",
+     "reading": "Seupa paekijireul hamkke iyonghasimyeon deo jeoryeomhamnida.",
+     "vi": "Nếu dùng kèm gói spa thì sẽ rẻ hơn."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "차액",
+    "reading": "chaaek",
+    "meaning_vi": "tiền chênh lệch",
+    "pos": "danh từ",
+    "example": {
+     "text": "차액은 하룻밤에 오만 원입니다.",
+     "reading": "Chaaegeun harutbame oman wonimnida.",
+     "vi": "Chênh lệch giá là năm mươi nghìn won một đêm."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "전망",
+    "reading": "jeonmang",
+    "meaning_vi": "tầm nhìn, view",
+    "pos": "danh từ",
+    "example": {
+     "text": "스위트룸은 바다 전망이 훌륭합니다.",
+     "reading": "Seuwiteurumeun bada jeonmangi hullyunghamnida.",
+     "vi": "Phòng suite có view biển rất đẹp."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "클럽 라운지",
+    "reading": "keulleop raunji",
+    "vi": "클럽 라운지: ㅂ cuối của 클럽 chỉ khép môi, không bật hơi; cả cụm đọc [클럽 라운지] với ㄹ ở đầu 'raunji' nhẹ."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "스위트룸",
+      "right": "phòng suite"
+     },
+     {
+      "left": "클럽 라운지",
+      "right": "phòng chờ dành cho hạng phòng cao (club lounge)"
+     },
+     {
+      "left": "혜택",
+      "right": "ưu đãi, quyền lợi"
+     },
+     {
+      "left": "패키지",
+      "right": "gói dịch vụ"
+     },
+     {
+      "left": "차액",
+      "right": "tiền chênh lệch"
+     },
+     {
+      "left": "전망",
+      "right": "tầm nhìn, view"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "스위트룸",
+    "options": [
+     "ưu đãi",
+     "gói dịch vụ",
+     "tiền chênh lệch",
+     "phòng suite"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "차액은 하룻밤에 오만 원입니다.",
+    "options": [
+     "Phòng suite giá năm mươi nghìn won.",
+     "Chênh lệch giá là năm mươi nghìn won một đêm.",
+     "Ưu đãi giảm năm mươi nghìn won.",
+     "Gói spa giá năm mươi nghìn won."
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "거",
+    "options": [
+     "고",
+     "거",
+     "그"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅓ: miệng mở vừa, môi không tròn (gần 'ơ'). ㅗ: môi tròn (gần 'ô'). ㅡ: môi dẹt, răng gần khép (gần 'ư')."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄹ 뿐만 아니라",
+    "reading": "-(eu)l ppunman anira",
+    "usage_vi": "Không chỉ ... mà còn ... Dùng để cộng thêm ưu điểm, rất thích hợp khi giới thiệu để thuyết phục. Với danh từ: N뿐만 아니라.",
+    "examples": [
+     {
+      "text": "스위트룸은 넓을 뿐만 아니라 전망도 훌륭합니다.",
+      "reading": "Seuwiteurumeun neolbeul ppunman anira jeonmangdo hullyunghamnida.",
+      "vi": "Phòng suite không chỉ rộng mà view cũng tuyệt vời."
+     },
+     {
+      "text": "클럽 라운지에서는 조식뿐만 아니라 저녁 음료도 제공해 드립니다.",
+      "reading": "Keulleop raunjieseoneun josikppunman anira jeonyeok eumnyodo jegonghae deurimnida.",
+      "vi": "Ở club lounge không chỉ bữa sáng mà đồ uống buổi tối cũng được phục vụ."
+     },
+     {
+      "text": "이 패키지는 스파뿐만 아니라 저녁 식사도 포함합니다.",
+      "reading": "I paekijineun seupappunman anira jeonyeok siksado pohamhamnida.",
+      "vi": "Gói này không chỉ có spa mà còn gồm cả bữa tối."
+     }
+    ],
+    "note_vi": "Vế sau thường có -도 (cũng) để nhấn mạnh ý cộng thêm. Dạng văn nói thân mật là -(으)ㄹ 뿐 아니라. Khi upsell, nêu 2 lợi ích liên tiếp giúp khách thấy rõ giá trị."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄴ/는 김에",
+    "reading": "-(eu)n/neun gime",
+    "usage_vi": "Nhân tiện, tiện thể làm gì. Gợi ý thêm dịch vụ vào đúng lúc khách đang làm một việc khác. Động từ hiện tại -는 김에, quá khứ -(으)ㄴ 김에.",
+    "examples": [
+     {
+      "text": "체크인하시는 김에 업그레이드도 신청하시겠어요?",
+      "reading": "Chekeuinhasineun gime eopgeureideudo sincheonghasigesseoyo?",
+      "vi": "Nhân tiện nhận phòng, quý khách có muốn đăng ký nâng hạng luôn không ạ?"
+     },
+     {
+      "text": "오신 김에 스위트룸을 한번 보시겠어요?",
+      "reading": "Osin gime seuwiteurumeul hanbeon bosigesseoyo?",
+      "vi": "Nhân tiện quý khách đã đến, quý khách có muốn xem phòng suite không ạ?"
+     },
+     {
+      "text": "주문하시는 김에 와인도 한 병 추가하시겠어요?",
+      "reading": "Jumunhasineun gime waindo han byeong chugahasigesseoyo?",
+      "vi": "Nhân tiện gọi món, quý khách có muốn thêm một chai rượu vang không ạ?"
+     }
+    ],
+    "note_vi": "Vế sau thường là một đề nghị nhẹ nhàng, nên dùng -시겠어요? Đừng dùng với việc khách không hề có ý định làm. Dùng sai sẽ nghe như ép mua."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "스위트룸은 넓을 ",
+    "after": " 아니라 전망도 훌륭합니다.",
+    "vi": "Phòng suite không chỉ rộng mà view cũng tuyệt vời.",
+    "options": [
+     "수만",
+     "만큼",
+     "뿐만"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "체크인하시는 ",
+    "after": " 업그레이드도 신청하시겠어요?",
+    "vi": "Nhân tiện nhận phòng, quý khách có muốn đăng ký nâng hạng luôn không ạ?",
+    "options": [
+     "바람에",
+     "김에",
+     "수밖에"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Phòng suite không chỉ rộng mà view cũng tuyệt vời.",
+    "tokens": [
+     "훌륭합니다.",
+     "넓을",
+     "아니라",
+     "스위트룸은",
+     "뿐만",
+     "전망도"
+    ],
+    "answer": [
+     3,
+     1,
+     4,
+     2,
+     5,
+     0
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Nhân tiện thanh toán, quý khách có muốn thêm gói spa không ạ?",
+    "tokens": [
+     "스파",
+     "결제하시는",
+     "패키지도",
+     "추가하시겠어요?",
+     "김에"
+    ],
+    "answer": [
+     1,
+     4,
+     0,
+     2,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Gợi ý nâng hạng phòng lúc nhận phòng",
+    "lines": [
+     {
+      "speaker": "Nhân viên",
+      "text": "어서 오십시오. 예약하신 객실은 준비되어 있습니다. 혹시 스위트룸으로 업그레이드해 보시겠어요?",
+      "reading": "Eoseo osipsio. Yeyakasin gaeksireun junbidoeeo itseumnida. Hoksi seuwiteurumeuro eopgeureideuhae bosigesseoyo?",
+      "vi": "Kính chào quý khách. Phòng quý khách đặt đã sẵn sàng. Quý khách có muốn thử nâng hạng lên phòng suite không ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "스위트룸이요? 얼마나 더 내야 해요?",
+      "reading": "Seuwiteurumiyo? Eolmana deo naeya haeyo?",
+      "vi": "Phòng suite à? Tôi phải trả thêm bao nhiêu?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "차액은 하룻밤에 오만 원입니다. 스위트룸은 넓을 뿐만 아니라 바다 전망도 훌륭합니다.",
+      "reading": "Chaaegeun harutbame oman wonimnida. Seuwiteurumeun neolbeul ppunman anira bada jeonmangdo hullyunghamnida.",
+      "vi": "Chênh lệch là năm mươi nghìn won một đêm. Phòng suite không chỉ rộng mà view biển cũng rất đẹp."
+     },
+     {
+      "speaker": "Khách",
+      "text": "그래요? 다른 혜택도 있나요?",
+      "reading": "Geuraeyo? Dareun hyetaekdo innayo?",
+      "vi": "Vậy à? Còn ưu đãi nào khác không?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 클럽 라운지를 무료로 이용하실 수 있습니다. 조식뿐만 아니라 저녁에는 간단한 음료와 다과도 제공해 드립니다.",
+      "reading": "Ne, keulleop raunjireul muryoro iyonghasil su itseumnida. Josikppunman anira jeonyeogeneun gandanhan eumnyowa dagwado jegonghae deurimnida.",
+      "vi": "Có ạ, quý khách được dùng club lounge miễn phí. Không chỉ bữa sáng mà buổi tối cũng có đồ uống nhẹ và bánh ngọt."
+     },
+     {
+      "speaker": "Khách",
+      "text": "음, 이 박 묵을 건데 이 박 모두 업그레이드하면 십만 원이네요.",
+      "reading": "Eum, i bak mugeul geonde i bak modu eopgeureideuhamyeon simman wonineyo.",
+      "vi": "Ừm, tôi ở hai đêm, nâng hạng cả hai đêm thì là một trăm nghìn won nhỉ."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "맞습니다. 체크인하시는 김에 스파 패키지도 함께 신청하시면 이십 퍼센트 할인해 드립니다.",
+      "reading": "Matseumnida. Chekeuinhasineun gime seupa paekijido hamkke sincheonghasimyeon isip peosenteu harinhae deurimnida.",
+      "vi": "Đúng vậy ạ. Nhân tiện nhận phòng, nếu quý khách đăng ký thêm gói spa thì được giảm hai mươi phần trăm."
+     },
+     {
+      "speaker": "Khách",
+      "text": "스파 패키지는 얼마예요?",
+      "reading": "Seupa paekijineun eolmayeyo?",
+      "vi": "Gói spa giá bao nhiêu?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "육십 분 마사지와 사우나 이용권이 포함되어 있고 십오만 원입니다.",
+      "reading": "Yuksip bun masajiwa sauna iyonggwoni pohamdoeeo itgo siboman wonimnida.",
+      "vi": "Gói gồm sáu mươi phút mát-xa và vé sauna, giá một trăm năm mươi nghìn won."
+     },
+     {
+      "speaker": "Khách",
+      "text": "좋아요. 스위트룸으로 하고 스파는 생각해 볼게요.",
+      "reading": "Joayo. Seuwiteurumeuro hago seupaneun saenggakae bolgeyo.",
+      "vi": "Được. Tôi lấy phòng suite, còn spa để tôi suy nghĩ thêm."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "알겠습니다. 업그레이드를 적용해 드리겠습니다.",
+      "reading": "Algetseumnida. Eopgeureideureul jeogyonghae deurigetseumnida.",
+      "vi": "Vâng ạ. Tôi sẽ áp dụng nâng hạng cho quý khách."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Chênh lệch giá mỗi đêm là bao nhiêu?",
+      "options": [
+       "Một trăm nghìn won",
+       "Hai mươi nghìn won",
+       "Năm mươi nghìn won",
+       "Một trăm năm mươi nghìn won"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Khách được ưu đãi gì ở hạng phòng cao hơn?",
+      "options": [
+       "Miễn phí tiền phòng",
+       "Được dùng spa miễn phí",
+       "Được trả phòng muộn",
+       "Dùng club lounge miễn phí"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Khách quyết định thế nào về gói spa?",
+      "options": [
+       "Đặt ngay",
+       "Từ chối hẳn",
+       "Sẽ suy nghĩ thêm",
+       "Mua hai gói"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách phân vân vì giá cao hơn. Bạn thuyết phục khéo léo:",
+    "options": [
+     "스위트룸은 비싸니까 일반 객실이 좋을 것 같아요.",
+     "스위트룸은 넓을 뿐만 아니라 클럽 라운지 혜택도 있어서 만족하실 겁니다.",
+     "업그레이드하지 않으면 후회하실 겁니다."
+    ],
+    "answer": 1,
+    "explain_vi": "Nêu hai lợi ích bằng -(으)ㄹ 뿐만 아니라 mà không gây áp lực. Câu thứ hai ép buộc, câu thứ nhất lại can ngăn khách."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Tư vấn nâng hạng cho khách",
+    "role_vi": "Bạn là lễ tân đang tư vấn nâng hạng cho khách",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "바다 전망 방은 없어요?",
+       "reading": "Bada jeonmang bangeun eopseoyo?",
+       "vi": "Không có phòng nhìn ra biển à?"
+      },
+      "options": [
+       "있습니다. 한 단계 높은 객실로 업그레이드하시면 바다 전망을 즐기실 수 있습니다.",
+       "바다 전망은 모든 객실에서 보여요.",
+       "없는 것 같아요. 그냥 이 방에서 주무세요."
+      ],
+      "answer": 0,
+      "why_vi": "Trả lời có và nêu lợi ích của việc nâng hạng thay vì từ chối."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "그 방은 얼마나 더 비싸요?",
+       "reading": "Geu bangeun eolmana deo bissayo?",
+       "vi": "Phòng đó đắt hơn bao nhiêu?"
+      },
+      "options": [
+       "많이 비쌉니다. 생각해 보세요.",
+       "하룻밤에 삼만 원 차액이 있고 조식 혜택도 포함됩니다.",
+       "차액은 나중에 말씀드리겠습니다."
+      ],
+      "answer": 1,
+      "why_vi": "Minh bạch về chênh lệch giá và nói thêm ưu đãi."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "솔직히 좀 비싼 것 같은데요.",
+       "reading": "Soljiki jom bissan geot gateundeyo.",
+       "vi": "Thành thật mà nói tôi thấy hơi đắt."
+      },
+      "options": [
+       "그럼 업그레이드하지 마세요.",
+       "다른 손님들은 다 하십니다.",
+       "그렇게 느끼실 수 있습니다. 전망뿐만 아니라 라운지 이용 혜택도 있어서 만족하실 거라고 생각합니다."
+      ],
+      "answer": 2,
+      "why_vi": "Đồng cảm với băn khoăn của khách rồi nhắc lại giá trị. Hai câu kia nản lòng hoặc ép khách."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "그럼 한 박만 해 볼게요.",
+       "reading": "Geureom han bangman hae bolgeyo.",
+       "vi": "Vậy tôi thử một đêm thôi."
+      },
+      "options": [
+       "알겠습니다. 첫날만 업그레이드해 드리겠습니다. 마음에 드시면 연장도 도와드리겠습니다.",
+       "한 박은 안 됩니다. 이 박 이상이어야 합니다.",
+       "알겠어요. 첫날만 하세요."
+      ],
+      "answer": 0,
+      "why_vi": "Chấp nhận lựa chọn của khách và để ngỏ khả năng gia hạn."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "혜택",
+    "answers": [
+     "혜택",
+     "hyetaek"
+    ],
+    "display": "혜택 (hyetaek)",
+    "hint_vi": "ưu đãi"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "스위트룸은 넓을 뿐만 아니라 전망도 훌륭합니다.",
+    "reading": "Seuwiteurumeun neolbeul ppunman anira jeonmangdo hullyunghamnida.",
+    "vi": "Phòng suite không chỉ rộng mà view cũng tuyệt vời."
+   }
+  ]
+ },
+ {
+  "title": "Tổ chức sự kiện, tiệc cưới, hội nghị",
+  "objectives_vi": "Tư vấn tổ chức sự kiện, tiệc cưới, hội nghị: sức chứa, bố trí chỗ ngồi, tiệc, thiết bị, báo giá; dùng văn phong trang trọng -고자 và -(으)ㄴ/는 바.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "연회장",
+    "reading": "yeonhoejang",
+    "meaning_vi": "sảnh tiệc",
+    "pos": "danh từ",
+    "example": {
+     "text": "연회장은 최대 삼백 명까지 수용할 수 있습니다.",
+     "reading": "Yeonhoejangeun choedae sambaek myeongkkaji suyonghal su itseumnida.",
+     "vi": "Sảnh tiệc chứa tối đa ba trăm người."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "케이터링",
+    "reading": "keiteoring",
+    "meaning_vi": "dịch vụ ăn uống tại chỗ (catering)",
+    "pos": "danh từ",
+    "example": {
+     "text": "케이터링은 한식과 양식 중에서 선택하실 수 있습니다.",
+     "reading": "Keiteoringeun hansikgwa yangsik jungeseo seontaekasil su itseumnida.",
+     "vi": "Về catering, quý khách có thể chọn món Hàn hoặc món Âu."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "좌석 배치",
+    "reading": "jwaseok baechi",
+    "meaning_vi": "cách bố trí chỗ ngồi",
+    "pos": "danh từ",
+    "example": {
+     "text": "좌석 배치는 원탁과 극장식 중에서 정하실 수 있습니다.",
+     "reading": "Jwaseok baechineun wontakgwa geukjangsik jungeseo jeonghasil su itseumnida.",
+     "vi": "Về bố trí chỗ ngồi, quý khách có thể chọn bàn tròn hoặc kiểu rạp hát."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "견적서",
+    "reading": "gyeonjeokseo",
+    "meaning_vi": "bảng báo giá",
+    "pos": "danh từ",
+    "example": {
+     "text": "견적서는 내일까지 보내 드리겠습니다.",
+     "reading": "Gyeonjeokseoneun naeilkkaji bonae deurigetseumnida.",
+     "vi": "Chúng tôi sẽ gửi bảng báo giá trước ngày mai."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "음향 장비",
+    "reading": "eumhyang jangbi",
+    "meaning_vi": "thiết bị âm thanh",
+    "pos": "danh từ",
+    "example": {
+     "text": "마이크 등 음향 장비는 무료로 제공됩니다.",
+     "reading": "Maikeu deung eumhyang jangbineun muryoro jegongdoemnida.",
+     "vi": "Thiết bị âm thanh như micro được cung cấp miễn phí."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "리허설",
+    "reading": "riheoseol",
+    "meaning_vi": "buổi diễn tập (rehearsal)",
+    "pos": "danh từ",
+    "example": {
+     "text": "행사 전날 리허설을 진행하시겠어요?",
+     "reading": "Haengsa jeonnal riheoseoreul jinhaenghasigesseoyo?",
+     "vi": "Quý khách có muốn diễn tập vào ngày trước sự kiện không ạ?"
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "견적서",
+    "reading": "gyeonjeokseo",
+    "vi": "견적서 đọc [견적써]: ㄱ cuối của 적 không bật hơi, ㅅ sau đó căng thành ㅆ."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "연회장",
+      "right": "sảnh tiệc"
+     },
+     {
+      "left": "케이터링",
+      "right": "dịch vụ ăn uống tại chỗ (catering)"
+     },
+     {
+      "left": "좌석 배치",
+      "right": "cách bố trí chỗ ngồi"
+     },
+     {
+      "left": "견적서",
+      "right": "bảng báo giá"
+     },
+     {
+      "left": "음향 장비",
+      "right": "thiết bị âm thanh"
+     },
+     {
+      "left": "리허설",
+      "right": "buổi diễn tập (rehearsal)"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "연회장",
+    "options": [
+     "bảng báo giá",
+     "sảnh tiệc",
+     "buổi diễn tập",
+     "thiết bị âm thanh"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "견적서는 내일까지 보내 드리겠습니다.",
+    "options": [
+     "Chúng tôi sẽ gửi thực đơn ngày mai.",
+     "Buổi diễn tập là ngày mai.",
+     "Chúng tôi sẽ gửi bảng báo giá trước ngày mai.",
+     "Sảnh tiệc có sẵn vào ngày mai."
+    ],
+    "answer": 2
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "깨",
+    "options": [
+     "개",
+     "깨",
+     "캐"
+    ],
+    "answer": 1,
+    "hint_vi": "ㄲ căng: siết cổ họng, âm ngắn và cứng. ㅋ bật hơi. ㄱ thường nhẹ. Hãy so sánh độ căng ở đầu âm."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-고자",
+    "reading": "-goja",
+    "usage_vi": "Nhằm, với mục đích. Văn phong trang trọng, hay dùng trong thư từ, phát biểu hoặc khi mở đầu câu hỏi lịch sự. Chủ ngữ hai vế phải giống nhau.",
+    "examples": [
+     {
+      "text": "행사를 성공적으로 준비하고자 합니다.",
+      "reading": "Haengsareul seonggongjeogeuro junbihagoja hamnida.",
+      "vi": "Chúng tôi muốn chuẩn bị sự kiện thật thành công."
+     },
+     {
+      "text": "정확한 견적을 드리고자 몇 가지 여쭙겠습니다.",
+      "reading": "Jeonghwakan gyeonjeogeul deurigoja myeot gaji yeojjupgetseumnida.",
+      "vi": "Để đưa ra báo giá chính xác, tôi xin hỏi vài điều."
+     },
+     {
+      "text": "고객님의 요청을 반영하고자 현장을 다시 확인했습니다.",
+      "reading": "Gogaengnimui yocheongeul banyeonghagoja hyeonjangeul dasi hwaginhaetseumnida.",
+      "vi": "Để phản ánh yêu cầu của quý khách, chúng tôi đã kiểm tra lại hiện trường."
+     }
+    ],
+    "note_vi": "-고자 chỉ đi với động từ và thường kết thúc bằng 합니다, 드립니다, 여쭙겠습니다. Không dùng với mệnh lệnh hay rủ rê. Nghe trang trọng hơn -려고."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄴ/는 바",
+    "reading": "-(eu)n/neun ba",
+    "usage_vi": "Điều mà ..., như đã ... (trang trọng). Hay gặp ở các cụm -(으)ㄴ 바와 같이 (như đã ...), -(으)ㄴ 바에 따라 (theo điều đã ...), 문의하신 바 (về việc quý khách đã hỏi).",
+    "examples": [
+     {
+      "text": "말씀하신 바와 같이 좌석 배치는 변경할 수 있습니다.",
+      "reading": "Malsseumhasin bawa gachi jwaseok baechineun byeongyeonghal su itseumnida.",
+      "vi": "Như quý khách đã nói, bố trí chỗ ngồi có thể thay đổi."
+     },
+     {
+      "text": "요청하신 바에 따라 견적서를 준비했습니다.",
+      "reading": "Yocheonghasin bae ttara gyeonjeokseoreul junbihaetseumnida.",
+      "vi": "Theo yêu cầu của quý khách, chúng tôi đã chuẩn bị bảng báo giá."
+     },
+     {
+      "text": "문의하신 바 연회장은 이미 예약이 완료되었습니다.",
+      "reading": "Munuihasin ba yeonhoejangeun imi yeyagi wallyodoeeotseumnida.",
+      "vi": "Về điều quý khách đã hỏi, sảnh tiệc đã được đặt kín."
+     }
+    ],
+    "note_vi": "Đây là cấu trúc văn viết và lời nói rất trang trọng. Trong email, thư từ, báo giá cho khách doanh nghiệp, đừng thay bằng -(으)ㄴ 거예요. Dùng 바 với danh từ chỉ việc đã nói, đã yêu cầu."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "행사를 성공적으로 준비하",
+    "after": " 합니다.",
+    "vi": "Chúng tôi muốn chuẩn bị sự kiện thật thành công.",
+    "options": [
+     "고자",
+     "는데",
+     "면서"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "요청하신 ",
+    "after": " 따라 견적서를 준비했습니다.",
+    "vi": "Theo yêu cầu của quý khách, chúng tôi đã chuẩn bị bảng báo giá.",
+    "options": [
+     "대신",
+     "바에",
+     "데에"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Để chuẩn bị sự kiện thành công, chúng tôi xin hỏi vài điều.",
+    "tokens": [
+     "성공적으로",
+     "준비하고자",
+     "가지",
+     "행사를",
+     "여쭙겠습니다.",
+     "몇"
+    ],
+    "answer": [
+     3,
+     0,
+     1,
+     5,
+     2,
+     4
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Theo yêu cầu của quý khách, chúng tôi đã chuẩn bị bảng báo giá.",
+    "tokens": [
+     "견적서를",
+     "따라",
+     "바에",
+     "요청하신",
+     "준비했습니다."
+    ],
+    "answer": [
+     3,
+     2,
+     1,
+     0,
+     4
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Khách bàn về tiệc cưới",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "안녕하세요. 내년 봄에 결혼식을 하려고 하는데, 연회장 상담을 받고 싶어요.",
+      "reading": "Annyeonghaseyo. Naenyeon bome gyeolhonsigeul haryeogo haneunde, yeonhoejang sangdameul batgo sipeoyo.",
+      "vi": "Xin chào. Mùa xuân năm sau tôi định tổ chức đám cưới, muốn được tư vấn về sảnh tiệc."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "축하드립니다. 행사를 성공적으로 준비하고자 몇 가지 여쭙겠습니다. 하객은 몇 분 정도 예상하십니까?",
+      "reading": "Chukadeurimnida. Haengsareul seonggongjeogeuro junbihagoja myeot gaji yeojjupgetseumnida. Hagaegeun myeot bun jeongdo yesanghasimnikka?",
+      "vi": "Xin chúc mừng. Để chuẩn bị sự kiện thật thành công, tôi xin hỏi vài điều. Quý khách dự kiến có bao nhiêu khách mời?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "이백 명쯤 될 것 같아요.",
+      "reading": "Ibaek myeongjjeum doel geot gatayo.",
+      "vi": "Khoảng hai trăm người."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "저희 연회장은 최대 삼백 명까지 수용할 수 있습니다. 좌석은 원탁 배치를 추천해 드립니다.",
+      "reading": "Jeohui yeonhoejangeun choedae sambaek myeongkkaji suyonghal su itseumnida. Jwaseogeun wontak baechireul chucheonhae deurimnida.",
+      "vi": "Sảnh tiệc của chúng tôi chứa tối đa ba trăm người. Chúng tôi xin giới thiệu bố trí bàn tròn."
+     },
+     {
+      "speaker": "Khách",
+      "text": "식사는 한식으로 하고 싶은데요.",
+      "reading": "Siksaneun hansigeuro hago sipeundeyo.",
+      "vi": "Tôi muốn bữa tiệc là món Hàn."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "케이터링은 한식과 양식 중에서 선택하실 수 있습니다. 한식 코스는 한 분에 팔만 원부터입니다.",
+      "reading": "Keiteoringeun hansikgwa yangsik jungeseo seontaekasil su itseumnida. Hansik koseuneun han bune palman wonbuteoimnida.",
+      "vi": "Về catering, quý khách có thể chọn món Hàn hoặc món Âu. Thực đơn Hàn bắt đầu từ tám mươi nghìn won một người."
+     },
+     {
+      "speaker": "Khách",
+      "text": "음향 장비와 마이크도 준비되어 있나요?",
+      "reading": "Eumhyang jangbiwa maikeudo junbidoeeo innayo?",
+      "vi": "Thiết bị âm thanh và micro có sẵn không?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "음향 장비는 기본으로 제공되고 행사 전날 리허설도 진행하실 수 있습니다.",
+      "reading": "Eumhyang jangbineun giboneuro jegongdoego haengsa jeonnal riheoseoldo jinhaenghasil su itseumnida.",
+      "vi": "Thiết bị âm thanh được cung cấp sẵn, và quý khách cũng có thể diễn tập vào ngày trước sự kiện."
+     },
+     {
+      "speaker": "Khách",
+      "text": "그럼 견적서를 받아 볼 수 있을까요?",
+      "reading": "Geureom gyeonjeokseoreul bada bol su isseulkkayo?",
+      "vi": "Vậy tôi có thể nhận bảng báo giá được không?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "말씀하신 바와 같이 인원과 메뉴를 기준으로 견적서를 작성해 내일까지 이메일로 보내 드리겠습니다.",
+      "reading": "Malsseumhasin bawa gachi inwongwa menyureul gijuneuro gyeonjeokseoreul jakseonghae naeilkkaji imeillo bonae deurigetseumnida.",
+      "vi": "Như quý khách đã nói, chúng tôi sẽ lập bảng báo giá theo số người và thực đơn, rồi gửi qua email trước ngày mai."
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 감사합니다.",
+      "reading": "Ne, gamsahamnida.",
+      "vi": "Vâng, cảm ơn."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Dự kiến có bao nhiêu khách mời?",
+      "options": [
+       "Khoảng ba trăm người",
+       "Khoảng một trăm người",
+       "Khoảng năm mươi người",
+       "Khoảng hai trăm người"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Sảnh tiệc chứa tối đa bao nhiêu người?",
+      "options": [
+       "Ba trăm người",
+       "Hai trăm người",
+       "Năm trăm người",
+       "Một trăm người"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Khi nào khách nhận được bảng báo giá?",
+      "options": [
+       "Hôm nay, tại quầy",
+       "Ngày mai, qua email",
+       "Tuần sau",
+       "Sau buổi diễn tập"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách muốn biết ngay giá trọn gói. Bạn cần thêm thông tin trước khi báo giá:",
+    "options": [
+     "정확한 견적을 드리고자 인원과 메뉴를 먼저 여쭙겠습니다.",
+     "인원과 메뉴는 제가 알아서 정하겠습니다.",
+     "견적은 말씀드릴 수 없습니다. 다음에 오세요."
+    ],
+    "answer": 0,
+    "explain_vi": "Dùng -고자 để giải thích mục đích của câu hỏi, rất lịch sự. Hai câu kia tự ý quyết định hoặc từ chối khách."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Tư vấn sự kiện doanh nghiệp",
+    "role_vi": "Bạn là điều phối viên sự kiện của khách sạn",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "회사 송년회를 하려고 해요. 장소가 있나요?",
+       "reading": "Hoesa songnyeonhoereul haryeogo haeyo. Jangsoga innayo?",
+       "vi": "Công ty tôi định tổ chức tiệc tất niên. Có địa điểm không?"
+      },
+      "options": [
+       "송년회는 하지 않습니다.",
+       "장소는 직접 알아보세요.",
+       "네, 연회장이 있습니다. 인원이 몇 분 정도 되십니까?"
+      ],
+      "answer": 2,
+      "why_vi": "Xác nhận có sảnh tiệc và hỏi số người để tư vấn tiếp."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "백오십 명쯤이에요.",
+       "reading": "Baegosip myeongjjeumieyo.",
+       "vi": "Khoảng một trăm năm mươi người."
+      },
+      "options": [
+       "그 인원이라면 연회장 전체를 사용하실 수 있습니다. 좌석은 원탁 배치를 권해 드립니다.",
+       "백오십 명은 너무 많습니다.",
+       "그 인원은 로비에서도 가능합니다."
+      ],
+      "answer": 0,
+      "why_vi": "Đưa ra phương án phù hợp với số người."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "발표용 스크린도 필요한데요.",
+       "reading": "Balpyoyong seukeurindo piryohandeyo.",
+       "vi": "Tôi cũng cần màn hình để thuyết trình."
+      },
+      "options": [
+       "스크린은 직접 가져오셔야 합니다.",
+       "음향 장비와 스크린은 기본으로 준비되어 있습니다. 필요하시면 리허설도 가능합니다.",
+       "스크린은 추가 요금 백만 원입니다."
+      ],
+      "answer": 1,
+      "why_vi": "Nói rõ thiết bị có sẵn và đề xuất diễn tập."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "견적서 받을 수 있어요?",
+       "reading": "Gyeonjeokseo badeul su isseoyo?",
+       "vi": "Tôi nhận được bảng báo giá không?"
+      },
+      "options": [
+       "견적서는 행사 후에 드립니다.",
+       "견적서는 필요 없을 것 같습니다.",
+       "요청하신 바에 따라 인원과 메뉴 기준으로 견적서를 작성해 드리겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Dùng -(으)ㄴ 바에 따라 để đáp ứng yêu cầu một cách trang trọng."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "연회장",
+    "answers": [
+     "연회장",
+     "yeonhoejang"
+    ],
+    "display": "연회장 (yeonhoejang)",
+    "hint_vi": "sảnh tiệc"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "정확한 견적을 드리고자 인원과 메뉴를 여쭙겠습니다.",
+    "reading": "Jeonghwakan gyeonjeogeul deurigoja inwongwa menyureul yeojjupgetseumnida.",
+    "vi": "Để đưa ra báo giá chính xác, tôi xin hỏi số người và thực đơn."
+   }
+  ]
+ },
+ {
+  "title": "Phản hồi đánh giá trực tuyến",
+  "objectives_vi": "Soạn và trao đổi phản hồi cho đánh giá trực tuyến: cảm ơn, xin lỗi, nêu kế hoạch cải thiện bằng văn phong trang trọng; dùng -기 마련이다 và -(으)ㄹ 따름이다.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "후기",
+    "reading": "hugi",
+    "meaning_vi": "bài đánh giá, nhận xét sau khi dùng dịch vụ",
+    "pos": "danh từ",
+    "example": {
+     "text": "소중한 후기를 남겨 주셔서 감사합니다.",
+     "reading": "Sojunghan hugireul namgyeo jusyeoseo gamsahamnida.",
+     "vi": "Cảm ơn quý khách đã để lại đánh giá quý báu."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "평점",
+    "reading": "pyeongjeom",
+    "meaning_vi": "điểm đánh giá",
+    "pos": "danh từ",
+    "example": {
+     "text": "평점이 오 점 만점에 사 점입니다.",
+     "reading": "Pyeongjeomi o jeom manjeome sa jeomimnida.",
+     "vi": "Điểm đánh giá là bốn trên thang điểm năm."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "답변",
+    "reading": "dapbyeon",
+    "meaning_vi": "câu trả lời, phản hồi",
+    "pos": "danh từ",
+    "example": {
+     "text": "고객님의 후기에 답변을 드립니다.",
+     "reading": "Gogaengnimui hugie dapbyeoneul deurimnida.",
+     "vi": "Chúng tôi xin phản hồi đánh giá của quý khách."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "개선하다",
+    "reading": "gaeseonhada",
+    "meaning_vi": "cải thiện, khắc phục",
+    "pos": "động từ",
+    "example": {
+     "text": "말씀하신 부분은 즉시 개선하겠습니다.",
+     "reading": "Malsseumhasin bubuneun jeuksi gaeseonhagetseumnida.",
+     "vi": "Phần quý khách nêu, chúng tôi sẽ khắc phục ngay."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "의견",
+    "reading": "uigyeon",
+    "meaning_vi": "ý kiến",
+    "pos": "danh từ",
+    "example": {
+     "text": "소중한 의견 감사드립니다.",
+     "reading": "Sojunghan uigyeon gamsadeurimnida.",
+     "vi": "Chúng tôi xin cảm ơn ý kiến quý báu của quý khách."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "재방문",
+    "reading": "jaebangmun",
+    "meaning_vi": "ghé thăm lại",
+    "pos": "danh từ",
+    "example": {
+     "text": "재방문하실 때는 더 나은 서비스를 약속드립니다.",
+     "reading": "Jaebangmunhasil ttaeneun deo naeun seobiseureul yaksokdeurimnida.",
+     "vi": "Khi quý khách quay lại, chúng tôi xin hứa sẽ phục vụ tốt hơn."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "의견",
+    "reading": "uigyeon",
+    "vi": "의견: ㅢ ở đầu từ đọc là [의] (ui), môi tròn nhẹ rồi kéo ra. Đừng đọc thành 'i-gyeon'."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "후기",
+      "right": "bài đánh giá, nhận xét sau khi dùng dịch vụ"
+     },
+     {
+      "left": "평점",
+      "right": "điểm đánh giá"
+     },
+     {
+      "left": "답변",
+      "right": "câu trả lời, phản hồi"
+     },
+     {
+      "left": "개선하다",
+      "right": "cải thiện, khắc phục"
+     },
+     {
+      "left": "의견",
+      "right": "ý kiến"
+     },
+     {
+      "left": "재방문",
+      "right": "ghé thăm lại"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "후기",
+    "options": [
+     "điểm đánh giá",
+     "phản hồi",
+     "ý kiến",
+     "bài đánh giá"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "소중한 후기를 남겨 주셔서 감사합니다.",
+    "options": [
+     "Cảm ơn quý khách đã để lại đánh giá quý báu.",
+     "Cảm ơn quý khách đã xem đánh giá.",
+     "Chúng tôi xin lỗi vì đánh giá thấp.",
+     "Mong quý khách quay lại sớm."
+    ],
+    "answer": 0
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "싸",
+    "options": [
+     "사",
+     "싸",
+     "자"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅆ căng: luồng hơi qua kẽ răng, siết chặt, âm kéo dài hơn. ㅅ thường nhẹ hơn. ㅈ là âm tắc xát, không phải âm xì."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-기 마련이다",
+    "reading": "-gi maryeonida",
+    "usage_vi": "Đương nhiên là, tất yếu sẽ như vậy (quy luật tự nhiên của sự việc). Văn phong trang trọng, dùng để nêu một nhận định chung.",
+    "examples": [
+     {
+      "text": "성수기에는 대기 시간이 길어지기 마련입니다.",
+      "reading": "Seongsugieneun daegi sigani gireojigi maryeonimnida.",
+      "vi": "Vào mùa cao điểm thì thời gian chờ đợi tất yếu sẽ dài ra."
+     },
+     {
+      "text": "고객마다 기대하는 서비스가 다르기 마련입니다.",
+      "reading": "Gogaengmada gidaehaneun seobiseuga dareugi maryeonimnida.",
+      "vi": "Mỗi khách hàng đều kỳ vọng một dịch vụ khác nhau."
+     },
+     {
+      "text": "아무리 노력해도 부족한 점이 생기기 마련입니다.",
+      "reading": "Amuri noryeokaedo bujokan jeomi saenggigi maryeonimnida.",
+      "vi": "Dù cố gắng đến mấy cũng khó tránh khỏi những điểm còn thiếu sót."
+     }
+    ],
+    "note_vi": "Cẩn thận khi trả lời đánh giá: dùng -기 마련이다 để bào chữa cho lỗi của khách sạn sẽ nghe vô trách nhiệm. Chỉ dùng để nêu nhận định chung, rồi ngay sau đó phải xin lỗi và nêu cách cải thiện."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄹ 따름이다",
+    "reading": "-(eu)l ttareumida",
+    "usage_vi": "Chỉ biết là..., chỉ còn biết... Diễn tả cảm xúc chân thành rất trang trọng (cảm ơn, xin lỗi). Gắn sau tính từ hoặc động từ chỉ cảm xúc.",
+    "examples": [
+     {
+      "text": "찾아 주셔서 감사할 따름입니다.",
+      "reading": "Chaja jusyeoseo gamsahal ttareumimnida.",
+      "vi": "Chúng tôi chỉ biết cảm ơn quý khách đã ghé thăm."
+     },
+     {
+      "text": "불편을 드려 죄송할 따름입니다.",
+      "reading": "Bulpyeoneul deuryeo joesonghal ttareumimnida.",
+      "vi": "Chúng tôi chỉ biết xin lỗi vì đã gây bất tiện."
+     },
+     {
+      "text": "앞으로 더 노력할 따름입니다.",
+      "reading": "Apeuro deo noryeokal ttareumimnida.",
+      "vi": "Từ nay chúng tôi chỉ biết cố gắng hơn nữa."
+     }
+    ],
+    "note_vi": "Rất phù hợp để mở hoặc kết thư hồi đáp: 감사할 따름입니다, 죄송할 따름입니다. Đừng dùng trong hội thoại thân mật. Thường đi cùng -(으)시기 바랍니다 để kết thư."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "성수기에는 대기 시간이 길어지",
+    "after": " 마련입니다.",
+    "vi": "Vào mùa cao điểm thì thời gian chờ đợi tất yếu sẽ dài ra.",
+    "options": [
+     "는",
+     "은",
+     "기"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "찾아 주셔서 감사할 ",
+    "after": "입니다.",
+    "vi": "Chúng tôi chỉ biết cảm ơn quý khách đã ghé thăm.",
+    "options": [
+     "따름",
+     "뿐만",
+     "수밖에"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Vào mùa cao điểm thời gian chờ đợi tất yếu sẽ dài ra.",
+    "tokens": [
+     "대기",
+     "길어지기",
+     "시간이",
+     "성수기에는",
+     "마련입니다."
+    ],
+    "answer": [
+     3,
+     0,
+     2,
+     1,
+     4
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Chúng tôi chỉ biết cảm ơn quý khách đã ghé thăm.",
+    "tokens": [
+     "찾아",
+     "감사할",
+     "주셔서",
+     "따름입니다."
+    ],
+    "answer": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Quản lý và nhân viên soạn phản hồi",
+    "lines": [
+     {
+      "speaker": "Quản lý",
+      "text": "어제 올라온 삼 점짜리 후기 봤어요?",
+      "reading": "Eoje ollaon sam jeomjjari hugi bwasseoyo?",
+      "vi": "Chị đã xem đánh giá ba điểm đăng hôm qua chưa?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 봤습니다. 조식 대기 시간이 길고 직원이 불친절했다는 내용입니다.",
+      "reading": "Ne, bwatseumnida. Josik daegi sigani gilgo jigwoni bulchinjeolhaetdaneun naeyongimnida.",
+      "vi": "Vâng, tôi đã xem. Nội dung là thời gian chờ bữa sáng lâu và nhân viên thiếu thân thiện."
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "성수기에는 대기 시간이 길어지기 마련이지만 변명처럼 들리면 안 돼요.",
+      "reading": "Seongsugieneun daegi sigani gireojigi maryeonijiman byeonmyeongcheoreom deullimyeon an dwaeyo.",
+      "vi": "Mùa cao điểm thì thời gian chờ tất nhiên dài, nhưng không được để nghe như lời bào chữa."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "그렇다면 먼저 소중한 의견에 감사드리고 불편을 끼친 점을 사과하는 것이 좋겠습니다.",
+      "reading": "Geureotamyeon meonjeo sojunghan uigyeone gamsadeurigo bulpyeoneul kkichin jeomeul sagwahaneun geosi joketseumnida.",
+      "vi": "Vậy trước hết nên cảm ơn ý kiến quý báu và xin lỗi vì đã gây bất tiện."
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "맞아요. 그리고 구체적인 개선 계획을 써 주세요.",
+      "reading": "Majayo. Geurigo guchejeogin gaeseon gyehoegeul sseo juseyo.",
+      "vi": "Đúng vậy. Và hãy viết kế hoạch cải thiện cụ thể."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 조식 시간에 직원을 두 명 더 배치하겠다고 쓰겠습니다.",
+      "reading": "Ne, josik sigane jigwoneul du myeong deo baechihagetdago sseugetseumnida.",
+      "vi": "Vâng, tôi sẽ viết là bố trí thêm hai nhân viên vào giờ ăn sáng."
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "좋아요. 마지막에는 재방문을 부탁드리는 문장도 넣으세요.",
+      "reading": "Joayo. Majimageneun jaebangmuneul butakdeurineun munjangdo neoeuseyo.",
+      "vi": "Tốt. Cuối thư hãy thêm một câu mong quý khách quay lại."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "다시 찾아 주시기를 기다리겠다고 마무리하겠습니다.",
+      "reading": "Dasi chaja jusigireul gidarigetdago mamurihagetseumnida.",
+      "vi": "Tôi sẽ kết thư bằng việc mong chờ quý khách quay lại."
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "답변은 오늘 안으로 올려 주세요.",
+      "reading": "Dapbyeoneun oneul aneuro ollyeo juseyo.",
+      "vi": "Hãy đăng phản hồi trong hôm nay."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "알겠습니다. 초안을 작성해서 점심 전에 보여 드리겠습니다.",
+      "reading": "Algetseumnida. Choaneul jakseonghaeseo jeomsim jeone boyeo deurigetseumnida.",
+      "vi": "Vâng ạ. Tôi sẽ soạn bản nháp và đưa chị xem trước bữa trưa."
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "고마워요.",
+      "reading": "Gomawoyo.",
+      "vi": "Cảm ơn nhé."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Đánh giá được chấm mấy điểm?",
+      "options": [
+       "Một điểm",
+       "Ba điểm",
+       "Bốn điểm",
+       "Năm điểm"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Nội dung chê trách là gì?",
+      "options": [
+       "Phòng bẩn và ồn",
+       "Giá quá đắt",
+       "Chờ bữa sáng lâu và nhân viên thiếu thân thiện",
+       "Wi-Fi chậm"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Phản hồi cần có những gì?",
+      "options": [
+       "Cảm ơn, xin lỗi và kế hoạch cải thiện",
+       "Chỉ nêu lý do mùa cao điểm",
+       "Yêu cầu khách xóa đánh giá",
+       "Giảm giá cho mọi khách"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn mở đầu thư phản hồi một đánh giá tiêu cực:",
+    "options": [
+     "후기를 이렇게 쓰시면 곤란합니다.",
+     "소중한 후기를 남겨 주셔서 진심으로 감사드립니다.",
+     "저희는 최선을 다했으니 오해하지 마세요."
+    ],
+    "answer": 1,
+    "explain_vi": "Luôn mở đầu bằng lời cảm ơn chân thành, kể cả với đánh giá chê. Hai câu kia mang giọng trách móc hoặc biện minh."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Quản lý gọi lại khách sau đánh giá",
+    "role_vi": "Bạn là quản lý khách sạn đang gọi cho khách đã để lại đánh giá thấp",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "후기를 보고 연락하셨다고요?",
+       "reading": "Hugireul bogo yeollakasyeotdagoyo?",
+       "vi": "Anh nói là liên lạc vì đã đọc đánh giá của tôi à?"
+      },
+      "options": [
+       "후기를 지워 주실 수 있으세요?",
+       "아니요, 다른 일로 전화했어요.",
+       "네, 소중한 의견 감사드립니다. 불편을 끼쳐 드려 죄송할 따름입니다."
+      ],
+      "answer": 2,
+      "why_vi": "Cảm ơn và xin lỗi bằng văn phong trang trọng. Nhờ khách xóa đánh giá là điều tối kỵ."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "조식 줄이 너무 길었어요. 한 시간이나 기다렸어요.",
+       "reading": "Josik juri neomu gireosseoyo. Han siganina gidaryeosseoyo.",
+       "vi": "Hàng đợi bữa sáng quá dài. Tôi đã đợi cả một tiếng."
+      },
+      "options": [
+       "성수기에는 원래 그렇습니다.",
+       "한 시간이나 기다리셨다니 정말 죄송합니다. 조식 시간에 직원을 늘리도록 하겠습니다.",
+       "그 정도는 기다리셔야 합니다."
+      ],
+      "answer": 1,
+      "why_vi": "Công nhận bất tiện và hứa cải thiện cụ thể bằng -도록 하겠습니다."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "직원도 별로 친절하지 않았고요.",
+       "reading": "Jigwondo byeollo chinjeolhaji anatgoyo.",
+       "vi": "Nhân viên cũng không thân thiện lắm."
+      },
+      "options": [
+       "직원은 모두 친절한 편입니다.",
+       "어느 직원인지 기억나지 않으시면 어쩔 수 없습니다.",
+       "그 점도 깊이 반성하고 있습니다. 직원 교육을 강화하겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Nhận lỗi và nêu biện pháp thay vì phủ nhận."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "알겠어요. 개선되면 다시 올게요.",
+       "reading": "Algesseoyo. Gaeseondoemyeon dasi olgeyo.",
+       "vi": "Tôi hiểu rồi. Nếu được cải thiện tôi sẽ quay lại."
+      },
+      "options": [
+       "감사합니다. 다시 찾아 주시는 날에는 더 나은 서비스로 보답하겠습니다.",
+       "그럼 후기를 수정해 주세요.",
+       "다시 오실 수 있을지 모르겠습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Cảm ơn và cam kết phục vụ tốt hơn khi khách quay lại."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "후기",
+    "answers": [
+     "후기",
+     "hugi"
+    ],
+    "display": "후기 (hugi)",
+    "hint_vi": "bài đánh giá"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "소중한 후기를 남겨 주셔서 진심으로 감사드립니다.",
+    "reading": "Sojunghan hugireul namgyeo jusyeoseo jinsimeuro gamsadeurimnida.",
+    "vi": "Chúng tôi chân thành cảm ơn quý khách đã để lại đánh giá quý báu."
+   }
+  ]
+ },
+ {
+  "title": "Chăm sóc khách VIP & khách quen",
+  "objectives_vi": "Đón tiếp và chăm sóc khách VIP, khách quen: ghi nhớ sở thích, đề xuất dịch vụ cá nhân hóa; dùng -(으)ㄴ/는 만큼 và -(으)ㄹ 겸 trong văn phong kính trọng cao.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "단골손님",
+    "reading": "dangolsonnim",
+    "meaning_vi": "khách quen",
+    "pos": "danh từ",
+    "example": {
+     "text": "자주 찾아 주시는 단골손님께 감사드립니다.",
+     "reading": "Jaju chaja jusineun dangolsonnimkke gamsadeurimnida.",
+     "vi": "Chúng tôi xin cảm ơn các vị khách quen thường xuyên ghé thăm."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "맞춤",
+    "reading": "matchum",
+    "meaning_vi": "theo yêu cầu, cá nhân hóa",
+    "pos": "danh từ",
+    "example": {
+     "text": "고객님께 맞춤 서비스를 준비했습니다.",
+     "reading": "Gogaengnimkke matchum seobiseureul junbihaetseumnida.",
+     "vi": "Chúng tôi đã chuẩn bị dịch vụ theo nhu cầu riêng cho quý khách."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "선호 사항",
+    "reading": "seonho sahang",
+    "meaning_vi": "sở thích, ưu tiên",
+    "pos": "danh từ",
+    "example": {
+     "text": "선호 사항을 미리 파악해 객실을 준비했습니다.",
+     "reading": "Seonho sahangeul miri paakae gaeksireul junbihaetseumnida.",
+     "vi": "Chúng tôi đã nắm trước sở thích của quý khách để chuẩn bị phòng."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "컨시어지",
+    "reading": "keonsieoji",
+    "meaning_vi": "nhân viên hỗ trợ khách (concierge)",
+    "pos": "danh từ",
+    "example": {
+     "text": "컨시어지가 레스토랑 예약을 도와드립니다.",
+     "reading": "Keonsieojiga reseutorang yeyageul dowadeurimnida.",
+     "vi": "Concierge sẽ hỗ trợ quý khách đặt chỗ nhà hàng."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "전담",
+    "reading": "jeondam",
+    "meaning_vi": "phụ trách riêng",
+    "pos": "danh từ",
+    "example": {
+     "text": "전담 직원이 항상 곁에서 도와드립니다.",
+     "reading": "Jeondam jigwoni hangsang gyeoteseo dowadeurimnida.",
+     "vi": "Nhân viên phụ trách riêng sẽ luôn hỗ trợ bên cạnh quý khách."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "환대",
+    "reading": "hwandae",
+    "meaning_vi": "sự tiếp đón nồng hậu",
+    "pos": "danh từ",
+    "example": {
+     "text": "정성을 다해 환대하겠습니다.",
+     "reading": "Jeongseongeul dahae hwandaehagetseumnida.",
+     "vi": "Chúng tôi xin tiếp đón quý khách bằng cả tấm lòng."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "맞춤",
+    "reading": "matchum",
+    "vi": "맞춤 đọc [맏춤]: ㅈ cuối đọc như ㄷ (t) rồi nối với ㅊ bật hơi, RR viết 'matchum'."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "단골손님",
+      "right": "khách quen"
+     },
+     {
+      "left": "맞춤",
+      "right": "theo yêu cầu, cá nhân hóa"
+     },
+     {
+      "left": "선호 사항",
+      "right": "sở thích, ưu tiên"
+     },
+     {
+      "left": "컨시어지",
+      "right": "nhân viên hỗ trợ khách (concierge)"
+     },
+     {
+      "left": "전담",
+      "right": "phụ trách riêng"
+     },
+     {
+      "left": "환대",
+      "right": "sự tiếp đón nồng hậu"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "단골손님",
+    "options": [
+     "ưu đãi",
+     "khách mới",
+     "khách quen",
+     "sở thích"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "전담 직원이 도와드리겠습니다.",
+    "options": [
+     "Concierge sẽ đặt nhà hàng giúp quý khách.",
+     "Quản lý sẽ gặp quý khách.",
+     "Nhân viên sẽ đưa quý khách đến phòng.",
+     "Nhân viên phụ trách riêng sẽ hỗ trợ quý khách."
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "초",
+    "options": [
+     "조",
+     "쪼",
+     "초"
+    ],
+    "answer": 2,
+    "hint_vi": "ㅊ bật hơi mạnh, có luồng hơi rõ. ㅉ căng, siết cổ họng. ㅈ thường nhẹ, không hơi. Hãy cảm nhận độ mạnh của hơi thở."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄴ/는 만큼",
+    "reading": "-(eu)n/neun mankeum",
+    "usage_vi": "Vì ... nên ... xứng đáng, tương xứng với ... Dùng để nêu lý do, đồng thời bày tỏ nhiệm vụ hay sự trân trọng tương xứng. Tính từ -(으)ㄴ 만큼, động từ hiện tại -는 만큼.",
+    "examples": [
+     {
+      "text": "소중한 고객이신 만큼 최상의 서비스를 준비했습니다.",
+      "reading": "Sojunghan gogaegisin mankeum choesangui seobiseureul junbihaetseumnida.",
+      "vi": "Vì quý khách là khách hàng quý giá nên chúng tôi đã chuẩn bị dịch vụ tốt nhất."
+     },
+     {
+      "text": "자주 찾아 주시는 만큼 선호 사항을 잘 알고 있습니다.",
+      "reading": "Jaju chaja jusineun mankeum seonho sahangeul jal algo itseumnida.",
+      "vi": "Vì quý khách thường xuyên ghé thăm nên chúng tôi hiểu rõ sở thích của quý khách."
+     },
+     {
+      "text": "기대하시는 만큼 만족하실 수 있도록 노력하겠습니다.",
+      "reading": "Gidaehasineun mankeum manjokasil su itdorok noryeokagetseumnida.",
+      "vi": "Chúng tôi sẽ cố gắng để quý khách hài lòng tương xứng với kỳ vọng."
+     }
+    ],
+    "note_vi": "Cấu trúc này nghe rất trang trọng và tinh tế khi chăm sóc khách VIP, vì thể hiện sự trân trọng đi kèm trách nhiệm. Danh từ dùng N인 만큼 (고객인 만큼)."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄹ 겸",
+    "reading": "-(eu)l gyeom",
+    "usage_vi": "Nhân tiện, đồng thời (kết hợp hai mục đích). Thường dùng -(으)ㄹ 겸 -(으)ㄹ 겸 hoặc -(으)ㄹ 겸 해서. Vế sau là hành động chính.",
+    "examples": [
+     {
+      "text": "인사도 드릴 겸 객실로 찾아뵙겠습니다.",
+      "reading": "Insado deuril gyeom gaeksillo chajaboepgetseumnida.",
+      "vi": "Nhân tiện gửi lời chào, tôi sẽ đến thăm phòng quý khách."
+     },
+     {
+      "text": "감사의 마음도 전할 겸 작은 선물을 준비했습니다.",
+      "reading": "Gamsaui maeumdo jeonhal gyeom jageun seonmureul junbihaetseumnida.",
+      "vi": "Nhân tiện gửi lời cảm ơn, chúng tôi đã chuẩn bị một món quà nhỏ."
+     },
+     {
+      "text": "휴식도 취하실 겸 스파를 이용해 보시는 것은 어떨까요?",
+      "reading": "Hyusikdo chwihasil gyeom seupareul iyonghae bosineun geoseun eotteolkkayo?",
+      "vi": "Quý khách thử dùng spa để nghỉ ngơi (đồng thời thư giãn) thì sao ạ?"
+     }
+    ],
+    "note_vi": "Vế đầu nêu mục đích phụ (thường có -도), vế sau là việc chính. Không dùng với thì quá khứ trước 겸. Rất hợp để đưa ra lời đề nghị nhẹ nhàng, không gây áp lực cho khách VIP."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "소중한 고객이신 ",
+    "after": " 최상의 서비스를 준비했습니다.",
+    "vi": "Vì quý khách là khách hàng quý giá nên chúng tôi đã chuẩn bị dịch vụ tốt nhất.",
+    "options": [
+     "대신",
+     "만큼",
+     "동안"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "인사도 드릴 ",
+    "after": " 객실로 찾아뵙겠습니다.",
+    "vi": "Nhân tiện gửi lời chào, tôi sẽ đến thăm phòng quý khách.",
+    "options": [
+     "뿐",
+     "따름",
+     "겸"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Vì quý khách thường xuyên ghé thăm nên chúng tôi hiểu rõ sở thích của quý khách.",
+    "tokens": [
+     "사항을",
+     "잘",
+     "만큼",
+     "선호",
+     "주시는",
+     "있습니다.",
+     "알고",
+     "찾아",
+     "자주"
+    ],
+    "answer": [
+     8,
+     7,
+     4,
+     2,
+     3,
+     0,
+     1,
+     6,
+     5
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Nhân tiện gửi lời chào, tôi sẽ đến thăm phòng quý khách.",
+    "tokens": [
+     "드릴",
+     "겸",
+     "인사도",
+     "객실로",
+     "찾아뵙겠습니다."
+    ],
+    "answer": [
+     2,
+     0,
+     1,
+     3,
+     4
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Đón tiếp khách quen",
+    "lines": [
+     {
+      "speaker": "Nhân viên",
+      "text": "어서 오십시오, 최 사장님. 다시 찾아 주셔서 진심으로 감사드립니다.",
+      "reading": "Eoseo osipsio, choe sajangnim. Dasi chaja jusyeoseo jinsimeuro gamsadeurimnida.",
+      "vi": "Kính chào ngài Choi. Chúng tôi chân thành cảm ơn ngài đã quay lại."
+     },
+     {
+      "speaker": "Khách",
+      "text": "안녕하세요. 또 신세를 지게 됐네요.",
+      "reading": "Annyeonghaseyo. Tto sinsereul jige dwaenneyo.",
+      "vi": "Xin chào. Lại làm phiền các bạn rồi."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "별말씀을요. 지난번에 말씀해 주신 선호 사항을 모두 반영해 두었습니다. 높은 층의 조용한 방에 메밀 베개를 준비해 놓았습니다.",
+      "reading": "Byeolmalsseumeuryo. Jinanbeone malsseumhae jusin seonho sahangeul modu banyeonghae dueotseumnida. Nopeun cheungui joyonghan bange memil begaereul junbihae noatseumnida.",
+      "vi": "Ngài đừng khách sáo. Chúng tôi đã phản ánh đầy đủ các sở thích ngài nói lần trước. Chúng tôi đã chuẩn bị phòng yên tĩnh ở tầng cao với gối kiều mạch."
+     },
+     {
+      "speaker": "Khách",
+      "text": "기억하고 계셨군요. 정말 고맙네요.",
+      "reading": "Gieokago gyesyeotgunyo. Jeongmal gomamneyo.",
+      "vi": "Các bạn vẫn nhớ nhỉ. Thật cảm ơn."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "자주 찾아 주시는 만큼 저희도 취향을 잘 알고 있습니다. 이번에도 전담 컨시어지가 배정되어 있습니다.",
+      "reading": "Jaju chaja jusineun mankeum jeohuido chwihyangeul jal algo itseumnida. Ibeonedo jeondam keonsieojiga baejeongdoeeo itseumnida.",
+      "vi": "Vì ngài thường xuyên ghé thăm nên chúng tôi cũng hiểu rõ sở thích của ngài. Lần này cũng đã có concierge phụ trách riêng."
+     },
+     {
+      "speaker": "Khách",
+      "text": "이번에는 거래처 분들과 저녁 식사 약속이 있는데, 예약이 가능할까요?",
+      "reading": "Ibeoneneun georaecheo bundeulgwa jeonyeok siksa yaksogi inneunde, yeyagi ganeunghalkkayo?",
+      "vi": "Lần này tôi có hẹn ăn tối với đối tác. Đặt chỗ được không?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "물론입니다. 조용한 룸으로 예약해 놓겠습니다.",
+      "reading": "Mullonimnida. Joyonghan rumeuro yeyakae noketseumnida.",
+      "vi": "Dĩ nhiên ạ. Chúng tôi sẽ đặt sẵn một phòng riêng yên tĩnh."
+     },
+     {
+      "speaker": "Khách",
+      "text": "고맙습니다. 그리고 내일 아침에는 일찍 공항에 나가야 해요.",
+      "reading": "Gomapseumnida. Geurigo naeil achimeneun iljjik gonghange nagaya haeyo.",
+      "vi": "Cảm ơn. Và sáng mai tôi phải ra sân bay sớm."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "알겠습니다. 인사도 드릴 겸 저녁에 직접 객실로 찾아뵙고 일정을 다시 한번 확인해 드리겠습니다.",
+      "reading": "Algetseumnida. Insado deuril gyeom jeonyeoge jikjeop gaeksillo chajaboepgo iljeongeul dasi hanbeon hwaginhae deurigetseumnida.",
+      "vi": "Vâng ạ. Nhân tiện gửi lời chào, tối nay tôi sẽ đến phòng ngài và xác nhận lại lịch trình một lần nữa."
+     },
+     {
+      "speaker": "Khách",
+      "text": "그렇게 해 주시면 더 좋지요.",
+      "reading": "Geureoke hae jusimyeon deo jochiyo.",
+      "vi": "Làm vậy thì càng tốt."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "편안한 시간 보내십시오. 필요하신 것이 있으면 언제든지 전담 직원에게 말씀해 주십시오.",
+      "reading": "Pyeonanhan sigan bonaesipsio. Piryohasin geosi isseumyeon eonjedeunji jeondam jigwonege malsseumhae jusipsio.",
+      "vi": "Chúc ngài nghỉ ngơi thoải mái. Nếu cần gì xin ngài cứ nói với nhân viên phụ trách riêng bất cứ lúc nào."
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 수고하세요.",
+      "reading": "Ne, sugohaseyo.",
+      "vi": "Vâng, chào các bạn."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Phòng được chuẩn bị theo sở thích nào?",
+      "options": [
+       "Phòng suite hướng biển",
+       "Phòng yên tĩnh tầng cao với gối kiều mạch",
+       "Phòng gần thang máy",
+       "Phòng có bồn tắm lớn"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Tối nay khách có hẹn gì?",
+      "options": [
+       "Họp với đối tác tại sảnh",
+       "Đi spa",
+       "Bữa tối với đối tác",
+       "Ra sân bay"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Tối nay nhân viên sẽ làm gì?",
+      "options": [
+       "Mang gối đến",
+       "Đặt vé máy bay",
+       "Dọn phòng",
+       "Đến phòng chào và xác nhận lịch trình"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách quen đến lưu trú. Bạn chào thể hiện sự ghi nhớ:",
+    "options": [
+     "지난번에 말씀해 주신 선호 사항에 맞춰 객실을 준비해 놓았습니다.",
+     "처음 뵙겠습니다. 성함이 어떻게 되십니까?",
+     "오랜만이네요. 방은 아무거나 드릴게요."
+    ],
+    "answer": 0,
+    "explain_vi": "Cho khách thấy mình đã ghi nhớ sở thích là cốt lõi của chăm sóc khách quen. Hai câu kia coi khách như người lạ hoặc thiếu trân trọng."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Concierge hỗ trợ khách VIP",
+    "role_vi": "Bạn là concierge phụ trách riêng cho một khách VIP",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "이번 주말에 가족 모임이 있는데 식당 좀 추천해 주세요.",
+       "reading": "Ibeon jumare gajok moimi inneunde sikdang jom chucheonhae juseyo.",
+       "vi": "Cuối tuần này gia đình tôi có buổi họp mặt, hãy gợi ý giúp một nhà hàng."
+      },
+      "options": [
+       "주말에는 식당이 다 닫습니다.",
+       "가족 모임이시군요. 조용한 룸이 있는 한식당을 추천해 드리겠습니다.",
+       "식당은 직접 찾아보세요."
+      ],
+      "answer": 1,
+      "why_vi": "Phản hồi tinh tế và đưa ngay gợi ý phù hợp với tính chất buổi họp."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "아이도 있고 어르신도 계셔서 편한 곳이 좋아요.",
+       "reading": "Aido itgo eoreusindo gyesyeoseo pyeonhan gosi joayo.",
+       "vi": "Có trẻ nhỏ và người lớn tuổi nên tôi muốn nơi thoải mái."
+      },
+      "options": [
+       "그렇다면 좌식이 아닌 테이블 룸으로 예약해 놓겠습니다.",
+       "그럼 바닥에 앉으셔야 합니다.",
+       "어르신은 앉기 힘든 곳이 많습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Chọn phòng bàn ghế thay cho ngồi bệt để phù hợp với người lớn tuổi."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "차도 필요할 것 같은데.",
+       "reading": "Chado piryohal geot gateunde.",
+       "vi": "Chắc tôi cũng cần xe nữa."
+      },
+      "options": [
+       "택시는 직접 부르셔야 합니다.",
+       "차는 없어요.",
+       "전담 기사를 배정해 드리겠습니다. 시간은 몇 시가 좋으세요?"
+      ],
+      "answer": 2,
+      "why_vi": "Chủ động sắp xếp xe và hỏi giờ khách muốn."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "일곱 시요. 고마워요.",
+       "reading": "Ilgop siyo. Gomawoyo.",
+       "vi": "Bảy giờ. Cảm ơn."
+      },
+      "options": [
+       "알겠습니다. 소중한 고객이신 만큼 모든 일정이 불편하지 않도록 챙겨 드리겠습니다.",
+       "알겠어요. 일곱 시에 알아서 오세요.",
+       "일곱 시는 너무 이른 것 같습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Dùng -(으)ㄴ 만큼 để thể hiện sự trân trọng và cam kết chăm sóc chu đáo."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "단골손님",
+    "answers": [
+     "단골손님",
+     "dangolsonnim"
+    ],
+    "display": "단골손님 (dangolsonnim)",
+    "hint_vi": "khách quen"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "소중한 고객이신 만큼 최상의 서비스를 준비했습니다.",
+    "reading": "Sojunghan gogaegisin mankeum choesangui seobiseureul junbihaetseumnida.",
+    "vi": "Vì quý khách là khách hàng quý giá nên chúng tôi đã chuẩn bị dịch vụ tốt nhất."
+   }
+  ]
+ }
+]

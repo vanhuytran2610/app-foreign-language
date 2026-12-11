@@ -1,0 +1,1889 @@
+[
+  {
+    "title": "Báo cáo tiến độ công việc",
+    "objectives_vi": "Báo cáo việc đang làm (正在), việc đã xong (写完/做好), hạn chót và vấn đề phát sinh cho cấp trên.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "进度",
+        "reading": "jìndù",
+        "meaning_vi": "tiến độ",
+        "pos": "danh từ",
+        "example": {
+          "text": "项目进度怎么样？",
+          "reading": "Xiàngmù jìndù zěnmeyàng?",
+          "vi": "Tiến độ dự án thế nào rồi?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "项目",
+        "reading": "xiàngmù",
+        "meaning_vi": "dự án",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个项目下个月结束。",
+          "reading": "Zhège xiàngmù xià ge yuè jiéshù.",
+          "vi": "Dự án này kết thúc vào tháng sau."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "完成",
+        "reading": "wánchéng",
+        "meaning_vi": "hoàn thành",
+        "pos": "động từ",
+        "example": {
+          "text": "报告星期五以前能完成。",
+          "reading": "Bàogào xīngqīwǔ yǐqián néng wánchéng.",
+          "vi": "Báo cáo có thể hoàn thành trước thứ Sáu."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "汇报",
+        "reading": "huìbào",
+        "meaning_vi": "báo cáo (lên cấp trên)",
+        "pos": "động từ",
+        "example": {
+          "text": "我每周五向经理汇报工作。",
+          "reading": "Wǒ měi zhōuwǔ xiàng jīnglǐ huìbào gōngzuò.",
+          "vi": "Thứ Sáu hằng tuần tôi báo cáo công việc với trưởng phòng."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "负责",
+        "reading": "fùzé",
+        "meaning_vi": "phụ trách, chịu trách nhiệm",
+        "pos": "động từ",
+        "example": {
+          "text": "王芳负责这个项目。",
+          "reading": "Wáng Fāng fùzé zhège xiàngmù.",
+          "vi": "Vương Phương phụ trách dự án này."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "截止日期",
+        "reading": "jiézhǐ rìqī",
+        "meaning_vi": "hạn chót (deadline)",
+        "pos": "danh từ",
+        "example": {
+          "text": "截止日期是下周三。",
+          "reading": "Jiézhǐ rìqī shì xià zhōusān.",
+          "vi": "Hạn chót là thứ Tư tuần sau."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "进度",
+        "reading": "jìndù",
+        "vi": "tiến độ — j đọc gần “ch” nhưng mặt lưỡi áp ngạc, không bật hơi; hai thanh 4 liền nhau."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "进度",
+            "right": "tiến độ"
+          },
+          {
+            "left": "项目",
+            "right": "dự án"
+          },
+          {
+            "left": "完成",
+            "right": "hoàn thành"
+          },
+          {
+            "left": "汇报",
+            "right": "báo cáo lên cấp trên"
+          },
+          {
+            "left": "负责",
+            "right": "phụ trách"
+          },
+          {
+            "left": "截止日期",
+            "right": "hạn chót"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "截止日期",
+        "options": [
+          "hạn chót",
+          "dự án",
+          "báo cáo",
+          "tiến độ"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "报告我已经写完了。",
+        "options": [
+          "Báo cáo tôi đã viết xong rồi.",
+          "Báo cáo tôi đang viết.",
+          "Báo cáo tôi vẫn chưa viết xong.",
+          "Báo cáo tôi đã gửi cho trưởng phòng rồi."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "截",
+        "audio_text": "截",
+        "options": [
+          "jiē",
+          "jié",
+          "jiě",
+          "jiè"
+        ],
+        "answer": 1,
+        "hint_vi": "截 trong 截止 đọc jié — thanh 2 đi lên như dấu sắc."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "正在 + động từ (+ 呢)",
+        "reading": "zhèngzài … (ne)",
+        "usage_vi": "Diễn tả việc đang diễn ra ngay lúc nói — rất hay dùng khi báo cáo việc đang làm dở.",
+        "examples": [
+          {
+            "text": "我正在写报告。",
+            "reading": "Wǒ zhèngzài xiě bàogào.",
+            "vi": "Tôi đang viết báo cáo."
+          },
+          {
+            "text": "我们正在跟客户沟通。",
+            "reading": "Wǒmen zhèngzài gēn kèhù gōutōng.",
+            "vi": "Chúng tôi đang trao đổi với khách hàng."
+          },
+          {
+            "text": "张经理正在开会呢。",
+            "reading": "Zhāng jīnglǐ zhèngzài kāihuì ne.",
+            "vi": "Trưởng phòng Trương đang họp."
+          }
+        ],
+        "note_vi": "Không dùng 正在 với động từ không kéo dài như 是, 知道, 认识. Phủ định: 没在 + động từ (我没在写)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Bổ ngữ kết quả: động từ + 完 / 好",
+        "reading": "… wán / … hǎo",
+        "usage_vi": "V完: làm xong hết; V好: làm xong và đã sẵn sàng, đạt yêu cầu. Phủ định: 没(有) + V完/V好, bỏ 了.",
+        "examples": [
+          {
+            "text": "报告我已经写完了。",
+            "reading": "Bàogào wǒ yǐjīng xiě wán le.",
+            "vi": "Báo cáo tôi viết xong rồi."
+          },
+          {
+            "text": "会议资料准备好了。",
+            "reading": "Huìyì zīliào zhǔnbèi hǎo le.",
+            "vi": "Tài liệu cuộc họp đã chuẩn bị xong."
+          },
+          {
+            "text": "我还没做完，明天上午给您。",
+            "reading": "Wǒ hái méi zuò wán, míngtiān shàngwǔ gěi nín.",
+            "vi": "Tôi chưa làm xong, sáng mai tôi gửi anh/chị."
+          }
+        ],
+        "note_vi": "Người Việt hay nói “我写了完” — sai. Bổ ngữ dính liền động từ: 写完了. Câu hỏi: 写完了吗？/ 写完了没有？"
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "写报告，等一下给您。",
+        "vi": "Tôi đang viết báo cáo, lát nữa gửi anh/chị.",
+        "options": [
+          "已经",
+          "了",
+          "正在"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "报告我已经写",
+        "after": "了。",
+        "vi": "Báo cáo tôi đã viết xong rồi.",
+        "options": [
+          "完",
+          "到",
+          "在"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi đang chuẩn bị tài liệu cho cuộc họp.",
+        "tokens": [
+          "正在",
+          "我",
+          "准备",
+          "会议资料。"
+        ],
+        "answer": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Báo cáo tôi vẫn chưa viết xong.",
+        "tokens": [
+          "我",
+          "报告",
+          "写完。",
+          "还没"
+        ],
+        "answer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Báo cáo tiến độ dự án",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "阮兰，大华公司那个项目，进度怎么样了？",
+            "reading": "Ruǎn Lán, Dàhuá gōngsī nàge xiàngmù, jìndù zěnmeyàng le?",
+            "vi": "Lan, dự án của công ty Đại Hoa tiến độ thế nào rồi?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我们已经完成了大部分工作。",
+            "reading": "Wǒmen yǐjīng wánchéng le dà bùfen gōngzuò.",
+            "vi": "Chúng em đã hoàn thành phần lớn công việc."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "产品介绍做好了吗？",
+            "reading": "Chǎnpǐn jièshào zuò hǎo le ma?",
+            "vi": "Bản giới thiệu sản phẩm làm xong chưa?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "做好了，昨天已经发给客户了。",
+            "reading": "Zuò hǎo le, zuótiān yǐjīng fā gěi kèhù le.",
+            "vi": "Xong rồi ạ, hôm qua đã gửi cho khách."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "很好。市场分析报告呢？",
+            "reading": "Hěn hǎo. Shìchǎng fēnxī bàogào ne?",
+            "vi": "Tốt. Còn báo cáo phân tích thị trường?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "刘洋正在写，还没写完。",
+            "reading": "Liú Yáng zhèngzài xiě, hái méi xiě wán.",
+            "vi": "Lưu Dương đang viết, chưa viết xong ạ."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "截止日期是星期五，来得及吗？",
+            "reading": "Jiézhǐ rìqī shì xīngqīwǔ, láidejí ma?",
+            "vi": "Hạn chót là thứ Sáu, có kịp không?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "来得及。他说星期四下午能写完。",
+            "reading": "Láidejí. Tā shuō xīngqīsì xiàwǔ néng xiě wán.",
+            "vi": "Kịp ạ. Anh ấy nói chiều thứ Năm sẽ viết xong."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "好，写完以后先发给我看看。",
+            "reading": "Hǎo, xiě wán yǐhòu xiān fā gěi wǒ kànkan.",
+            "vi": "Được, viết xong thì gửi anh xem trước nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Việc nào đã làm xong và gửi cho khách?",
+            "options": [
+              "Hợp đồng với khách hàng",
+              "Báo cáo phân tích thị trường",
+              "Bản giới thiệu sản phẩm"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Ai đang viết báo cáo phân tích thị trường?",
+            "options": [
+              "Nguyễn Lan",
+              "Vương Phương",
+              "Lưu Dương"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Báo cáo đó dự kiến xong khi nào?",
+            "options": [
+              "Chiều thứ Năm",
+              "Sáng thứ Sáu",
+              "Thứ Tư tuần sau"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Trưởng phòng hỏi báo cáo xong chưa. Bạn đang viết và cần thêm khoảng một tiếng. Bạn trả lời:",
+        "options": [
+          "报告不是我负责的，您问别人吧。",
+          "我正在写完，一个小时以前。",
+          "我正在写，一个小时以后能写完。",
+          "我没写完了，一个小时。"
+        ],
+        "answer": 2,
+        "explain_vi": "Báo rõ đang làm (正在写) và thời điểm xong (一个小时以后能写完)."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Họp giao ban tuần",
+        "role_vi": "Bạn là nhân viên phụ trách dự án, báo cáo cho trưởng phòng Trương",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "这周的工作进度怎么样？",
+              "reading": "Zhè zhōu de gōngzuò jìndù zěnmeyàng?",
+              "vi": "Tiến độ công việc tuần này thế nào?"
+            },
+            "options": [
+              "进度是星期五。",
+              "基本按计划进行，客户资料已经整理好了。",
+              "很好，我这周很忙。"
+            ],
+            "answer": 1,
+            "why_vi": "Báo cáo cụ thể: đúng kế hoạch và việc đã xong."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "有什么问题吗？",
+              "reading": "Yǒu shénme wèntí ma?",
+              "vi": "Có vấn đề gì không?"
+            },
+            "options": [
+              "有一个问题：客户还没回复我们的邮件。",
+              "问题是我负责的。",
+              "没有问题，客户还没回复。"
+            ],
+            "answer": 0,
+            "why_vi": "Nêu rõ vấn đề đang vướng."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "那你今天再联系一下客户。",
+              "reading": "Nà nǐ jīntiān zài liánxì yíxià kèhù.",
+              "vi": "Vậy hôm nay em liên hệ lại với khách nhé."
+            },
+            "options": [
+              "不用了，客户很忙。",
+              "好的，我下午就给客户打电话，有结果马上向您汇报。",
+              "好的，我下午向客户汇报。"
+            ],
+            "answer": 1,
+            "why_vi": "汇报 chỉ dùng khi báo cáo lên cấp trên, không dùng với khách hàng."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "截止日期以前能完成吗？",
+              "reading": "Jiézhǐ rìqī yǐqián néng wánchéng ma?",
+              "vi": "Có hoàn thành trước hạn chót không?"
+            },
+            "options": [
+              "没问题，星期五以前一定能完成。",
+              "能，截止日期已经完成了。",
+              "没问题，星期五以后能完成。"
+            ],
+            "answer": 0,
+            "why_vi": "Cam kết rõ ràng hoàn thành trước hạn."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "进度",
+        "answers": [
+          "进度",
+          "jindu",
+          "jin du"
+        ],
+        "display": "进度 (jìndù)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "报告我已经写完了，下午发给您。",
+        "reading": "Bàogào wǒ yǐjīng xiě wán le, xiàwǔ fā gěi nín.",
+        "vi": "Báo cáo tôi đã viết xong, chiều nay gửi anh/chị."
+      }
+    ]
+  },
+  {
+    "title": "Trong cuộc họp: nêu ý kiến, đồng ý, phản đối",
+    "objectives_vi": "Nêu ý kiến bằng 我觉得/我认为, đồng ý, phản đối khéo bằng 不过/但是 và đưa ra đề xuất trong cuộc họp.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "意见",
+        "reading": "yìjiàn",
+        "meaning_vi": "ý kiến; góp ý",
+        "pos": "danh từ",
+        "example": {
+          "text": "大家有什么意见？",
+          "reading": "Dàjiā yǒu shénme yìjiàn?",
+          "vi": "Mọi người có ý kiến gì không?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "同意",
+        "reading": "tóngyì",
+        "meaning_vi": "đồng ý",
+        "pos": "động từ",
+        "example": {
+          "text": "我同意你的意见。",
+          "reading": "Wǒ tóngyì nǐ de yìjiàn.",
+          "vi": "Tôi đồng ý với ý kiến của bạn."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "反对",
+        "reading": "fǎnduì",
+        "meaning_vi": "phản đối",
+        "pos": "động từ",
+        "example": {
+          "text": "有人反对这个计划吗？",
+          "reading": "Yǒu rén fǎnduì zhège jìhuà ma?",
+          "vi": "Có ai phản đối kế hoạch này không?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "建议",
+        "reading": "jiànyì",
+        "meaning_vi": "đề xuất, kiến nghị",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "我建议下周再讨论。",
+          "reading": "Wǒ jiànyì xià zhōu zài tǎolùn.",
+          "vi": "Tôi đề xuất tuần sau thảo luận lại."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "讨论",
+        "reading": "tǎolùn",
+        "meaning_vi": "thảo luận",
+        "pos": "động từ",
+        "example": {
+          "text": "我们今天讨论明年的计划。",
+          "reading": "Wǒmen jīntiān tǎolùn míngnián de jìhuà.",
+          "vi": "Hôm nay chúng ta thảo luận kế hoạch năm sau."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "看法",
+        "reading": "kànfǎ",
+        "meaning_vi": "quan điểm, cách nhìn",
+        "pos": "danh từ",
+        "example": {
+          "text": "你对这个问题有什么看法？",
+          "reading": "Nǐ duì zhège wèntí yǒu shénme kànfǎ?",
+          "vi": "Bạn có quan điểm gì về vấn đề này?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "讨论",
+        "reading": "tǎolùn",
+        "vi": "thảo luận — tǎo hạ thấp rồi lên; lùn bắt đầu bằng l rõ, không đọc thành n."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "意见",
+            "right": "ý kiến"
+          },
+          {
+            "left": "同意",
+            "right": "đồng ý"
+          },
+          {
+            "left": "反对",
+            "right": "phản đối"
+          },
+          {
+            "left": "建议",
+            "right": "đề xuất"
+          },
+          {
+            "left": "讨论",
+            "right": "thảo luận"
+          },
+          {
+            "left": "看法",
+            "right": "quan điểm"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "反对",
+        "options": [
+          "đề xuất",
+          "thảo luận",
+          "phản đối",
+          "đồng ý"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "我同意你的意见，不过时间太紧了。",
+        "options": [
+          "Tôi đề xuất tuần sau thảo luận lại.",
+          "Tôi không đồng ý, vì chi phí quá cao.",
+          "Tôi đồng ý với ý kiến của bạn, nhưng thời gian gấp quá.",
+          "Ý kiến của bạn rất hay, thời gian cũng đủ."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "意",
+        "audio_text": "意",
+        "options": [
+          "yī",
+          "yí",
+          "yǐ",
+          "yì"
+        ],
+        "answer": 3,
+        "hint_vi": "意 yì thanh 4: rơi nhanh từ cao xuống — 意见 yìjiàn là hai thanh 4."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "我觉得 / 我认为 + ý kiến; 对…有什么看法？",
+        "reading": "wǒ juéde / wǒ rènwéi …; duì … yǒu shénme kànfǎ?",
+        "usage_vi": "Nêu ý kiến cá nhân. 觉得 thân mật, khẩu ngữ; 认为 trang trọng hơn, hợp với cuộc họp. Hỏi ý kiến người khác về một việc: 你对…有什么看法？",
+        "examples": [
+          {
+            "text": "我觉得这个方案不错。",
+            "reading": "Wǒ juéde zhège fāng'àn búcuò.",
+            "vi": "Tôi thấy phương án này khá tốt."
+          },
+          {
+            "text": "我认为我们应该先做市场调查。",
+            "reading": "Wǒ rènwéi wǒmen yīnggāi xiān zuò shìchǎng diàochá.",
+            "vi": "Tôi cho rằng chúng ta nên khảo sát thị trường trước."
+          },
+          {
+            "text": "你对这个计划有什么看法？",
+            "reading": "Nǐ duì zhège jìhuà yǒu shénme kànfǎ?",
+            "vi": "Bạn có quan điểm gì về kế hoạch này?"
+          }
+        ],
+        "note_vi": "“Về vấn đề này” dùng 对 + vấn đề đặt trước động từ: 你对这个问题有什么看法, không nói 你有什么看法关于这个问题."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Đồng ý trước, nêu điểm khác sau: …，不过 / 但是 …",
+        "reading": "…, búguò / dànshì …",
+        "usage_vi": "Cách phản đối khéo trong cuộc họp: ghi nhận ý kiến người khác rồi mới nêu băn khoăn, hoặc đề xuất bằng câu hỏi 是不是可以…？",
+        "examples": [
+          {
+            "text": "我同意你的意见，不过预算可能不够。",
+            "reading": "Wǒ tóngyì nǐ de yìjiàn, búguò yùsuàn kěnéng bú gòu.",
+            "vi": "Tôi đồng ý với ý kiến của anh, nhưng ngân sách có thể không đủ."
+          },
+          {
+            "text": "这个想法很好，但是时间太紧了。",
+            "reading": "Zhège xiǎngfǎ hěn hǎo, dànshì shíjiān tài jǐn le.",
+            "vi": "Ý tưởng này rất hay, nhưng thời gian gấp quá."
+          },
+          {
+            "text": "我们是不是可以下周再决定？",
+            "reading": "Wǒmen shì bu shì kěyǐ xià zhōu zài juédìng?",
+            "vi": "Có lẽ chúng ta để tuần sau hãy quyết định được không?"
+          }
+        ],
+        "note_vi": "Trong cuộc họp ở công ty Trung Quốc, nói thẳng 我反对 hay 你说得不对 dễ làm mất lòng, nhất là với cấp trên. 不过 nhẹ hơn 但是."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "这个方案不错。",
+        "vi": "Tôi thấy phương án này khá tốt.",
+        "options": [
+          "看法",
+          "认识",
+          "觉得"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "我同意你的意见，",
+        "after": "时间太紧了。",
+        "vi": "Tôi đồng ý với ý kiến của bạn, nhưng thời gian gấp quá.",
+        "options": [
+          "所以",
+          "不过",
+          "和"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi đề xuất tuần sau thảo luận lại.",
+        "tokens": [
+          "再",
+          "讨论。",
+          "我",
+          "下周",
+          "建议"
+        ],
+        "answer": [
+          2,
+          4,
+          3,
+          0,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Bạn có quan điểm gì về vấn đề này?",
+        "tokens": [
+          "有",
+          "什么",
+          "你",
+          "看法？",
+          "这个问题",
+          "对"
+        ],
+        "answer": [
+          2,
+          5,
+          4,
+          0,
+          1,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Họp bàn kế hoạch quảng bá",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "今天我们讨论一下下个月的推广计划。大家有什么意见？",
+            "reading": "Jīntiān wǒmen tǎolùn yíxià xià ge yuè de tuīguǎng jìhuà. Dàjiā yǒu shénme yìjiàn?",
+            "vi": "Hôm nay chúng ta bàn kế hoạch quảng bá tháng sau. Mọi người có ý kiến gì không?"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "我觉得应该多做网上广告，现在客户都在网上找产品。",
+            "reading": "Wǒ juéde yīnggāi duō zuò wǎngshàng guǎnggào, xiànzài kèhù dōu zài wǎngshàng zhǎo chǎnpǐn.",
+            "vi": "Tôi thấy nên làm nhiều quảng cáo online hơn, giờ khách hàng đều tìm sản phẩm trên mạng."
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "我同意刘洋的意见，网上广告的效果比较好。",
+            "reading": "Wǒ tóngyì Liú Yáng de yìjiàn, wǎngshàng guǎnggào de xiàoguǒ bǐjiào hǎo.",
+            "vi": "Tôi đồng ý với Dương, quảng cáo online hiệu quả hơn."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "阮兰，你的看法呢？",
+            "reading": "Ruǎn Lán, nǐ de kànfǎ ne?",
+            "vi": "Lan, em thấy thế nào?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我觉得网上广告很重要，不过我们的老客户更喜欢参加展会。",
+            "reading": "Wǒ juéde wǎngshàng guǎnggào hěn zhòngyào, búguò wǒmen de lǎo kèhù gèng xǐhuan cānjiā zhǎnhuì.",
+            "vi": "Em thấy quảng cáo online rất quan trọng, nhưng khách quen của mình thích đi hội chợ hơn."
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "可是展会的费用太高了。",
+            "reading": "Kěshì zhǎnhuì de fèiyòng tài gāo le.",
+            "vi": "Nhưng chi phí hội chợ cao quá."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我建议两个都做：多做网上广告，再参加一个小一点的展会。",
+            "reading": "Wǒ jiànyì liǎng ge dōu zuò: duō zuò wǎngshàng guǎnggào, zài cānjiā yí ge xiǎo yìdiǎn de zhǎnhuì.",
+            "vi": "Em đề xuất làm cả hai: tăng quảng cáo online, và tham gia thêm một hội chợ nhỏ hơn."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "这个建议不错。有人反对吗？",
+            "reading": "Zhège jiànyì búcuò. Yǒu rén fǎnduì ma?",
+            "vi": "Đề xuất này hay đấy. Có ai phản đối không?"
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "没有，我同意。",
+            "reading": "Méiyǒu, wǒ tóngyì.",
+            "vi": "Không ạ, tôi đồng ý."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "好，那就这么定了。刘洋，你做一下预算。",
+            "reading": "Hǎo, nà jiù zhème dìng le. Liú Yáng, nǐ zuò yíxià yùsuàn.",
+            "vi": "Được, vậy quyết định thế nhé. Dương, em làm dự toán đi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Lưu Dương muốn làm gì?",
+            "options": [
+              "Giảm chi phí quảng bá",
+              "Tăng quảng cáo online",
+              "Tham gia nhiều hội chợ"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vì sao Lan nhắc đến hội chợ?",
+            "options": [
+              "Khách quen thích tham gia hội chợ",
+              "Hội chợ rẻ hơn quảng cáo online",
+              "Trưởng phòng yêu cầu đi hội chợ"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Kết luận cuộc họp là gì?",
+            "options": [
+              "Làm cả hai, Lưu Dương lập dự toán",
+              "Chỉ làm quảng cáo online",
+              "Tuần sau họp lại để quyết định"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp đề xuất cả phòng tăng ca cuối tuần để kịp tiến độ. Bạn thấy chỉ cần phân công lại là đủ, và muốn nói khéo:",
+        "options": [
+          "好的，我们周末都不上班。",
+          "这个想法很好，不过我们是不是可以先调整一下分工？",
+          "你的意见没有用，我不同意。",
+          "我反对，你的想法不对。"
+        ],
+        "answer": 1,
+        "explain_vi": "Ghi nhận ý kiến trước (这个想法很好), rồi đề xuất phương án khác bằng 是不是可以…？"
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Bàn lịch gặp mặt khách hàng",
+        "role_vi": "Bạn là nhân viên phòng kinh doanh, tham gia cuộc họp phòng",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "我们打算把客户见面会放在周六，你觉得怎么样？",
+              "reading": "Wǒmen dǎsuàn bǎ kèhù jiànmiànhuì fàng zài zhōuliù, nǐ juéde zěnmeyàng?",
+              "vi": "Chúng ta định tổ chức buổi gặp mặt khách hàng vào thứ Bảy, em thấy sao?"
+            },
+            "options": [
+              "周六是星期六，我知道。",
+              "我觉得您说得不对，我反对。",
+              "我觉得周六不太合适，很多客户周末不上班。"
+            ],
+            "answer": 2,
+            "why_vi": "Nêu ý kiến kèm lý do, giọng mềm mỏng (不太合适)."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "那你有什么建议？",
+              "reading": "Nà nǐ yǒu shénme jiànyì?",
+              "vi": "Vậy em có đề xuất gì?"
+            },
+            "options": [
+              "我建议改到周四下午，客户比较方便。",
+              "我没有意见，周六很好。",
+              "我建议您问一下别人。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa ra đề xuất cụ thể bằng 我建议…."
+          },
+          {
+            "partner": {
+              "speaker": "Vương Phương",
+              "text": "可是周四下午我们部门要开周会。",
+              "reading": "Kěshì zhōusì xiàwǔ wǒmen bùmén yào kāi zhōuhuì.",
+              "vi": "Nhưng chiều thứ Năm phòng mình họp giao ban tuần."
+            },
+            "options": [
+              "周会我不参加。",
+              "那我们是不是可以把周会改到周五上午？",
+              "那周会取消吧，没意思。"
+            ],
+            "answer": 1,
+            "why_vi": "Giải quyết mâu thuẫn bằng một đề xuất lịch sự 是不是可以…？"
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "好，我同意。大家还有别的意见吗？",
+              "reading": "Hǎo, wǒ tóngyì. Dàjiā hái yǒu bié de yìjiàn ma?",
+              "vi": "Được, tôi đồng ý. Mọi người còn ý kiến gì khác không?"
+            },
+            "options": [
+              "没有了，我同意这个安排。",
+              "有，我反对您同意。",
+              "我觉得开会很麻烦。"
+            ],
+            "answer": 0,
+            "why_vi": "Xác nhận đồng ý với sắp xếp chung."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "意见",
+        "answers": [
+          "意见",
+          "yijian",
+          "yi jian"
+        ],
+        "display": "意见 (yìjiàn)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我同意你的意见，不过时间可能有点紧。",
+        "reading": "Wǒ tóngyì nǐ de yìjiàn, búguò shíjiān kěnéng yǒudiǎn jǐn.",
+        "vi": "Tôi đồng ý với ý kiến của bạn, nhưng thời gian có lẽ hơi gấp."
+      }
+    ]
+  },
+  {
+    "title": "Đi công tác: vé, khách sạn, chi phí",
+    "objectives_vi": "Đặt vé, khách sạn cho chuyến công tác, gửi lịch trình và hướng dẫn thủ tục hóa đơn, thanh toán chi phí bằng câu chữ 把.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "出差",
+        "reading": "chūchāi",
+        "meaning_vi": "đi công tác",
+        "pos": "động từ",
+        "example": {
+          "text": "下周我要去上海出差。",
+          "reading": "Xià zhōu wǒ yào qù Shànghǎi chūchāi.",
+          "vi": "Tuần sau tôi phải đi công tác Thượng Hải."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "机票",
+        "reading": "jīpiào",
+        "meaning_vi": "vé máy bay",
+        "pos": "danh từ",
+        "example": {
+          "text": "机票我已经帮您订好了。",
+          "reading": "Jīpiào wǒ yǐjīng bāng nín dìng hǎo le.",
+          "vi": "Vé máy bay tôi đã đặt xong cho anh/chị rồi."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "酒店",
+        "reading": "jiǔdiàn",
+        "meaning_vi": "khách sạn",
+        "pos": "danh từ",
+        "example": {
+          "text": "酒店离客户公司很近。",
+          "reading": "Jiǔdiàn lí kèhù gōngsī hěn jìn.",
+          "vi": "Khách sạn rất gần công ty khách hàng."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "行程",
+        "reading": "xíngchéng",
+        "meaning_vi": "lịch trình",
+        "pos": "danh từ",
+        "example": {
+          "text": "我把行程发给您了。",
+          "reading": "Wǒ bǎ xíngchéng fā gěi nín le.",
+          "vi": "Tôi đã gửi lịch trình cho anh/chị rồi."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "报销",
+        "reading": "bàoxiāo",
+        "meaning_vi": "thanh toán lại chi phí (hoàn ứng)",
+        "pos": "động từ",
+        "example": {
+          "text": "出差的费用可以报销。",
+          "reading": "Chūchāi de fèiyòng kěyǐ bàoxiāo.",
+          "vi": "Chi phí công tác được thanh toán lại."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "发票",
+        "reading": "fāpiào",
+        "meaning_vi": "hóa đơn (tài chính)",
+        "pos": "danh từ",
+        "example": {
+          "text": "住酒店一定要开发票。",
+          "reading": "Zhù jiǔdiàn yídìng yào kāi fāpiào.",
+          "vi": "Ở khách sạn nhất định phải lấy hóa đơn."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "出差",
+        "reading": "chūchāi",
+        "vi": "đi công tác — 差 ở đây đọc chāi (thanh 1), không đọc chà; ch uốn lưỡi, bật hơi."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "出差",
+            "right": "đi công tác"
+          },
+          {
+            "left": "机票",
+            "right": "vé máy bay"
+          },
+          {
+            "left": "酒店",
+            "right": "khách sạn"
+          },
+          {
+            "left": "行程",
+            "right": "lịch trình"
+          },
+          {
+            "left": "报销",
+            "right": "thanh toán lại chi phí"
+          },
+          {
+            "left": "发票",
+            "right": "hóa đơn"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "报销",
+        "options": [
+          "lịch trình",
+          "thanh toán lại chi phí",
+          "hóa đơn",
+          "vé máy bay"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "回来以后把发票交给财务部。",
+        "options": [
+          "Về rồi thì nộp hóa đơn cho phòng tài chính.",
+          "Hóa đơn khách sạn tôi để ở văn phòng.",
+          "Trước khi đi, gửi lịch trình cho phòng tài chính.",
+          "Về rồi thì gửi email cho khách hàng."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "差",
+        "audio_text": "差",
+        "options": [
+          "chāi",
+          "chái",
+          "chǎi",
+          "chài"
+        ],
+        "answer": 0,
+        "hint_vi": "Trong 出差, 差 đọc chāi thanh 1 (cao, ngang). Cùng chữ này còn đọc chà (kém) và chā (chênh lệch)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "把 + tân ngữ + động từ + thành phần khác",
+        "reading": "bǎ … + động từ + …",
+        "usage_vi": "Dùng 把 khi xử lý một vật cụ thể và nói rõ kết quả hoặc nơi nó đến: gửi cho ai, nộp cho ai, đặt xong…",
+        "examples": [
+          {
+            "text": "我把行程发给您了。",
+            "reading": "Wǒ bǎ xíngchéng fā gěi nín le.",
+            "vi": "Tôi đã gửi lịch trình cho anh/chị."
+          },
+          {
+            "text": "请把发票交给财务部。",
+            "reading": "Qǐng bǎ fāpiào jiāo gěi cáiwùbù.",
+            "vi": "Vui lòng nộp hóa đơn cho phòng tài chính."
+          },
+          {
+            "text": "我已经把酒店订好了。",
+            "reading": "Wǒ yǐjīng bǎ jiǔdiàn dìng hǎo le.",
+            "vi": "Tôi đã đặt xong khách sạn rồi."
+          },
+          {
+            "text": "他没把发票带回来。",
+            "reading": "Tā méi bǎ fāpiào dài huílai.",
+            "vi": "Anh ấy không mang hóa đơn về."
+          }
+        ],
+        "note_vi": "Động từ sau 把 không đứng trơ trọi (không nói 我把发票交). 不/没/已经 đặt TRƯỚC 把."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Bổ ngữ xu hướng: động từ + 回来 / 过去",
+        "reading": "… huílai / … guòqu",
+        "usage_vi": "来 chỉ hướng về phía người nói, 去 chỉ hướng rời xa người nói. Hay dùng khi nói chuyện đi – về công tác.",
+        "examples": [
+          {
+            "text": "我下周三出差回来。",
+            "reading": "Wǒ xià zhōusān chūchāi huílai.",
+            "vi": "Thứ Tư tuần sau tôi đi công tác về."
+          },
+          {
+            "text": "别忘了把发票带回来。",
+            "reading": "Bié wàng le bǎ fāpiào dài huílai.",
+            "vi": "Đừng quên mang hóa đơn về."
+          },
+          {
+            "text": "资料我明天给客户寄过去。",
+            "reading": "Zīliào wǒ míngtiān gěi kèhù jì guòqu.",
+            "vi": "Ngày mai tôi gửi tài liệu sang cho khách."
+          }
+        ],
+        "note_vi": "Người ở văn phòng nói với người đi công tác: 带回来 (mang về đây), không nói 带回去."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "请",
+        "after": "发票交给财务部。",
+        "vi": "Vui lòng nộp hóa đơn cho phòng tài chính.",
+        "options": [
+          "把",
+          "被",
+          "对"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "别忘了把发票带",
+        "after": "。",
+        "vi": "Đừng quên mang hóa đơn về.",
+        "options": [
+          "回来",
+          "下去",
+          "起来"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi đã gửi lịch trình cho anh/chị rồi.",
+        "tokens": [
+          "行程",
+          "您",
+          "把",
+          "我",
+          "发给",
+          "了。"
+        ],
+        "answer": [
+          3,
+          2,
+          0,
+          4,
+          1,
+          5
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Thứ Tư tuần sau tôi đi công tác về.",
+        "tokens": [
+          "回来。",
+          "我",
+          "出差",
+          "下周三"
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Sắp xếp chuyến công tác cho trưởng phòng",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "阮兰，下周一我要去上海出差，你帮我订一下机票和酒店。",
+            "reading": "Ruǎn Lán, xià zhōuyī wǒ yào qù Shànghǎi chūchāi, nǐ bāng wǒ dìng yíxià jīpiào hé jiǔdiàn.",
+            "vi": "Lan, thứ Hai tuần sau anh đi công tác Thượng Hải, em đặt giúp anh vé máy bay và khách sạn nhé."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的。您想坐上午的航班还是下午的？",
+            "reading": "Hǎo de. Nín xiǎng zuò shàngwǔ de hángbān háishi xiàwǔ de?",
+            "vi": "Vâng. Anh muốn bay chuyến sáng hay chuyến chiều ạ?"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "上午的吧，下午两点要见客户。",
+            "reading": "Shàngwǔ de ba, xiàwǔ liǎng diǎn yào jiàn kèhù.",
+            "vi": "Chuyến sáng nhé, hai giờ chiều anh phải gặp khách."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的。酒店订在客户公司附近，可以吗？",
+            "reading": "Hǎo de. Jiǔdiàn dìng zài kèhù gōngsī fùjìn, kěyǐ ma?",
+            "vi": "Vâng. Em đặt khách sạn gần công ty khách hàng được không ạ?"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "可以。住两个晚上，星期三回来。",
+            "reading": "Kěyǐ. Zhù liǎng ge wǎnshang, xīngqīsān huílai.",
+            "vi": "Được. Ở hai đêm, thứ Tư về."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "公司的住宿标准是每晚五百块以内。",
+            "reading": "Gōngsī de zhùsù biāozhǔn shì měi wǎn wǔbǎi kuài yǐnèi.",
+            "vi": "Tiêu chuẩn lưu trú của công ty là trong vòng năm trăm tệ mỗi đêm ạ."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "没问题。订好以后把行程发给我。",
+            "reading": "Méi wèntí. Dìng hǎo yǐhòu bǎ xíngchéng fā gěi wǒ.",
+            "vi": "Không sao. Đặt xong thì gửi lịch trình cho anh."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的。另外，回来以后别忘了把发票交给财务部报销。",
+            "reading": "Hǎo de. Lìngwài, huílai yǐhòu bié wàng le bǎ fāpiào jiāo gěi cáiwùbù bàoxiāo.",
+            "vi": "Vâng. Ngoài ra, về rồi anh đừng quên nộp hóa đơn cho phòng tài chính để thanh toán."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "出租车的发票也能报销吗？",
+            "reading": "Chūzūchē de fāpiào yě néng bàoxiāo ma?",
+            "vi": "Hóa đơn taxi cũng được thanh toán à?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "能，但是要写清楚用途。",
+            "reading": "Néng, dànshì yào xiě qīngchu yòngtú.",
+            "vi": "Được ạ, nhưng phải ghi rõ mục đích sử dụng."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Trưởng phòng chọn chuyến bay nào và vì sao?",
+            "options": [
+              "Chuyến sáng, vì 2 giờ chiều gặp khách",
+              "Chuyến chiều, vì buổi sáng có họp",
+              "Chuyến sáng, vì vé rẻ hơn"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Tiêu chuẩn khách sạn của công ty là bao nhiêu?",
+            "options": [
+              "Dưới 800 tệ mỗi đêm",
+              "Dưới 500 tệ mỗi đêm",
+              "Dưới 300 tệ mỗi đêm"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Hóa đơn taxi có được thanh toán không?",
+            "options": [
+              "Được, nhưng phải ghi rõ mục đích",
+              "Không được thanh toán",
+              "Chỉ thanh toán khi đi gặp khách"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp sắp đi công tác về. Bạn nhắn tin nhắc anh ấy mang hóa đơn về để làm thủ tục thanh toán:",
+        "options": [
+          "别忘了把发票带过去，要报销的。",
+          "别忘了发票把带回来。",
+          "别忘了把发票带回来，要报销的。",
+          "发票被你带回来吗？"
+        ],
+        "answer": 2,
+        "explain_vi": "Người ở văn phòng nói “mang về đây” → 带回来; 把 đứng trước tân ngữ 发票."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Đặt vé cho đồng nghiệp",
+        "role_vi": "Bạn là nhân viên hành chính, phụ trách đặt vé và khách sạn công tác",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "我下周四去广州出差，能帮我订一下机票吗？",
+              "reading": "Wǒ xià zhōusì qù Guǎngzhōu chūchāi, néng bāng wǒ dìng yíxià jīpiào ma?",
+              "vi": "Thứ Năm tuần sau mình đi công tác Quảng Châu, bạn đặt giúp mình vé máy bay được không?"
+            },
+            "options": [
+              "不行，我不是财务部的。",
+              "可以。你几号回来？",
+              "可以。你去广州做什么？我也想去。"
+            ],
+            "answer": 1,
+            "why_vi": "Nhận việc và hỏi ngay thông tin cần để đặt vé khứ hồi."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "星期六回来。",
+              "reading": "Xīngqīliù huílai.",
+              "vi": "Thứ Bảy về."
+            },
+            "options": [
+              "好的，星期六上午出发可以吗？",
+              "好的，去的时候订星期四上午的航班，可以吗？",
+              "好的，酒店在广州。"
+            ],
+            "answer": 1,
+            "why_vi": "Xác nhận lịch bay chiều đi."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "可以。酒店呢？",
+              "reading": "Kěyǐ. Jiǔdiàn ne?",
+              "vi": "Được. Còn khách sạn?"
+            },
+            "options": [
+              "酒店很贵，你住朋友家吧。",
+              "酒店我订在展会附近，每晚四百五十块，在公司标准以内。",
+              "酒店你自己订吧，我不管。"
+            ],
+            "answer": 1,
+            "why_vi": "Đưa thông tin cụ thể: vị trí, giá, phù hợp quy định."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "太好了，谢谢！",
+              "reading": "Tài hǎo le, xièxie!",
+              "vi": "Tuyệt quá, cảm ơn nhé!"
+            },
+            "options": [
+              "不客气。回来以后我把发票交给你。",
+              "不客气。行程你发给我吧。",
+              "不客气。订好以后我把行程发给你。"
+            ],
+            "answer": 2,
+            "why_vi": "Hứa gửi lịch trình sau khi đặt xong — đúng vai người đặt vé."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "发票",
+        "answers": [
+          "发票",
+          "fapiao",
+          "fa piao"
+        ],
+        "display": "发票 (fāpiào)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "回来以后，请把发票交给财务部报销。",
+        "reading": "Huílai yǐhòu, qǐng bǎ fāpiào jiāo gěi cáiwùbù bàoxiāo.",
+        "vi": "Sau khi về, vui lòng nộp hóa đơn cho phòng tài chính để thanh toán."
+      }
+    ]
+  },
+  {
+    "title": "Xin nghỉ phép & quy định công ty",
+    "objectives_vi": "Xin nghỉ phép năm, nghỉ ốm đúng quy trình; hiểu quy định công ty; dùng câu bị động 被 và 如果…就….",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "请假",
+        "reading": "qǐngjià",
+        "meaning_vi": "xin nghỉ",
+        "pos": "động từ (ly hợp)",
+        "example": {
+          "text": "我明天想请一天假。",
+          "reading": "Wǒ míngtiān xiǎng qǐng yì tiān jià.",
+          "vi": "Ngày mai tôi muốn xin nghỉ một ngày."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "年假",
+        "reading": "niánjià",
+        "meaning_vi": "nghỉ phép năm",
+        "pos": "danh từ",
+        "example": {
+          "text": "我今年还有五天年假。",
+          "reading": "Wǒ jīnnián hái yǒu wǔ tiān niánjià.",
+          "vi": "Năm nay tôi còn năm ngày phép năm."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "病假",
+        "reading": "bìngjià",
+        "meaning_vi": "nghỉ ốm",
+        "pos": "danh từ",
+        "example": {
+          "text": "请病假要有医院的证明。",
+          "reading": "Qǐng bìngjià yào yǒu yīyuàn de zhèngmíng.",
+          "vi": "Xin nghỉ ốm phải có giấy xác nhận của bệnh viện."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "申请",
+        "reading": "shēnqǐng",
+        "meaning_vi": "đơn đề nghị; nộp đơn, xin",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "请在系统里提交请假申请。",
+          "reading": "Qǐng zài xìtǒng lǐ tíjiāo qǐngjià shēnqǐng.",
+          "vi": "Vui lòng nộp đơn xin nghỉ trên hệ thống."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "批准",
+        "reading": "pīzhǔn",
+        "meaning_vi": "phê duyệt",
+        "pos": "động từ",
+        "example": {
+          "text": "我的申请被批准了。",
+          "reading": "Wǒ de shēnqǐng bèi pīzhǔn le.",
+          "vi": "Đơn của tôi đã được duyệt."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "规定",
+        "reading": "guīdìng",
+        "meaning_vi": "quy định",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "按公司规定，请假要提前三天申请。",
+          "reading": "Àn gōngsī guīdìng, qǐngjià yào tíqián sān tiān shēnqǐng.",
+          "vi": "Theo quy định công ty, xin nghỉ phải nộp đơn trước ba ngày."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "请假",
+        "reading": "qǐngjià",
+        "vi": "xin nghỉ — q bật hơi mạnh; 假 ở đây đọc jià (thanh 4), khác jiǎ (giả)."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "请假",
+            "right": "xin nghỉ"
+          },
+          {
+            "left": "年假",
+            "right": "phép năm"
+          },
+          {
+            "left": "病假",
+            "right": "nghỉ ốm"
+          },
+          {
+            "left": "申请",
+            "right": "đơn đề nghị"
+          },
+          {
+            "left": "批准",
+            "right": "phê duyệt"
+          },
+          {
+            "left": "规定",
+            "right": "quy định"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "病假",
+        "options": [
+          "nghỉ lễ",
+          "phép năm",
+          "nghỉ không lương",
+          "nghỉ ốm"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "我的请假申请被批准了。",
+        "options": [
+          "Trưởng phòng đang xem đơn xin nghỉ của tôi.",
+          "Đơn xin nghỉ của tôi đã được duyệt.",
+          "Đơn xin nghỉ của tôi bị từ chối rồi.",
+          "Tôi vẫn chưa nộp đơn xin nghỉ."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "准",
+        "audio_text": "准",
+        "options": [
+          "zhūn",
+          "zhún",
+          "zhǔn",
+          "zhùn"
+        ],
+        "answer": 2,
+        "hint_vi": "准 zhǔn thanh 3: hạ thấp rồi lên. Trong 批准 pīzhǔn: thanh 1 cao rồi thanh 3."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "A + 被 (+ người) + động từ + thành phần khác",
+        "reading": "… bèi … + động từ …",
+        "usage_vi": "Câu bị động: chủ ngữ là đối tượng chịu tác động. Thường dùng khi kết quả đã xác định hoặc không như mong muốn.",
+        "examples": [
+          {
+            "text": "我的申请被批准了。",
+            "reading": "Wǒ de shēnqǐng bèi pīzhǔn le.",
+            "vi": "Đơn của tôi đã được duyệt."
+          },
+          {
+            "text": "他的请假申请被经理拒绝了。",
+            "reading": "Tā de qǐngjià shēnqǐng bèi jīnglǐ jùjué le.",
+            "vi": "Đơn xin nghỉ của anh ấy bị trưởng phòng từ chối."
+          },
+          {
+            "text": "会议室被人事部订了。",
+            "reading": "Huìyìshì bèi rénshìbù dìng le.",
+            "vi": "Phòng họp đã bị phòng nhân sự đặt mất rồi."
+          }
+        ],
+        "note_vi": "Tiếng Việt “được” rất rộng, nhưng không phải chữ “được” nào cũng là 被: “tôi được nghỉ” = 我可以休息, không nói 我被休息. Sau động từ phải có 了 hoặc bổ ngữ."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "如果 … , (chủ ngữ) 就 …",
+        "reading": "rúguǒ …, … jiù …",
+        "usage_vi": "Câu điều kiện “nếu… thì…”, dùng để giải thích quy định. 就 đứng sau chủ ngữ của vế sau, trước động từ.",
+        "examples": [
+          {
+            "text": "如果你要请年假，就要提前一个星期申请。",
+            "reading": "Rúguǒ nǐ yào qǐng niánjià, jiù yào tíqián yí ge xīngqī shēnqǐng.",
+            "vi": "Nếu bạn muốn nghỉ phép năm thì phải nộp đơn trước một tuần."
+          },
+          {
+            "text": "如果没有医院的证明，就不能请病假。",
+            "reading": "Rúguǒ méiyǒu yīyuàn de zhèngmíng, jiù bù néng qǐng bìngjià.",
+            "vi": "Nếu không có giấy xác nhận của bệnh viện thì không được nghỉ ốm."
+          },
+          {
+            "text": "如果经理批准了，我就下周休息。",
+            "reading": "Rúguǒ jīnglǐ pīzhǔn le, wǒ jiù xià zhōu xiūxi.",
+            "vi": "Nếu trưởng phòng duyệt thì tuần sau tôi nghỉ."
+          }
+        ],
+        "note_vi": "Không nói “就我下周休息”; 就 đứng sau chủ ngữ: 我就…. Khẩu ngữ có thể dùng …的话 thay 如果."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我的请假申请",
+        "after": "批准了。",
+        "vi": "Đơn xin nghỉ của tôi đã được duyệt.",
+        "options": [
+          "把",
+          "被",
+          "在"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "如果你要请年假，",
+        "after": "要提前一个星期申请。",
+        "vi": "Nếu bạn muốn nghỉ phép năm thì phải nộp đơn trước một tuần.",
+        "options": [
+          "但是",
+          "因为",
+          "就"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Đơn xin nghỉ của tôi đã được duyệt.",
+        "tokens": [
+          "了。",
+          "批准",
+          "我的",
+          "请假申请",
+          "被"
+        ],
+        "answer": [
+          2,
+          3,
+          4,
+          1,
+          0
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Theo quy định công ty, xin nghỉ phải nộp đơn trước ba ngày.",
+        "tokens": [
+          "按",
+          "提前三天",
+          "要",
+          "公司规定，",
+          "申请。",
+          "请假"
+        ],
+        "answer": [
+          0,
+          3,
+          5,
+          2,
+          1,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Hỏi phòng nhân sự về nghỉ phép năm",
+        "lines": [
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "陈静，我想请年假回越南，需要怎么申请？",
+            "reading": "Chén Jìng, wǒ xiǎng qǐng niánjià huí Yuènán, xūyào zěnme shēnqǐng?",
+            "vi": "Tĩnh ơi, mình muốn nghỉ phép năm về Việt Nam, cần làm đơn thế nào?"
+          },
+          {
+            "speaker": "Trần Tĩnh",
+            "text": "你在系统里提交请假申请就可以了。你想请几天？",
+            "reading": "Nǐ zài xìtǒng lǐ tíjiāo qǐngjià shēnqǐng jiù kěyǐ le. Nǐ xiǎng qǐng jǐ tiān?",
+            "vi": "Bạn nộp đơn xin nghỉ trên hệ thống là được. Bạn muốn nghỉ mấy ngày?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "五天，下个月十号到十四号。",
+            "reading": "Wǔ tiān, xià ge yuè shí hào dào shísì hào.",
+            "vi": "Năm ngày, từ mùng mười đến mười bốn tháng sau."
+          },
+          {
+            "speaker": "Trần Tĩnh",
+            "text": "你今年还有七天年假，没问题。不过按公司规定，三天以上要提前两个星期申请。",
+            "reading": "Nǐ jīnnián hái yǒu qī tiān niánjià, méi wèntí. Búguò àn gōngsī guīdìng, sān tiān yǐshàng yào tíqián liǎng ge xīngqī shēnqǐng.",
+            "vi": "Năm nay bạn còn bảy ngày phép, không vấn đề gì. Nhưng theo quy định công ty, nghỉ từ ba ngày trở lên phải nộp đơn trước hai tuần."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的，我今天就申请。需要经理批准吗？",
+            "reading": "Hǎo de, wǒ jīntiān jiù shēnqǐng. Xūyào jīnglǐ pīzhǔn ma?",
+            "vi": "Được, hôm nay mình nộp luôn. Có cần trưởng phòng duyệt không?"
+          },
+          {
+            "speaker": "Trần Tĩnh",
+            "text": "需要。张经理批准以后，人事部再确认。",
+            "reading": "Xūyào. Zhāng jīnglǐ pīzhǔn yǐhòu, rénshìbù zài quèrèn.",
+            "vi": "Cần. Trưởng phòng Trương duyệt xong thì phòng nhân sự xác nhận."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "请假的时候，我的工作怎么办？",
+            "reading": "Qǐngjià de shíhou, wǒ de gōngzuò zěnme bàn?",
+            "vi": "Lúc mình nghỉ thì công việc của mình làm sao?"
+          },
+          {
+            "speaker": "Trần Tĩnh",
+            "text": "你要先把工作交接给同事。",
+            "reading": "Nǐ yào xiān bǎ gōngzuò jiāojiē gěi tóngshì.",
+            "vi": "Bạn phải bàn giao công việc cho đồng nghiệp trước."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "明白了，谢谢你！",
+            "reading": "Míngbai le, xièxie nǐ!",
+            "vi": "Mình hiểu rồi, cảm ơn bạn!"
+          },
+          {
+            "speaker": "Trần Tĩnh",
+            "text": "不客气，祝你假期愉快！",
+            "reading": "Bú kèqi, zhù nǐ jiàqī yúkuài!",
+            "vi": "Không có gì, chúc bạn kỳ nghỉ vui vẻ!"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Lan muốn nghỉ bao nhiêu ngày?",
+            "options": [
+              "Ba ngày",
+              "Năm ngày",
+              "Bảy ngày"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Theo quy định, nghỉ từ ba ngày trở lên phải làm gì?",
+            "options": [
+              "Có giấy của bệnh viện",
+              "Xin phép tổng giám đốc",
+              "Nộp đơn trước hai tuần"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Trước khi nghỉ, Lan phải làm gì?",
+            "options": [
+              "Bàn giao công việc cho đồng nghiệp",
+              "Nộp hóa đơn cho phòng tài chính",
+              "Gửi email cho khách hàng"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Sáng nay bạn bị sốt cao, không đi làm được. Bạn nhắn tin cho trưởng phòng Trương:",
+        "options": [
+          "张经理，我今天想请一天年假去玩。",
+          "张经理，我今天发烧了，被请假了。",
+          "张经理，我今天发烧了，想请一天病假。",
+          "张经理，我今天不上班了，再见。"
+        ],
+        "answer": 2,
+        "explain_vi": "Nêu lý do và xin nghỉ ốm rõ ràng, lịch sự: 想请一天病假."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Xin trưởng phòng cho nghỉ một ngày",
+        "role_vi": "Bạn là nhân viên phòng kinh doanh, xin nghỉ phép",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "阮兰，有什么事吗？",
+              "reading": "Ruǎn Lán, yǒu shénme shì ma?",
+              "vi": "Lan, có việc gì thế?"
+            },
+            "options": [
+              "张经理，我下周五不来了。",
+              "张经理，您下周五请假吗？",
+              "张经理，我想下周五请一天假，家里有点事。"
+            ],
+            "answer": 2,
+            "why_vi": "Xin phép rõ ngày, kèm lý do ngắn gọn, giọng nhã nhặn."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "下周五？那天下午我们要见客户。",
+              "reading": "Xià zhōuwǔ? Nà tiān xiàwǔ wǒmen yào jiàn kèhù.",
+              "vi": "Thứ Sáu tuần sau à? Chiều hôm đó mình phải gặp khách."
+            },
+            "options": [
+              "没关系，客户我不见了。",
+              "我知道。我已经把资料准备好了，刘洋可以替我参加。",
+              "那客户被我取消了。"
+            ],
+            "answer": 1,
+            "why_vi": "Cho thấy đã chuẩn bị và có người thay — sếp dễ duyệt hơn."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "好，那你在系统里提交申请吧。",
+              "reading": "Hǎo, nà nǐ zài xìtǒng lǐ tíjiāo shēnqǐng ba.",
+              "vi": "Được, vậy em nộp đơn trên hệ thống đi."
+            },
+            "options": [
+              "不用了，我不申请了。",
+              "好的，申请被我批准了。",
+              "好的，谢谢您！我今天就提交。"
+            ],
+            "answer": 2,
+            "why_vi": "Cảm ơn và xác nhận sẽ làm theo quy trình."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Trương",
+              "text": "别忘了把工作跟刘洋交接好。",
+              "reading": "Bié wàng le bǎ gōngzuò gēn Liú Yáng jiāojiē hǎo.",
+              "vi": "Đừng quên bàn giao công việc cho Dương cẩn thận nhé."
+            },
+            "options": [
+              "放心，我明天就跟他交接。",
+              "好，我会被刘洋交接。",
+              "放心，刘洋会把工作交接给我。"
+            ],
+            "answer": 0,
+            "why_vi": "Người nghỉ là người bàn giao cho đồng nghiệp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "请假",
+        "answers": [
+          "请假",
+          "qingjia",
+          "qing jia"
+        ],
+        "display": "请假 (qǐngjià)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "按公司规定，请假要提前三天申请。",
+        "reading": "Àn gōngsī guīdìng, qǐngjià yào tíqián sān tiān shēnqǐng.",
+        "vi": "Theo quy định công ty, xin nghỉ phải nộp đơn trước ba ngày."
+      }
+    ]
+  }
+]

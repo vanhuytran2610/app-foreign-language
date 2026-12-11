@@ -1,0 +1,1933 @@
+[
+  {
+    "title": "Email trang trọng & báo cáo",
+    "objectives_vi": "Viết thông báo, email trang trọng bằng văn viết công vụ (鉴于, 特此, 敬请, 予以, 如有…); chuyển câu khẩu ngữ sang văn phong chính thức.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "鉴于",
+        "reading": "jiànyú",
+        "meaning_vi": "xét thấy, căn cứ vào (văn viết)",
+        "pos": "giới từ / liên từ",
+        "example": {
+          "text": "鉴于项目进度延迟，会议改至下周举行。",
+          "reading": "Jiànyú xiàngmù jìndù yánchí, huìyì gǎi zhì xià zhōu jǔxíng.",
+          "vi": "Xét thấy tiến độ dự án bị chậm, cuộc họp dời sang tuần sau."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "特此",
+        "reading": "tècǐ",
+        "meaning_vi": "nay (đặc biệt) … — dùng cuối văn bản: 特此通知",
+        "pos": "phó từ (văn viết)",
+        "example": {
+          "text": "以上安排，特此通知。",
+          "reading": "Yǐshàng ānpái, tècǐ tōngzhī.",
+          "vi": "Trên đây là các sắp xếp, nay xin thông báo."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "敬请",
+        "reading": "jìngqǐng",
+        "meaning_vi": "kính mong, trân trọng đề nghị",
+        "pos": "động từ (văn viết)",
+        "example": {
+          "text": "敬请各部门准时参加。",
+          "reading": "Jìngqǐng gè bùmén zhǔnshí cānjiā.",
+          "vi": "Kính mong các phòng ban tham dự đúng giờ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "予以",
+        "reading": "yǔyǐ",
+        "meaning_vi": "dành cho, tiến hành (+ động từ hai âm tiết)",
+        "pos": "động từ (văn viết)",
+        "example": {
+          "text": "公司对表现突出的员工予以奖励。",
+          "reading": "Gōngsī duì biǎoxiàn tūchū de yuángōng yǔyǐ jiǎnglì.",
+          "vi": "Công ty khen thưởng những nhân viên có thành tích nổi bật."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "审阅",
+        "reading": "shěnyuè",
+        "meaning_vi": "xem xét, duyệt (văn bản)",
+        "pos": "động từ",
+        "example": {
+          "text": "报告已附上，请您审阅。",
+          "reading": "Bàogào yǐ fùshàng, qǐng nín shěnyuè.",
+          "vi": "Báo cáo đã được đính kèm, kính mời anh/chị xem xét."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "落实",
+        "reading": "luòshí",
+        "meaning_vi": "triển khai thực hiện, đưa vào thực tế",
+        "pos": "động từ",
+        "example": {
+          "text": "请各部门尽快落实相关措施。",
+          "reading": "Qǐng gè bùmén jǐnkuài luòshí xiāngguān cuòshī.",
+          "vi": "Đề nghị các phòng ban sớm triển khai các biện pháp liên quan."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "审阅",
+        "reading": "shěnyuè",
+        "vi": "xem xét — shěn uốn lưỡi, thanh 3; yuè là ü + ê: tròn môi rồi mở ra."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "鉴于",
+            "right": "xét thấy"
+          },
+          {
+            "left": "特此",
+            "right": "nay (thông báo)"
+          },
+          {
+            "left": "敬请",
+            "right": "kính mong"
+          },
+          {
+            "left": "予以",
+            "right": "dành cho, tiến hành"
+          },
+          {
+            "left": "审阅",
+            "right": "xem xét văn bản"
+          },
+          {
+            "left": "落实",
+            "right": "triển khai thực hiện"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "敬请",
+        "options": [
+          "nay xin thông báo",
+          "kính mong",
+          "xem xét văn bản",
+          "xét thấy"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "报告已附上，请您审阅。",
+        "options": [
+          "Báo cáo chưa hoàn thành, mong anh/chị thông cảm.",
+          "Báo cáo đã được phê duyệt, nay xin thông báo.",
+          "Báo cáo đã được đính kèm, kính mời anh/chị xem xét.",
+          "Xin anh/chị gửi lại báo cáo đã duyệt."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "审",
+        "audio_text": "审",
+        "options": [
+          "shēn",
+          "shén",
+          "shěn",
+          "shèn"
+        ],
+        "answer": 2,
+        "hint_vi": "审 shěn thanh 3: hạ thấp rồi lên; đừng lẫn với 深 shēn (thanh 1) hay 神 shén (thanh 2)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "鉴于 + lý do / tình hình，+ quyết định",
+        "reading": "jiànyú …, …",
+        "usage_vi": "Mở đầu văn bản, thông báo: nêu căn cứ rồi đưa quyết định. Hay đi cùng 我司 (công ty chúng tôi), 贵司 (quý công ty), 至 (đến), 于 (vào).",
+        "examples": [
+          {
+            "text": "鉴于以上原因，会议改至下周三举行。",
+            "reading": "Jiànyú yǐshàng yuányīn, huìyì gǎi zhì xià zhōusān jǔxíng.",
+            "vi": "Vì những lý do trên, cuộc họp dời sang thứ Tư tuần sau."
+          },
+          {
+            "text": "鉴于原材料价格持续上涨，我司决定适当调整报价。",
+            "reading": "Jiànyú yuáncáiliào jiàgé chíxù shàngzhǎng, wǒ sī juédìng shìdàng tiáozhěng bàojià.",
+            "vi": "Xét thấy giá nguyên vật liệu liên tục tăng, công ty chúng tôi quyết định điều chỉnh báo giá phù hợp."
+          },
+          {
+            "text": "鉴于您的特殊情况，公司同意予以延期。",
+            "reading": "Jiànyú nín de tèshū qíngkuàng, gōngsī tóngyì yǔyǐ yánqī.",
+            "vi": "Xét hoàn cảnh đặc biệt của anh/chị, công ty đồng ý gia hạn."
+          }
+        ],
+        "note_vi": "鉴于 chỉ dùng trong văn viết, họp trang trọng; khẩu ngữ dùng 因为 / 考虑到. Đừng viết 鉴于…，所以… — vế sau không cần 所以."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Câu kết văn bản: 特此通知 / 敬请… / 如有疑问… / 予以 + động từ",
+        "reading": "tècǐ tōngzhī / jìngqǐng … / rú yǒu yíwèn …",
+        "usage_vi": "Các công thức trang trọng ở cuối thông báo, email gửi đối tác hoặc cấp trên.",
+        "examples": [
+          {
+            "text": "特此通知。",
+            "reading": "Tècǐ tōngzhī.",
+            "vi": "Nay xin thông báo."
+          },
+          {
+            "text": "如有疑问，请随时与我联系。",
+            "reading": "Rú yǒu yíwèn, qǐng suíshí yǔ wǒ liánxì.",
+            "vi": "Nếu có thắc mắc, xin cứ liên hệ với tôi."
+          },
+          {
+            "text": "对于客户的合理要求，我们将予以满足。",
+            "reading": "Duìyú kèhù de hélǐ yāoqiú, wǒmen jiāng yǔyǐ mǎnzú.",
+            "vi": "Đối với yêu cầu hợp lý của khách hàng, chúng tôi sẽ đáp ứng."
+          },
+          {
+            "text": "敬请各位同事于周五下班前做好文件备份。",
+            "reading": "Jìngqǐng gèwèi tóngshì yú zhōuwǔ xiàbān qián zuò hǎo wénjiàn bèifèn.",
+            "vi": "Kính đề nghị các đồng nghiệp sao lưu tài liệu trước giờ tan làm thứ Sáu."
+          }
+        ],
+        "note_vi": "予以 chỉ đi với động từ hai âm tiết (予以支持, 予以考虑, 予以处理), không nói 予以帮. 如有 = 如果有 dạng viết."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "以上原因，会议改至下周三举行。",
+        "vi": "Vì những lý do trên, cuộc họp dời sang thứ Tư tuần sau.",
+        "options": [
+          "虽然",
+          "鉴于",
+          "与其"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "对于客户的合理要求，我们将",
+        "after": "满足。",
+        "vi": "Đối với yêu cầu hợp lý của khách hàng, chúng tôi sẽ đáp ứng.",
+        "options": [
+          "予以",
+          "进行",
+          "得到"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Báo cáo đã được đính kèm, kính mời anh/chị xem xét.",
+        "tokens": [
+          "已",
+          "报告",
+          "附上，",
+          "请您",
+          "审阅。"
+        ],
+        "answer": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Nếu có thắc mắc, xin cứ liên hệ với tôi.",
+        "tokens": [
+          "疑问，",
+          "与我",
+          "如有",
+          "随时",
+          "请",
+          "联系。"
+        ],
+        "answer": [
+          2,
+          0,
+          4,
+          3,
+          1,
+          5
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Sửa thông báo nâng cấp hệ thống",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "阮兰，系统升级的通知你写好了吗？",
+            "reading": "Ruǎn Lán, xìtǒng shēngjí de tōngzhī nǐ xiě hǎo le ma?",
+            "vi": "Lan, thông báo nâng cấp hệ thống em viết xong chưa?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "写好了，我念一下：“各位同事：鉴于公司办公系统将于本周六进行升级，届时系统将暂停使用。”",
+            "reading": "Xiě hǎo le, wǒ niàn yíxià: “Gèwèi tóngshì: Jiànyú gōngsī bàngōng xìtǒng jiāng yú běn zhōuliù jìnxíng shēngjí, jièshí xìtǒng jiāng zàntíng shǐyòng.”",
+            "vi": "Xong rồi ạ, em đọc nhé: “Kính gửi các đồng nghiệp: Do hệ thống văn phòng của công ty sẽ được nâng cấp vào thứ Bảy tuần này, khi đó hệ thống sẽ tạm ngừng sử dụng.”"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "开头不错。升级时间写清楚了吗？",
+            "reading": "Kāitóu búcuò. Shēngjí shíjiān xiě qīngchu le ma?",
+            "vi": "Mở đầu tốt. Thời gian nâng cấp đã ghi rõ chưa?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "写了：“升级时间为本周六上午九点至下午六点。”",
+            "reading": "Xiě le: “Shēngjí shíjiān wéi běn zhōuliù shàngwǔ jiǔ diǎn zhì xiàwǔ liù diǎn.”",
+            "vi": "Ghi rồi ạ: “Thời gian nâng cấp từ 9 giờ sáng đến 6 giờ chiều thứ Bảy tuần này.”"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "好。最后加一句“特此通知”。",
+            "reading": "Hǎo. Zuìhòu jiā yí jù “tècǐ tōngzhī”.",
+            "vi": "Được. Cuối cùng thêm câu “Nay xin thông báo”."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的。另外，我还想加上：“如有疑问，请随时与信息部联系。”",
+            "reading": "Hǎo de. Lìngwài, wǒ hái xiǎng jiā shàng: “Rú yǒu yíwèn, qǐng suíshí yǔ xìnxībù liánxì.”",
+            "vi": "Vâng. Ngoài ra em muốn thêm: “Nếu có thắc mắc, xin liên hệ phòng công nghệ thông tin.”"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "可以。还有，“请大家周五下班前保存好文件”这句太口语了。",
+            "reading": "Kěyǐ. Hái yǒu, “qǐng dàjiā zhōuwǔ xiàbān qián bǎocún hǎo wénjiàn” zhè jù tài kǒuyǔ le.",
+            "vi": "Được. Còn câu “mọi người nhớ lưu file trước giờ tan làm thứ Sáu” thì khẩu ngữ quá."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "那改成“敬请各位同事于周五下班前做好文件备份”，可以吗？",
+            "reading": "Nà gǎi chéng “jìngqǐng gèwèi tóngshì yú zhōuwǔ xiàbān qián zuò hǎo wénjiàn bèifèn”, kěyǐ ma?",
+            "vi": "Vậy sửa thành “Kính đề nghị các đồng nghiệp sao lưu tài liệu trước giờ tan làm thứ Sáu” được không ạ?"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "很好，这样正式多了。发之前抄送给王总。",
+            "reading": "Hěn hǎo, zhèyàng zhèngshì duō le. Fā zhīqián chāosòng gěi Wáng zǒng.",
+            "vi": "Rất tốt, như vậy trang trọng hơn. Trước khi gửi nhớ CC cho giám đốc Vương."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "明白，我修改好以后马上发出。",
+            "reading": "Míngbai, wǒ xiūgǎi hǎo yǐhòu mǎshàng fāchū.",
+            "vi": "Em hiểu rồi, sửa xong em gửi ngay."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Thông báo nói về việc gì?",
+            "options": [
+              "Nâng cấp hệ thống văn phòng vào thứ Bảy",
+              "Dời cuộc họp sang tuần sau",
+              "Thay đổi giờ làm việc"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Câu nào bị trưởng phòng chê là quá khẩu ngữ?",
+            "options": [
+              "Câu “如有疑问，请随时与信息部联系”",
+              "Câu nhắc mọi người lưu file trước giờ tan làm thứ Sáu",
+              "Câu mở đầu dùng 鉴于"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Trước khi gửi, Lan phải làm gì?",
+            "options": [
+              "CC cho giám đốc Vương",
+              "Nhờ phòng nhân sự duyệt",
+              "Gửi bản giấy cho từng phòng"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn gửi báo cáo quý ba cho giám đốc của khách hàng qua email. Câu kết phù hợp nhất là:",
+        "options": [
+          "报告在附件里，你看看吧，有问题打我电话。",
+          "附件为第三季度报告，请你快点看。",
+          "第三季度报告予以附上，敬请联系。",
+          "附件为第三季度报告，敬请审阅。如有疑问，请随时与我联系。"
+        ],
+        "answer": 3,
+        "explain_vi": "Văn phong trang trọng: 附件为…，敬请审阅 + 如有疑问，请随时与我联系."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Soạn email dời buổi đàm phán",
+        "role_vi": "Bạn là trợ lý của giám đốc Vương, soạn email gửi đối tác",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Giám đốc Vương",
+              "text": "下周的合作洽谈要推迟，你给大华公司写封邮件说明一下。",
+              "reading": "Xià zhōu de hézuò qiàtán yào tuīchí, nǐ gěi Dàhuá gōngsī xiě fēng yóujiàn shuōmíng yíxià.",
+              "vi": "Buổi đàm phán hợp tác tuần sau phải hoãn, em viết email giải thích cho công ty Đại Hoa nhé."
+            },
+            "options": [
+              "好的，开头写“嗨，李总”可以吗？",
+              "好的，我直接写“李明你好”吧。",
+              "好的，王总。开头我用“尊敬的李总”，可以吗？"
+            ],
+            "answer": 2,
+            "why_vi": "Email trang trọng gửi lãnh đạo đối tác mở đầu bằng 尊敬的 + họ + chức danh."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Vương",
+              "text": "可以。推迟的原因怎么写？",
+              "reading": "Kěyǐ. Tuīchí de yuányīn zěnme xiě?",
+              "vi": "Được. Lý do hoãn viết thế nào?"
+            },
+            "options": [
+              "我写“因为我们很忙，所以不来了”。",
+              "我写“鉴于我方项目负责人临时出差，原定于下周二的洽谈需推迟”，您看合适吗？",
+              "我写“我们老板不想去”。"
+            ],
+            "answer": 1,
+            "why_vi": "Dùng 鉴于 + lý do khách quan, giọng văn trang trọng."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Vương",
+              "text": "很好。新的时间呢？",
+              "reading": "Hěn hǎo. Xīn de shíjiān ne?",
+              "vi": "Tốt. Còn thời gian mới?"
+            },
+            "options": [
+              "我写“时间你们自己看着办”。",
+              "我会写“具体时间敬请贵司确认”，再附上我们方便的三个时间段。",
+              "我写“新的时间以后再说”。"
+            ],
+            "answer": 1,
+            "why_vi": "Tôn trọng đối tác (敬请贵司确认) và đưa sẵn lựa chọn cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Vương",
+              "text": "别忘了道歉。",
+              "reading": "Bié wàng le dàoqiàn.",
+              "vi": "Đừng quên xin lỗi."
+            },
+            "options": [
+              "明白，结尾我会写“由此给贵司带来的不便，敬请谅解”。",
+              "明白，结尾写“不好意思啊”。",
+              "不用道歉吧，是他们的问题。"
+            ],
+            "answer": 0,
+            "why_vi": "Lời xin lỗi trang trọng trong văn bản: 由此给贵司带来的不便，敬请谅解."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "审阅",
+        "answers": [
+          "审阅",
+          "shenyue",
+          "shen yue"
+        ],
+        "display": "审阅 (shěnyuè)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "鉴于以上原因，会议改至下周三举行，特此通知。",
+        "reading": "Jiànyú yǐshàng yuányīn, huìyì gǎi zhì xià zhōusān jǔxíng, tècǐ tōngzhī.",
+        "vi": "Vì những lý do trên, cuộc họp dời sang thứ Tư tuần sau, nay xin thông báo."
+      }
+    ]
+  },
+  {
+    "title": "Phỏng vấn tuyển dụng",
+    "objectives_vi": "Giới thiệu bản thân, trình bày thế mạnh bằng 就…而言, giải thích lý do bằng 之所以…是因为…, nói về định hướng nghề nghiệp và mức lương mong muốn.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "应聘",
+        "reading": "yìngpìn",
+        "meaning_vi": "ứng tuyển",
+        "pos": "động từ",
+        "example": {
+          "text": "我应聘的是市场专员这个职位。",
+          "reading": "Wǒ yìngpìn de shì shìchǎng zhuānyuán zhège zhíwèi.",
+          "vi": "Vị trí tôi ứng tuyển là chuyên viên marketing."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "简历",
+        "reading": "jiǎnlì",
+        "meaning_vi": "sơ yếu lý lịch, CV",
+        "pos": "danh từ",
+        "example": {
+          "text": "我们收到了您的简历，想邀请您来面试。",
+          "reading": "Wǒmen shōudào le nín de jiǎnlì, xiǎng yāoqǐng nín lái miànshì.",
+          "vi": "Chúng tôi đã nhận được CV của anh/chị và muốn mời anh/chị đến phỏng vấn."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "职位",
+        "reading": "zhíwèi",
+        "meaning_vi": "vị trí công việc, chức vị",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个职位需要经常出差。",
+          "reading": "Zhège zhíwèi xūyào jīngcháng chūchāi.",
+          "vi": "Vị trí này cần đi công tác thường xuyên."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "面试",
+        "reading": "miànshì",
+        "meaning_vi": "phỏng vấn",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "面试安排在下周二上午十点。",
+          "reading": "Miànshì ānpái zài xià zhōu'èr shàngwǔ shí diǎn.",
+          "vi": "Buổi phỏng vấn được sắp xếp vào 10 giờ sáng thứ Ba tuần sau."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "优势",
+        "reading": "yōushì",
+        "meaning_vi": "thế mạnh, lợi thế",
+        "pos": "danh từ",
+        "example": {
+          "text": "您认为自己最大的优势是什么？",
+          "reading": "Nín rènwéi zìjǐ zuì dà de yōushì shì shénme?",
+          "vi": "Anh/chị cho rằng thế mạnh lớn nhất của mình là gì?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "职业规划",
+        "reading": "zhíyè guīhuà",
+        "meaning_vi": "định hướng (kế hoạch) nghề nghiệp",
+        "pos": "danh từ",
+        "example": {
+          "text": "请谈谈您未来三年的职业规划。",
+          "reading": "Qǐng tántan nín wèilái sān nián de zhíyè guīhuà.",
+          "vi": "Xin anh/chị nói về định hướng nghề nghiệp trong ba năm tới."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "职业规划",
+        "reading": "zhíyè guīhuà",
+        "vi": "định hướng nghề nghiệp — zhí uốn lưỡi; yè đọc “dê” không phải “da”; guī gần “uây”."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "应聘",
+            "right": "ứng tuyển"
+          },
+          {
+            "left": "简历",
+            "right": "CV"
+          },
+          {
+            "left": "职位",
+            "right": "vị trí công việc"
+          },
+          {
+            "left": "面试",
+            "right": "phỏng vấn"
+          },
+          {
+            "left": "优势",
+            "right": "thế mạnh"
+          },
+          {
+            "left": "职业规划",
+            "right": "định hướng nghề nghiệp"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "简历",
+        "options": [
+          "vị trí công việc",
+          "sơ yếu lý lịch (CV)",
+          "thư mời phỏng vấn",
+          "hợp đồng lao động"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "您认为自己最大的优势是什么？",
+        "options": [
+          "Vì sao anh/chị nghỉ công việc trước?",
+          "Anh/chị mong muốn mức lương bao nhiêu?",
+          "Anh/chị có câu hỏi gì cho chúng tôi không?",
+          "Anh/chị cho rằng thế mạnh lớn nhất của mình là gì?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "应",
+        "audio_text": "应",
+        "options": [
+          "yīng",
+          "yíng",
+          "yǐng",
+          "yìng"
+        ],
+        "answer": 3,
+        "hint_vi": "Trong 应聘, 应 đọc yìng (thanh 4); trong 应该 thì đọc yīng (thanh 1)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "就 … 而言",
+        "reading": "jiù … ér yán",
+        "usage_vi": "“Xét về…, nói về…” — giới hạn phạm vi khi đánh giá, so sánh; trang trọng, rất hợp khi phỏng vấn, báo cáo.",
+        "examples": [
+          {
+            "text": "就工作经验而言，她比其他应聘者更有优势。",
+            "reading": "Jiù gōngzuò jīngyàn ér yán, tā bǐ qítā yìngpìnzhě gèng yǒu yōushì.",
+            "vi": "Xét về kinh nghiệm làm việc, cô ấy có lợi thế hơn các ứng viên khác."
+          },
+          {
+            "text": "就这个职位而言，沟通能力最重要。",
+            "reading": "Jiù zhège zhíwèi ér yán, gōutōng nénglì zuì zhòngyào.",
+            "vi": "Với vị trí này, kỹ năng giao tiếp là quan trọng nhất."
+          },
+          {
+            "text": "就我个人而言，我更喜欢有挑战性的工作。",
+            "reading": "Jiù wǒ gèrén ér yán, wǒ gèng xǐhuan yǒu tiǎozhànxìng de gōngzuò.",
+            "vi": "Riêng cá nhân tôi, tôi thích công việc có tính thử thách hơn."
+          }
+        ],
+        "note_vi": "Khẩu ngữ tương đương: 对…来说. Không nói 对…而言 lẫn với 就…来说 tùy tiện trong văn viết trang trọng; giữ đúng cặp 就…而言."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "之所以 A，是因为 B",
+        "reading": "zhīsuǒyǐ A, shì yīnwèi B",
+        "usage_vi": "Nêu kết quả trước, giải thích nguyên nhân sau — nhấn mạnh lý do. Rất hữu ích khi trả lời câu hỏi “vì sao”.",
+        "examples": [
+          {
+            "text": "我之所以应聘这个职位，是因为它和我的专业非常对口。",
+            "reading": "Wǒ zhīsuǒyǐ yìngpìn zhège zhíwèi, shì yīnwèi tā hé wǒ de zhuānyè fēicháng duìkǒu.",
+            "vi": "Tôi ứng tuyển vị trí này là vì nó rất phù hợp với chuyên ngành của tôi."
+          },
+          {
+            "text": "我之所以考虑换工作，是因为希望在更大的平台上发展。",
+            "reading": "Wǒ zhīsuǒyǐ kǎolǜ huàn gōngzuò, shì yīnwèi xīwàng zài gèng dà de píngtái shàng fāzhǎn.",
+            "vi": "Tôi cân nhắc đổi việc là vì muốn phát triển ở một môi trường lớn hơn."
+          },
+          {
+            "text": "公司之所以重视团队精神，是因为很多项目需要跨部门合作。",
+            "reading": "Gōngsī zhīsuǒyǐ zhòngshì tuánduì jīngshén, shì yīnwèi hěn duō xiàngmù xūyào kuà bùmén hézuò.",
+            "vi": "Công ty coi trọng tinh thần đồng đội là vì nhiều dự án cần phối hợp liên phòng ban."
+          }
+        ],
+        "note_vi": "Không dùng 之所以 với 所以 ở vế sau. Khi nói lý do nghỉ việc cũ, nên nêu động lực phát triển, tránh chê công ty hoặc sếp cũ."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "工作经验而言，她比其他应聘者更有优势。",
+        "vi": "Xét về kinh nghiệm làm việc, cô ấy có lợi thế hơn các ứng viên khác.",
+        "options": [
+          "对",
+          "就",
+          "从"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "应聘这个职位，是因为它和我的专业非常对口。",
+        "vi": "Tôi ứng tuyển vị trí này là vì nó rất phù hợp với chuyên ngành của tôi.",
+        "options": [
+          "因为",
+          "之所以",
+          "所以"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Xin anh/chị nói về định hướng nghề nghiệp trong ba năm tới.",
+        "tokens": [
+          "未来三年",
+          "请",
+          "的",
+          "您",
+          "职业规划。",
+          "谈谈"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          0,
+          2,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Với vị trí này, kỹ năng giao tiếp là quan trọng nhất.",
+        "tokens": [
+          "就",
+          "这个职位",
+          "沟通能力",
+          "而言，",
+          "重要。",
+          "最"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Phỏng vấn vị trí kinh doanh khu vực",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng nhân sự Trần",
+            "text": "阮女士，您好。请先简单介绍一下自己。",
+            "reading": "Ruǎn nǚshì, nín hǎo. Qǐng xiān jiǎndān jièshào yíxià zìjǐ.",
+            "vi": "Chào chị Nguyễn. Mời chị giới thiệu ngắn gọn về bản thân."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "您好！我叫阮兰，毕业于河内国家大学中文系，有四年外贸销售经验。",
+            "reading": "Nín hǎo! Wǒ jiào Ruǎn Lán, bìyè yú Hénèi Guójiā Dàxué Zhōngwén xì, yǒu sì nián wàimào xiāoshòu jīngyàn.",
+            "vi": "Chào chị! Tôi là Nguyễn Lan, tốt nghiệp khoa tiếng Trung Đại học Quốc gia Hà Nội, có bốn năm kinh nghiệm kinh doanh xuất nhập khẩu."
+          },
+          {
+            "speaker": "Trưởng phòng nhân sự Trần",
+            "text": "您为什么想离开现在的公司？",
+            "reading": "Nín wèishénme xiǎng líkāi xiànzài de gōngsī?",
+            "vi": "Vì sao chị muốn rời công ty hiện tại?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我之所以考虑换工作，是因为希望在更大的平台上负责区域市场。",
+            "reading": "Wǒ zhīsuǒyǐ kǎolǜ huàn gōngzuò, shì yīnwèi xīwàng zài gèng dà de píngtái shàng fùzé qūyù shìchǎng.",
+            "vi": "Tôi cân nhắc đổi việc là vì muốn phụ trách thị trường khu vực ở một môi trường lớn hơn."
+          },
+          {
+            "speaker": "Trưởng phòng nhân sự Trần",
+            "text": "您认为自己应聘这个职位最大的优势是什么？",
+            "reading": "Nín rènwéi zìjǐ yìngpìn zhège zhíwèi zuì dà de yōushì shì shénme?",
+            "vi": "Chị cho rằng thế mạnh lớn nhất của mình khi ứng tuyển vị trí này là gì?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "就语言而言，我能熟练使用中文和英文；就经验而言，我熟悉越南和华南两边的客户。",
+            "reading": "Jiù yǔyán ér yán, wǒ néng shúliàn shǐyòng Zhōngwén hé Yīngwén; jiù jīngyàn ér yán, wǒ shúxī Yuènán hé Huánán liǎng biān de kèhù.",
+            "vi": "Về ngôn ngữ, tôi sử dụng thành thạo tiếng Trung và tiếng Anh; về kinh nghiệm, tôi hiểu khách hàng ở cả Việt Nam lẫn Hoa Nam."
+          },
+          {
+            "speaker": "Trưởng phòng nhân sự Trần",
+            "text": "能举一个具体的例子吗？",
+            "reading": "Néng jǔ yí ge jùtǐ de lìzi ma?",
+            "vi": "Chị có thể đưa ra một ví dụ cụ thể không?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "去年我负责的一个项目，在半年内把客户数量提高了百分之四十。",
+            "reading": "Qùnián wǒ fùzé de yí ge xiàngmù, zài bàn nián nèi bǎ kèhù shùliàng tígāo le bǎi fēn zhī sìshí.",
+            "vi": "Năm ngoái, một dự án tôi phụ trách đã tăng số lượng khách hàng thêm 40% trong vòng nửa năm."
+          },
+          {
+            "speaker": "Trưởng phòng nhân sự Trần",
+            "text": "很不错。请谈谈您未来三年的职业规划。",
+            "reading": "Hěn búcuò. Qǐng tántan nín wèilái sān nián de zhíyè guīhuà.",
+            "vi": "Rất tốt. Chị hãy nói về định hướng nghề nghiệp ba năm tới."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我希望先在销售岗位上做出成绩，三年内成为能够带领团队的管理者。",
+            "reading": "Wǒ xīwàng xiān zài xiāoshòu gǎngwèi shàng zuò chū chéngjì, sān nián nèi chéngwéi nénggòu dàilǐng tuánduì de guǎnlǐzhě.",
+            "vi": "Tôi mong trước hết đạt thành tích ở vị trí kinh doanh, trong ba năm trở thành người quản lý có thể dẫn dắt đội nhóm."
+          },
+          {
+            "speaker": "Trưởng phòng nhân sự Trần",
+            "text": "好的。您对我们公司还有什么问题吗？",
+            "reading": "Hǎo de. Nín duì wǒmen gōngsī hái yǒu shénme wèntí ma?",
+            "vi": "Được. Chị còn câu hỏi gì về công ty chúng tôi không?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "请问这个职位的考核标准主要是什么？",
+            "reading": "Qǐngwèn zhège zhíwèi de kǎohé biāozhǔn zhǔyào shì shénme?",
+            "vi": "Xin hỏi tiêu chí đánh giá của vị trí này chủ yếu là gì ạ?"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nguyễn Lan có kinh nghiệm gì?",
+            "options": [
+              "Hai năm làm phiên dịch",
+              "Bốn năm làm nhân sự",
+              "Bốn năm kinh doanh xuất nhập khẩu"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Lý do Lan muốn đổi việc là gì?",
+            "options": [
+              "Lương ở công ty cũ quá thấp",
+              "Muốn phụ trách thị trường khu vực ở môi trường lớn hơn",
+              "Không hợp với cấp trên cũ"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ví dụ Lan đưa ra là gì?",
+            "options": [
+              "Mở được 40 khách hàng mới ở Hoa Nam",
+              "Tăng 40% doanh số trong một năm",
+              "Tăng 40% số lượng khách hàng trong nửa năm"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Nhà tuyển dụng hỏi vì sao bạn nghỉ công việc cũ. Thật ra sếp cũ rất khó tính. Câu trả lời phù hợp nhất là:",
+        "options": [
+          "这个问题我不想回答。",
+          "之所以离开，是因为工资太低，工作太累。",
+          "因为我的老板很难相处，我受不了。",
+          "我之所以考虑新的机会，是因为希望在更专业的领域发展。"
+        ],
+        "answer": 3,
+        "explain_vi": "Nêu động lực phát triển tích cực, không chê công ty hay sếp cũ."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Phỏng vấn vị trí trưởng nhóm hành chính",
+        "role_vi": "Bạn là ứng viên vị trí trưởng nhóm hành chính",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Nhà tuyển dụng",
+              "text": "您的简历上写着您有五年行政工作经验，能具体说说吗？",
+              "reading": "Nín de jiǎnlì shàng xiězhe nín yǒu wǔ nián xíngzhèng gōngzuò jīngyàn, néng jùtǐ shuōshuo ma?",
+              "vi": "CV của anh/chị ghi có năm năm kinh nghiệm hành chính, có thể nói cụ thể không?"
+            },
+            "options": [
+              "都写在简历上了，您自己看吧。",
+              "好的。我在上一家公司主要负责会议安排、差旅管理和办公采购。",
+              "五年很长，我做了很多事情。"
+            ],
+            "answer": 1,
+            "why_vi": "Trả lời cụ thể các mảng phụ trách, không trả lời chung chung."
+          },
+          {
+            "partner": {
+              "speaker": "Nhà tuyển dụng",
+              "text": "如果两位领导同时给您安排紧急任务，您会怎么处理？",
+              "reading": "Rúguǒ liǎng wèi lǐngdǎo tóngshí gěi nín ānpái jǐnjí rènwu, nín huì zěnme chǔlǐ?",
+              "vi": "Nếu hai lãnh đạo cùng lúc giao việc gấp, anh/chị sẽ xử lý thế nào?"
+            },
+            "options": [
+              "我会两个都不做，等他们商量好。",
+              "我会先了解两项任务的截止时间和重要程度，必要时请领导协调优先顺序。",
+              "我会先做我喜欢的那个。"
+            ],
+            "answer": 1,
+            "why_vi": "Thể hiện tư duy ưu tiên và biết trao đổi với cấp trên."
+          },
+          {
+            "partner": {
+              "speaker": "Nhà tuyển dụng",
+              "text": "您期望的薪资是多少？",
+              "reading": "Nín qīwàng de xīnzī shì duōshao?",
+              "vi": "Mức lương mong muốn của anh/chị là bao nhiêu?"
+            },
+            "options": [
+              "我不在乎钱，多少都行。",
+              "越多越好，您看着给吧。",
+              "我期望月薪在一万五左右，具体可以根据岗位职责再商量。"
+            ],
+            "answer": 2,
+            "why_vi": "Đưa con số cụ thể nhưng để ngỏ thương lượng."
+          },
+          {
+            "partner": {
+              "speaker": "Nhà tuyển dụng",
+              "text": "好的，我们会在一周内通知您结果。",
+              "reading": "Hǎo de, wǒmen huì zài yì zhōu nèi tōngzhī nín jiéguǒ.",
+              "vi": "Được, chúng tôi sẽ báo kết quả trong vòng một tuần."
+            },
+            "options": [
+              "一周太久了，能不能今天告诉我？",
+              "好的，那我先去别的公司面试了。",
+              "谢谢您的时间，期待您的好消息。"
+            ],
+            "answer": 2,
+            "why_vi": "Kết thúc lịch sự, cảm ơn thời gian của người phỏng vấn."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "简历",
+        "answers": [
+          "简历",
+          "jianli",
+          "jian li"
+        ],
+        "display": "简历 (jiǎnlì)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我之所以应聘这个职位，是因为它和我的经验非常匹配。",
+        "reading": "Wǒ zhīsuǒyǐ yìngpìn zhège zhíwèi, shì yīnwèi tā hé wǒ de jīngyàn fēicháng pǐpèi.",
+        "vi": "Tôi ứng tuyển vị trí này là vì nó rất phù hợp với kinh nghiệm của tôi."
+      }
+    ]
+  },
+  {
+    "title": "Đánh giá hiệu suất & đặt mục tiêu",
+    "objectives_vi": "Tự đánh giá kết quả bằng số liệu, tiếp nhận nhận xét, đặt mục tiêu cụ thể (以…为…, 力争, 务必) trong buổi đánh giá hiệu suất.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "绩效",
+        "reading": "jìxiào",
+        "meaning_vi": "hiệu suất, kết quả công việc (performance)",
+        "pos": "danh từ",
+        "example": {
+          "text": "公司每半年进行一次绩效评估。",
+          "reading": "Gōngsī měi bàn nián jìnxíng yí cì jìxiào pínggū.",
+          "vi": "Công ty đánh giá hiệu suất sáu tháng một lần."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "考核",
+        "reading": "kǎohé",
+        "meaning_vi": "đánh giá, sát hạch (nhân viên)",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "这次考核的结果和年终奖挂钩。",
+          "reading": "Zhè cì kǎohé de jiéguǒ hé niánzhōngjiǎng guàgōu.",
+          "vi": "Kết quả đánh giá lần này gắn với thưởng cuối năm."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "目标",
+        "reading": "mùbiāo",
+        "meaning_vi": "mục tiêu",
+        "pos": "danh từ",
+        "example": {
+          "text": "明年的销售目标是两千万元。",
+          "reading": "Míngnián de xiāoshòu mùbiāo shì liǎngqiān wàn yuán.",
+          "vi": "Mục tiêu doanh số năm sau là 20 triệu tệ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "指标",
+        "reading": "zhǐbiāo",
+        "meaning_vi": "chỉ tiêu",
+        "pos": "danh từ",
+        "example": {
+          "text": "客户满意度是一个重要指标。",
+          "reading": "Kèhù mǎnyìdù shì yí ge zhòngyào zhǐbiāo.",
+          "vi": "Mức độ hài lòng của khách hàng là một chỉ tiêu quan trọng."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "达成",
+        "reading": "dáchéng",
+        "meaning_vi": "đạt được (mục tiêu, thỏa thuận)",
+        "pos": "động từ",
+        "example": {
+          "text": "我们部门提前达成了全年目标。",
+          "reading": "Wǒmen bùmén tíqián dáchéng le quánnián mùbiāo.",
+          "vi": "Phòng chúng tôi đã đạt mục tiêu cả năm trước thời hạn."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "晋升",
+        "reading": "jìnshēng",
+        "meaning_vi": "thăng chức, thăng tiến",
+        "pos": "động từ",
+        "example": {
+          "text": "她因为业绩突出获得了晋升。",
+          "reading": "Tā yīnwèi yèjì tūchū huòdé le jìnshēng.",
+          "vi": "Cô ấy được thăng chức nhờ thành tích nổi bật."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "绩效",
+        "reading": "jìxiào",
+        "vi": "hiệu suất — jì và xiào đều thanh 4; j, x đọc với mặt lưỡi áp gần ngạc cứng."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "绩效",
+            "right": "hiệu suất"
+          },
+          {
+            "left": "考核",
+            "right": "đánh giá nhân viên"
+          },
+          {
+            "left": "目标",
+            "right": "mục tiêu"
+          },
+          {
+            "left": "指标",
+            "right": "chỉ tiêu"
+          },
+          {
+            "left": "达成",
+            "right": "đạt được"
+          },
+          {
+            "left": "晋升",
+            "right": "thăng chức"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "晋升",
+        "options": [
+          "thăng chức",
+          "tăng lương",
+          "khen thưởng",
+          "điều chuyển"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "我们部门提前达成了全年目标。",
+        "options": [
+          "Phòng chúng tôi đã đặt mục tiêu cho năm sau.",
+          "Phòng chúng tôi mới đạt một nửa mục tiêu cả năm.",
+          "Phòng chúng tôi chưa đạt mục tiêu cả năm.",
+          "Phòng chúng tôi đã đạt mục tiêu cả năm trước thời hạn."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "标",
+        "audio_text": "标",
+        "options": [
+          "biāo",
+          "biáo",
+          "biǎo",
+          "biào"
+        ],
+        "answer": 0,
+        "hint_vi": "标 biāo thanh 1: cao và ngang. 指标 zhǐbiāo, 目标 mùbiāo đều kết thúc bằng thanh 1."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "以 A 为 B",
+        "reading": "yǐ A wéi B",
+        "usage_vi": "“Lấy A làm B” — xác định trọng tâm, tiêu chí, định hướng; rất hay gặp trong văn bản đánh giá, kế hoạch.",
+        "examples": [
+          {
+            "text": "我们以客户满意度为核心指标。",
+            "reading": "Wǒmen yǐ kèhù mǎnyìdù wéi héxīn zhǐbiāo.",
+            "vi": "Chúng tôi lấy mức độ hài lòng của khách hàng làm chỉ tiêu cốt lõi."
+          },
+          {
+            "text": "考核以结果为导向。",
+            "reading": "Kǎohé yǐ jiéguǒ wéi dǎoxiàng.",
+            "vi": "Việc đánh giá lấy kết quả làm định hướng."
+          },
+          {
+            "text": "明年的工作以开发新市场为重点。",
+            "reading": "Míngnián de gōngzuò yǐ kāifā xīn shìchǎng wéi zhòngdiǎn.",
+            "vi": "Công việc năm sau lấy việc phát triển thị trường mới làm trọng điểm."
+          }
+        ],
+        "note_vi": "为 ở đây đọc wéi (thanh 2), không phải wèi. Đừng thay 为 bằng 是 (không nói 以结果是导向)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "务必 / 力争 + động từ",
+        "reading": "wùbì / lìzhēng …",
+        "usage_vi": "务必: nhất thiết phải (yêu cầu mạnh nhưng lịch sự, dùng khi giao việc). 力争: nỗ lực phấn đấu (cam kết của bản thân khi đặt mục tiêu).",
+        "examples": [
+          {
+            "text": "请务必在月底前完成自评。",
+            "reading": "Qǐng wùbì zài yuèdǐ qián wánchéng zìpíng.",
+            "vi": "Đề nghị nhất thiết hoàn thành bản tự đánh giá trước cuối tháng."
+          },
+          {
+            "text": "我们力争把客户流失率控制在百分之五以内。",
+            "reading": "Wǒmen lìzhēng bǎ kèhù liúshīlǜ kòngzhì zài bǎi fēn zhī wǔ yǐnèi.",
+            "vi": "Chúng tôi phấn đấu giữ tỷ lệ mất khách trong vòng 5%."
+          },
+          {
+            "text": "下季度力争将新客户数量提高百分之二十。",
+            "reading": "Xià jìdù lìzhēng jiāng xīn kèhù shùliàng tígāo bǎi fēn zhī èrshí.",
+            "vi": "Quý sau phấn đấu tăng số lượng khách hàng mới thêm 20%."
+          }
+        ],
+        "note_vi": "Mục tiêu tốt cần cụ thể và đo được (có con số, thời hạn); tránh câu chung chung như 我会更加努力. 将 trong văn viết tương đương 把."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "考核以结果",
+        "after": "导向。",
+        "vi": "Việc đánh giá lấy kết quả làm định hướng.",
+        "options": [
+          "是",
+          "为",
+          "成"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "请",
+        "after": "在月底前完成自评。",
+        "vi": "Đề nghị nhất thiết hoàn thành bản tự đánh giá trước cuối tháng.",
+        "options": [
+          "务必",
+          "一旦",
+          "与其"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi lấy mức độ hài lòng của khách hàng làm chỉ tiêu cốt lõi.",
+        "tokens": [
+          "核心",
+          "客户满意度",
+          "以",
+          "指标。",
+          "为",
+          "我们"
+        ],
+        "answer": [
+          5,
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Phòng chúng tôi đã đạt mục tiêu cả năm trước thời hạn.",
+        "tokens": [
+          "全年",
+          "目标。",
+          "达成了",
+          "我们部门",
+          "提前"
+        ],
+        "answer": [
+          3,
+          4,
+          2,
+          0,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Buổi đánh giá hiệu suất giữa năm",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "阮兰，今天我们做一下年中绩效面谈。先请你做个自我评价。",
+            "reading": "Ruǎn Lán, jīntiān wǒmen zuò yíxià niánzhōng jìxiào miàntán. Xiān qǐng nǐ zuò ge zìwǒ píngjià.",
+            "vi": "Lan, hôm nay mình làm buổi trao đổi đánh giá hiệu suất giữa năm. Em tự đánh giá trước nhé."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的。上半年我的销售指标是四百万元，实际完成了四百六十万，达成率百分之一百一十五。",
+            "reading": "Hǎo de. Shàng bàn nián wǒ de xiāoshòu zhǐbiāo shì sìbǎi wàn yuán, shíjì wánchéng le sìbǎi liùshí wàn, dáchénglǜ bǎi fēn zhī yìbǎi yīshíwǔ.",
+            "vi": "Vâng. Nửa đầu năm chỉ tiêu doanh số của em là 4 triệu tệ, thực tế đạt 4,6 triệu, tỷ lệ hoàn thành 115%."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "业绩确实很突出。就客户维护而言，你觉得做得怎么样？",
+            "reading": "Yèjì quèshí hěn tūchū. Jiù kèhù wéihù ér yán, nǐ juéde zuò de zěnmeyàng?",
+            "vi": "Thành tích đúng là rất nổi bật. Về chăm sóc khách hàng, em thấy mình làm thế nào?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "这方面还有不足。有两个老客户流失了，主要是因为跟进不够及时。",
+            "reading": "Zhè fāngmiàn hái yǒu bùzú. Yǒu liǎng ge lǎo kèhù liúshī le, zhǔyào shì yīnwèi gēnjìn bú gòu jíshí.",
+            "vi": "Mặt này còn thiếu sót. Có hai khách cũ bị mất, chủ yếu do em theo dõi chưa kịp thời."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "你能主动发现问题，这很好。下半年你有什么目标？",
+            "reading": "Nǐ néng zhǔdòng fāxiàn wèntí, zhè hěn hǎo. Xià bàn nián nǐ yǒu shénme mùbiāo?",
+            "vi": "Em tự nhận ra vấn đề, như vậy rất tốt. Nửa cuối năm em có mục tiêu gì?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我力争让销售额达到五百万，同时把老客户的流失率控制在百分之五以内。",
+            "reading": "Wǒ lìzhēng ràng xiāoshòu'é dádào wǔbǎi wàn, tóngshí bǎ lǎo kèhù de liúshīlǜ kòngzhì zài bǎi fēn zhī wǔ yǐnèi.",
+            "vi": "Em phấn đấu đưa doanh số lên 5 triệu, đồng thời giữ tỷ lệ mất khách cũ trong vòng 5%."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "目标很清楚。不过建议你再加一个指标：每月至少开发两个新客户。",
+            "reading": "Mùbiāo hěn qīngchu. Búguò jiànyì nǐ zài jiā yí ge zhǐbiāo: měi yuè zhìshǎo kāifā liǎng ge xīn kèhù.",
+            "vi": "Mục tiêu rõ ràng. Nhưng anh đề nghị em thêm một chỉ tiêu: mỗi tháng phát triển ít nhất hai khách hàng mới."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "没问题。为了达成这些目标，我希望公司能安排一些谈判方面的培训。",
+            "reading": "Méi wèntí. Wèile dáchéng zhèxiē mùbiāo, wǒ xīwàng gōngsī néng ānpái yìxiē tánpàn fāngmiàn de péixùn.",
+            "vi": "Không vấn đề gì. Để đạt những mục tiêu này, em mong công ty sắp xếp một số khóa đào tạo về đàm phán."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "可以，我会向人事部申请。另外，如果年底考核结果优秀，你有机会晋升为销售主管。",
+            "reading": "Kěyǐ, wǒ huì xiàng rénshìbù shēnqǐng. Lìngwài, rúguǒ niándǐ kǎohé jiéguǒ yōuxiù, nǐ yǒu jīhuì jìnshēng wéi xiāoshòu zhǔguǎn.",
+            "vi": "Được, anh sẽ đề xuất với phòng nhân sự. Ngoài ra, nếu kết quả đánh giá cuối năm xuất sắc, em có cơ hội thăng chức lên trưởng nhóm kinh doanh."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "谢谢您的认可，我一定会努力。",
+            "reading": "Xièxie nín de rènkě, wǒ yídìng huì nǔlì.",
+            "vi": "Cảm ơn anh đã ghi nhận, em nhất định sẽ cố gắng."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "那就这么定了。面谈记录你确认后签个字。",
+            "reading": "Nà jiù zhème dìng le. Miàntán jìlù nǐ quèrèn hòu qiān ge zì.",
+            "vi": "Vậy quyết định thế nhé. Biên bản trao đổi em xác nhận rồi ký tên."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nửa đầu năm Lan hoàn thành bao nhiêu phần trăm chỉ tiêu?",
+            "options": [
+              "115%",
+              "460%",
+              "100%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Điểm chưa tốt Lan tự nhận là gì?",
+            "options": [
+              "Mất hai khách cũ do theo dõi chưa kịp thời",
+              "Doanh số chưa đạt chỉ tiêu",
+              "Nộp báo cáo trễ hạn"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Trưởng phòng đề nghị thêm chỉ tiêu nào?",
+            "options": [
+              "Mỗi tháng ít nhất hai khách hàng mới",
+              "Doanh số nửa cuối năm đạt 6 triệu tệ",
+              "Tham gia hai khóa đào tạo mỗi quý"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn viết mục tiêu cho quý sau trong bản tự đánh giá. Câu tốt nhất (cụ thể, đo được) là:",
+        "options": [
+          "下季度务必让老板满意。",
+          "下季度争取多开发一些客户。",
+          "下季度力争将新客户数量提高百分之二十。",
+          "下季度我会更加努力工作。"
+        ],
+        "answer": 2,
+        "explain_vi": "Mục tiêu tốt có con số và phạm vi rõ ràng; ba câu còn lại quá chung chung, không đo được."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trao đổi kết quả đánh giá với nhân viên",
+        "role_vi": "Bạn là trưởng nhóm, trao đổi kết quả đánh giá với nhân viên Lưu Dương",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "组长，这次考核我只得了“合格”，我觉得不太公平。",
+              "reading": "Zǔzhǎng, zhè cì kǎohé wǒ zhǐ dé le “hégé”, wǒ juéde bú tài gōngpíng.",
+              "vi": "Trưởng nhóm, lần đánh giá này em chỉ được “đạt”, em thấy không công bằng lắm."
+            },
+            "options": [
+              "不公平你可以去找人事部。",
+              "结果已经定了，没什么好说的。",
+              "我理解你的感受。我们一起看看考核指标，好吗？"
+            ],
+            "answer": 2,
+            "why_vi": "Thừa nhận cảm xúc và dựa vào chỉ tiêu khách quan để trao đổi."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "我的项目都按时完成了啊。",
+              "reading": "Wǒ de xiàngmù dōu ànshí wánchéng le a.",
+              "vi": "Các dự án của em đều hoàn thành đúng hạn mà."
+            },
+            "options": [
+              "是的，按时完成这一点做得很好。不过就质量指标而言，有三次报告被客户退回修改。",
+              "按时完成不算什么，大家都能做到。",
+              "是的，所以我也不知道为什么。"
+            ],
+            "answer": 0,
+            "why_vi": "Ghi nhận điểm tốt rồi chỉ ra điểm chưa đạt bằng dữ kiện cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "那我下半年应该怎么改进？",
+              "reading": "Nà wǒ xià bàn nián yīnggāi zěnme gǎijìn?",
+              "vi": "Vậy nửa cuối năm em nên cải thiện thế nào?"
+            },
+            "options": [
+              "我建议你以质量为重点，每份报告提交前先请同事交叉检查。",
+              "你自己想想吧。",
+              "你多加班就行了。"
+            ],
+            "answer": 0,
+            "why_vi": "Đưa hướng cải thiện cụ thể, có thể thực hiện."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "好，我会努力。",
+              "reading": "Hǎo, wǒ huì nǔlì.",
+              "vi": "Vâng, em sẽ cố gắng."
+            },
+            "options": [
+              "好，那你努力吧，我不管了。",
+              "希望如此，不然明年你就别干了。",
+              "我相信你能做到。下半年务必把返工次数控制在一次以内，有困难随时找我。"
+            ],
+            "answer": 2,
+            "why_vi": "Động viên, đặt mục tiêu đo được và cam kết hỗ trợ."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "绩效",
+        "answers": [
+          "绩效",
+          "jixiao",
+          "ji xiao"
+        ],
+        "display": "绩效 (jìxiào)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我们部门提前达成了全年目标。",
+        "reading": "Wǒmen bùmén tíqián dáchéng le quánnián mùbiāo.",
+        "vi": "Phòng chúng tôi đã đạt mục tiêu cả năm trước thời hạn."
+      }
+    ]
+  },
+  {
+    "title": "Hợp đồng & điều khoản",
+    "objectives_vi": "Đọc hiểu và trao đổi điều khoản hợp đồng (thanh toán, vi phạm, hiệu lực) bằng văn phong pháp lý: 自…起, 于, 如…应…, 由…承担, 须经….",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "合同",
+        "reading": "hétong",
+        "meaning_vi": "hợp đồng",
+        "pos": "danh từ",
+        "example": {
+          "text": "双方已经签署了合同。",
+          "reading": "Shuāngfāng yǐjīng qiānshǔ le hétong.",
+          "vi": "Hai bên đã ký kết hợp đồng."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "条款",
+        "reading": "tiáokuǎn",
+        "meaning_vi": "điều khoản",
+        "pos": "danh từ",
+        "example": {
+          "text": "请仔细阅读合同的每一项条款。",
+          "reading": "Qǐng zǐxì yuèdú hétong de měi yí xiàng tiáokuǎn.",
+          "vi": "Vui lòng đọc kỹ từng điều khoản của hợp đồng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "签署",
+        "reading": "qiānshǔ",
+        "meaning_vi": "ký kết",
+        "pos": "động từ",
+        "example": {
+          "text": "合同将于下周一正式签署。",
+          "reading": "Hétong jiāng yú xià zhōuyī zhèngshì qiānshǔ.",
+          "vi": "Hợp đồng sẽ được ký chính thức vào thứ Hai tuần sau."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "生效",
+        "reading": "shēngxiào",
+        "meaning_vi": "có hiệu lực",
+        "pos": "động từ",
+        "example": {
+          "text": "本合同自双方签字之日起生效。",
+          "reading": "Běn hétong zì shuāngfāng qiānzì zhī rì qǐ shēngxiào.",
+          "vi": "Hợp đồng này có hiệu lực kể từ ngày hai bên ký."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "违约",
+        "reading": "wéiyuē",
+        "meaning_vi": "vi phạm hợp đồng",
+        "pos": "động từ",
+        "example": {
+          "text": "如一方违约，应当承担相应的违约责任。",
+          "reading": "Rú yì fāng wéiyuē, yīngdāng chéngdān xiāngyìng de wéiyuē zérèn.",
+          "vi": "Nếu một bên vi phạm hợp đồng, phải chịu trách nhiệm vi phạm tương ứng."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "甲方",
+        "reading": "jiǎfāng",
+        "meaning_vi": "bên A (trong hợp đồng; bên kia là 乙方 – bên B)",
+        "pos": "danh từ",
+        "example": {
+          "text": "甲方应在收到乙方发票后三十日内付款。",
+          "reading": "Jiǎfāng yīng zài shōudào yǐfāng fāpiào hòu sānshí rì nèi fùkuǎn.",
+          "vi": "Bên A phải thanh toán trong vòng 30 ngày sau khi nhận hóa đơn của bên B."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "违约",
+        "reading": "wéiyuē",
+        "vi": "vi phạm hợp đồng — wéi thanh 2; yuē thanh 1, ü tròn môi rồi mở sang ê."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "合同",
+            "right": "hợp đồng"
+          },
+          {
+            "left": "条款",
+            "right": "điều khoản"
+          },
+          {
+            "left": "签署",
+            "right": "ký kết"
+          },
+          {
+            "left": "生效",
+            "right": "có hiệu lực"
+          },
+          {
+            "left": "违约",
+            "right": "vi phạm hợp đồng"
+          },
+          {
+            "left": "甲方",
+            "right": "bên A"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "条款",
+        "options": [
+          "bên A",
+          "phụ lục",
+          "hợp đồng",
+          "điều khoản"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "本合同自双方签字之日起生效。",
+        "options": [
+          "Hợp đồng này sẽ được ký vào ngày mai.",
+          "Hợp đồng này có hiệu lực kể từ ngày hai bên ký.",
+          "Hai bên cần ký lại hợp đồng này.",
+          "Hợp đồng này hết hiệu lực sau khi hai bên ký."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "合",
+        "audio_text": "合",
+        "options": [
+          "hē",
+          "hé",
+          "hě",
+          "hè"
+        ],
+        "answer": 1,
+        "hint_vi": "合 hé thanh 2 đi lên. Trong 合同, 同 thường đọc nhẹ: hétong."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "自 … 起 / 于 + thời gian (văn viết)",
+        "reading": "zì … qǐ / yú …",
+        "usage_vi": "自…起 = kể từ… (thời điểm bắt đầu hiệu lực, áp dụng); 于 = vào, tại. Đây là cách nói chuẩn trong hợp đồng, quy định.",
+        "examples": [
+          {
+            "text": "本合同自签署之日起生效。",
+            "reading": "Běn hétong zì qiānshǔ zhī rì qǐ shēngxiào.",
+            "vi": "Hợp đồng này có hiệu lực kể từ ngày ký."
+          },
+          {
+            "text": "新规定自下月一日起实施。",
+            "reading": "Xīn guīdìng zì xià yuè yī rì qǐ shíshī.",
+            "vi": "Quy định mới được áp dụng kể từ ngày mùng một tháng sau."
+          },
+          {
+            "text": "合同将于下周一正式签署。",
+            "reading": "Hétong jiāng yú xià zhōuyī zhèngshì qiānshǔ.",
+            "vi": "Hợp đồng sẽ được ký chính thức vào thứ Hai tuần sau."
+          }
+        ],
+        "note_vi": "Khẩu ngữ: 从…开始. Trong hợp đồng dùng 日 thay cho 号 (三十日内 = trong vòng 30 ngày; 一日 = ngày mùng một)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "如 …，应 / 须 … ; 由 … 承担",
+        "reading": "rú …, yīng / xū … ; yóu … chéngdān",
+        "usage_vi": "Văn phong hợp đồng dùng từ đơn trang trọng: 如 (= 如果), 应 (= 应该, nghĩa vụ), 须 (= 必须, bắt buộc), 经 (= 经过), 由…承担 (do… chịu).",
+        "examples": [
+          {
+            "text": "如一方违约，应当承担违约责任。",
+            "reading": "Rú yì fāng wéiyuē, yīngdāng chéngdān wéiyuē zérèn.",
+            "vi": "Nếu một bên vi phạm hợp đồng thì phải chịu trách nhiệm vi phạm."
+          },
+          {
+            "text": "运输费用由乙方承担。",
+            "reading": "Yùnshū fèiyòng yóu yǐfāng chéngdān.",
+            "vi": "Chi phí vận chuyển do bên B chịu."
+          },
+          {
+            "text": "如需修改合同，须经双方书面同意。",
+            "reading": "Rú xū xiūgǎi hétong, xū jīng shuāngfāng shūmiàn tóngyì.",
+            "vi": "Nếu cần sửa đổi hợp đồng, phải được hai bên đồng ý bằng văn bản."
+          }
+        ],
+        "note_vi": "Chú ý hai chữ đồng âm: 如需 (rú xū, nếu cần) và 须经 (xū jīng, phải qua). 应 trong hợp đồng đọc yīng."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "本合同",
+        "after": "双方签字之日起生效。",
+        "vi": "Hợp đồng này có hiệu lực kể từ ngày hai bên ký.",
+        "options": [
+          "自",
+          "在",
+          "由"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "如一方违约，",
+        "after": "承担违约责任。",
+        "vi": "Nếu một bên vi phạm hợp đồng thì phải chịu trách nhiệm vi phạm.",
+        "options": [
+          "于",
+          "自",
+          "应"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hợp đồng sẽ được ký chính thức vào thứ Hai tuần sau.",
+        "tokens": [
+          "下周一",
+          "合同",
+          "于",
+          "签署。",
+          "正式",
+          "将"
+        ],
+        "answer": [
+          1,
+          5,
+          2,
+          0,
+          4,
+          3
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Chi phí vận chuyển do bên B chịu.",
+        "tokens": [
+          "运输费用",
+          "承担。",
+          "乙方",
+          "由"
+        ],
+        "answer": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Rà soát dự thảo hợp đồng với bộ phận pháp chế",
+        "lines": [
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "赵敏，大华公司的合同草稿发过来了，能帮我看看条款吗？",
+            "reading": "Zhào Mǐn, Dàhuá gōngsī de hétong cǎogǎo fā guòlai le, néng bāng wǒ kànkan tiáokuǎn ma?",
+            "vi": "Mẫn ơi, dự thảo hợp đồng của công ty Đại Hoa gửi sang rồi, bạn xem giúp mình các điều khoản được không?"
+          },
+          {
+            "speaker": "Triệu Mẫn – pháp chế",
+            "text": "好。我先看付款条款。这里写“甲方应在收到货物后九十日内付款”，九十天太长了。",
+            "reading": "Hǎo. Wǒ xiān kàn fùkuǎn tiáokuǎn. Zhèlǐ xiě “jiǎfāng yīng zài shōudào huòwù hòu jiǔshí rì nèi fùkuǎn”, jiǔshí tiān tài cháng le.",
+            "vi": "Được. Mình xem điều khoản thanh toán trước. Ở đây ghi “Bên A thanh toán trong vòng 90 ngày sau khi nhận hàng”, 90 ngày dài quá."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我们之前谈的是三十天。",
+            "reading": "Wǒmen zhīqián tán de shì sānshí tiān.",
+            "vi": "Trước đó bọn mình thỏa thuận là 30 ngày."
+          },
+          {
+            "speaker": "Triệu Mẫn – pháp chế",
+            "text": "那一定要改回来，否则会影响我们的现金流。",
+            "reading": "Nà yídìng yào gǎi huílai, fǒuzé huì yǐngxiǎng wǒmen de xiànjīnliú.",
+            "vi": "Vậy nhất định phải sửa lại, nếu không sẽ ảnh hưởng dòng tiền của mình."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的。违约条款有没有问题？",
+            "reading": "Hǎo de. Wéiyuē tiáokuǎn yǒu méiyǒu wèntí?",
+            "vi": "Được. Điều khoản vi phạm có vấn đề gì không?"
+          },
+          {
+            "speaker": "Triệu Mẫn – pháp chế",
+            "text": "有。现在只规定了我方延迟交货的违约金，没有规定对方延迟付款的责任。",
+            "reading": "Yǒu. Xiànzài zhǐ guīdìng le wǒ fāng yánchí jiāohuò de wéiyuējīn, méiyǒu guīdìng duìfāng yánchí fùkuǎn de zérèn.",
+            "vi": "Có. Hiện chỉ quy định tiền phạt khi bên mình giao hàng chậm, chưa quy định trách nhiệm khi bên kia chậm thanh toán."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "那我们应该加上什么？",
+            "reading": "Nà wǒmen yīnggāi jiā shàng shénme?",
+            "vi": "Vậy mình nên thêm gì?"
+          },
+          {
+            "speaker": "Triệu Mẫn – pháp chế",
+            "text": "建议加上：“如甲方逾期付款，每逾期一日，应按未付金额的千分之一支付违约金。”",
+            "reading": "Jiànyì jiā shàng: “Rú jiǎfāng yúqī fùkuǎn, měi yúqī yí rì, yīng àn wèi fù jīn'é de qiān fēn zhī yī zhīfù wéiyuējīn.”",
+            "vi": "Mình đề nghị thêm: “Nếu bên A thanh toán quá hạn, mỗi ngày quá hạn phải trả tiền phạt bằng 0,1% số tiền chưa thanh toán.”"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "明白。合同什么时候生效？",
+            "reading": "Míngbai. Hétong shénme shíhou shēngxiào?",
+            "vi": "Hiểu rồi. Hợp đồng khi nào có hiệu lực?"
+          },
+          {
+            "speaker": "Triệu Mẫn – pháp chế",
+            "text": "第十二条写的是“自双方签字盖章之日起生效”，这没有问题。",
+            "reading": "Dì shí'èr tiáo xiě de shì “zì shuāngfāng qiānzì gàizhāng zhī rì qǐ shēngxiào”, zhè méiyǒu wèntí.",
+            "vi": "Điều 12 ghi “có hiệu lực kể từ ngày hai bên ký và đóng dấu”, cái này không vấn đề gì."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好，我把修改意见整理好以后发给对方确认。",
+            "reading": "Hǎo, wǒ bǎ xiūgǎi yìjiàn zhěnglǐ hǎo yǐhòu fā gěi duìfāng quèrèn.",
+            "vi": "Được, mình tổng hợp ý kiến sửa đổi rồi gửi bên kia xác nhận."
+          },
+          {
+            "speaker": "Triệu Mẫn – pháp chế",
+            "text": "记得用修订模式，方便对方看到改动。",
+            "reading": "Jìde yòng xiūdìng móshì, fāngbiàn duìfāng kàn dào gǎidòng.",
+            "vi": "Nhớ dùng chế độ theo dõi sửa đổi để bên kia dễ thấy chỗ thay đổi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vấn đề của điều khoản thanh toán là gì?",
+            "options": [
+              "Dự thảo yêu cầu bên mình trả trước 30%",
+              "Dự thảo ghi 90 ngày trong khi đã thỏa thuận 30 ngày",
+              "Dự thảo không ghi thời hạn thanh toán"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Pháp chế đề nghị thêm điều khoản gì?",
+            "options": [
+              "Phạt 0,1% số tiền chưa trả cho mỗi ngày bên A thanh toán chậm",
+              "Cho phép bên A hủy hợp đồng bất cứ lúc nào",
+              "Phạt bên mình 0,1% khi giao hàng chậm"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Hợp đồng có hiệu lực khi nào?",
+            "options": [
+              "Ba mươi ngày sau khi ký",
+              "Kể từ ngày hai bên ký và đóng dấu",
+              "Sau khi bên A thanh toán đợt đầu"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đối tác gọi điện đề nghị sửa một điều khoản đã thỏa thuận. Bạn trả lời đúng nguyên tắc và vẫn lịch sự:",
+        "options": [
+          "没问题，您说怎么改就怎么改。",
+          "原则上可以考虑，不过合同的任何修改都须经双方书面确认。",
+          "合同已经签了，什么都不能改。",
+          "口头说好就行，不用写进合同。"
+        ],
+        "answer": 1,
+        "explain_vi": "Cởi mở nhưng giữ nguyên tắc: mọi sửa đổi phải được hai bên xác nhận bằng văn bản (须经双方书面确认)."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Thương lượng điều khoản với bên A",
+        "role_vi": "Bạn là nhân viên kinh doanh bên B (bên bán), trao đổi với trưởng phòng Lý của bên A",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Lý",
+              "text": "合同第五条的交货期，我们希望从四十五天缩短到三十天。",
+              "reading": "Hétong dì wǔ tiáo de jiāohuòqī, wǒmen xīwàng cóng sìshíwǔ tiān suōduǎn dào sānshí tiān.",
+              "vi": "Thời hạn giao hàng ở điều 5, chúng tôi muốn rút từ 45 ngày xuống 30 ngày."
+            },
+            "options": [
+              "不行，四十五天是最短的，不能改。",
+              "李经理，三十天对我们的生产压力比较大。如果贵司能提前确认订单，我们可以考虑三十五天。",
+              "好的，二十天也没问题。"
+            ],
+            "answer": 1,
+            "why_vi": "Nêu khó khăn, đưa phương án dung hòa kèm điều kiện."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Lý",
+              "text": "三十五天可以接受。那延迟交货怎么处理？",
+              "reading": "Sānshíwǔ tiān kěyǐ jiēshòu. Nà yánchí jiāohuò zěnme chǔlǐ?",
+              "vi": "35 ngày có thể chấp nhận. Vậy giao hàng chậm thì xử lý thế nào?"
+            },
+            "options": [
+              "延迟几天没关系的，您别担心。",
+              "按第八条约定，如乙方延迟交货，应按日支付合同金额千分之一的违约金。",
+              "延迟交货的话，责任由甲方承担。"
+            ],
+            "answer": 1,
+            "why_vi": "Dẫn đúng điều khoản và trách nhiệm của bên B."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Lý",
+              "text": "好。还有，发生争议的话在哪里解决？",
+              "reading": "Hǎo. Hái yǒu, fāshēng zhēngyì de huà zài nǎlǐ jiějué?",
+              "vi": "Được. Còn nếu phát sinh tranh chấp thì giải quyết ở đâu?"
+            },
+            "options": [
+              "到时候再说吧。",
+              "有争议就别合作了。",
+              "合同约定，双方应先友好协商；协商不成的，提交合同签订地的仲裁委员会仲裁。"
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời theo điều khoản giải quyết tranh chấp: thương lượng trước, sau đó trọng tài."
+          },
+          {
+            "partner": {
+              "speaker": "Trưởng phòng Lý",
+              "text": "没有其他问题了，下周一签署吧。",
+              "reading": "Méiyǒu qítā wèntí le, xià zhōuyī qiānshǔ ba.",
+              "vi": "Không còn vấn đề gì nữa, thứ Hai tuần sau ký nhé."
+            },
+            "options": [
+              "好的，不过签署以后我们可能还要改价格。",
+              "好的，签不签都可以。",
+              "好的，我把最终版本发给您确认，签署后合同即生效。"
+            ],
+            "answer": 2,
+            "why_vi": "Chốt bước tiếp theo rõ ràng, chuyên nghiệp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "合同",
+        "answers": [
+          "合同",
+          "hetong",
+          "he tong"
+        ],
+        "display": "合同 (hétong)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "本合同自双方签字之日起生效。",
+        "reading": "Běn hétong zì shuāngfāng qiānzì zhī rì qǐ shēngxiào.",
+        "vi": "Hợp đồng này có hiệu lực kể từ ngày hai bên ký."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1942 @@
+[
+  {
+    "title": "Bày tỏ quan điểm & tranh luận lịch sự",
+    "objectives_vi": "Nêu lập trường kèm căn cứ, phản biện nhẹ nhàng và tìm điểm chung trong một cuộc tranh luận ở công sở hoặc đời sống.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "주장",
+        "reading": "jujang",
+        "meaning_vi": "chủ trương, quan điểm được nêu ra",
+        "pos": "danh từ",
+        "example": {
+          "text": "그 주장에는 일리가 있지만 근거가 부족해 보입니다.",
+          "reading": "Geu jujangeneun illiga itjiman geungeoga bujokae boimnida.",
+          "vi": "Quan điểm đó có lý nhưng căn cứ có vẻ còn thiếu."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "근거",
+        "reading": "geungeo",
+        "meaning_vi": "căn cứ, luận cứ",
+        "pos": "danh từ",
+        "example": {
+          "text": "그렇게 생각하시는 근거가 무엇입니까?",
+          "reading": "Geureoke saenggakasineun geungeoga mueosimnikka?",
+          "vi": "Căn cứ nào khiến ông/bà nghĩ như vậy?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "입장",
+        "reading": "ipjang",
+        "meaning_vi": "lập trường, quan điểm",
+        "pos": "danh từ",
+        "example": {
+          "text": "저는 이 문제에 대해 반대하는 입장입니다.",
+          "reading": "Jeoneun i munjee daehae bandaehaneun ipjangimnida.",
+          "vi": "Về vấn đề này tôi giữ lập trường phản đối."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "반박하다",
+        "reading": "banbakada",
+        "meaning_vi": "phản bác",
+        "pos": "động từ",
+        "example": {
+          "text": "상대의 의견을 무조건 반박하면 대화가 어려워집니다.",
+          "reading": "Sangdaeui uigyeoneul mujogeon banbakamyeon daehwaga eoryeowojimnida.",
+          "vi": "Nếu cứ phản bác ý kiến đối phương vô điều kiện thì cuộc đối thoại sẽ khó khăn."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "장단점",
+        "reading": "jangdanjeom",
+        "meaning_vi": "ưu nhược điểm",
+        "pos": "danh từ",
+        "example": {
+          "text": "재택근무의 장단점을 비교해 봅시다.",
+          "reading": "Jaetaekgeunmuui jangdanjeomeul bigyohae bopsida.",
+          "vi": "Chúng ta hãy so sánh ưu nhược điểm của làm việc tại nhà."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "양보하다",
+        "reading": "yangbohada",
+        "meaning_vi": "nhượng bộ",
+        "pos": "động từ",
+        "example": {
+          "text": "서로 조금씩 양보하면 합의할 수 있을 것입니다.",
+          "reading": "Seoro jogeumssik yangbohamyeon hapuihal su isseul geosimnida.",
+          "vi": "Nếu hai bên cùng nhượng bộ một chút thì có thể đạt đồng thuận."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "반박하다",
+        "reading": "banbakada",
+        "vi": "phản bác"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "주장",
+            "right": "quan điểm được nêu"
+          },
+          {
+            "left": "근거",
+            "right": "căn cứ"
+          },
+          {
+            "left": "입장",
+            "right": "lập trường"
+          },
+          {
+            "left": "반박하다",
+            "right": "phản bác"
+          },
+          {
+            "left": "장단점",
+            "right": "ưu nhược điểm"
+          },
+          {
+            "left": "양보하다",
+            "right": "nhượng bộ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "그렇게 생각하시는 근거가 무엇입니까?",
+        "options": [
+          "Ông/bà nghĩ ai là người chịu trách nhiệm?",
+          "Ông/bà muốn tôi làm gì tiếp theo?",
+          "Căn cứ nào khiến ông/bà nghĩ như vậy?"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "쌀",
+        "options": [
+          "쌀",
+          "살",
+          "찰"
+        ],
+        "answer": 0,
+        "hint_vi": "ㅅ phát âm nhẹ, hơi thoát ra (살 = thịt, tuổi); ㅆ căng, giữ hơi ở cổ họng (쌀 = gạo); ㅊ bật hơi mạnh (찰 = dính, đầy)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "A/V-(으)ㄴ/는 반면(에)",
+        "reading": "-(eu)n/neun banmyeon(e)",
+        "usage_vi": "Nêu hai mặt đối lập của cùng một đối tượng: một mặt... mặt khác... Tính từ dùng -(으)ㄴ 반면, động từ dùng -는 반면, danh từ dùng -인 반면.",
+        "examples": [
+          {
+            "text": "이 정책은 장점이 많은 반면에 비용이 많이 듭니다.",
+            "reading": "I jeongchaegeun jangjeomi maneun banmyeone biyongi mani deumnida.",
+            "vi": "Chính sách này có nhiều ưu điểm nhưng tốn nhiều chi phí."
+          },
+          {
+            "text": "도시는 편리한 반면 물가가 비쌉니다.",
+            "reading": "Dosineun pyeollihan banmyeon mulgaga bissamnida.",
+            "vi": "Thành phố thì tiện lợi nhưng vật giá đắt đỏ."
+          },
+          {
+            "text": "그는 말수가 적은 반면 행동력이 강합니다.",
+            "reading": "Geuneun malsuga jeogeun banmyeon haengdongnyeogi ganghamnida.",
+            "vi": "Anh ấy ít nói nhưng có sức hành động mạnh mẽ."
+          }
+        ],
+        "note_vi": "Khác với -지만 (chỉ là 'nhưng'), -(으)ㄴ/는 반면에 nhấn mạnh sự tương phản giữa hai mặt của cùng một chủ thể, rất hay dùng khi phân tích, tranh luận. Chủ ngữ hai vế thường giống nhau."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V/A-기 마련이다",
+        "reading": "-gi maryeonida",
+        "usage_vi": "Vốn dĩ, thường là như vậy, theo lẽ tự nhiên. Diễn đạt quy luật chung ai cũng thấy hợp lý, thường để dẫn vào lập luận hoặc an ủi.",
+        "examples": [
+          {
+            "text": "사람마다 생각이 다르기 마련입니다.",
+            "reading": "Saramada saenggagi dareugi maryeonimnida.",
+            "vi": "Mỗi người một suy nghĩ khác nhau là lẽ tự nhiên."
+          },
+          {
+            "text": "의견이 다르면 갈등이 생기기 마련이에요.",
+            "reading": "Uigyeoni dareumyeon galdeungi saenggigi maryeonieyo.",
+            "vi": "Ý kiến khác nhau thì thường nảy sinh mâu thuẫn."
+          },
+          {
+            "text": "처음에는 서로 이해하기 어렵기 마련입니다.",
+            "reading": "Cheoeumeneun seoro ihaehagi eoryeopgi maryeonimnida.",
+            "vi": "Lúc đầu hai bên khó hiểu nhau là chuyện thường."
+          }
+        ],
+        "note_vi": "Chỉ dùng cho quy luật chung, không dùng cho một sự việc cụ thể đã xảy ra (✗ 어제 비가 오기 마련이었습니다). Đồng nghĩa với -는 법이다. Dùng nhẹ nhàng giúp bạn đưa ra nhận định mà không có vẻ áp đặt."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "이 정책은 장점이 많은 ",
+        "after": " 비용이 많이 듭니다.",
+        "vi": "Chính sách này có nhiều ưu điểm nhưng tốn nhiều chi phí.",
+        "options": [
+          "바와",
+          "때문에",
+          "덕분에",
+          "반면에"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "사람마다 생각이 다르",
+        "after": ".",
+        "vi": "Mỗi người một suy nghĩ khác nhau là lẽ tự nhiên.",
+        "options": [
+          "곤 했습니다",
+          "기 마련입니다",
+          "ㄴ 바입니다",
+          "ㄹ 전망입니다"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Ý kiến khác nhau thì thường nảy sinh mâu thuẫn.",
+        "tokens": [
+          "갈등이",
+          "마련입니다.",
+          "의견이",
+          "생기기",
+          "다르면"
+        ],
+        "answer": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Chính sách này có nhiều ưu điểm nhưng tốn nhiều chi phí.",
+        "tokens": [
+          "비용이",
+          "장점이",
+          "듭니다.",
+          "반면에",
+          "많이",
+          "많은"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Làm việc từ xa: tranh luận lịch sự",
+        "lines": [
+          {
+            "speaker": "지훈",
+            "text": "수아 씨는 재택근무가 확대되는 것에 대해 어떻게 생각하세요?",
+            "reading": "Sua ssineun jaetaekgeunmuga hwakdaedoeneun geose daehae eotteoke saenggakaseyo?",
+            "vi": "Sua, chị nghĩ sao về việc mở rộng làm việc tại nhà?"
+          },
+          {
+            "speaker": "수아",
+            "text": "저는 긍정적으로 봅니다. 출퇴근 시간이 줄어드는 반면 업무 집중도는 높아지기 때문입니다.",
+            "reading": "Jeoneun geungjeongjeogeuro bomnida. Chultoegeun sigani jureodeuneun banmyeon eommu jipjungdoneun nopajigi ttaemunimnida.",
+            "vi": "Tôi nhìn nhận tích cực. Vì thời gian đi lại giảm trong khi độ tập trung vào công việc lại tăng."
+          },
+          {
+            "speaker": "지훈",
+            "text": "일리가 있는 말씀이지만 팀워크가 약해질 수도 있지 않을까요?",
+            "reading": "Illiga inneun malsseumijiman timwokeuga yakaejil sudo itji aneulkkayo?",
+            "vi": "Chị nói có lý, nhưng liệu tinh thần làm việc nhóm có thể yếu đi không?"
+          },
+          {
+            "speaker": "수아",
+            "text": "물론 그런 우려도 있습니다. 하지만 화상 회의나 메신저를 활용하면 어느 정도 보완할 수 있다고 생각합니다.",
+            "reading": "Mullon geureon uryeodo itseumnida. Hajiman hwasang hoeuina mesinjeoreul hwallyonghamyeon eoneu jeongdo bowanhal su itdago saenggakamnida.",
+            "vi": "Tất nhiên cũng có lo ngại đó. Nhưng tôi nghĩ nếu tận dụng họp video hay ứng dụng nhắn tin thì có thể bù đắp phần nào."
+          },
+          {
+            "speaker": "지훈",
+            "text": "다만 신입 사원은 선배에게 배울 기회가 줄어들기 마련입니다.",
+            "reading": "Daman sinip sawoneun seonbaeege baeul gihoega jureodeulgi maryeonimnida.",
+            "vi": "Có điều nhân viên mới thì ít cơ hội học từ tiền bối là điều khó tránh."
+          },
+          {
+            "speaker": "수아",
+            "text": "그 점은 저도 동의합니다. 그래서 일주일에 이틀 정도는 출근하는 방식이 현실적이라고 봅니다.",
+            "reading": "Geu jeomeun jeodo donguihamnida. Geuraeseo iljuire iteul jeongdoneun chulgeunhaneun bangsigi hyeonsiljeogirago bomnida.",
+            "vi": "Điểm đó tôi cũng đồng ý. Vì vậy tôi thấy cách đến văn phòng khoảng hai ngày mỗi tuần là thực tế."
+          },
+          {
+            "speaker": "지훈",
+            "text": "좋은 절충안이네요. 서로 조금씩 양보하면 합의점을 찾을 수 있을 것 같습니다.",
+            "reading": "Joeun jeolchunganineyo. Seoro jogeumssik yangbohamyeon hapuijeomeul chajeul su isseul geot gatseumnida.",
+            "vi": "Là một phương án dung hòa tốt. Nếu hai bên nhường nhau một chút thì có vẻ sẽ tìm được điểm chung."
+          },
+          {
+            "speaker": "수아",
+            "text": "네, 그렇게 건설적으로 논의하면 좋겠습니다.",
+            "reading": "Ne, geureoke geonseoljeogeuro nonuihamyeon joketseumnida.",
+            "vi": "Vâng, nếu thảo luận mang tính xây dựng như vậy thì tốt."
+          },
+          {
+            "speaker": "지훈",
+            "text": "오늘 이야기를 정리해서 팀장님께 제안해 보겠습니다.",
+            "reading": "Oneul iyagireul jeongnihaeseo timjangnimkke jeanhae bogetseumnida.",
+            "vi": "Tôi sẽ tổng hợp nội dung hôm nay và đề xuất lên trưởng nhóm."
+          },
+          {
+            "speaker": "수아",
+            "text": "좋은 생각입니다. 제 의견도 함께 전달해 주세요.",
+            "reading": "Joeun saenggagimnida. Je uigyeondo hamkke jeondalhae juseyo.",
+            "vi": "Ý hay đấy. Hãy chuyển cả ý kiến của tôi nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Theo Sua, ưu điểm của làm việc tại nhà là gì?",
+            "options": [
+              "Giảm chi phí tuyển dụng",
+              "Giảm thời gian đi lại, tăng độ tập trung",
+              "Tăng lương cho nhân viên"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Jihun lo ngại điều gì?",
+            "options": [
+              "Tinh thần làm việc nhóm có thể yếu đi",
+              "Chi phí điện nước tăng",
+              "Khó bảo mật thông tin"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Jihun nói gì về nhân viên mới?",
+            "options": [
+              "Ít cơ hội học hỏi từ tiền bối",
+              "Dễ nghỉ việc",
+              "Không cần học thêm"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Hai người đi đến giải pháp nào?",
+            "options": [
+              "Làm việc từ xa hoàn toàn",
+              "Làm tại văn phòng toàn thời gian",
+              "Đến văn phòng khoảng hai ngày mỗi tuần"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn phản biện lịch sự: thừa nhận ý của đối phương có lý nhưng nêu thêm một mối lo. Bạn nói:",
+        "options": [
+          "일리가 있는 말씀이지만 부작용도 있지 않을까요?",
+          "그건 틀린 말씀입니다. 반박하겠습니다.",
+          "일리가 있으니까 더 이상 말하지 않겠습니다."
+        ],
+        "answer": 0,
+        "explain_vi": "Thừa nhận trước (일리가 있다), nêu mối lo sau bằng câu hỏi mềm -지 않을까요? là cách phản biện lịch sự. Hai câu kia hoặc quá gay gắt hoặc bỏ cuộc."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn nói rằng khi ý kiến khác nhau thì mâu thuẫn nảy sinh là lẽ tự nhiên. Bạn nói:",
+        "options": [
+          "의견이 다르면 갈등이 생긴 반면입니다.",
+          "의견이 다르면 갈등이 생기기 마련입니다.",
+          "의견이 다르면 갈등이 생기고 있습니다."
+        ],
+        "answer": 1,
+        "explain_vi": "-기 마련이다 diễn tả quy luật chung. 반면 cần có hai vế tương phản, còn -고 있다 chỉ việc đang diễn ra."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Thảo luận về giờ làm việc linh hoạt",
+        "role_vi": "Bạn là Sua, ủng hộ chế độ giờ làm việc linh hoạt và đang thảo luận với đồng nghiệp",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "지훈",
+              "text": "저는 유연 근무제에 대해 조금 회의적입니다. 수아 씨 생각은 어떠세요?",
+              "reading": "Jeoneun yuyeon geunmujee daehae jogeum hoeuijeogimnida. Sua ssi saenggageun eotteoseyo?",
+              "vi": "Tôi hơi hoài nghi về chế độ giờ làm linh hoạt. Sua nghĩ sao?"
+            },
+            "options": [
+              "저는 찬성하는 입장입니다. 근무 시간을 스스로 조절할 수 있기 때문입니다.",
+              "저는 입장을 반박하겠습니다. 근거가 없기 때문입니다.",
+              "저는 찬성하는 입장입니다. 하지만 이유는 말씀드리기 어렵습니다."
+            ],
+            "answer": 0,
+            "why_vi": "Nêu lập trường kèm lý do (căn cứ) là cách trình bày hiệu quả. Hai câu kia hoặc vô lý hoặc không đưa căn cứ."
+          },
+          {
+            "partner": {
+              "speaker": "지훈",
+              "text": "하지만 직원마다 근무 시간이 다르면 협업이 어려워지지 않을까요?",
+              "reading": "Hajiman jigwonmada geunmu sigani dareumyeon hyeobeobi eoryeowojiji aneulkkayo?",
+              "vi": "Nhưng nếu giờ làm mỗi người một khác thì hợp tác chẳng phải sẽ khó hơn sao?"
+            },
+            "options": [
+              "그런 점은 일리가 없습니다. 무조건 반대합니다.",
+              "그럴 수도 있겠네요. 그런데 저는 근거가 없어도 찬성합니다.",
+              "그런 점도 이해합니다. 다만 핵심 시간대를 정하면 보완할 수 있다고 생각합니다."
+            ],
+            "answer": 2,
+            "why_vi": "Thừa nhận mối lo và đưa giải pháp. Hai câu kia phủ nhận thô bạo hoặc thiếu căn cứ."
+          },
+          {
+            "partner": {
+              "speaker": "지훈",
+              "text": "핵심 시간대라면 오전 열 시부터 오후 세 시 정도를 말씀하시는 건가요?",
+              "reading": "Haeksim sigandaeramyeon ojeon yeol sibuteo ohu se si jeongdoreul malsseumhasineun geongayo?",
+              "vi": "Khung giờ cốt lõi nghĩa là khoảng 10 giờ sáng đến 3 giờ chiều, phải không?"
+            },
+            "options": [
+              "네, 맞습니다. 그 시간에는 쉬기 마련입니다.",
+              "네, 맞습니다. 그 시간에는 회의와 협업을 집중적으로 하는 거죠.",
+              "아니요, 그 시간은 양보할 수 없습니다. 반박합니다."
+            ],
+            "answer": 1,
+            "why_vi": "Xác nhận và giải thích mục đích của khung giờ cốt lõi. Các câu kia mâu thuẫn với ý ủng hộ của bạn."
+          },
+          {
+            "partner": {
+              "speaker": "지훈",
+              "text": "그렇다면 시범 운영을 해 보는 것도 방법이겠네요.",
+              "reading": "Geureotamyeon sibeom unyeongeul hae boneun geotdo bangbeobigenneyo.",
+              "vi": "Vậy thì thử vận hành thí điểm cũng là một cách."
+            },
+            "options": [
+              "좋은 제안입니다. 서로 조금씩 양보하면 좋은 결과가 있을 것입니다.",
+              "좋은 제안입니다. 서로 반박하기 마련입니다.",
+              "그렇다면 시범 운영은 반면에 하지 않겠습니다."
+            ],
+            "answer": 0,
+            "why_vi": "Chấp nhận đề xuất và nhấn mạnh tinh thần nhượng bộ là kết thúc đúng tinh thần tranh luận lịch sự."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "장단점",
+        "answers": [
+          "장단점",
+          "jangdanjeom"
+        ],
+        "display": "장단점 (jangdanjeom)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "일리가 있는 말씀이지만 부작용도 있지 않을까요?",
+        "reading": "Illiga inneun malsseumijiman bujagyongdo itji aneulkkayo?",
+        "vi": "Ý của ông/bà có lý, nhưng liệu có tác dụng phụ không?"
+      }
+    ]
+  },
+  {
+    "title": "Văn hóa, phong tục & lễ hội",
+    "objectives_vi": "Giới thiệu và so sánh lễ hội, phong tục truyền thống của Hàn Quốc và Việt Nam, kể về thói quen ngày lễ.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "명절",
+        "reading": "myeongjeol",
+        "meaning_vi": "ngày lễ truyền thống",
+        "pos": "danh từ",
+        "example": {
+          "text": "설날과 추석은 한국의 대표적인 명절입니다.",
+          "reading": "Seollalgwa chuseogeun hangugui daepyojeogin myeongjeorimnida.",
+          "vi": "Seollal và Chuseok là hai ngày lễ truyền thống tiêu biểu của Hàn Quốc."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "풍습",
+        "reading": "pungseup",
+        "meaning_vi": "phong tục",
+        "pos": "danh từ",
+        "example": {
+          "text": "지역마다 독특한 풍습이 남아 있습니다.",
+          "reading": "Jiyeongmada dokteukan pungseubi nama itseumnida.",
+          "vi": "Mỗi vùng vẫn còn lưu giữ những phong tục độc đáo."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "전통",
+        "reading": "jeontong",
+        "meaning_vi": "truyền thống",
+        "pos": "danh từ",
+        "example": {
+          "text": "전통 방식으로 만든 음식을 맛보았습니다.",
+          "reading": "Jeontong bangsigeuro mandeun eumsigeul matboatseumnida.",
+          "vi": "Tôi đã nếm món ăn làm theo cách truyền thống."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "세배",
+        "reading": "sebae",
+        "meaning_vi": "lạy chào năm mới",
+        "pos": "danh từ",
+        "example": {
+          "text": "설날 아침에 어른들께 세배를 드립니다.",
+          "reading": "Seollal achime eoreundeulkke sebaereul deurimnida.",
+          "vi": "Sáng Tết, người ta lạy chào năm mới những người lớn tuổi."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "차례",
+        "reading": "charye",
+        "meaning_vi": "cúng tổ tiên dịp lễ",
+        "pos": "danh từ",
+        "example": {
+          "text": "추석 아침에는 가족이 모여 차례를 지냅니다.",
+          "reading": "Chuseok achimeneun gajogi moyeo charyereul jinaemnida.",
+          "vi": "Sáng Chuseok, cả gia đình quây quần làm lễ cúng tổ tiên."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "세대",
+        "reading": "sedae",
+        "meaning_vi": "thế hệ",
+        "pos": "danh từ",
+        "example": {
+          "text": "세대에 따라 명절을 보내는 방식이 달라지고 있습니다.",
+          "reading": "Sedaee ttara myeongjeoreul bonaeneun bangsigi dallajigo itseumnida.",
+          "vi": "Cách đón ngày lễ đang thay đổi tùy theo thế hệ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "풍습",
+        "reading": "pungseup",
+        "vi": "phong tục"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "명절",
+            "right": "ngày lễ truyền thống"
+          },
+          {
+            "left": "풍습",
+            "right": "phong tục"
+          },
+          {
+            "left": "전통",
+            "right": "truyền thống"
+          },
+          {
+            "left": "세배",
+            "right": "lạy chào năm mới"
+          },
+          {
+            "left": "차례",
+            "right": "cúng tổ tiên"
+          },
+          {
+            "left": "세대",
+            "right": "thế hệ"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "설날 아침에 세배를 드립니다.",
+        "options": [
+          "Sáng Tết, cả nhà đi du lịch.",
+          "Sáng Tết, mọi người đi làm như ngày thường.",
+          "Sáng Tết, người ta lạy chào năm mới người lớn."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "물",
+        "options": [
+          "물",
+          "멀",
+          "믈"
+        ],
+        "answer": 0,
+        "hint_vi": "ㅜ chu môi, như 'u' (물 = nước); ㅓ miệng mở rộng, gần 'ơ' (멀 = xa); ㅡ môi dẹt, như 'ư' (믈 chỉ để luyện âm)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V/A-(으)ㄴ/는 바와 같이",
+        "reading": "-(eu)n/neun bawa gachi",
+        "usage_vi": "Như đã..., như đã biết... Dẫn lại điều đã nói, đã biết hoặc đã chứng minh trước đó. Dạng -(으)ㄴ 바와 같이 cho quá khứ, -는 바와 같이 cho hiện tại. Rất phổ biến trong văn viết và phát biểu trang trọng.",
+        "examples": [
+          {
+            "text": "이미 알려진 바와 같이 설날에는 떡국을 먹습니다.",
+            "reading": "Imi allyeojin bawa gachi seollareneun tteokgugeul meokseumnida.",
+            "vi": "Như đã biết, vào Tết người ta ăn canh bánh gạo."
+          },
+          {
+            "text": "앞에서 살펴본 바와 같이 풍습은 지역마다 다릅니다.",
+            "reading": "Apeseo salpyeobon bawa gachi pungseubeun jiyeongmada dareumnida.",
+            "vi": "Như đã xem xét ở trên, phong tục khác nhau theo từng vùng."
+          },
+          {
+            "text": "이 글에서 밝힌 바에 따르면 전통은 시대에 맞게 변해 왔습니다.",
+            "reading": "I geureseo balgin bae ttareumyeon jeontongeun sidaee majge byeonhae wasseumnida.",
+            "vi": "Theo điều đã nêu trong bài viết này, truyền thống đã thay đổi cho phù hợp với thời đại."
+          }
+        ],
+        "note_vi": "Đây là văn phong trang trọng, hợp với báo cáo, bài phát biểu, bài viết. Trong đời thường dùng -다시피 hoặc -는 것처럼. Không dùng 바 như danh từ độc lập trong văn nói thường ngày."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-곤 하다",
+        "reading": "-gon hada",
+        "usage_vi": "Thường hay làm V, thường lặp lại (mỗi dịp). Là dạng rút gọn của -고는 하다. Hay dùng với -곤 했어요 để hồi tưởng thói quen trong quá khứ.",
+        "examples": [
+          {
+            "text": "명절이면 가족들이 고향에 모이곤 합니다.",
+            "reading": "Myeongjeorimyeon gajokdeuri gohyange moigon hamnida.",
+            "vi": "Cứ đến ngày lễ, các thành viên trong gia đình lại về quê sum họp."
+          },
+          {
+            "text": "어릴 때는 할머니 댁에서 송편을 빚곤 했어요.",
+            "reading": "Eoril ttaeneun halmeoni daegeseo songpyeoneul bitgon haesseoyo.",
+            "vi": "Hồi nhỏ tôi thường làm bánh songpyeon ở nhà bà."
+          },
+          {
+            "text": "보름날에는 부럼을 깨물곤 합니다.",
+            "reading": "Boreumnareneun bureomeul kkaemulgon hamnida.",
+            "vi": "Vào ngày rằm tháng Giêng người ta thường cắn hạt cứng cầu may."
+          }
+        ],
+        "note_vi": "Chỉ dùng với động từ, diễn tả thói quen lặp lại, không dùng cho việc chỉ xảy ra một lần. Khác -는 편이다 (nói xu hướng, mức độ) và -기 마련이다 (nói quy luật)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "이미 알려진 ",
+        "after": " 같이 설날에는 떡국을 먹습니다.",
+        "vi": "Như đã biết, vào Tết người ta ăn canh bánh gạo.",
+        "options": [
+          "반면",
+          "편이",
+          "텐데",
+          "바와"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "명절이면 가족들이 고향에 모이",
+        "after": " 합니다.",
+        "vi": "Cứ đến ngày lễ, gia đình thường về quê sum họp.",
+        "options": [
+          "기",
+          "곤",
+          "면",
+          "도"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hồi nhỏ tôi thường làm bánh songpyeon ở nhà bà.",
+        "tokens": [
+          "댁에서",
+          "어릴",
+          "했어요.",
+          "할머니",
+          "빚곤",
+          "때는",
+          "송편을"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          0,
+          6,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Như đã biết, vào Tết người ta ăn canh bánh gạo.",
+        "tokens": [
+          "설날에는",
+          "알려진",
+          "먹습니다.",
+          "이미",
+          "같이",
+          "떡국을",
+          "바와"
+        ],
+        "answer": [
+          3,
+          1,
+          6,
+          4,
+          0,
+          5,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "So sánh Chuseok và Tết Trung thu",
+        "lines": [
+          {
+            "speaker": "민지",
+            "text": "린 씨, 곧 추석인데 베트남에도 비슷한 명절이 있어요?",
+            "reading": "Rin ssi, got chuseoginde Beteunamedo biseutan myeongjeori isseoyo?",
+            "vi": "Rin, sắp đến Chuseok rồi, ở Việt Nam có ngày lễ nào tương tự không?"
+          },
+          {
+            "speaker": "린",
+            "text": "네, 중추절이 있어요. 아이들이 등불을 들고 다니며 월병을 먹곤 해요.",
+            "reading": "Ne, jungchujeori isseoyo. Aideuri deungbureul deulgo daninyeo wolbyeongeul meokgon haeyo.",
+            "vi": "Có, có Tết Trung thu. Trẻ em thường xách đèn lồng đi chơi và ăn bánh trung thu."
+          },
+          {
+            "speaker": "민지",
+            "text": "한국의 추석과 비슷하네요. 한국에서는 송편을 빚고 차례를 지냅니다.",
+            "reading": "Hangugui chuseokgwa biseutaneyo. Hangugeseoneun songpyeoneul bitgo charyereul jinaemnida.",
+            "vi": "Giống Chuseok của Hàn Quốc nhỉ. Ở Hàn Quốc người ta làm bánh songpyeon và cúng tổ tiên."
+          },
+          {
+            "speaker": "린",
+            "text": "차례가 뭐예요? 처음 들어 봐요.",
+            "reading": "Charyega mwoyeyo? Cheoeum deureo bwayo.",
+            "vi": "Charye là gì vậy? Lần đầu tôi nghe."
+          },
+          {
+            "speaker": "민지",
+            "text": "돌아가신 조상께 음식을 차려 드리고 감사의 마음을 전하는 의식입니다.",
+            "reading": "Doragasin josangkke eumsigeul charyeo deurigo gamsaui maeumeul jeonhaneun uisigimnida.",
+            "vi": "Là nghi thức dọn đồ ăn dâng lên tổ tiên đã khuất và gửi lòng biết ơn."
+          },
+          {
+            "speaker": "린",
+            "text": "베트남에도 조상께 제사를 지내는 풍습이 있어요. 특히 설에 중요해요.",
+            "reading": "Beteunamedo josangkke jesareul jinaeneun pungseubi isseoyo. Teuki seore jungyohaeyo.",
+            "vi": "Ở Việt Nam cũng có phong tục cúng giỗ tổ tiên. Đặc biệt quan trọng vào dịp Tết."
+          },
+          {
+            "speaker": "민지",
+            "text": "그렇군요. 알려진 바와 같이 두 나라는 유교 문화의 영향을 받았으니까 비슷한 점이 많겠네요.",
+            "reading": "Geureokunyo. Allyeojin bawa gachi du naraneun yugyo munhwaui yeonghyangeul badasseunikka biseutan jeomi mankenneyo.",
+            "vi": "Ra là vậy. Như đã biết, hai nước chịu ảnh hưởng của văn hóa Nho giáo nên chắc có nhiều điểm giống nhau."
+          },
+          {
+            "speaker": "린",
+            "text": "맞아요. 그런데 요즘은 세대에 따라 명절을 보내는 방식이 달라지고 있어요.",
+            "reading": "Majayo. Geureonde yojeumeun sedaee ttara myeongjeoreul bonaeneun bangsigi dallajigo isseoyo.",
+            "vi": "Đúng vậy. Nhưng dạo này cách đón lễ đang thay đổi theo từng thế hệ."
+          },
+          {
+            "speaker": "민지",
+            "text": "한국도 마찬가지예요. 예전에는 친척이 모두 모이곤 했는데 요즘은 여행을 가는 사람도 많아요.",
+            "reading": "Hangukdo machangajiyeyo. Yejeoneneun chincheogi modu moigon haenneunde yojeumeun yeohaengeul ganeun saramdo manayo.",
+            "vi": "Hàn Quốc cũng vậy. Ngày xưa họ hàng thường tụ họp đông đủ, còn dạo này nhiều người đi du lịch."
+          },
+          {
+            "speaker": "린",
+            "text": "전통을 지키면서도 시대에 맞게 변하는 모습이 흥미로워요.",
+            "reading": "Jeontongeul jikimyeonseodo sidaee majge byeonhaneun moseubi heungmiroweoyo.",
+            "vi": "Vừa giữ truyền thống vừa thay đổi cho hợp thời đại, thật thú vị."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Ở Việt Nam có ngày lễ nào giống Chuseok?",
+            "options": [
+              "Tết Nguyên đán",
+              "Tết Trung thu",
+              "Lễ Vu Lan"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Charye là gì?",
+            "options": [
+              "Nghi thức dâng đồ cúng tổ tiên để tạ ơn",
+              "Một trò chơi dân gian",
+              "Lễ cưới truyền thống"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao hai nước có nhiều điểm giống nhau?",
+            "options": [
+              "Cùng chịu ảnh hưởng của văn hóa Nho giáo",
+              "Cùng nằm ở vùng khí hậu nhiệt đới",
+              "Cùng chung một lịch sử"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Xu hướng đón lễ hiện nay là gì?",
+            "options": [
+              "Mọi người vẫn tụ họp đông đủ như xưa",
+              "Không còn ai đón lễ nữa",
+              "Khác nhau theo thế hệ, nhiều người đi du lịch"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Trong bài phát biểu, bạn muốn dẫn lại điều mọi người đã biết bằng văn phong trang trọng. Bạn nói:",
+        "options": [
+          "이미 알려진 바와 같이 설날에는 떡국을 먹습니다.",
+          "이미 알려진 반면 설날에는 떡국을 먹습니다.",
+          "이미 알려진 바 같이 설날에는 떡국을 먹어요."
+        ],
+        "answer": 0,
+        "explain_vi": "-(으)ㄴ 바와 같이 là cấu trúc trang trọng để dẫn lại điều đã biết. 반면 mang nghĩa đối lập, còn câu cuối thiếu 와 và dùng giọng thân mật."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn kể hồi nhỏ mỗi dịp Tết thường làm bánh cùng bà. Bạn nói:",
+        "options": [
+          "어릴 때는 설날마다 할머니와 떡을 만들기 마련이에요.",
+          "어릴 때는 설날마다 할머니와 떡을 만들곤 했어요.",
+          "어릴 때는 설날마다 할머니와 떡을 만드는 편이에요."
+        ],
+        "answer": 1,
+        "explain_vi": "-곤 했어요 dùng để hồi tưởng thói quen lặp lại trong quá khứ. -기 마련이다 nói quy luật chung, còn -는 편이에요 nói xu hướng ở hiện tại."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Giới thiệu Tết Việt Nam",
+        "role_vi": "Bạn là Rin, giải thích Tết Nguyên đán của Việt Nam cho bạn người Hàn",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "민지",
+              "text": "베트남의 설에는 보통 무엇을 해요?",
+              "reading": "Beteunamui seoreneun botong mueoseul haeyo?",
+              "vi": "Tết ở Việt Nam thường làm gì?"
+            },
+            "options": [
+              "가족이 모여 반쯔를 만들고 조상께 제사를 지내곤 해요.",
+              "가족이 모여 반쯔를 만든 바와 같이 해요.",
+              "가족이 모여 반쯔를 만드는 반면 해요."
+            ],
+            "answer": 0,
+            "why_vi": "-곤 해요 diễn tả hoạt động lặp lại mỗi dịp Tết. Hai câu kia dùng sai cấu trúc."
+          },
+          {
+            "partner": {
+              "speaker": "민지",
+              "text": "한국에서는 새해 첫날 어른들께 세배를 드려요. 베트남은 어때요?",
+              "reading": "Hangugeseoneun saehae cheotnal eoreundeulkke sebaereul deuryeoyo. Beteunameun eottaeyo?",
+              "vi": "Ở Hàn Quốc, ngày đầu năm mới người ta lạy chào người lớn. Việt Nam thì sao?"
+            },
+            "options": [
+              "베트남에서는 새해 인사를 드린 반면 받곤 해요.",
+              "베트남에서도 세배를 드릴 바 있어요.",
+              "베트남에서는 어른들께 새해 인사를 드리고 세뱃돈을 받곤 해요."
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời trực tiếp bằng thói quen tương ứng. Các câu kia sai ngữ pháp hoặc lệch ý."
+          },
+          {
+            "partner": {
+              "speaker": "민지",
+              "text": "아, 그렇군요. 그럼 어떤 음식을 먹어요?",
+              "reading": "A, geureokunyo. Geureom eotteon eumsigeul meogeoyo?",
+              "vi": "À ra vậy. Thế thường ăn món gì?"
+            },
+            "options": [
+              "지역마다 다른 반면 보통 반쯔와 고기 요리를 먹은 바 있어요.",
+              "지역마다 다르기 마련이지만 보통 반쯔와 고기 요리를 먹어요.",
+              "지역마다 다르곤 하지만 안 먹어요."
+            ],
+            "answer": 1,
+            "why_vi": "-기 마련이지만 nêu quy luật chung (vùng nào cũng khác nhau) rồi nói món phổ biến. Các câu kia sai logic."
+          },
+          {
+            "partner": {
+              "speaker": "민지",
+              "text": "설에 한국에 오면 같이 떡국을 먹어요. 문화 교류가 되겠네요.",
+              "reading": "Seore hanguge omyeon gachi tteokgugeul meogeoyo. Munhwa gyoryuga doegenneyo.",
+              "vi": "Dịp Tết nếu bạn đến Hàn Quốc thì mình cùng ăn canh bánh gạo. Thế là giao lưu văn hóa nhỉ."
+            },
+            "options": [
+              "좋아요. 서로의 전통을 알아 가는 것은 정말 뜻깊은 일이에요.",
+              "좋아요. 서로의 전통을 반박하는 반면 뜻깊어요.",
+              "좋아요. 서로의 전통은 달라지기 마련이에요."
+            ],
+            "answer": 0,
+            "why_vi": "Đồng tình và nhận xét tích cực về việc tìm hiểu truyền thống của nhau là hợp lý nhất."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "명절",
+        "answers": [
+          "명절",
+          "myeongjeol"
+        ],
+        "display": "명절 (myeongjeol)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "이미 알려진 바와 같이 설날에는 떡국을 먹습니다.",
+        "reading": "Imi allyeojin bawa gachi seollareneun tteokgugeul meokseumnida.",
+        "vi": "Như đã biết, vào Tết người ta ăn canh bánh gạo."
+      }
+    ]
+  },
+  {
+    "title": "Bàn luận tin tức đời sống",
+    "objectives_vi": "Hiểu và trao đổi về tin tức xã hội, dẫn nguồn tin, trình bày kết quả khảo sát và dự báo bằng văn phong trang trọng.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "물가",
+        "reading": "mulga",
+        "meaning_vi": "vật giá",
+        "pos": "danh từ",
+        "example": {
+          "text": "최근 물가가 크게 올라서 가계 부담이 커졌습니다.",
+          "reading": "Choegeun mulgaga keuge ollaseo gagye budami keojyeotseumnida.",
+          "vi": "Gần đây vật giá tăng mạnh nên gánh nặng của các hộ gia đình lớn hơn."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "상승",
+        "reading": "sangseung",
+        "meaning_vi": "sự tăng lên",
+        "pos": "danh từ",
+        "example": {
+          "text": "집값 상승이 청년층에게 큰 부담이 되고 있습니다.",
+          "reading": "Jipgap sangseungi cheongnyeoncheungege keun budami doego itseumnida.",
+          "vi": "Giá nhà tăng đang là gánh nặng lớn đối với giới trẻ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "저출산",
+        "reading": "jeochulsan",
+        "meaning_vi": "tỷ lệ sinh thấp",
+        "pos": "danh từ",
+        "example": {
+          "text": "저출산 문제는 사회 전체의 과제입니다.",
+          "reading": "Jeochulsan munjeneun sahoe jeonchaeui gwajeimnida.",
+          "vi": "Vấn đề tỷ lệ sinh thấp là bài toán của toàn xã hội."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "대책",
+        "reading": "daechaek",
+        "meaning_vi": "đối sách, biện pháp",
+        "pos": "danh từ",
+        "example": {
+          "text": "정부는 새로운 대책을 발표했습니다.",
+          "reading": "Jeongbuneun saeroun daechaegeul balpyohaetseumnida.",
+          "vi": "Chính phủ đã công bố biện pháp mới."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "보도하다",
+        "reading": "bodohada",
+        "meaning_vi": "đưa tin",
+        "pos": "động từ",
+        "example": {
+          "text": "방송에서 이 사건을 비중 있게 보도했습니다.",
+          "reading": "Bangsongeseo i sageoneul bijung itge bodohaetseumnida.",
+          "vi": "Đài truyền hình đã đưa tin về vụ việc này một cách nổi bật."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "여론",
+        "reading": "yeoron",
+        "meaning_vi": "dư luận",
+        "pos": "danh từ",
+        "example": {
+          "text": "이 정책에 대한 여론이 엇갈리고 있습니다.",
+          "reading": "I jeongchaege daehan yeoroni eotgalligo itseumnida.",
+          "vi": "Dư luận về chính sách này đang chia rẽ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "저출산",
+        "reading": "jeochulsan",
+        "vi": "tỷ lệ sinh thấp"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "물가",
+            "right": "vật giá"
+          },
+          {
+            "left": "상승",
+            "right": "sự tăng lên"
+          },
+          {
+            "left": "저출산",
+            "right": "tỷ lệ sinh thấp"
+          },
+          {
+            "left": "대책",
+            "right": "đối sách"
+          },
+          {
+            "left": "보도하다",
+            "right": "đưa tin"
+          },
+          {
+            "left": "여론",
+            "right": "dư luận"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "최근 물가가 크게 올랐습니다.",
+        "options": [
+          "Gần đây vật giá giảm mạnh.",
+          "Gần đây tiền lương tăng mạnh.",
+          "Gần đây vật giá tăng mạnh."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "대",
+        "options": [
+          "대",
+          "때",
+          "태"
+        ],
+        "answer": 0,
+        "hint_vi": "ㄷ thường, nhẹ (대 = lớn, đài); ㄸ căng, không hơi (때 = lúc, thời điểm); ㅌ bật hơi mạnh (태 = thai)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "N에 따르면 -다고 합니다",
+        "reading": "-e ttareumyeon -dago hamnida",
+        "usage_vi": "Theo N thì... Nêu nguồn tin trước rồi thuật lại nội dung, giọng khách quan, dùng nhiều trong tin tức và báo cáo. Nguồn là cơ quan, báo chí, chuyên gia, kết quả khảo sát.",
+        "examples": [
+          {
+            "text": "통계청에 따르면 올해 물가는 삼 퍼센트 상승했다고 합니다.",
+            "reading": "Tonggyecheonge ttareumyeon olhae mulganeun sam peosenteu sangseunghaetdago hamnida.",
+            "vi": "Theo Cục Thống kê, năm nay vật giá tăng 3%."
+          },
+          {
+            "text": "기상청에 따르면 이번 주말 한파가 올 것이라고 합니다.",
+            "reading": "Gisangcheonge ttareumyeon ibeon jumal hanpaga ol geosirago hamnida.",
+            "vi": "Theo Cục Khí tượng, cuối tuần này sẽ có đợt rét đậm."
+          },
+          {
+            "text": "뉴스 보도에 따르면 사고 원인은 아직 밝혀지지 않았다고 합니다.",
+            "reading": "Nyuseu bodoe ttareumyeon sago wonineun ajik balkyeojiji anatdago hamnida.",
+            "vi": "Theo tin tức, nguyên nhân vụ tai nạn vẫn chưa được làm rõ."
+          }
+        ],
+        "note_vi": "Chỉ dùng để dẫn thông tin từ nguồn khác, không dùng cho ý kiến của chính mình. Đừng nhầm 에 따르면 (theo...) với 에 따라 (tùy theo...). Văn viết thường rút gọn thành -ㄴ/는다고 한다."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "-(으)ㄴ/는 것으로 나타났다 / -(으)ㄹ 전망이다",
+        "reading": "-(eu)n/neun geoseuro natanatda / -(eu)l jeonmangida",
+        "usage_vi": "Mẫu câu trong báo cáo, tin tức: -(으)ㄴ/는 것으로 나타났다 = kết quả cho thấy; -(으)ㄹ 전망이다 = dự báo sẽ; -(으)ㄹ 것으로 예상되다 = được dự đoán là.",
+        "examples": [
+          {
+            "text": "조사 결과 응답자의 칠십 퍼센트가 물가 상승을 가장 우려하는 것으로 나타났습니다.",
+            "reading": "Josa gyeolgwa eungdapjaui chilsip peosenteuga mulga sangseungeul gajang uryeohaneun geoseuro natanatseumnida.",
+            "vi": "Kết quả khảo sát cho thấy 70% người trả lời lo ngại nhất về vật giá tăng."
+          },
+          {
+            "text": "내년에는 출산율이 소폭 오를 전망입니다.",
+            "reading": "Naenyeoneneun chulsanyuri sopok oreul jeonmangimnida.",
+            "vi": "Năm tới tỷ lệ sinh dự báo sẽ tăng nhẹ."
+          },
+          {
+            "text": "앞으로 물가가 안정될 것으로 예상됩니다.",
+            "reading": "Apeuro mulgaga anjeongdoel geoseuro yesangdoemnida.",
+            "vi": "Về sau vật giá được dự đoán sẽ ổn định."
+          }
+        ],
+        "note_vi": "Đây là văn phong khách quan, không có 'tôi nghĩ'. Dùng khi nói về số liệu, kết quả khảo sát, dự báo. Trong văn nói thân mật hãy thay bằng -다고 해요 hoặc -(으)ㄹ 것 같아요."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "통계청에 ",
+        "after": " 물가가 삼 퍼센트 상승했다고 합니다.",
+        "vi": "Theo Cục Thống kê, vật giá tăng 3%.",
+        "options": [
+          "따라서",
+          "따라",
+          "따른",
+          "따르면"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "내년에는 출산율이 소폭 오를 ",
+        "after": ".",
+        "vi": "Năm tới tỷ lệ sinh dự báo sẽ tăng nhẹ.",
+        "options": [
+          "편입니다",
+          "전망입니다",
+          "곤 합니다",
+          "반면입니다"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Theo Cục Thống kê, vật giá tăng 3%.",
+        "tokens": [
+          "물가가",
+          "상승했다고",
+          "통계청에",
+          "합니다.",
+          "삼",
+          "따르면",
+          "퍼센트"
+        ],
+        "answer": [
+          2,
+          5,
+          0,
+          4,
+          6,
+          1,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Kết quả cho thấy 70% người trả lời lo ngại.",
+        "tokens": [
+          "우려하는",
+          "응답자의",
+          "나타났습니다.",
+          "퍼센트가",
+          "것으로",
+          "칠십"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Bàn về tin vật giá",
+        "lines": [
+          {
+            "speaker": "도현",
+            "text": "서연 씨, 오늘 뉴스 보셨어요? 물가가 또 올랐다고 해요.",
+            "reading": "Seoyeon ssi, oneul nyuseu bosyeosseoyo? Mulgaga tto ollattago haeyo.",
+            "vi": "Seoyeon, chị xem tin hôm nay chưa? Nghe nói vật giá lại tăng."
+          },
+          {
+            "speaker": "서연",
+            "text": "네, 통계청에 따르면 지난달보다 삼 퍼센트 상승했다고 합니다.",
+            "reading": "Ne, tonggyecheonge ttareumyeon jinandalboda sam peosenteu sangseunghaetdago hamnida.",
+            "vi": "Vâng, theo Cục Thống kê thì tăng 3% so với tháng trước."
+          },
+          {
+            "speaker": "도현",
+            "text": "특히 외식비와 채소 가격이 많이 올랐더라고요.",
+            "reading": "Teuki oesikbiwa chaeso gagyeogi mani ollatdeoragoyo.",
+            "vi": "Đặc biệt giá ăn ngoài và rau củ tăng nhiều thật."
+          },
+          {
+            "speaker": "서연",
+            "text": "맞아요. 한 설문 조사에서는 응답자의 칠십 퍼센트가 물가 상승을 가장 우려하는 것으로 나타났습니다.",
+            "reading": "Majayo. Han seolmun josaeseoneun eungdapjaui chilsip peosenteuga mulga sangseungeul gajang uryeohaneun geoseuro natanatseumnida.",
+            "vi": "Đúng vậy. Một khảo sát cho thấy 70% người trả lời lo ngại nhất về vật giá tăng."
+          },
+          {
+            "speaker": "도현",
+            "text": "정부에서는 어떤 대책을 내놓았나요?",
+            "reading": "Jeongbueseoneun eotteon daechaegeul naenoannayo?",
+            "vi": "Chính phủ đã đưa ra biện pháp gì vậy?"
+          },
+          {
+            "speaker": "서연",
+            "text": "생필품 가격을 안정시키기 위해 세금을 낮추겠다고 발표했습니다. 하지만 여론은 엇갈리고 있어요.",
+            "reading": "Saengpilpum gagyeogeul anjeongsikigi wihae segeumeul natchugetdago balpyohaetseumnida. Hajiman yeoroneun eotgalligo isseoyo.",
+            "vi": "Họ công bố sẽ giảm thuế để ổn định giá hàng thiết yếu. Nhưng dư luận đang chia rẽ."
+          },
+          {
+            "speaker": "도현",
+            "text": "어떤 점에서 의견이 갈리나요?",
+            "reading": "Eotteon jeomeseo uigyeoni gallinayo?",
+            "vi": "Ý kiến chia rẽ ở điểm nào vậy?"
+          },
+          {
+            "speaker": "서연",
+            "text": "효과가 있을 것이라는 의견이 있는 반면 일시적인 처방에 그칠 것이라는 비판도 있습니다.",
+            "reading": "Hyogwaga isseul geosiraneun uigyeoni inneun banmyeon ilsijeogin cheobange geuchil geosiraneun bipando itseumnida.",
+            "vi": "Có ý kiến cho rằng sẽ hiệu quả, nhưng cũng có chỉ trích cho rằng chỉ là biện pháp tạm thời."
+          },
+          {
+            "speaker": "도현",
+            "text": "장기적으로는 구조적인 해결책이 필요하겠네요.",
+            "reading": "Janggijeogeuroneun gujojeogin haegyeolchaegi piryohagenneyo.",
+            "vi": "Về lâu dài chắc cần giải pháp mang tính cơ cấu."
+          },
+          {
+            "speaker": "서연",
+            "text": "네, 전문가들은 내년에는 물가가 다소 안정될 전망이라고 하지만 지켜봐야 할 것 같습니다.",
+            "reading": "Ne, jeonmungadeureun naenyeoneneun mulgaga daso anjeongdoel jeonmangirago hajiman jikyeobwaya hal geot gatseumnida.",
+            "vi": "Vâng, các chuyên gia nói năm tới vật giá có thể ổn định phần nào, nhưng có vẻ vẫn cần theo dõi."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vật giá tháng này so với tháng trước thế nào?",
+            "options": [
+              "Giảm 3%",
+              "Tăng 3%",
+              "Tăng 30%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Những mặt hàng nào tăng giá nhiều?",
+            "options": [
+              "Ăn ngoài và rau củ",
+              "Xăng dầu và điện",
+              "Quần áo và giày dép"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Chính phủ đã công bố biện pháp gì?",
+            "options": [
+              "Giảm thuế để ổn định giá hàng thiết yếu",
+              "Tăng lương tối thiểu",
+              "Cấm xuất khẩu rau củ"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Điểm bị chỉ trích của biện pháp này là gì?",
+            "options": [
+              "Tốn quá nhiều ngân sách",
+              "Công bố quá chậm",
+              "Chỉ là biện pháp tạm thời"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn dẫn nguồn tin: theo Cục Thống kê, vật giá tăng 3%. Bạn nói:",
+        "options": [
+          "통계청에 따르면 물가가 삼 퍼센트 올랐다고 합니다.",
+          "통계청이 따르면 물가가 삼 퍼센트 올랐다고 합니다.",
+          "통계청에 따르면 물가가 삼 퍼센트 오를까 봐 합니다."
+        ],
+        "answer": 0,
+        "explain_vi": "N에 따르면 là cách dẫn nguồn đúng (trợ từ 에). 통계청이 sai trợ từ, còn -(으)ㄹ까 봐 diễn tả nỗi lo chứ không phải thuật lại thông tin."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn báo cáo kết quả khảo sát bằng văn phong trang trọng: 70% người trả lời lo ngại về vật giá. Bạn nói:",
+        "options": [
+          "응답자의 칠십 퍼센트가 물가를 가장 우려하곤 했습니다.",
+          "응답자의 칠십 퍼센트가 물가를 가장 우려하는 것으로 나타났습니다.",
+          "응답자의 칠십 퍼센트가 물가를 가장 우려하는 편이에요."
+        ],
+        "answer": 1,
+        "explain_vi": "-는 것으로 나타났습니다 là mẫu chuẩn khi báo cáo kết quả khảo sát. -곤 했습니다 nói thói quen, còn -는 편이에요 quá thân mật."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trao đổi về tin tức giờ nghỉ",
+        "role_vi": "Bạn là Seoyeon, đang bàn với đồng nghiệp về tin chính sách tỷ lệ sinh thấp",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "도현",
+              "text": "어제 저출산 대책이 발표됐다는 뉴스를 보셨어요?",
+              "reading": "Eoje jeochulsan daechaegi balpyodwaetdaneun nyuseureul bosyeosseoyo?",
+              "vi": "Chị xem tin hôm qua công bố biện pháp về tỷ lệ sinh thấp chưa?"
+            },
+            "options": [
+              "네, 육아 휴직 기간을 늘리겠다고 발표했다고 합니다.",
+              "네, 육아 휴직 기간을 늘릴까 봐 걱정했습니다.",
+              "네, 저는 육아 휴직을 늘리곤 했습니다."
+            ],
+            "answer": 0,
+            "why_vi": "Thuật lại nội dung công bố bằng -다고 합니다. Hai câu kia dùng sai nghĩa."
+          },
+          {
+            "partner": {
+              "speaker": "도현",
+              "text": "효과가 있을까요? 여론은 어떤가요?",
+              "reading": "Hyogwaga isseulkkayo? Yeoroneun eotteongayo?",
+              "vi": "Liệu có hiệu quả không? Dư luận thế nào?"
+            },
+            "options": [
+              "여론조사에 따르면 어제 비가 많이 왔다고 합니다.",
+              "효과가 있기는 하지만 날씨가 좋습니다.",
+              "찬성하는 의견이 많은 반면 실효성에 의문을 제기하는 사람도 있습니다."
+            ],
+            "answer": 2,
+            "why_vi": "Dùng -(으)ㄴ 반면 để trình bày hai chiều của dư luận. Hai câu kia lạc đề."
+          },
+          {
+            "partner": {
+              "speaker": "도현",
+              "text": "구체적인 지원 내용도 나왔나요?",
+              "reading": "Guchejeogin jiwon naeyongdo nawannayo?",
+              "vi": "Đã có nội dung hỗ trợ cụ thể chưa?"
+            },
+            "options": [
+              "신문 보도에 따르면 출산 가정이 주거를 확대한 반면입니다.",
+              "신문 보도에 따르면 출산 가정에 주거 지원을 확대할 전망입니다.",
+              "신문 보도를 따르면 확대할 것 같기 마련입니다."
+            ],
+            "answer": 1,
+            "why_vi": "Dẫn nguồn đúng (에 따르면) và dự báo bằng -(으)ㄹ 전망입니다. Các câu kia sai cấu trúc."
+          },
+          {
+            "partner": {
+              "speaker": "도현",
+              "text": "저도 좀 더 지켜봐야겠네요. 오늘 이야기 감사합니다.",
+              "reading": "Jeodo jom deo jikyeobwayagenneyo. Oneul iyagi gamsahamnida.",
+              "vi": "Tôi cũng cần theo dõi thêm. Cảm ơn chị đã trao đổi hôm nay."
+            },
+            "options": [
+              "아닙니다. 좋은 정책이 마련되기를 바랍니다.",
+              "아닙니다. 정책이 마련되기 마련입니다 감사합니다.",
+              "그렇지 않다고 합니다. 반박하겠습니다."
+            ],
+            "answer": 0,
+            "why_vi": "Kết thúc lịch sự và bày tỏ mong muốn. Hai câu kia không tự nhiên hoặc quá gay gắt."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "대책",
+        "answers": [
+          "대책",
+          "daechaek"
+        ],
+        "display": "대책 (daechaek)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "통계청에 따르면 물가가 삼 퍼센트 상승했다고 합니다.",
+        "reading": "Tonggyecheonge ttareumyeon mulgaga sam peosenteu sangseunghaetdago hamnida.",
+        "vi": "Theo Cục Thống kê, vật giá đã tăng 3%."
+      }
+    ]
+  },
+  {
+    "title": "Phỏng vấn xin việc",
+    "objectives_vi": "Giới thiệu bản thân, trả lời câu hỏi phỏng vấn và đặt câu hỏi ngược lại với kính ngữ và văn phong trang trọng.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "지원하다",
+        "reading": "jiwonhada",
+        "meaning_vi": "ứng tuyển, đăng ký",
+        "pos": "động từ",
+        "example": {
+          "text": "마케팅 직무에 지원하게 되었습니다.",
+          "reading": "Maketing jingmue jiwonhage doeeotseumnida.",
+          "vi": "Tôi đã ứng tuyển vào vị trí marketing."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "경력",
+        "reading": "gyeongnyeok",
+        "meaning_vi": "kinh nghiệm làm việc",
+        "pos": "danh từ",
+        "example": {
+          "text": "관련 분야에서 삼 년간 경력을 쌓았습니다.",
+          "reading": "Gwallyeon bunyaeseo sam nyeongan gyeongnyeogeul ssaatseumnida.",
+          "vi": "Tôi đã tích lũy ba năm kinh nghiệm trong lĩnh vực liên quan."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "강점",
+        "reading": "gangjeom",
+        "meaning_vi": "điểm mạnh",
+        "pos": "danh từ",
+        "example": {
+          "text": "제 강점은 꼼꼼함과 책임감입니다.",
+          "reading": "Je gangjeomeun kkomkkomhamgwa chaegimgamimnida.",
+          "vi": "Điểm mạnh của tôi là sự tỉ mỉ và tinh thần trách nhiệm."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "포부",
+        "reading": "pobu",
+        "meaning_vi": "hoài bão, dự định lớn",
+        "pos": "danh từ",
+        "example": {
+          "text": "입사 후 포부를 말씀해 주십시오.",
+          "reading": "Ipsa hu pobureul malsseumhae jusipsio.",
+          "vi": "Xin hãy cho biết hoài bão của bạn sau khi vào công ty."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "담당하다",
+        "reading": "damdanghada",
+        "meaning_vi": "đảm nhiệm, phụ trách",
+        "pos": "động từ",
+        "example": {
+          "text": "이전 회사에서 신규 고객 관리를 담당했습니다.",
+          "reading": "Ijeon hoesaeseo singyu gogaek gwallireul damdanghaetseumnida.",
+          "vi": "Ở công ty trước tôi phụ trách quản lý khách hàng mới."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "기여하다",
+        "reading": "giyeohada",
+        "meaning_vi": "đóng góp",
+        "pos": "động từ",
+        "example": {
+          "text": "회사 성장에 기여하고 싶습니다.",
+          "reading": "Hoesa seongjange giyeohago sipseumnida.",
+          "vi": "Tôi muốn đóng góp cho sự phát triển của công ty."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "담당하다",
+        "reading": "damdanghada",
+        "vi": "đảm nhiệm"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "지원하다",
+            "right": "ứng tuyển"
+          },
+          {
+            "left": "경력",
+            "right": "kinh nghiệm làm việc"
+          },
+          {
+            "left": "강점",
+            "right": "điểm mạnh"
+          },
+          {
+            "left": "포부",
+            "right": "hoài bão"
+          },
+          {
+            "left": "담당하다",
+            "right": "đảm nhiệm"
+          },
+          {
+            "left": "기여하다",
+            "right": "đóng góp"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "제 강점은 꼼꼼함과 책임감입니다.",
+        "options": [
+          "Điểm yếu của tôi là sự nóng vội.",
+          "Sở thích của tôi là đọc sách và du lịch.",
+          "Điểm mạnh của tôi là sự tỉ mỉ và tinh thần trách nhiệm."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "감",
+        "options": [
+          "감",
+          "검",
+          "곰"
+        ],
+        "answer": 0,
+        "hint_vi": "ㅏ miệng mở to, như 'a' (감 = hồng, cảm giác); ㅓ miệng mở vừa, gần 'ơ' (검 = kiếm, đen); ㅗ tròn môi, như 'ô' (곰 = gấu)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-고자 하다",
+        "reading": "-goja hada",
+        "usage_vi": "Muốn, định làm V (ý định, mục đích) theo cách trang trọng. Tương đương -(으)려고 하다 nhưng dùng trong phỏng vấn, thư từ, bài phát biểu, văn bản chính thức.",
+        "examples": [
+          {
+            "text": "저는 이 직무에서 전문성을 키우고자 지원했습니다.",
+            "reading": "Jeoneun i jingmueseo jeonmunseongeul kiugoja jiwonhaetseumnida.",
+            "vi": "Tôi ứng tuyển để nâng cao chuyên môn ở vị trí này."
+          },
+          {
+            "text": "귀사의 성장에 기여하고자 합니다.",
+            "reading": "Gwisaui seongjange giyeohagoja hamnida.",
+            "vi": "Tôi muốn đóng góp cho sự phát triển của quý công ty."
+          },
+          {
+            "text": "이 자리를 빌려 감사의 말씀을 드리고자 합니다.",
+            "reading": "I jarireul billyeo gamsaui malsseumeul deurigoja hamnida.",
+            "vi": "Nhân dịp này tôi xin gửi lời cảm ơn."
+          }
+        ],
+        "note_vi": "Chỉ dùng với động từ và chủ ngữ là người nói (hoặc 'chúng tôi'). Không đi với mệnh lệnh hay đề nghị ở vế sau (✗ -고자 가세요). Trong đời thường dùng -(으)려고 hoặc -고 싶어요."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Kính ngữ khiêm nhường: 말씀드리다, 여쭙다, 뵙다, 귀사",
+        "reading": "malsseumdeurida, yeojjupda, boepda, gwisa",
+        "usage_vi": "Khi nói với người có vị thế cao hơn (nhà tuyển dụng, cấp trên) phải hạ mình qua từ vựng: 말씀드리다 (nói với), 여쭙다 (hỏi), 뵙다 (gặp), 저희 (chúng tôi), và gọi công ty họ là 귀사.",
+        "examples": [
+          {
+            "text": "먼저 제 소개를 간단히 말씀드리겠습니다.",
+            "reading": "Meonjeo je sogaereul gandanhi malsseumdeurigetseumnida.",
+            "vi": "Trước hết tôi xin giới thiệu ngắn gọn về bản thân."
+          },
+          {
+            "text": "한 가지 여쭙고 싶은 것이 있습니다.",
+            "reading": "Han gaji yeojjupgo sipeun geosi itseumnida.",
+            "vi": "Tôi xin phép hỏi một điều."
+          },
+          {
+            "text": "면접관님을 직접 뵙게 되어 영광입니다.",
+            "reading": "Myeonjeopgwannimeul jikjeop boepge doeeo yeonggwangimnida.",
+            "vi": "Tôi rất vinh dự được gặp trực tiếp quý vị phỏng vấn."
+          }
+        ],
+        "note_vi": "Phân biệt: 말씀드리다 (tôi nói với người trên) và 말씀하시다 (người trên nói). Không dùng -(으)시- cho hành động của chính mình (✗ 제가 말씀하시겠습니다). Người phỏng vấn dùng 말씀해 주십시오 để mời bạn nói."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "귀사의 성장에 기여하",
+        "after": " 합니다.",
+        "vi": "Tôi muốn đóng góp cho sự phát triển của quý công ty.",
+        "options": [
+          "기 마련",
+          "는 반면",
+          "ㄹ 텐데",
+          "고자"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "먼저 제 소개를 간단히 ",
+        "after": ".",
+        "vi": "Trước hết tôi xin giới thiệu ngắn gọn về bản thân.",
+        "options": [
+          "말씀하시겠습니다",
+          "말씀드리겠습니다",
+          "말씀하십니다",
+          "말해 줍니다"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi muốn đóng góp cho sự phát triển của quý công ty.",
+        "tokens": [
+          "기여하고자",
+          "귀사의",
+          "합니다.",
+          "성장에"
+        ],
+        "answer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi xin phép hỏi một điều.",
+        "tokens": [
+          "싶은",
+          "한",
+          "있습니다.",
+          "여쭙고",
+          "것이",
+          "가지"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Buổi phỏng vấn vị trí marketing",
+        "lines": [
+          {
+            "speaker": "면접관",
+            "text": "안녕하세요. 먼저 자기소개를 부탁드립니다.",
+            "reading": "Annyeonghaseyo. Meonjeo jagisogaereul butakdeurimnida.",
+            "vi": "Xin chào. Trước hết mời bạn tự giới thiệu."
+          },
+          {
+            "speaker": "민아",
+            "text": "안녕하십니까. 마케팅 직무에 지원한 김민아라고 합니다.",
+            "reading": "Annyeonghasimnikka. Maketing jingmue jiwonhan Gimminarago hamnida.",
+            "vi": "Xin chào quý vị. Tôi là Kim Mina, người ứng tuyển vị trí marketing."
+          },
+          {
+            "speaker": "면접관",
+            "text": "지원 동기가 무엇입니까?",
+            "reading": "Jiwon donggiga mueosimnikka?",
+            "vi": "Động cơ ứng tuyển của bạn là gì?"
+          },
+          {
+            "speaker": "민아",
+            "text": "귀사의 브랜드가 제가 가장 존경하는 브랜드이기 때문입니다. 제 경력을 바탕으로 성장에 기여하고자 지원했습니다.",
+            "reading": "Gwisaui beuraendeuga jega gajang jongyeonghaneun beuraendeuigi ttaemunimnida. Je gyeongnyeogeul batangeuro seongjange giyeohagoja jiwonhaetseumnida.",
+            "vi": "Vì thương hiệu của quý công ty là thương hiệu tôi kính trọng nhất. Tôi ứng tuyển để đóng góp vào sự phát triển dựa trên kinh nghiệm của mình."
+          },
+          {
+            "speaker": "면접관",
+            "text": "이전 회사에서는 어떤 업무를 담당하셨습니까?",
+            "reading": "Ijeon hoesaeseoneun eotteon eommureul damdanghasyeotseumnikka?",
+            "vi": "Ở công ty trước bạn đảm nhiệm công việc gì?"
+          },
+          {
+            "speaker": "민아",
+            "text": "신규 고객 관리와 광고 캠페인 기획을 담당했습니다. 그 결과 재구매율을 이십 퍼센트 높였습니다.",
+            "reading": "Singyu gogaek gwallirawa gwanggo kaempein gihoegeul damdanghaetseumnida. Geu gyeolgwa jaegumaeyureul isip peosenteu nopyeotseumnida.",
+            "vi": "Tôi phụ trách quản lý khách hàng mới và lập kế hoạch chiến dịch quảng cáo. Nhờ vậy tỷ lệ mua lại tăng 20%."
+          },
+          {
+            "speaker": "면접관",
+            "text": "본인의 강점과 약점을 각각 말씀해 주시겠습니까?",
+            "reading": "Boninui gangjeomgwa yakjeomeul gakgak malsseumhae jusigetseumnikka?",
+            "vi": "Bạn cho biết điểm mạnh và điểm yếu của mình được không?"
+          },
+          {
+            "speaker": "민아",
+            "text": "제 강점은 꼼꼼함과 책임감입니다. 약점은 완벽을 추구하다 보니 시간이 오래 걸리는 것인데, 일정표를 만들어 보완하고 있습니다.",
+            "reading": "Je gangjeomeun kkomkkomhamgwa chaegimgamimnida. Yakjeomeun wanbyeogeul chuguhada boni sigani orae geollineun geosinde, iljeongpyoreul mandeureo bowanhago itseumnida.",
+            "vi": "Điểm mạnh của tôi là sự tỉ mỉ và tinh thần trách nhiệm. Điểm yếu là do theo đuổi sự hoàn hảo nên mất nhiều thời gian, tôi đang lập lịch trình để khắc phục."
+          },
+          {
+            "speaker": "면접관",
+            "text": "입사 후 포부를 말씀해 주십시오.",
+            "reading": "Ipsa hu pobureul malsseumhae jusipsio.",
+            "vi": "Xin hãy cho biết hoài bão của bạn sau khi vào công ty."
+          },
+          {
+            "speaker": "민아",
+            "text": "입사 후에는 데이터에 기반한 마케팅 전략을 수립하여 매출 성장에 기여하고자 합니다.",
+            "reading": "Ipsa hueneun deiteoe gibanhan maketing jeollyageul suripayeo maechul seongjange giyeohagoja hamnida.",
+            "vi": "Sau khi vào công ty, tôi muốn xây dựng chiến lược marketing dựa trên dữ liệu để đóng góp vào tăng trưởng doanh thu."
+          },
+          {
+            "speaker": "면접관",
+            "text": "마지막으로 하실 말씀이 있으면 해 주십시오.",
+            "reading": "Majimageuro hasil malsseumi isseumyeon hae jusipsio.",
+            "vi": "Cuối cùng, nếu có điều gì muốn nói, mời bạn nói."
+          },
+          {
+            "speaker": "민아",
+            "text": "기회를 주신다면 최선을 다하겠습니다.",
+            "reading": "Gihoereul jusindamyeon choeseoneul dahagetseumnida.",
+            "vi": "Nếu được trao cơ hội, tôi sẽ cố gắng hết sức."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Mina ứng tuyển vào vị trí nào?",
+            "options": [
+              "Nhân sự",
+              "Marketing",
+              "Kế toán"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ở công ty cũ Mina phụ trách gì?",
+            "options": [
+              "Quản lý khách hàng mới và lập kế hoạch chiến dịch quảng cáo",
+              "Quản lý kho hàng",
+              "Biên dịch tài liệu"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Kết quả công việc cũ của Mina là gì?",
+            "options": [
+              "Tăng tỷ lệ mua lại 20%",
+              "Tăng doanh thu 20%",
+              "Giảm chi phí 20%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Mina nói gì về điểm yếu của mình?",
+            "options": [
+              "Hay nói quá nhiều, đang học cách lắng nghe",
+              "Thiếu kinh nghiệm, đang học thêm",
+              "Cầu toàn nên mất thời gian, đang lập lịch trình để khắc phục"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn mở đầu phần giới thiệu bản thân một cách khiêm nhường, trang trọng. Bạn nói:",
+        "options": [
+          "먼저 제 소개를 간단히 말씀드리겠습니다.",
+          "먼저 제 소개를 간단히 말씀하시겠습니다.",
+          "먼저 제 소개를 간단히 말해 줄게요."
+        ],
+        "answer": 0,
+        "explain_vi": "말씀드리다 là từ khiêm nhường khi nói với người trên. 말씀하시다 là tôn kính người khác nên không dùng cho bản thân; 말해 줄게요 quá thân mật."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn nói động cơ ứng tuyển là để đóng góp cho sự phát triển của công ty họ, bằng văn trang trọng. Bạn nói:",
+        "options": [
+          "귀사의 성장에 기여하려고 지원했어요.",
+          "귀사의 성장에 기여하고자 지원했습니다.",
+          "귀사의 성장에 기여하고 싶어서 지원했거든요."
+        ],
+        "answer": 1,
+        "explain_vi": "-고자 và 귀사 là cặp trang trọng phù hợp với phỏng vấn. Hai câu kia đúng ngữ pháp nhưng quá thân mật."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trả lời câu hỏi phỏng vấn",
+        "role_vi": "Bạn là ứng viên đang phỏng vấn vị trí marketing",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "면접관",
+              "text": "우리 회사에 지원한 이유가 무엇입니까?",
+              "reading": "Uri hoesae jiwonhan iyuga mueosimnikka?",
+              "vi": "Lý do bạn ứng tuyển vào công ty chúng tôi là gì?"
+            },
+            "options": [
+              "귀사의 성장 가능성에 매력을 느껴 기여하고자 지원했습니다.",
+              "그냥 집에서 가까워서 지원했어요.",
+              "제 성장 가능성에 매력을 느껴 지원했어요."
+            ],
+            "answer": 0,
+            "why_vi": "Nêu lý do gắn với công ty và dùng văn phong trang trọng. Hai câu kia thiếu chuyên nghiệp hoặc chỉ nói về bản thân."
+          },
+          {
+            "partner": {
+              "speaker": "면접관",
+              "text": "이 직무에서 본인의 경력이 어떻게 도움이 될 것이라고 생각하십니까?",
+              "reading": "I jingmueseo boninui gyeongnyeogi eotteoke doumi doel geosirago saenggakasimnikka?",
+              "vi": "Bạn nghĩ kinh nghiệm của mình sẽ giúp ích thế nào ở vị trí này?"
+            },
+            "options": [
+              "경력이 없지만 월급을 많이 받고 싶습니다.",
+              "제 경력에 대해서는 말씀드리고 싶지 않습니다.",
+              "삼 년간 고객 관리를 담당한 경험을 바탕으로 즉시 업무에 기여할 수 있습니다."
+            ],
+            "answer": 2,
+            "why_vi": "Gắn kinh nghiệm cụ thể với đóng góp ngay lập tức là cách trả lời thuyết phục."
+          },
+          {
+            "partner": {
+              "speaker": "면접관",
+              "text": "팀원과 의견이 충돌하면 어떻게 해결하시겠습니까?",
+              "reading": "Timwongwa uigyeoni chungdolhamyeon eotteoke haegyeolhasigetseumnikka?",
+              "vi": "Nếu bất đồng ý kiến với đồng đội, bạn sẽ giải quyết thế nào?"
+            },
+            "options": [
+              "제 의견이 맞기 마련이니까 설득하겠습니다.",
+              "먼저 상대의 입장을 충분히 듣고, 근거를 바탕으로 서로 양보할 부분을 찾겠습니다.",
+              "상대가 틀렸다고 반박하겠습니다."
+            ],
+            "answer": 1,
+            "why_vi": "Lắng nghe, dựa trên căn cứ và tìm điểm nhượng bộ thể hiện kỹ năng hợp tác. Hai câu kia thiếu thiện chí."
+          },
+          {
+            "partner": {
+              "speaker": "면접관",
+              "text": "마지막으로 궁금한 점이 있으십니까?",
+              "reading": "Majimageuro gunggeumhan jeomi isseusimnikka?",
+              "vi": "Cuối cùng bạn có thắc mắc gì không?"
+            },
+            "options": [
+              "한 가지 여쭙고 싶습니다. 입사 후 교육 프로그램이 있습니까?",
+              "한 가지 말씀하고 싶습니다. 월급은 언제 올려 줍니까?",
+              "아니요, 없어요. 빨리 끝내 주세요."
+            ],
+            "answer": 0,
+            "why_vi": "Dùng 여쭙다 (khiêm nhường) để đặt câu hỏi liên quan đến phát triển nghề nghiệp. Hai câu kia thiếu lịch sự hoặc thiếu chuyên nghiệp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "경력",
+        "answers": [
+          "경력",
+          "gyeongnyeok"
+        ],
+        "display": "경력 (gyeongnyeok)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "귀사의 성장에 기여하고자 지원했습니다.",
+        "reading": "Gwisaui seongjange giyeohagoja jiwonhaetseumnida.",
+        "vi": "Tôi ứng tuyển để đóng góp cho sự phát triển của quý công ty."
+      }
+    ]
+  }
+]

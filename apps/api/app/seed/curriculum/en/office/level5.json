@@ -1,0 +1,1866 @@
+[
+  {
+    "title": "Email trang trọng & báo cáo",
+    "objectives_vi": "Viết email trang trọng và báo cáo ngắn gửi đối tác, cấp trên: dẫn chiếu, trình bày phát hiện, đưa khuyến nghị và kết thư; dùng văn phong trang trọng và đảo ngữ 'Should you…'.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "regarding",
+        "reading": "/rɪˈɡɑːrdɪŋ/",
+        "meaning_vi": "về việc, liên quan đến",
+        "pos": "giới từ",
+        "example": {
+          "text": "I am writing regarding your inquiry of March 3.",
+          "vi": "Tôi viết thư này về yêu cầu thông tin của quý vị ngày 3 tháng Ba."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "further to",
+        "reading": "/ˈfɜːrðər tuː/",
+        "meaning_vi": "tiếp theo (cuộc trao đổi, thư trước)",
+        "pos": "cụm giới từ",
+        "example": {
+          "text": "Further to our phone call this morning, please find the revised quotation attached.",
+          "vi": "Tiếp theo cuộc điện thoại sáng nay, xin gửi kèm bản báo giá đã chỉnh sửa."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "enclosed",
+        "reading": "/ɪnˈkloʊzd/",
+        "meaning_vi": "được gửi kèm (theo thư)",
+        "pos": "tính từ",
+        "example": {
+          "text": "Please find enclosed a copy of the invoice.",
+          "vi": "Xin gửi kèm theo đây bản sao hóa đơn."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "at your earliest convenience",
+        "reading": "/æt jʊər ˌɜːrliəst kənˈviːniəns/",
+        "meaning_vi": "sớm nhất khi quý vị có thể",
+        "pos": "cụm từ trang trọng",
+        "example": {
+          "text": "We would appreciate your reply at your earliest convenience.",
+          "vi": "Chúng tôi rất mong nhận được phản hồi của quý vị sớm nhất có thể."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "findings",
+        "reading": "/ˈfaɪndɪŋz/",
+        "meaning_vi": "kết quả, phát hiện (của khảo sát, nghiên cứu)",
+        "pos": "danh từ số nhiều",
+        "example": {
+          "text": "The key findings of the survey are summarized below.",
+          "vi": "Các kết quả chính của cuộc khảo sát được tóm tắt dưới đây."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "recommendation",
+        "reading": "/ˌrekəmenˈdeɪʃn/",
+        "meaning_vi": "khuyến nghị, đề xuất",
+        "pos": "danh từ",
+        "example": {
+          "text": "Based on these findings, our main recommendation is to outsource IT support.",
+          "vi": "Dựa trên các kết quả này, khuyến nghị chính của chúng tôi là thuê ngoài dịch vụ hỗ trợ IT."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "recommendation",
+        "reading": "/ˌrekəmenˈdeɪʃn/",
+        "vi": "khuyến nghị (nhấn âm thứ tư: re-cơ-men-ĐÂY-shần)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "regarding",
+            "right": "về việc"
+          },
+          {
+            "left": "further to",
+            "right": "tiếp theo (thư, cuộc gọi trước)"
+          },
+          {
+            "left": "enclosed",
+            "right": "được gửi kèm"
+          },
+          {
+            "left": "at your earliest convenience",
+            "right": "sớm nhất có thể"
+          },
+          {
+            "left": "findings",
+            "right": "kết quả, phát hiện"
+          },
+          {
+            "left": "recommendation",
+            "right": "khuyến nghị"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Please find enclosed a copy of the invoice.",
+        "options": [
+          "Vui lòng gửi lại hóa đơn cho chúng tôi.",
+          "Hóa đơn đã được thanh toán.",
+          "Xin gửi kèm theo đây bản sao hóa đơn.",
+          "Vui lòng ký vào hóa đơn."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "formal",
+        "options": [
+          "former",
+          "formal",
+          "forum"
+        ],
+        "answer": 1,
+        "hint_vi": "formal /ˈfɔːrml/ kết thúc bằng /l/ (lưỡi chạm lợi trên); former /ˈfɔːrmər/ kết thúc bằng âm 'ơ' cong lưỡi /ər/; forum /ˈfɔːrəm/ kết thúc bằng /əm/, khép môi."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Văn phong trang trọng: không viết tắt, dùng từ trang trọng (receive, request, assist, require)",
+        "usage_vi": "Dùng trong email gửi đối tác, khách hàng quan trọng, cấp trên và trong báo cáo.",
+        "examples": [
+          {
+            "text": "We regret to inform you that the shipment has been delayed.",
+            "vi": "Chúng tôi rất tiếc phải thông báo rằng lô hàng đã bị chậm."
+          },
+          {
+            "text": "I would be grateful if you could confirm the details.",
+            "vi": "Tôi sẽ rất biết ơn nếu quý vị có thể xác nhận các thông tin chi tiết."
+          },
+          {
+            "text": "Please do not hesitate to contact me should you have any questions.",
+            "vi": "Nếu có bất kỳ câu hỏi nào, xin quý vị đừng ngần ngại liên hệ với tôi."
+          }
+        ],
+        "note_vi": "Email trang trọng không viết tắt (I am, không phải I'm). Thay từ thông dụng bằng từ trang trọng: get → receive, ask for → request, help → assist, need → require, about → regarding."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Should you + V …, please … (= If you …) · Had we + V3 …, … would have …",
+        "usage_vi": "Đảo ngữ trong câu điều kiện: trang trọng hơn 'If', rất hay gặp trong câu kết email và văn bản.",
+        "examples": [
+          {
+            "text": "Should you require any further information, please let me know.",
+            "vi": "Nếu quý vị cần thêm thông tin, xin vui lòng cho tôi biết."
+          },
+          {
+            "text": "Should the goods arrive damaged, please notify us within 48 hours.",
+            "vi": "Nếu hàng đến nơi bị hư hỏng, xin vui lòng báo cho chúng tôi trong vòng 48 giờ."
+          },
+          {
+            "text": "Had we received the payment earlier, the order would have been shipped on time.",
+            "vi": "Nếu chúng tôi nhận được thanh toán sớm hơn, đơn hàng đã được giao đúng hạn."
+          }
+        ],
+        "note_vi": "Khi đã đảo ngữ thì bỏ 'if': không viết 'If should you…'. 'Should you' đi với động từ nguyên mẫu: 'Should you require', không viết 'Should you requires'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "you have any questions, please do not hesitate to contact me.",
+        "vi": "Nếu quý vị có bất kỳ câu hỏi nào, xin đừng ngần ngại liên hệ với tôi.",
+        "options": [
+          "Would",
+          "Had",
+          "Should",
+          "Were"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "I would be grateful if you could",
+        "after": "receipt of this letter.",
+        "vi": "Tôi sẽ rất biết ơn nếu quý vị có thể xác nhận đã nhận được thư này.",
+        "options": [
+          "confirm",
+          "confirming",
+          "to confirm",
+          "confirmed"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi viết thư này liên quan đến hóa đơn số 2087.",
+        "tokens": [
+          "regarding",
+          "I",
+          "2087.",
+          "writing",
+          "invoice",
+          "am"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Nếu quý vị cần thêm thông tin, xin vui lòng liên hệ với tôi.",
+        "tokens": [
+          "please",
+          "require",
+          "me.",
+          "Should",
+          "information,",
+          "you",
+          "contact",
+          "further"
+        ],
+        "answer": [
+          3,
+          5,
+          1,
+          7,
+          4,
+          0,
+          6,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Revising a draft email",
+        "lines": [
+          {
+            "speaker": "Laura",
+            "text": "Linh, I've read your draft to Mr. Harrison. The content is fine, but the tone is a bit too casual.",
+            "vi": "Linh, chị đã đọc bản nháp em gửi ông Harrison. Nội dung ổn, nhưng giọng văn hơi suồng sã."
+          },
+          {
+            "speaker": "Linh",
+            "text": "I see. Which parts should I change?",
+            "vi": "Em hiểu ạ. Em nên sửa những phần nào?"
+          },
+          {
+            "speaker": "Laura",
+            "text": "You wrote \"Hi John, sorry, your stuff is late.\" Since this is our first contact with him, I'd open with \"Dear Mr. Harrison.\"",
+            "vi": "Em viết \"Hi John, sorry, your stuff is late.\" Vì đây là lần đầu mình liên hệ với ông ấy, chị sẽ mở đầu bằng \"Dear Mr. Harrison.\""
+          },
+          {
+            "speaker": "Linh",
+            "text": "Of course. And how should I explain the delay?",
+            "vi": "Vâng ạ. Còn việc chậm trễ thì em nên giải thích thế nào?"
+          },
+          {
+            "speaker": "Laura",
+            "text": "Something like: \"We regret to inform you that your shipment has been delayed due to severe weather at the port.\"",
+            "vi": "Kiểu như: \"Chúng tôi rất tiếc phải thông báo rằng lô hàng của quý vị đã bị chậm do thời tiết xấu tại cảng.\""
+          },
+          {
+            "speaker": "Linh",
+            "text": "Should I mention the new delivery date?",
+            "vi": "Em có nên nêu ngày giao hàng mới không ạ?"
+          },
+          {
+            "speaker": "Laura",
+            "text": "Definitely. Say it is now expected to arrive on April 12, and apologize for any inconvenience this may cause.",
+            "vi": "Chắc chắn rồi. Ghi là hàng dự kiến đến vào ngày 12 tháng Tư, và xin lỗi vì mọi bất tiện có thể gây ra."
+          },
+          {
+            "speaker": "Linh",
+            "text": "What about the compensation we discussed?",
+            "vi": "Còn khoản bồi thường mình đã bàn thì sao ạ?"
+          },
+          {
+            "speaker": "Laura",
+            "text": "Add: \"As a gesture of goodwill, we would like to offer you a 5% discount on your next order.\"",
+            "vi": "Thêm câu: \"Để thể hiện thiện chí, chúng tôi xin dành cho quý vị mức chiết khấu 5% cho đơn hàng tiếp theo.\""
+          },
+          {
+            "speaker": "Linh",
+            "text": "And to close: \"Should you have any questions, please do not hesitate to contact me\"?",
+            "vi": "Và để kết thư: \"Nếu quý vị có câu hỏi nào, xin đừng ngần ngại liên hệ với tôi\" được không ạ?"
+          },
+          {
+            "speaker": "Laura",
+            "text": "Perfect. Then end with \"Kind regards\", your full name and your job title.",
+            "vi": "Hoàn hảo. Sau đó kết bằng \"Kind regards\", họ tên đầy đủ và chức danh của em."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Laura nhận xét bản nháp thế nào?",
+            "options": [
+              "Nội dung ổn nhưng giọng văn quá suồng sã",
+              "Nội dung có nhiều chỗ sai",
+              "Email quá dài"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao lô hàng bị chậm?",
+            "options": [
+              "Thiếu nhân viên kho",
+              "Thời tiết xấu tại cảng",
+              "Lỗi hệ thống đặt hàng"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Công ty đề nghị bồi thường gì?",
+            "options": [
+              "Hoàn lại toàn bộ tiền",
+              "Miễn phí vận chuyển",
+              "Chiết khấu 5% cho đơn hàng tiếp theo"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn cần nhắc một đối tác lớn thanh toán hóa đơn đã quá hạn 10 ngày, giọng lịch sự và trang trọng:",
+        "options": [
+          "You haven't paid yet. Please pay now.",
+          "We would like to remind you that invoice 2087 is now ten days overdue. We would be grateful if you could arrange payment at your earliest convenience.",
+          "Hey, where's our money?"
+        ],
+        "answer": 1,
+        "explain_vi": "Nêu sự việc khách quan, dùng 'We would be grateful if…' và 'at your earliest convenience' để nhắc mà không gây căng thẳng."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn viết câu mở đầu cho báo cáo gửi ban giám đốc về kết quả khảo sát nhân viên:",
+        "options": [
+          "This report presents the key findings of the 2026 employee survey and sets out three recommendations.",
+          "I did a survey and here's what I found.",
+          "Survey results below, have a look."
+        ],
+        "answer": 0,
+        "explain_vi": "Câu mở đầu báo cáo trang trọng nêu rõ mục đích và cấu trúc: 'This report presents… and sets out…'."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A call from a key client",
+        "role_vi": "Bạn là Minh, phụ trách khách hàng doanh nghiệp, trao đổi với một khách hàng quan trọng",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Ms. Grant",
+              "text": "Good afternoon. I emailed you on Monday regarding our contract renewal, but I haven't received a reply.",
+              "vi": "Chào anh. Tôi đã gửi email cho anh hôm thứ Hai về việc gia hạn hợp đồng nhưng chưa nhận được phản hồi."
+            },
+            "options": [
+              "Good afternoon, Ms. Grant. Please accept my apologies for the delay. I'm reviewing your request and will send you a full reply by noon tomorrow.",
+              "Sorry, I was busy.",
+              "Did you send it to the right address?"
+            ],
+            "answer": 0,
+            "why_vi": "Xin lỗi trang trọng ('Please accept my apologies') và cam kết thời hạn phản hồi cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Grant",
+              "text": "I'd also like a summary of last year's service performance.",
+              "vi": "Tôi cũng muốn có bản tóm tắt hiệu quả dịch vụ năm ngoái."
+            },
+            "options": [
+              "Why do you need it?",
+              "The performance was OK.",
+              "Certainly. I'll attach a short report outlining our key findings and recommendations."
+            ],
+            "answer": 2,
+            "why_vi": "Đáp ứng yêu cầu bằng 'Certainly' và mô tả nội dung sẽ gửi."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Grant",
+              "text": "Thank you. Could you also include the updated price list?",
+              "vi": "Cảm ơn anh. Anh gửi kèm cả bảng giá mới được không?"
+            },
+            "options": [
+              "Prices are on our website. Please check there.",
+              "Of course. I'll enclose the updated price list with the report.",
+              "No, that's confidential."
+            ],
+            "answer": 1,
+            "why_vi": "Với khách hàng quan trọng, chủ động gửi kèm tài liệu thay vì bảo khách tự tìm."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Grant",
+              "text": "Excellent. I look forward to receiving it.",
+              "vi": "Tuyệt. Tôi chờ nhận tài liệu."
+            },
+            "options": [
+              "Bye.",
+              "OK, I'll try.",
+              "You're welcome.",
+              "Thank you for your patience, Ms. Grant. Should you need anything in the meantime, please don't hesitate to call me."
+            ],
+            "answer": 3,
+            "why_vi": "Cảm ơn sự kiên nhẫn của khách và kết thúc bằng lời mời liên hệ trang trọng."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "regarding",
+        "answers": [
+          "regarding"
+        ],
+        "display": "regarding"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Should you require any further information, please do not hesitate to contact me.",
+        "vi": "Nếu quý vị cần thêm thông tin, xin đừng ngần ngại liên hệ với tôi."
+      }
+    ]
+  },
+  {
+    "title": "Phỏng vấn tuyển dụng",
+    "objectives_vi": "Trả lời và đặt câu hỏi trong phỏng vấn tuyển dụng một cách chuyên nghiệp: trình bày kinh nghiệm, thành tích, điểm cần phát triển; dùng cách nói rào đón và mệnh đề phân từ.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "candidate",
+        "reading": "/ˈkændɪdət/",
+        "meaning_vi": "ứng viên",
+        "pos": "danh từ",
+        "example": {
+          "text": "We've interviewed five candidates for the role.",
+          "vi": "Chúng tôi đã phỏng vấn năm ứng viên cho vị trí này."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "qualifications",
+        "reading": "/ˌkwɑːlɪfɪˈkeɪʃnz/",
+        "meaning_vi": "bằng cấp, trình độ chuyên môn",
+        "pos": "danh từ số nhiều",
+        "example": {
+          "text": "Her qualifications include a master's degree in finance.",
+          "vi": "Bằng cấp của cô ấy gồm có bằng thạc sĩ tài chính."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "track record",
+        "reading": "/ˈtræk ˌrekərd/",
+        "meaning_vi": "thành tích đã được chứng minh",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "He has a proven track record in B2B sales.",
+          "vi": "Anh ấy có thành tích đã được chứng minh trong mảng bán hàng B2B."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "hands-on experience",
+        "reading": "/ˌhændz ˈɑːn ɪkˈspɪriəns/",
+        "meaning_vi": "kinh nghiệm thực tế, trực tiếp làm",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "This role requires hands-on experience with ERP systems.",
+          "vi": "Vị trí này yêu cầu kinh nghiệm thực tế với hệ thống ERP."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "notice period",
+        "reading": "/ˈnoʊtɪs ˌpɪriəd/",
+        "meaning_vi": "thời gian báo trước khi nghỉ việc",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "What is your notice period at your current company?",
+          "vi": "Ở công ty hiện tại, bạn phải báo trước bao lâu khi nghỉ việc?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "shortlist",
+        "reading": "/ˈʃɔːrtlɪst/",
+        "meaning_vi": "đưa vào danh sách rút gọn (vòng sau)",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "Only shortlisted candidates will be contacted.",
+          "vi": "Chỉ những ứng viên lọt vào danh sách rút gọn mới được liên hệ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "qualifications",
+        "reading": "/ˌkwɑːlɪfɪˈkeɪʃnz/",
+        "vi": "bằng cấp (nhấn âm thứ tư: quơ-li-fi-CÂY-shần-z)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "candidate",
+            "right": "ứng viên"
+          },
+          {
+            "left": "qualifications",
+            "right": "bằng cấp"
+          },
+          {
+            "left": "track record",
+            "right": "thành tích đã chứng minh"
+          },
+          {
+            "left": "hands-on experience",
+            "right": "kinh nghiệm thực tế"
+          },
+          {
+            "left": "notice period",
+            "right": "thời gian báo trước nghỉ việc"
+          },
+          {
+            "left": "shortlist",
+            "right": "danh sách rút gọn"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "What is your notice period?",
+        "options": [
+          "Bạn có thể bắt đầu làm việc khi nào?",
+          "Mức lương mong muốn của bạn là bao nhiêu?",
+          "Bạn đã làm ở đó bao lâu?",
+          "Bạn phải báo trước bao lâu khi nghỉ việc?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "career",
+        "options": [
+          "carrier",
+          "career",
+          "Korea"
+        ],
+        "answer": 1,
+        "hint_vi": "career /kəˈrɪr/ có hai âm tiết, nhấn âm thứ hai, âm đầu đọc nhẹ 'cơ'; carrier /ˈkæriər/ nhấn âm đầu; Korea /kəˈriːə/ có ba âm tiết, âm i dài."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "I would say (that) … / I tend to … / To some extent, …",
+        "usage_vi": "Rào đón (hedging): trả lời khiêm tốn, cân nhắc mà vẫn tự tin.",
+        "examples": [
+          {
+            "text": "I would say my main strength is problem-solving.",
+            "vi": "Tôi cho rằng điểm mạnh chính của tôi là giải quyết vấn đề."
+          },
+          {
+            "text": "I tend to be quite direct, so I've learned to soften my feedback.",
+            "vi": "Tôi có xu hướng khá thẳng thắn, nên tôi đã học cách góp ý nhẹ nhàng hơn."
+          },
+          {
+            "text": "To some extent, I'm still developing my public speaking skills.",
+            "vi": "Ở một mức độ nào đó, tôi vẫn đang phát triển kỹ năng nói trước đám đông."
+          }
+        ],
+        "note_vi": "Tránh tuyệt đối hóa ('I'm perfect at everything'), nhưng cũng đừng rào đón quá nhiều đến mức nghe thiếu tự tin. Mỗi câu trả lời nên có ví dụ cụ thể."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Having + V3 …, I … / Working as …, I …",
+        "usage_vi": "Mệnh đề phân từ: nối kinh nghiệm với kết quả một cách súc tích, trang trọng.",
+        "examples": [
+          {
+            "text": "Having worked in logistics for five years, I understand supply chain challenges well.",
+            "vi": "Đã làm trong ngành logistics năm năm, tôi hiểu rõ những thách thức của chuỗi cung ứng."
+          },
+          {
+            "text": "Working closely with overseas clients, I learned to communicate clearly across cultures.",
+            "vi": "Làm việc sát với khách hàng nước ngoài, tôi đã học được cách giao tiếp rõ ràng giữa các nền văn hóa."
+          },
+          {
+            "text": "Having led a team of eight, I'm confident in my management skills.",
+            "vi": "Đã từng dẫn dắt một nhóm tám người, tôi tự tin vào kỹ năng quản lý của mình."
+          }
+        ],
+        "note_vi": "Chủ ngữ của mệnh đề phân từ phải trùng với chủ ngữ câu chính. Sai: 'Having worked there for five years, the company promoted me.' Đúng: '…, I was promoted.'"
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "worked in sales for six years, I know how to build strong client relationships.",
+        "vi": "Đã làm bán hàng sáu năm, tôi biết cách xây dựng quan hệ khách hàng bền chặt.",
+        "options": [
+          "Have",
+          "Had",
+          "Having",
+          "To have"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "I would",
+        "after": "that my biggest strength is my attention to detail.",
+        "vi": "Tôi cho rằng điểm mạnh lớn nhất của tôi là sự tỉ mỉ.",
+        "options": [
+          "say",
+          "said",
+          "saying",
+          "to say"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi có thành tích tốt trong việc quản lý các dự án quốc tế.",
+        "tokens": [
+          "managing",
+          "strong",
+          "I",
+          "projects.",
+          "record",
+          "have",
+          "international",
+          "track",
+          "a",
+          "in"
+        ],
+        "answer": [
+          2,
+          5,
+          8,
+          1,
+          7,
+          4,
+          9,
+          0,
+          6,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi có xu hướng lên kế hoạch rất cẩn thận.",
+        "tokens": [
+          "plan",
+          "carefully.",
+          "I",
+          "very",
+          "tend",
+          "things",
+          "to"
+        ],
+        "answer": [
+          2,
+          4,
+          6,
+          0,
+          5,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "A job interview",
+        "lines": [
+          {
+            "speaker": "Ms. Bennett",
+            "text": "Thank you for coming in, Linh. Could you start by telling us a little about your background?",
+            "vi": "Cảm ơn chị đã đến, Linh. Chị có thể bắt đầu bằng việc giới thiệu sơ qua về bản thân không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Certainly. I have a degree in business administration, and I've worked in B2B sales for six years, most recently as an account manager at a logistics company.",
+            "vi": "Vâng. Tôi có bằng quản trị kinh doanh và đã làm bán hàng B2B sáu năm, gần đây nhất là quản lý khách hàng tại một công ty logistics."
+          },
+          {
+            "speaker": "Ms. Bennett",
+            "text": "What would you say is your biggest achievement there?",
+            "vi": "Chị cho rằng thành tích lớn nhất của mình ở đó là gì?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "I'd say it was winning back a major client we had lost. Having analyzed their complaints, I proposed a new service plan, and within a year their orders had increased by 40%.",
+            "vi": "Tôi cho rằng đó là việc giành lại một khách hàng lớn mà công ty đã mất. Sau khi phân tích các khiếu nại của họ, tôi đề xuất một gói dịch vụ mới, và trong vòng một năm đơn hàng của họ đã tăng 40%."
+          },
+          {
+            "speaker": "Ms. Bennett",
+            "text": "Impressive. And what would you say is an area for development?",
+            "vi": "Ấn tượng đấy. Còn điểm nào chị cho là mình cần phát triển thêm?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "I tend to take on too much myself. I'm learning to delegate more, and it has made my team more efficient.",
+            "vi": "Tôi có xu hướng ôm quá nhiều việc. Tôi đang học cách giao việc nhiều hơn, và điều đó giúp nhóm làm việc hiệu quả hơn."
+          },
+          {
+            "speaker": "Ms. Bennett",
+            "text": "Why are you interested in this position?",
+            "vi": "Vì sao chị quan tâm đến vị trí này?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Your company is expanding into Southeast Asia, and I believe my hands-on experience with regional clients would be valuable.",
+            "vi": "Công ty đang mở rộng sang Đông Nam Á, và tôi tin kinh nghiệm thực tế với khách hàng trong khu vực của tôi sẽ có ích."
+          },
+          {
+            "speaker": "Ms. Bennett",
+            "text": "What is your notice period?",
+            "vi": "Thời gian báo trước nghỉ việc của chị là bao lâu?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "It's one month, so I could start at the beginning of July.",
+            "vi": "Một tháng, nên tôi có thể bắt đầu vào đầu tháng Bảy."
+          },
+          {
+            "speaker": "Ms. Bennett",
+            "text": "Great. Do you have any questions for us?",
+            "vi": "Tốt. Chị có câu hỏi nào cho chúng tôi không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Yes. Could you tell me how success in this role would be measured in the first six months?",
+            "vi": "Có ạ. Chị có thể cho tôi biết thành công ở vị trí này sẽ được đánh giá thế nào trong sáu tháng đầu không?"
+          }
+        ],
+        "questions": [
+          {
+            "q": "Linh đã làm bán hàng B2B bao lâu?",
+            "options": [
+              "4 năm",
+              "6 năm",
+              "8 năm"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Thành tích lớn nhất Linh kể là gì?",
+            "options": [
+              "Giành lại một khách hàng lớn đã mất",
+              "Được thăng chức hai lần",
+              "Mở văn phòng mới"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Linh đang cải thiện điểm nào?",
+            "options": [
+              "Kỹ năng thuyết trình",
+              "Kỹ năng tiếng Anh",
+              "Giao việc cho người khác"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Linh có thể bắt đầu làm khi nào?",
+            "options": [
+              "Ngay lập tức",
+              "Đầu tháng Bảy",
+              "Sau ba tháng"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Nhà tuyển dụng hỏi về điểm yếu của bạn. Câu trả lời chuyên nghiệp nhất là:",
+        "options": [
+          "I don't have any weaknesses.",
+          "I'm often late, but I work hard.",
+          "I tend to be a perfectionist, which can slow me down, so I now set clear time limits for each task."
+        ],
+        "answer": 2,
+        "explain_vi": "Nêu điểm yếu thật nhưng không nghiêm trọng, kèm cách bạn đang khắc phục."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Cuối buổi phỏng vấn, bạn được mời đặt câu hỏi. Câu hỏi phù hợp nhất là:",
+        "options": [
+          "What are the biggest challenges the team is facing right now?",
+          "How many days off do I get?",
+          "No, I don't have any questions."
+        ],
+        "answer": 0,
+        "explain_vi": "Câu hỏi về công việc và đội nhóm cho thấy bạn quan tâm thật sự; hỏi ngay về ngày nghỉ dễ gây ấn tượng xấu."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Interviewing a candidate",
+        "role_vi": "Bạn là Minh, trưởng phòng kinh doanh, đang phỏng vấn ứng viên David",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "David",
+              "text": "Good morning. Thank you for inviting me.",
+              "vi": "Chào buổi sáng. Cảm ơn anh đã mời tôi."
+            },
+            "options": [
+              "Sit down. Why should we hire you?",
+              "Good morning, David. Thanks for coming in. Could you briefly walk us through your experience?",
+              "Good morning. Are you a candidate?"
+            ],
+            "answer": 1,
+            "why_vi": "Chào hỏi thân thiện rồi mở đầu bằng câu hỏi mở về kinh nghiệm."
+          },
+          {
+            "partner": {
+              "speaker": "David",
+              "text": "Of course. I've been a sales executive for four years, mainly with retail clients.",
+              "vi": "Vâng. Tôi làm chuyên viên kinh doanh bốn năm, chủ yếu với khách hàng bán lẻ."
+            },
+            "options": [
+              "What would you say was your most significant achievement in that role?",
+              "Retail is boring.",
+              "Why only four years?"
+            ],
+            "answer": 0,
+            "why_vi": "Hỏi tiếp về thành tích để đánh giá năng lực thực tế của ứng viên."
+          },
+          {
+            "partner": {
+              "speaker": "David",
+              "text": "I'd say it was increasing our key-account revenue by 25% in 2025.",
+              "vi": "Tôi cho rằng đó là việc tăng 25% doanh thu từ nhóm khách hàng lớn trong năm 2025."
+            },
+            "options": [
+              "25% is small.",
+              "Did you do it alone?",
+              "That's a strong track record. How did you achieve it?"
+            ],
+            "answer": 2,
+            "why_vi": "Ghi nhận thành tích và hỏi về cách làm để kiểm chứng."
+          },
+          {
+            "partner": {
+              "speaker": "David",
+              "text": "Mainly by visiting clients regularly and offering tailored packages. Could I ask when you expect to make a decision?",
+              "vi": "Chủ yếu nhờ thường xuyên gặp khách và đưa ra các gói dịch vụ riêng. Tôi có thể hỏi khi nào công ty ra quyết định không?"
+            },
+            "options": [
+              "Never.",
+              "I don't know, maybe.",
+              "You're hired!",
+              "We're meeting the shortlisted candidates this week, and we'll get back to you by next Friday."
+            ],
+            "answer": 3,
+            "why_vi": "Cho ứng viên biết quy trình và mốc thời gian phản hồi cụ thể."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "candidate",
+        "answers": [
+          "candidate"
+        ],
+        "display": "candidate"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Having worked in sales for six years, I have a strong track record with key clients.",
+        "vi": "Đã làm bán hàng sáu năm, tôi có thành tích vững chắc với các khách hàng lớn."
+      }
+    ]
+  },
+  {
+    "title": "Đánh giá hiệu suất & đặt mục tiêu",
+    "objectives_vi": "Tham gia buổi đánh giá hiệu suất: nhìn lại kết quả, đưa và nhận nhận xét khách quan, thống nhất mục tiêu cụ thể, đo lường được; dùng cách nói rào đón và đảo ngữ nhấn mạnh.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "performance review",
+        "reading": "/pərˈfɔːrməns rɪˌvjuː/",
+        "meaning_vi": "buổi đánh giá hiệu suất (công việc)",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Your annual performance review is scheduled for next Tuesday.",
+          "vi": "Buổi đánh giá hiệu suất hằng năm của bạn được xếp lịch vào thứ Ba tuần sau."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "exceed expectations",
+        "reading": "/ɪkˌsiːd ˌekspekˈteɪʃnz/",
+        "meaning_vi": "vượt kỳ vọng",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Your sales results exceeded expectations this year.",
+          "vi": "Kết quả bán hàng của bạn năm nay đã vượt kỳ vọng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "KPI",
+        "reading": "/ˌkeɪ piː ˈaɪ/",
+        "meaning_vi": "chỉ số đánh giá hiệu quả công việc (key performance indicator)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Customer satisfaction is one of our main KPIs.",
+          "vi": "Sự hài lòng của khách hàng là một trong các KPI chính của chúng tôi."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "measurable",
+        "reading": "/ˈmeʒərəbl/",
+        "meaning_vi": "đo lường được",
+        "pos": "tính từ",
+        "example": {
+          "text": "Every goal should be specific and measurable.",
+          "vi": "Mỗi mục tiêu cần cụ thể và đo lường được."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "career development",
+        "reading": "/kəˈrɪr dɪˌveləpmənt/",
+        "meaning_vi": "phát triển sự nghiệp",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Let's talk about your career development plan for next year.",
+          "vi": "Chúng ta hãy bàn về kế hoạch phát triển sự nghiệp của bạn cho năm tới."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "stakeholder",
+        "reading": "/ˈsteɪkhoʊldər/",
+        "meaning_vi": "bên liên quan",
+        "pos": "danh từ",
+        "example": {
+          "text": "You need to keep all stakeholders informed about the project.",
+          "vi": "Bạn cần thông báo đầy đủ cho tất cả các bên liên quan về dự án."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "measurable",
+        "reading": "/ˈmeʒərəbl/",
+        "vi": "đo lường được (âm /ʒ/ như 'gi' nhẹ, rung: MÉ-giơ-rơ-bồ)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "performance review",
+            "right": "đánh giá hiệu suất"
+          },
+          {
+            "left": "exceed expectations",
+            "right": "vượt kỳ vọng"
+          },
+          {
+            "left": "KPI",
+            "right": "chỉ số hiệu quả công việc"
+          },
+          {
+            "left": "measurable",
+            "right": "đo lường được"
+          },
+          {
+            "left": "career development",
+            "right": "phát triển sự nghiệp"
+          },
+          {
+            "left": "stakeholder",
+            "right": "bên liên quan"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Your results exceeded expectations.",
+        "options": [
+          "Kết quả của bạn vượt kỳ vọng.",
+          "Kết quả của bạn chưa đạt yêu cầu.",
+          "Kết quả của bạn đúng như dự kiến.",
+          "Bạn cần cải thiện kết quả."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "goal",
+        "options": [
+          "gold",
+          "go",
+          "goal"
+        ],
+        "answer": 2,
+        "hint_vi": "goal /ɡoʊl/ kết thúc bằng /l/: đầu lưỡi chạm lợi trên; gold /ɡoʊld/ có thêm /d/ ở cuối; go /ɡoʊ/ không có phụ âm cuối."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "There seems to be … / It would appear that … / arguably",
+        "usage_vi": "Rào đón khi nhận xét: giữ giọng khách quan, giảm tính đối đầu.",
+        "examples": [
+          {
+            "text": "There seems to be some confusion about who owns the reporting process.",
+            "vi": "Có vẻ như đang có sự nhầm lẫn về việc ai phụ trách quy trình báo cáo."
+          },
+          {
+            "text": "It would appear that the new system has reduced errors by about 20%.",
+            "vi": "Có vẻ hệ thống mới đã giảm lỗi khoảng 20%."
+          },
+          {
+            "text": "Your communication with stakeholders could arguably be more proactive.",
+            "vi": "Có thể nói việc trao đổi của bạn với các bên liên quan nên chủ động hơn."
+          }
+        ],
+        "note_vi": "Rào đón làm lời nhận xét mềm hơn, nhưng mục tiêu và kết luận cuối cùng vẫn phải rõ ràng. 'There seems to be' + danh từ số ít; 'There seem to be' + danh từ số nhiều."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Not only + trợ động từ + S + V …, but … also … / Rarely + trợ động từ + S …",
+        "usage_vi": "Đảo ngữ để nhấn mạnh thành tích trong văn nói trang trọng và văn viết.",
+        "examples": [
+          {
+            "text": "Not only did you meet your targets, but you also trained two new colleagues.",
+            "vi": "Bạn không chỉ đạt chỉ tiêu mà còn đào tạo được hai đồng nghiệp mới."
+          },
+          {
+            "text": "Rarely have we seen such a strong first year.",
+            "vi": "Hiếm khi chúng tôi thấy một năm đầu tiên xuất sắc như vậy."
+          },
+          {
+            "text": "Not only does this goal support the team, but it also builds your leadership skills.",
+            "vi": "Mục tiêu này không chỉ hỗ trợ nhóm mà còn rèn kỹ năng lãnh đạo cho bạn."
+          }
+        ],
+        "note_vi": "Sau 'Not only' và 'Rarely' ở đầu câu phải đưa trợ động từ lên trước chủ ngữ: 'Not only did you meet…', không nói 'Not only you met…'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Not only",
+        "after": "you exceed your sales target, but you also improved customer satisfaction.",
+        "vi": "Bạn không chỉ vượt chỉ tiêu doanh số mà còn cải thiện sự hài lòng của khách hàng.",
+        "options": [
+          "do",
+          "did",
+          "have",
+          "were"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "There",
+        "after": "to be a delay in the monthly reports.",
+        "vi": "Có vẻ các báo cáo hằng tháng đang bị chậm.",
+        "options": [
+          "seem",
+          "seeming",
+          "seems",
+          "is seem"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hiếm khi chúng tôi thấy kết quả tốt như vậy.",
+        "tokens": [
+          "such",
+          "we",
+          "results.",
+          "Rarely",
+          "seen",
+          "strong",
+          "have"
+        ],
+        "answer": [
+          3,
+          6,
+          1,
+          4,
+          0,
+          5,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Mỗi mục tiêu cần cụ thể và đo lường được.",
+        "tokens": [
+          "specific",
+          "Every",
+          "measurable.",
+          "should",
+          "and",
+          "goal",
+          "be"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          6,
+          0,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Annual performance review",
+        "lines": [
+          {
+            "speaker": "Rachel",
+            "text": "Thanks for coming, Minh. Let's start by looking back at the past year. How do you feel it went?",
+            "vi": "Cảm ơn em đã đến, Minh. Mình bắt đầu bằng việc nhìn lại năm qua nhé. Em thấy năm vừa rồi thế nào?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "Overall, I'd say it went well. I met most of my KPIs, although the CRM project took longer than planned.",
+            "vi": "Nhìn chung em thấy khá tốt. Em đạt phần lớn KPI, dù dự án CRM kéo dài hơn kế hoạch."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "I agree. In fact, your sales results exceeded expectations. You reached 115% of your target.",
+            "vi": "Chị đồng ý. Thực tế, kết quả bán hàng của em vượt kỳ vọng. Em đạt 115% chỉ tiêu."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Thank you. The new key accounts made a big difference.",
+            "vi": "Em cảm ơn chị. Các khách hàng lớn mới đã tạo khác biệt lớn."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "Not only did you bring in new clients, but you also helped two new colleagues settle in. That was really appreciated.",
+            "vi": "Em không chỉ mang về khách hàng mới mà còn giúp hai đồng nghiệp mới hòa nhập. Mọi người rất ghi nhận điều đó."
+          },
+          {
+            "speaker": "Minh",
+            "text": "I enjoyed mentoring them.",
+            "vi": "Em rất thích được kèm cặp các bạn ấy."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "On the CRM project, there seems to have been some confusion about deadlines. Some stakeholders weren't updated regularly.",
+            "vi": "Về dự án CRM, có vẻ đã có một số nhầm lẫn về thời hạn. Một vài bên liên quan không được cập nhật thường xuyên."
+          },
+          {
+            "speaker": "Minh",
+            "text": "That's fair. Looking back, I should have sent weekly updates.",
+            "vi": "Chị nói đúng. Nhìn lại, lẽ ra em nên gửi cập nhật hằng tuần."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "Let's turn that into a goal. How about sending a short progress report to all stakeholders every Friday?",
+            "vi": "Mình biến điều đó thành một mục tiêu nhé. Em gửi một báo cáo tiến độ ngắn cho tất cả các bên liên quan vào mỗi thứ Sáu thì sao?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "That sounds reasonable. I'd also like to discuss my career development. I'm interested in leading a small team.",
+            "vi": "Nghe hợp lý ạ. Em cũng muốn trao đổi về việc phát triển sự nghiệp. Em muốn được dẫn dắt một nhóm nhỏ."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "Then let's set a measurable goal: lead the onboarding of the next three new hires by the end of Q2.",
+            "vi": "Vậy mình đặt một mục tiêu đo lường được: em phụ trách hội nhập cho ba nhân viên mới tiếp theo, hoàn thành trước cuối quý hai."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Great. I'll draft a development plan and send it to you next week.",
+            "vi": "Tuyệt ạ. Em sẽ soạn kế hoạch phát triển và gửi chị vào tuần sau."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Minh đạt bao nhiêu phần trăm chỉ tiêu doanh số?",
+            "options": [
+              "100%",
+              "105%",
+              "115%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vấn đề trong dự án CRM là gì?",
+            "options": [
+              "Thiếu ngân sách",
+              "Một số bên liên quan không được cập nhật thường xuyên",
+              "Phần mềm bị lỗi"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Mục tiêu mới về giao tiếp là gì?",
+            "options": [
+              "Gửi báo cáo tiến độ ngắn vào mỗi thứ Sáu",
+              "Họp với khách hàng mỗi tuần",
+              "Viết báo cáo cuối năm"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Minh muốn phát triển sự nghiệp theo hướng nào?",
+            "options": [
+              "Chuyển sang bộ phận khác",
+              "Dẫn dắt một nhóm nhỏ",
+              "Học thêm về IT"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn là quản lý, cần góp ý cho một nhân viên thường nộp báo cáo muộn, giữ giọng khách quan:",
+        "options": [
+          "It would appear that three of the last five reports were submitted after the deadline. Could we talk about what's causing the delays?",
+          "You're always late. That's unacceptable.",
+          "Don't worry about the reports."
+        ],
+        "answer": 0,
+        "explain_vi": "Nêu dữ kiện cụ thể với cách nói rào đón ('It would appear that…') rồi mời trao đổi nguyên nhân."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Trong buổi đánh giá, bạn muốn đề xuất một mục tiêu cụ thể và đo lường được:",
+        "options": [
+          "I'll try to do better next year.",
+          "I want to be the best in the team.",
+          "I aim to reduce our average response time to customers from 48 to 24 hours by the end of Q3."
+        ],
+        "answer": 2,
+        "explain_vi": "Mục tiêu tốt có con số và thời hạn rõ ràng (SMART)."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Setting goals",
+        "role_vi": "Bạn là Linh, nhân viên, đang trong buổi đánh giá với quản lý Daniel",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Daniel",
+              "text": "Linh, what would you like to focus on next year?",
+              "vi": "Linh, năm tới em muốn tập trung vào điều gì?"
+            },
+            "options": [
+              "Nothing special.",
+              "Whatever you want.",
+              "I'd like to improve my data analysis skills, as that would help me prepare more accurate forecasts."
+            ],
+            "answer": 2,
+            "why_vi": "Nêu một hướng phát triển cụ thể và giải thích lợi ích cho công việc."
+          },
+          {
+            "partner": {
+              "speaker": "Daniel",
+              "text": "Good. How could we make that goal measurable?",
+              "vi": "Tốt. Làm thế nào để mục tiêu đó đo lường được?"
+            },
+            "options": [
+              "I'll learn a lot.",
+              "I could complete an advanced Excel course by March and prepare the monthly sales forecast myself from Q2.",
+              "It isn't measurable."
+            ],
+            "answer": 1,
+            "why_vi": "Đưa ra mốc thời gian và kết quả cụ thể để có thể kiểm chứng."
+          },
+          {
+            "partner": {
+              "speaker": "Daniel",
+              "text": "That works. Is there any support you'd need from me?",
+              "vi": "Được đấy. Em có cần anh hỗ trợ gì không?"
+            },
+            "options": [
+              "It would be helpful if I could spend two hours a week on training, and perhaps have Kevin review my first forecasts.",
+              "No, I'm perfect.",
+              "You should pay for everything."
+            ],
+            "answer": 0,
+            "why_vi": "Đề xuất hỗ trợ cụ thể bằng cách nói lịch sự 'It would be helpful if…'."
+          },
+          {
+            "partner": {
+              "speaker": "Daniel",
+              "text": "That's reasonable. Let's review your progress at our mid-year check-in.",
+              "vi": "Hợp lý. Mình sẽ xem lại tiến độ của em trong buổi trao đổi giữa năm."
+            },
+            "options": [
+              "Why mid-year?",
+              "I'll think about it.",
+              "Rarely have I seen such goals.",
+              "Sounds good. I'll add the goals to the system today so you can approve them."
+            ],
+            "answer": 3,
+            "why_vi": "Đồng ý và chủ động thực hiện bước tiếp theo."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "performance review",
+        "answers": [
+          "performance review"
+        ],
+        "display": "performance review"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Not only did you meet your targets, but you also helped train new colleagues.",
+        "vi": "Bạn không chỉ đạt chỉ tiêu mà còn giúp đào tạo các đồng nghiệp mới."
+      }
+    ]
+  },
+  {
+    "title": "Hợp đồng & điều khoản",
+    "objectives_vi": "Đọc hiểu và thảo luận các điều khoản hợp đồng: gia hạn, chấm dứt, vi phạm, giới hạn trách nhiệm; dùng shall, may, unless, provided that và đảo ngữ trang trọng.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "clause",
+        "reading": "/klɔːz/",
+        "meaning_vi": "điều khoản (trong hợp đồng)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Clause 7 covers confidentiality.",
+          "vi": "Điều khoản 7 quy định về bảo mật."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "terms and conditions",
+        "reading": "/ˌtɜːrmz ən kənˈdɪʃnz/",
+        "meaning_vi": "các điều khoản và điều kiện",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Please read the terms and conditions carefully before signing.",
+          "vi": "Vui lòng đọc kỹ các điều khoản và điều kiện trước khi ký."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "breach",
+        "reading": "/briːtʃ/",
+        "meaning_vi": "sự vi phạm (hợp đồng); vi phạm",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "Repeated late delivery would be a breach of contract.",
+          "vi": "Giao hàng trễ nhiều lần sẽ là vi phạm hợp đồng."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "terminate",
+        "reading": "/ˈtɜːrmɪneɪt/",
+        "meaning_vi": "chấm dứt (hợp đồng)",
+        "pos": "động từ",
+        "example": {
+          "text": "Either party may terminate the agreement with 60 days' written notice.",
+          "vi": "Bất kỳ bên nào cũng có thể chấm dứt thỏa thuận nếu thông báo bằng văn bản trước 60 ngày."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "liability",
+        "reading": "/ˌlaɪəˈbɪləti/",
+        "meaning_vi": "trách nhiệm pháp lý (bồi thường)",
+        "pos": "danh từ",
+        "example": {
+          "text": "The supplier's liability is limited to the value of the order.",
+          "vi": "Trách nhiệm bồi thường của nhà cung cấp được giới hạn ở giá trị đơn hàng."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "renewal",
+        "reading": "/rɪˈnuːəl/",
+        "meaning_vi": "sự gia hạn",
+        "pos": "danh từ",
+        "example": {
+          "text": "The contract is up for renewal in December.",
+          "vi": "Hợp đồng đến hạn gia hạn vào tháng Mười Hai."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "liability",
+        "reading": "/ˌlaɪəˈbɪləti/",
+        "vi": "trách nhiệm pháp lý (nhấn âm thứ ba: lai-ơ-BI-lơ-ti)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "clause",
+            "right": "điều khoản"
+          },
+          {
+            "left": "terms and conditions",
+            "right": "điều khoản và điều kiện"
+          },
+          {
+            "left": "breach",
+            "right": "vi phạm"
+          },
+          {
+            "left": "terminate",
+            "right": "chấm dứt"
+          },
+          {
+            "left": "liability",
+            "right": "trách nhiệm pháp lý"
+          },
+          {
+            "left": "renewal",
+            "right": "sự gia hạn"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Either party may terminate the agreement.",
+        "options": [
+          "Cả hai bên phải ký thỏa thuận.",
+          "Bất kỳ bên nào cũng có thể chấm dứt thỏa thuận.",
+          "Thỏa thuận được tự động gia hạn.",
+          "Không bên nào được chấm dứt thỏa thuận."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "terms",
+        "options": [
+          "turns",
+          "teams",
+          "terms"
+        ],
+        "answer": 2,
+        "hint_vi": "terms /tɜːrmz/ kết thúc bằng /mz/ (khép môi); turns /tɜːrnz/ kết thúc bằng /nz/ (lưỡi chạm lợi trên); teams /tiːmz/ có âm i dài."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "shall / may / unless / provided that",
+        "usage_vi": "Ngôn ngữ hợp đồng: nghĩa vụ, quyền và điều kiện.",
+        "examples": [
+          {
+            "text": "The Supplier shall deliver the goods within 30 days of the order date.",
+            "vi": "Nhà cung cấp có nghĩa vụ giao hàng trong vòng 30 ngày kể từ ngày đặt hàng."
+          },
+          {
+            "text": "Either party may terminate this Agreement with 60 days' written notice.",
+            "vi": "Mỗi bên có quyền chấm dứt Thỏa thuận này với điều kiện thông báo bằng văn bản trước 60 ngày."
+          },
+          {
+            "text": "The price is fixed for 12 months, provided that the annual volume remains above 10,000 units.",
+            "vi": "Giá được cố định trong 12 tháng, với điều kiện sản lượng hằng năm duy trì trên 10.000 sản phẩm."
+          }
+        ],
+        "note_vi": "Trong hợp đồng, 'shall' = nghĩa vụ bắt buộc, 'may' = quyền (được phép). 'unless' = trừ khi (= if … not); 'provided that' = với điều kiện là."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Under no circumstances / In no event / Only after … + trợ động từ + S + V",
+        "usage_vi": "Đảo ngữ trang trọng sau cụm phủ định hoặc giới hạn, thường gặp trong hợp đồng và quy định.",
+        "examples": [
+          {
+            "text": "Under no circumstances may confidential information be shared with third parties.",
+            "vi": "Trong bất kỳ trường hợp nào cũng không được chia sẻ thông tin mật cho bên thứ ba."
+          },
+          {
+            "text": "Only after both parties have signed will the agreement take effect.",
+            "vi": "Chỉ sau khi cả hai bên đã ký, thỏa thuận mới có hiệu lực."
+          },
+          {
+            "text": "In no event shall the Supplier be liable for indirect losses.",
+            "vi": "Trong mọi trường hợp, Nhà cung cấp không chịu trách nhiệm đối với các thiệt hại gián tiếp."
+          }
+        ],
+        "note_vi": "Sau cụm phủ định đứng đầu câu phải đảo trợ động từ: 'Under no circumstances may…', không viết 'Under no circumstances confidential information may…'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "The contract will renew automatically",
+        "after": "either party gives notice 30 days before the end date.",
+        "vi": "Hợp đồng sẽ tự động gia hạn trừ khi một trong hai bên thông báo trước 30 ngày so với ngày kết thúc.",
+        "options": [
+          "provided that",
+          "unless",
+          "although",
+          "so that"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Under no circumstances",
+        "after": "the client's data be shared with third parties.",
+        "vi": "Trong bất kỳ trường hợp nào, dữ liệu của khách hàng cũng không được chia sẻ cho bên thứ ba.",
+        "options": [
+          "does",
+          "is",
+          "has",
+          "may"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Hợp đồng đến hạn gia hạn vào tháng Mười Hai.",
+        "tokens": [
+          "renewal",
+          "The",
+          "December.",
+          "up",
+          "contract",
+          "in",
+          "is",
+          "for"
+        ],
+        "answer": [
+          1,
+          4,
+          6,
+          3,
+          7,
+          0,
+          5,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Bất kỳ bên nào cũng có thể chấm dứt hợp đồng.",
+        "tokens": [
+          "terminate",
+          "contract.",
+          "Either",
+          "may",
+          "the",
+          "party"
+        ],
+        "answer": [
+          2,
+          5,
+          3,
+          0,
+          4,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Reviewing a supply contract",
+        "lines": [
+          {
+            "speaker": "Linh",
+            "text": "James, could you look over the draft contract with SunPack before I send them our comments?",
+            "vi": "Anh James, anh xem qua bản dự thảo hợp đồng với SunPack trước khi em gửi góp ý cho họ được không?"
+          },
+          {
+            "speaker": "James",
+            "text": "Of course. Overall it's fairly standard, but there are a few clauses I'd question.",
+            "vi": "Tất nhiên. Nhìn chung khá tiêu chuẩn, nhưng có vài điều khoản anh thấy cần xem lại."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Which ones in particular?",
+            "vi": "Cụ thể là những điều khoản nào ạ?"
+          },
+          {
+            "speaker": "James",
+            "text": "First, Clause 4 says the contract renews automatically unless we give 90 days' notice. That's rather long. I'd suggest 30 days.",
+            "vi": "Thứ nhất, Điều 4 ghi hợp đồng tự động gia hạn trừ khi mình báo trước 90 ngày. Như vậy khá dài. Anh đề xuất 30 ngày."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Agreed. We'd hardly be able to plan that far ahead.",
+            "vi": "Em đồng ý. Mình khó mà lên kế hoạch xa như vậy."
+          },
+          {
+            "speaker": "James",
+            "text": "Second, Clause 9 limits the supplier's liability to the value of a single order. Should a defect affect several shipments, we'd be seriously exposed.",
+            "vi": "Thứ hai, Điều 9 giới hạn trách nhiệm của nhà cung cấp ở giá trị một đơn hàng. Nếu lỗi sản phẩm ảnh hưởng đến nhiều lô hàng, mình sẽ chịu rủi ro rất lớn."
+          },
+          {
+            "speaker": "Linh",
+            "text": "So what would you propose?",
+            "vi": "Vậy anh đề xuất thế nào ạ?"
+          },
+          {
+            "speaker": "James",
+            "text": "A cap equal to the total annual contract value, at the very least.",
+            "vi": "Mức trần ít nhất phải bằng tổng giá trị hợp đồng hằng năm."
+          },
+          {
+            "speaker": "Linh",
+            "text": "And what happens if they keep delivering late?",
+            "vi": "Còn nếu họ liên tục giao hàng trễ thì sao ạ?"
+          },
+          {
+            "speaker": "James",
+            "text": "Repeated late delivery should be defined as a material breach, which would allow us to terminate the agreement without penalty.",
+            "vi": "Giao hàng trễ nhiều lần nên được định nghĩa là vi phạm nghiêm trọng, cho phép mình chấm dứt hợp đồng mà không bị phạt."
+          },
+          {
+            "speaker": "Linh",
+            "text": "That makes sense. I'll include all three points in our response.",
+            "vi": "Hợp lý ạ. Em sẽ đưa cả ba điểm này vào phản hồi của mình."
+          },
+          {
+            "speaker": "James",
+            "text": "Good. And under no circumstances should we sign before the payment terms in Clause 6 are confirmed in writing.",
+            "vi": "Tốt. Và trong bất kỳ trường hợp nào cũng không được ký trước khi điều khoản thanh toán ở Điều 6 được xác nhận bằng văn bản."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Điều 4 yêu cầu báo trước bao lâu để hợp đồng không tự động gia hạn?",
+            "options": [
+              "30 ngày",
+              "60 ngày",
+              "90 ngày"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "James lo ngại gì về Điều 9?",
+            "options": [
+              "Giá quá cao",
+              "Trách nhiệm của nhà cung cấp bị giới hạn quá thấp",
+              "Thời gian giao hàng quá dài"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Theo James, giao hàng trễ nhiều lần nên được coi là gì?",
+            "options": [
+              "Vi phạm nghiêm trọng, cho phép chấm dứt hợp đồng mà không bị phạt",
+              "Lý do để được giảm giá",
+              "Vấn đề nhỏ, không cần ghi vào hợp đồng"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Điều gì phải được xác nhận bằng văn bản trước khi ký?",
+            "options": [
+              "Ngày giao hàng",
+              "Điều khoản thanh toán ở Điều 6",
+              "Danh sách sản phẩm"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đối tác gửi bản dự thảo có Điều 9 bất lợi cho công ty bạn. Bạn viết email phản hồi lịch sự, trang trọng:",
+        "options": [
+          "We won't accept that clause.",
+          "Delete Clause 9 now.",
+          "Thank you for the revised draft. While we accept most of the changes, we would propose amending Clause 9 to reflect the total annual contract value."
+        ],
+        "answer": 2,
+        "explain_vi": "Cảm ơn, ghi nhận phần đồng ý, rồi đề xuất sửa đổi bằng 'we would propose…' thay vì từ chối thẳng."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hàng hỏi có thể chấm dứt hợp đồng sớm không. Hợp đồng cho phép, với điều kiện thông báo bằng văn bản trước 60 ngày. Bạn trả lời:",
+        "options": [
+          "Yes, provided that you give us 60 days' written notice.",
+          "Yes, whenever you want.",
+          "No, never."
+        ],
+        "answer": 0,
+        "explain_vi": "'provided that' nêu đúng điều kiện trong hợp đồng."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Negotiating contract terms",
+        "role_vi": "Bạn là Minh, đại diện công ty bạn đàm phán hợp đồng với nhà cung cấp",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Ms. Reed",
+              "text": "We'd like the contract to run for three years, with automatic renewal.",
+              "vi": "Chúng tôi muốn hợp đồng có thời hạn ba năm và tự động gia hạn."
+            },
+            "options": [
+              "No renewal at all.",
+              "Three years is acceptable, but we'd prefer renewal to be by mutual agreement rather than automatic.",
+              "Whatever you like."
+            ],
+            "answer": 1,
+            "why_vi": "Chấp nhận phần hợp lý và đề xuất điều chỉnh phần còn lại một cách lịch sự."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Reed",
+              "text": "Understood. And regarding liability, our standard cap is the value of one order.",
+              "vi": "Tôi hiểu. Còn về trách nhiệm bồi thường, mức trần tiêu chuẩn của chúng tôi là giá trị một đơn hàng."
+            },
+            "options": [
+              "That's fine.",
+              "You're liable for everything.",
+              "With respect, that would leave us quite exposed. We'd propose a cap equal to the annual contract value."
+            ],
+            "answer": 2,
+            "why_vi": "'With respect, …' mở đầu lời phản đối trang trọng, kèm lý do và đề xuất cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Reed",
+              "text": "That's higher than usual, but we could consider it, provided that your volume commitment increases.",
+              "vi": "Mức đó cao hơn thông thường, nhưng chúng tôi có thể cân nhắc, với điều kiện bên anh cam kết sản lượng cao hơn."
+            },
+            "options": [
+              "We might be able to accept a 10% increase in volume, provided that the cap is set at the annual value.",
+              "No.",
+              "Deal, any volume you want."
+            ],
+            "answer": 0,
+            "why_vi": "Nhượng bộ có điều kiện bằng 'provided that', giữ được điểm quan trọng nhất."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Reed",
+              "text": "That seems workable. I'll ask our legal team to revise Clause 9.",
+              "vi": "Có vẻ khả thi. Tôi sẽ đề nghị bộ phận pháp chế sửa lại Điều 9."
+            },
+            "options": [
+              "Hurry up.",
+              "Under no circumstances.",
+              "I'll terminate the contract.",
+              "Thank you. Once we've received the revised draft, we'll review it and aim to sign by the end of the month."
+            ],
+            "answer": 3,
+            "why_vi": "Cảm ơn và thống nhất các bước tiếp theo cùng mốc thời gian."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "clause",
+        "answers": [
+          "clause"
+        ],
+        "display": "clause"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Either party may terminate this agreement with sixty days' written notice.",
+        "vi": "Mỗi bên có quyền chấm dứt thỏa thuận này với điều kiện thông báo bằng văn bản trước sáu mươi ngày."
+      }
+    ]
+  }
+]

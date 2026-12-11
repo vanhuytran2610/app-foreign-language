@@ -1,0 +1,1836 @@
+[
+ {
+  "title": "Nhận đặt phòng qua điện thoại",
+  "objectives_vi": "Nghe và nhận cuộc gọi đặt phòng: hỏi ngày, số đêm, số người, loại phòng, tên và số liên lạc bằng -고 싶으세요? và xác nhận bằng -아/어 드릴게요.",
+  "est_minutes": 11,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "성함",
+    "reading": "seongham",
+    "meaning_vi": "tên (cách nói kính trọng)",
+    "pos": "danh từ",
+    "example": {
+     "text": "성함이 어떻게 되십니까?",
+     "reading": "Seonghami eotteoke doesimnikka?",
+     "vi": "Quý danh của quý khách là gì ạ?"
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "연락처",
+    "reading": "yeollakcheo",
+    "meaning_vi": "số liên lạc, thông tin liên hệ",
+    "pos": "danh từ",
+    "example": {
+     "text": "연락처가 어떻게 되세요?",
+     "reading": "Yeollakcheoga eotteoke doeseyo?",
+     "vi": "Số liên lạc của quý khách là gì ạ?"
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "박",
+    "reading": "bak",
+    "meaning_vi": "đêm (đếm số đêm lưu trú)",
+    "pos": "danh từ phụ thuộc",
+    "example": {
+     "text": "이 박 예약하셨습니다.",
+     "reading": "I bak yeyakasyeotseumnida.",
+     "vi": "Quý khách đã đặt hai đêm."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "인원",
+    "reading": "inwon",
+    "meaning_vi": "số người",
+    "pos": "danh từ",
+    "example": {
+     "text": "인원은 몇 분이세요?",
+     "reading": "Inwoneun myeot buniseyo?",
+     "vi": "Quý khách đi mấy người ạ?"
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "트윈룸",
+    "reading": "teuwillum",
+    "meaning_vi": "phòng hai giường đơn",
+    "pos": "danh từ",
+    "example": {
+     "text": "트윈룸은 침대가 두 개 있습니다.",
+     "reading": "Teuwillumeun chimdaega du gae itseumnida.",
+     "vi": "Phòng twin có hai giường."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "확인하다",
+    "reading": "hwaginhada",
+    "meaning_vi": "kiểm tra, xác nhận",
+    "pos": "động từ",
+    "example": {
+     "text": "예약을 확인해 드리겠습니다.",
+     "reading": "Yeyageul hwaginhae deurigetseumnida.",
+     "vi": "Tôi xin kiểm tra đặt phòng cho quý khách."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "연락처",
+    "reading": "yeollakcheo",
+    "vi": "연락처: ㄴ gặp ㄹ nên đọc thành [열락처]; ㅊ cuối bật hơi."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "성함",
+      "right": "tên (cách nói kính trọng)"
+     },
+     {
+      "left": "연락처",
+      "right": "số liên lạc, thông tin liên hệ"
+     },
+     {
+      "left": "박",
+      "right": "đêm (đếm số đêm lưu trú)"
+     },
+     {
+      "left": "인원",
+      "right": "số người"
+     },
+     {
+      "left": "트윈룸",
+      "right": "phòng hai giường đơn"
+     },
+     {
+      "left": "확인하다",
+      "right": "kiểm tra, xác nhận"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "성함",
+    "options": [
+     "số người",
+     "số liên lạc",
+     "tên (kính ngữ)",
+     "số đêm"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "인원은 몇 분이세요?",
+    "options": [
+     "Quý khách đi mấy người ạ?",
+     "Quý khách ở mấy đêm ạ?",
+     "Quý khách tên gì ạ?",
+     "Quý khách muốn phòng nào ạ?"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "카",
+    "options": [
+     "가",
+     "까",
+     "카"
+    ],
+    "answer": 2,
+    "hint_vi": "ㅋ bật hơi: có luồng hơi mạnh (đặt tay trước miệng sẽ thấy). ㄱ thường: nhẹ như 'g/c'. ㄲ căng: siết cổ họng, không có hơi."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-고 싶으세요?",
+    "reading": "-go sipeuseyo?",
+    "usage_vi": "Quý khách muốn...? Nhân viên hỏi mong muốn của khách. 싶다 (muốn) + -(으)시- tôn kính chủ ngữ là khách.",
+    "examples": [
+     {
+      "text": "며칠 묵고 싶으세요?",
+      "reading": "Myeochil mukgo sipeuseyo?",
+      "vi": "Quý khách muốn ở mấy ngày ạ?"
+     },
+     {
+      "text": "트윈룸으로 예약하고 싶으세요?",
+      "reading": "Teuwillumeuro yeyakago sipeuseyo?",
+      "vi": "Quý khách muốn đặt phòng twin phải không ạ?"
+     },
+     {
+      "text": "조식도 포함하고 싶으세요?",
+      "reading": "Josikdo pohamhago sipeuseyo?",
+      "vi": "Quý khách có muốn kèm bữa sáng không ạ?"
+     }
+    ],
+    "note_vi": "Khách nói về mình dùng -고 싶어요 / -고 싶습니다. Nhân viên hỏi khách phải thêm -(으)시-: -고 싶으세요, không nói -고 싶어요? vì thiếu kính ngữ."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-아/어 드릴게요 / -아/어 드리겠습니다",
+    "reading": "-a/eo deurilgeyo / -a/eo deurigetseumnida",
+    "usage_vi": "Tôi sẽ làm ... cho quý khách. 드리다 là dạng khiêm nhường của 주다; -겠습니다 trang trọng hơn -(으)ㄹ게요.",
+    "examples": [
+     {
+      "text": "잠시만 기다려 주세요. 확인해 드릴게요.",
+      "reading": "Jamsiman gidaryeo juseyo. Hwaginhae deurilgeyo.",
+      "vi": "Xin chờ một chút. Tôi sẽ kiểm tra cho quý khách."
+     },
+     {
+      "text": "예약 번호를 문자로 보내 드리겠습니다.",
+      "reading": "Yeyak beonhoreul munjaro bonae deurigetseumnida.",
+      "vi": "Tôi sẽ gửi mã đặt phòng qua tin nhắn."
+     },
+     {
+      "text": "창가 쪽 방으로 해 드리겠습니다.",
+      "reading": "Changga jjok bangeuro hae deurigetseumnida.",
+      "vi": "Tôi sẽ sắp xếp phòng phía cửa sổ cho quý khách."
+     }
+    ],
+    "note_vi": "Với khách dùng -겠습니다 là chuẩn nhất. Không dùng 줄게요 (thân mật) cho khách. Nhớ nói 해 드리다, không nói 해 주다 khi nhân viên làm việc cho khách."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "언제 체크인하고 ",
+    "after": "?",
+    "vi": "Quý khách muốn nhận phòng khi nào ạ?",
+    "options": [
+     "싶어요",
+     "싶습니다",
+     "싶으세요"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "잠시만요. 객실을 확인해 ",
+    "after": ".",
+    "vi": "Xin chờ một chút. Tôi sẽ kiểm tra phòng cho quý khách.",
+    "options": [
+     "드시겠어요",
+     "드릴게요",
+     "주세요"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Quý khách muốn đặt phòng mấy đêm ạ?",
+    "tokens": [
+     "예약하고",
+     "싶으세요?",
+     "박",
+     "몇"
+    ],
+    "answer": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Xin quý khách cho biết số liên lạc.",
+    "tokens": [
+     "연락처를",
+     "주세요.",
+     "말씀해"
+    ],
+    "answer": [
+     0,
+     2,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Khách gọi điện đặt phòng",
+    "lines": [
+     {
+      "speaker": "Nhân viên",
+      "text": "감사합니다. 한빛 호텔입니다. 무엇을 도와드릴까요?",
+      "reading": "Gamsahamnida. Hanbit hoterimnida. Mueoseul dowadeurilkkayo?",
+      "vi": "Cảm ơn quý khách. Khách sạn Hanbit xin nghe. Tôi có thể giúp gì ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "안녕하세요. 다음 주 금요일에 방을 예약하고 싶어요.",
+      "reading": "Annyeonghaseyo. Daeum ju geumyoire bangeul yeyakago sipeoyo.",
+      "vi": "Xin chào. Tôi muốn đặt phòng vào thứ Sáu tuần sau."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 알겠습니다. 며칠 묵고 싶으세요?",
+      "reading": "Ne, algetseumnida. Myeochil mukgo sipeuseyo?",
+      "vi": "Vâng ạ. Quý khách muốn ở mấy ngày ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "이 박이요. 두 명이에요.",
+      "reading": "I bagiyo. Du myeongieyo.",
+      "vi": "Hai đêm. Hai người."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "더블룸과 트윈룸이 있습니다. 어느 방이 좋으세요?",
+      "reading": "Deobeullumgwa teuwillumi itseumnida. Eoneu bangi joeuseyo?",
+      "vi": "Chúng tôi có phòng double và phòng twin. Quý khách thích phòng nào ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "트윈룸으로 할게요. 가격이 어떻게 돼요?",
+      "reading": "Teuwillumeuro halgeyo. Gagyeogi eotteoke dwaeyo?",
+      "vi": "Tôi chọn phòng twin. Giá thế nào?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "한 박에 십이만 원입니다. 성함과 연락처를 말씀해 주세요.",
+      "reading": "Han bage sibiman wonimnida. Seonghamgwa yeollakcheoreul malsseumhae juseyo.",
+      "vi": "Một đêm là một trăm hai mươi nghìn won. Xin quý khách cho biết tên và số liên lạc."
+     },
+     {
+      "speaker": "Khách",
+      "text": "박민수예요. 연락처는 공일공 이삼사오 육칠팔구예요.",
+      "reading": "Bangminsuyeyo. Yeollakcheoneun gongilgong isamsao yukchilpalguyeyo.",
+      "vi": "Tôi là Park Min-su. Số liên lạc là 010-2345-6789."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "박민수 님, 트윈룸 이 박으로 확인해 드리겠습니다. 감사합니다.",
+      "reading": "Bangminsu nim, teuwillum i bageuro hwaginhae deurigetseumnida. Gamsahamnida.",
+      "vi": "Quý khách Park Min-su, tôi xin xác nhận phòng twin hai đêm. Cảm ơn quý khách."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách muốn đặt phòng vào khi nào?",
+      "options": [
+       "Thứ Bảy tuần sau",
+       "Thứ Sáu tuần này",
+       "Thứ Sáu tuần sau",
+       "Hôm nay"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Khách chọn loại phòng nào?",
+      "options": [
+       "Phòng double",
+       "Phòng twin",
+       "Phòng đơn",
+       "Phòng gia đình"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Giá một đêm là bao nhiêu?",
+      "options": [
+       "12.000 won",
+       "200.000 won",
+       "120.000 won",
+       "100.000 won"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách gọi điện đặt phòng và bạn cần hỏi tên khách. Bạn nói:",
+    "options": [
+     "이름이 뭐예요?",
+     "성함이 어떻게 되십니까?",
+     "연락처는 여기 있습니다."
+    ],
+    "answer": 1,
+    "explain_vi": "'성함이 어떻게 되십니까?' là cách hỏi tên lịch sự nhất. '이름이 뭐예요?' dùng với người ngang hàng hoặc nhỏ tuổi, không hợp với khách."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Nhận cuộc gọi đặt phòng",
+    "role_vi": "Bạn là lễ tân đang nghe điện thoại đặt phòng",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "다음 주 토요일에 방이 있어요?",
+       "reading": "Daeum ju toyoire bangi isseoyo?",
+       "vi": "Thứ Bảy tuần sau có phòng không?"
+      },
+      "options": [
+       "네, 있어요. 몇 명이야?",
+       "잠시만요. 트윈룸은 이십 층에 있습니다.",
+       "네, 있습니다. 몇 분이세요?"
+      ],
+      "answer": 2,
+      "why_vi": "Trả lời đúng câu hỏi và hỏi số người bằng 몇 분이세요 (kính ngữ). 몇 명이야 là nói trống không với khách."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "두 명이에요. 이 박 묵고 싶어요.",
+       "reading": "Du myeongieyo. I bak mukgo sipeoyo.",
+       "vi": "Hai người. Tôi muốn ở hai đêm."
+      },
+      "options": [
+       "알겠습니다. 성함과 연락처를 말씀해 주세요.",
+       "알겠어요. 이름하고 전화번호 말해요.",
+       "조식은 일곱 시부터입니다."
+      ],
+      "answer": 0,
+      "why_vi": "Cần hỏi tên và số liên lạc để giữ phòng, và dùng 말씀해 주세요 là cách lịch sự."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "박지은이에요. 예약 확인할 수 있어요?",
+       "reading": "Bakjieunieyo. Yeyak hwaginhal su isseoyo?",
+       "vi": "Tôi là Park Ji-eun. Có thể xác nhận đặt phòng không?"
+      },
+      "options": [
+       "네, 예약하고 싶어요.",
+       "네, 지금 확인해 드릴게요.",
+       "잠시만 기다려요."
+      ],
+      "answer": 1,
+      "why_vi": "Khách nhờ kiểm tra nên nhân viên đáp -아/어 드릴게요. 예약하고 싶어요 là lời của khách, còn 기다려요 thiếu 주세요 nên không lịch sự."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "감사합니다. 그럼 안녕히 계세요.",
+       "reading": "Gamsahamnida. Geureom annyeonghi gyeseyo.",
+       "vi": "Cảm ơn. Vậy tôi xin chào."
+      },
+      "options": [
+       "그럼 또 예약해요.",
+       "죄송합니다. 잘 모르겠습니다.",
+       "감사합니다. 좋은 하루 보내세요."
+      ],
+      "answer": 2,
+      "why_vi": "Kết thúc cuộc gọi bằng lời chúc lịch sự 좋은 하루 보내세요."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "연락처",
+    "answers": [
+     "연락처",
+     "yeollakcheo"
+    ],
+    "display": "연락처 (yeollakcheo)",
+    "hint_vi": "số liên lạc"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "성함과 연락처를 말씀해 주세요.",
+    "reading": "Seonghamgwa yeollakcheoreul malsseumhae juseyo.",
+    "vi": "Xin quý khách cho biết tên và số liên lạc."
+   }
+  ]
+ },
+ {
+  "title": "Buồng phòng: dọn phòng & đồ dùng",
+  "objectives_vi": "Nhận yêu cầu của khách về dọn phòng và đồ dùng (gối, chăn, bàn chải, giấy vệ sinh); đề nghị giúp bằng -아/어 드릴까요? và hiểu lời nhờ -아/어 주세요, -지 마세요.",
+  "est_minutes": 11,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "청소하다",
+    "reading": "cheongsohada",
+    "meaning_vi": "dọn dẹp, vệ sinh",
+    "pos": "động từ",
+    "example": {
+     "text": "객실은 오전에 청소합니다.",
+     "reading": "Gaeksireun ojeone cheongsohamnida.",
+     "vi": "Phòng được dọn vào buổi sáng."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "베개",
+    "reading": "begae",
+    "meaning_vi": "gối",
+    "pos": "danh từ",
+    "example": {
+     "text": "베개를 하나 더 가져다 드릴게요.",
+     "reading": "Begaereul hana deo gajyeoda deurilgeyo.",
+     "vi": "Tôi sẽ mang thêm cho quý khách một chiếc gối."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "이불",
+    "reading": "ibul",
+    "meaning_vi": "chăn",
+    "pos": "danh từ",
+    "example": {
+     "text": "이불을 한 장 더 드릴게요.",
+     "reading": "Ibureul han jang deo deurilgeyo.",
+     "vi": "Tôi sẽ đưa thêm một chiếc chăn."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "칫솔",
+    "reading": "chitsol",
+    "meaning_vi": "bàn chải đánh răng",
+    "pos": "danh từ",
+    "example": {
+     "text": "칫솔과 치약은 욕실에 있습니다.",
+     "reading": "Chitsolgwa chiyageun yoksire itseumnida.",
+     "vi": "Bàn chải và kem đánh răng ở trong phòng tắm."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "휴지",
+    "reading": "hyuji",
+    "meaning_vi": "giấy vệ sinh",
+    "pos": "danh từ",
+    "example": {
+     "text": "휴지가 다 떨어졌어요.",
+     "reading": "Hyujiga da tteoreojyeosseoyo.",
+     "vi": "Giấy vệ sinh hết rồi."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "가져다 드리다",
+    "reading": "gajyeoda deurida",
+    "meaning_vi": "mang đến cho (khách)",
+    "pos": "động từ",
+    "example": {
+     "text": "수건을 가져다 드리겠습니다.",
+     "reading": "Sugeoneul gajyeoda deurigetseumnida.",
+     "vi": "Tôi sẽ mang khăn tắm đến cho quý khách."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "칫솔",
+    "reading": "chitsol",
+    "vi": "칫솔 đọc [칟쏠]: ㅅ cuối đọc như ㄷ (t), rồi ㅅ sau đó đọc căng."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "청소하다",
+      "right": "dọn dẹp, vệ sinh"
+     },
+     {
+      "left": "베개",
+      "right": "gối"
+     },
+     {
+      "left": "이불",
+      "right": "chăn"
+     },
+     {
+      "left": "칫솔",
+      "right": "bàn chải đánh răng"
+     },
+     {
+      "left": "휴지",
+      "right": "giấy vệ sinh"
+     },
+     {
+      "left": "가져다 드리다",
+      "right": "mang đến"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "베개",
+    "options": [
+     "chăn",
+     "khăn",
+     "giấy vệ sinh",
+     "gối"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "이불을 한 장 더 가져다 드릴게요.",
+    "options": [
+     "Tôi sẽ mang thêm một chiếc gối.",
+     "Tôi sẽ mang thêm một chiếc chăn.",
+     "Tôi sẽ dọn phòng ngay bây giờ.",
+     "Chăn ở trong tủ quần áo."
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "더",
+    "options": [
+     "더",
+     "떠",
+     "터"
+    ],
+    "answer": 0,
+    "hint_vi": "ㄷ thường: nhẹ, không hơi. ㄸ căng: siết cổ họng. ㅌ bật hơi: có luồng hơi mạnh. Người Việt hay đọc cả ba giống 'đ' hoặc 't'."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-아/어 드릴까요?",
+    "reading": "-a/eo deurilkkayo?",
+    "usage_vi": "Tôi ... giúp quý khách nhé? Dùng để đề nghị giúp. Thân động từ kết thúc bằng ㅏ/ㅗ thì dùng -아, còn lại -어, 하다 thành 해.",
+    "examples": [
+     {
+      "text": "지금 청소해 드릴까요?",
+      "reading": "Jigeum cheongsohae deurilkkayo?",
+      "vi": "Bây giờ tôi dọn phòng giúp quý khách nhé?"
+     },
+     {
+      "text": "수건을 더 가져다 드릴까요?",
+      "reading": "Sugeoneul deo gajyeoda deurilkkayo?",
+      "vi": "Tôi mang thêm khăn tắm cho quý khách nhé?"
+     },
+     {
+      "text": "침대 시트를 바꿔 드릴까요?",
+      "reading": "Chimdae siteureul bakkwo deurilkkayo?",
+      "vi": "Tôi thay ga giường cho quý khách nhé?"
+     }
+    ],
+    "note_vi": "드리다 là khiêm nhường của 주다, chỉ dùng khi nhân viên làm việc cho khách. Không nói 해 줄까요? với khách vì đó là cách nói ngang hàng."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-아/어 주세요 / -지 마세요",
+    "reading": "-a/eo juseyo / -ji maseyo",
+    "usage_vi": "-아/어 주세요: xin hãy làm ... cho tôi. -지 마세요: xin đừng ... Khách thường dùng hai mẫu này khi nhờ vả.",
+    "examples": [
+     {
+      "text": "베개 하나 더 갖다 주세요.",
+      "reading": "Begae hana deo gatda juseyo.",
+      "vi": "Làm ơn mang thêm cho tôi một cái gối."
+     },
+     {
+      "text": "내일 아침에 청소해 주세요.",
+      "reading": "Naeil achime cheongsohae juseyo.",
+      "vi": "Sáng mai làm ơn dọn phòng giúp tôi."
+     },
+     {
+      "text": "오늘은 청소하지 마세요.",
+      "reading": "Oneureun cheongsohaji maseyo.",
+      "vi": "Hôm nay xin đừng dọn phòng."
+     }
+    ],
+    "note_vi": "Biển treo cửa 방해하지 마세요 nghĩa là 'Xin đừng làm phiền'. Khi nhân viên nhờ khách thì dùng -(으)세요 hoặc -아/어 주시기 바랍니다, không dùng 주세요 một cách cộc lốc."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "침대 시트를 바꿔 ",
+    "after": "?",
+    "vi": "Tôi thay ga giường cho quý khách nhé?",
+    "options": [
+     "주세요",
+     "하세요",
+     "드릴까요"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "오늘은 청소하",
+    "after": " 마세요.",
+    "vi": "Hôm nay xin đừng dọn phòng.",
+    "options": [
+     "고",
+     "지",
+     "는"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Tôi mang thêm một chiếc gối cho quý khách nhé?",
+    "tokens": [
+     "더",
+     "베개를",
+     "하나",
+     "가져다",
+     "드릴까요?"
+    ],
+    "answer": [
+     1,
+     2,
+     0,
+     3,
+     4
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Sáng mai làm ơn dọn phòng giúp tôi.",
+    "tokens": [
+     "내일",
+     "청소해",
+     "아침에",
+     "주세요."
+    ],
+    "answer": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Khách gọi báo hết giấy vệ sinh",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "여보세요? 오백이호인데요. 휴지가 다 떨어졌어요.",
+      "reading": "Yeoboseyo? Obaegihoindeyo. Hyujiga da tteoreojyeosseoyo.",
+      "vi": "A lô? Phòng 502 đây. Hết giấy vệ sinh rồi."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "죄송합니다, 손님. 지금 바로 가져다 드리겠습니다.",
+      "reading": "Joesonghamnida, sonnim. Jigeum baro gajyeoda deurigetseumnida.",
+      "vi": "Xin lỗi quý khách. Tôi sẽ mang đến ngay bây giờ."
+     },
+     {
+      "speaker": "Khách",
+      "text": "그리고 베개도 하나 더 주세요.",
+      "reading": "Geurigo begaedo hana deo juseyo.",
+      "vi": "Và làm ơn cho thêm một cái gối nữa."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 알겠습니다. 이불도 가져다 드릴까요?",
+      "reading": "Ne, algetseumnida. Ibuldo gajyeoda deurilkkayo?",
+      "vi": "Vâng ạ. Tôi mang cả chăn đến cho quý khách nhé?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "아니요, 이불은 괜찮아요. 오늘 청소는 오후에 해 주세요.",
+      "reading": "Aniyo, ibureun gwaenchanayo. Oneul cheongsoneun ohue hae juseyo.",
+      "vi": "Không, chăn thì không cần. Hôm nay làm ơn dọn phòng vào buổi chiều."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 오후 두 시쯤 청소해 드리겠습니다. 괜찮으세요?",
+      "reading": "Ne, ohu du sijjeum cheongsohae deurigetseumnida. Gwaenchaneuseyo?",
+      "vi": "Vâng, khoảng hai giờ chiều tôi sẽ dọn phòng. Như vậy có được không ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 좋아요. 감사합니다.",
+      "reading": "Ne, joayo. Gamsahamnida.",
+      "vi": "Vâng, tốt. Cảm ơn."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "별말씀을요. 잠시만 기다려 주세요.",
+      "reading": "Byeolmalsseumeuryo. Jamsiman gidaryeo juseyo.",
+      "vi": "Không có gì ạ. Xin quý khách chờ một chút."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách báo thiếu thứ gì?",
+      "options": [
+       "Bàn chải đánh răng",
+       "Chăn",
+       "Khăn tắm",
+       "Giấy vệ sinh"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Khách muốn dọn phòng lúc nào?",
+      "options": [
+       "Ngay bây giờ",
+       "Buổi chiều, khoảng hai giờ",
+       "Sáng mai",
+       "Tám giờ tối"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Khách có cần thêm chăn không?",
+      "options": [
+       "Cần một chiếc",
+       "Cần hai chiếc",
+       "Không cần",
+       "Cần đổi chăn"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách nói '청소하지 마세요.' Bạn đáp:",
+    "options": [
+     "네, 알겠습니다. 청소하지 않겠습니다.",
+     "네, 지금 청소해 드릴게요.",
+     "아니요, 청소해 주세요."
+    ],
+    "answer": 0,
+    "explain_vi": "Khách yêu cầu không dọn thì nhân viên xác nhận sẽ không dọn. Hai câu kia làm ngược lại ý khách."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Nhân viên buồng phòng gõ cửa",
+    "role_vi": "Bạn là nhân viên buồng phòng đang gõ cửa phòng khách",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "네, 누구세요?",
+       "reading": "Ne, nuguseyo?",
+       "vi": "Vâng, ai đấy ạ?"
+      },
+      "options": [
+       "하우스키핑이야. 방 청소할게.",
+       "하우스키핑입니다. 지금 청소해 드릴까요?",
+       "청소 시간입니다. 문 여세요."
+      ],
+      "answer": 1,
+      "why_vi": "Tự giới thiệu và hỏi ý khách bằng -아/어 드릴까요. Hai câu kia thiếu lịch sự."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "지금은 방에 있어요. 한 시간 후에 해 주세요.",
+       "reading": "Jigeumeun bange isseoyo. Han sigan hue hae juseyo.",
+       "vi": "Bây giờ tôi đang ở trong phòng. Một tiếng nữa hãy dọn giúp tôi."
+      },
+      "options": [
+       "알겠습니다. 한 시간 후에 다시 오겠습니다.",
+       "그럼 지금 들어갈게요.",
+       "안 됩니다. 지금 청소해야 합니다."
+      ],
+      "answer": 0,
+      "why_vi": "Tôn trọng yêu cầu của khách và hẹn quay lại."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "아, 수건도 더 주세요.",
+       "reading": "A, sugeondo deo juseyo.",
+       "vi": "À, làm ơn cho thêm khăn tắm nữa."
+      },
+      "options": [
+       "수건은 욕실에 없습니다.",
+       "아니요, 수건은 안 돼요.",
+       "네, 몇 장 가져다 드릴까요?"
+      ],
+      "answer": 2,
+      "why_vi": "Hỏi số lượng để phục vụ đúng nhu cầu."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "감사합니다.",
+       "reading": "Gamsahamnida.",
+       "vi": "Cảm ơn."
+      },
+      "options": [
+       "안녕히 가세요.",
+       "별말씀을요. 편히 쉬세요.",
+       "죄송합니다. 잘 모르겠어요."
+      ],
+      "answer": 1,
+      "why_vi": "Khách ở lại phòng nên chúc 편히 쉬세요. 안녕히 가세요 dùng khi người kia ra về."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "베개",
+    "answers": [
+     "베개",
+     "begae"
+    ],
+    "display": "베개 (begae)",
+    "hint_vi": "gối"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "지금 청소해 드릴까요?",
+    "reading": "Jigeum cheongsohae deurilkkayo?",
+    "vi": "Bây giờ tôi dọn phòng giúp quý khách nhé?"
+   }
+  ]
+ },
+ {
+  "title": "Trả phòng & thanh toán",
+  "objectives_vi": "Làm thủ tục trả phòng: nhận chìa khóa, hỏi minibar, báo phụ phí, thanh toán bằng thẻ hoặc tiền mặt, đưa biên lai, dùng thì quá khứ -았/었- và -(으)ㄹ 수 있다.",
+  "est_minutes": 11,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "체크아웃",
+    "reading": "chekeuaut",
+    "meaning_vi": "trả phòng (check-out)",
+    "pos": "danh từ",
+    "example": {
+     "text": "체크아웃은 열두 시까지입니다.",
+     "reading": "Chekeuauseun yeoldu sikkajiimnida.",
+     "vi": "Trả phòng đến mười hai giờ."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "계산서",
+    "reading": "gyesanseo",
+    "meaning_vi": "hóa đơn",
+    "pos": "danh từ",
+    "example": {
+     "text": "계산서를 확인해 주세요.",
+     "reading": "Gyesanseoreul hwaginhae juseyo.",
+     "vi": "Xin quý khách kiểm tra hóa đơn."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "결제하다",
+    "reading": "gyeoljehada",
+    "meaning_vi": "thanh toán",
+    "pos": "động từ",
+    "example": {
+     "text": "카드로 결제하시겠어요?",
+     "reading": "Kadeuro gyeoljehasigesseoyo?",
+     "vi": "Quý khách thanh toán bằng thẻ chứ ạ?"
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "현금",
+    "reading": "hyeongeum",
+    "meaning_vi": "tiền mặt",
+    "pos": "danh từ",
+    "example": {
+     "text": "현금으로도 계산하실 수 있습니다.",
+     "reading": "Hyeongeumeurodo gyesanhasil su itseumnida.",
+     "vi": "Quý khách cũng có thể trả bằng tiền mặt."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "영수증",
+    "reading": "yeongsujeung",
+    "meaning_vi": "biên lai, hóa đơn đã thanh toán",
+    "pos": "danh từ",
+    "example": {
+     "text": "영수증은 이메일로도 보내 드립니다.",
+     "reading": "Yeongsujeungeun imeillodo bonae deurimnida.",
+     "vi": "Chúng tôi cũng gửi biên lai qua email."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "미니바",
+    "reading": "miniba",
+    "meaning_vi": "tủ đồ uống trong phòng (minibar)",
+    "pos": "danh từ",
+    "example": {
+     "text": "미니바에서 음료수를 드셨어요?",
+     "reading": "Minibaeseo eumnyosureul deusyeosseoyo?",
+     "vi": "Quý khách có dùng đồ uống trong minibar không ạ?"
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "계산서",
+    "reading": "gyesanseo",
+    "vi": "계산서: 계 đọc như [게] (gye đọc là ge), nên cả từ đọc [게산서]."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "체크아웃",
+      "right": "trả phòng (check-out)"
+     },
+     {
+      "left": "계산서",
+      "right": "hóa đơn"
+     },
+     {
+      "left": "결제하다",
+      "right": "thanh toán"
+     },
+     {
+      "left": "현금",
+      "right": "tiền mặt"
+     },
+     {
+      "left": "영수증",
+      "right": "biên lai, hóa đơn đã thanh toán"
+     },
+     {
+      "left": "미니바",
+      "right": "tủ đồ uống trong phòng (minibar)"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "영수증",
+    "options": [
+     "hóa đơn chưa trả",
+     "biên lai",
+     "tiền mặt",
+     "trả phòng"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "카드로 결제하실 수 있습니다.",
+    "options": [
+     "Quý khách đã thanh toán bằng thẻ.",
+     "Quý khách có dùng minibar không?",
+     "Tiền mặt thì không được ạ.",
+     "Quý khách có thể thanh toán bằng thẻ."
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "빠",
+    "options": [
+     "바",
+     "빠",
+     "파"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅃ căng: môi mím chặt rồi bật nhẹ, không có hơi. ㅍ bật hơi mạnh. ㅂ thường nằm giữa, gần 'b' nhẹ."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-았/었- (quá khứ)",
+    "reading": "-at/eot-",
+    "usage_vi": "Diễn tả việc đã xảy ra. Thân động từ có ㅏ/ㅗ + 았, còn lại + 었, 하다 thành 했. Với khách thêm -(으)시-: -(으)셨-.",
+    "examples": [
+     {
+      "text": "미니바를 이용하셨어요?",
+      "reading": "Minibareul iyonghasyeosseoyo?",
+      "vi": "Quý khách đã dùng minibar chưa ạ?"
+     },
+     {
+      "text": "방은 어떠셨어요?",
+      "reading": "Bangeun eotteosyeosseoyo?",
+      "vi": "Quý khách thấy phòng thế nào ạ?"
+     },
+     {
+      "text": "추가 요금이 생겼습니다.",
+      "reading": "Chuga yogeumi saenggyeotseumnida.",
+      "vi": "Đã phát sinh phụ phí."
+     }
+    ],
+    "note_vi": "Người Việt hay quên chia quá khứ khi hỏi về việc đã xong: nói 이용하세요? nghĩa là 'đang dùng/sẽ dùng', phải nói 이용하셨어요? để hỏi việc đã làm."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-(으)ㄹ 수 있다 / 없다",
+    "reading": "-(eu)l su itda / eopda",
+    "usage_vi": "Có thể / không thể làm gì. Thân kết thúc bằng nguyên âm + ㄹ 수, bằng phụ âm + 을 수. Với khách dùng 하실 수 있습니다.",
+    "examples": [
+     {
+      "text": "카드로 결제하실 수 있습니다.",
+      "reading": "Kadeuro gyeoljehasil su itseumnida.",
+      "vi": "Quý khách có thể thanh toán bằng thẻ."
+     },
+     {
+      "text": "현금으로도 계산하실 수 있어요.",
+      "reading": "Hyeongeumeurodo gyesanhasil su isseoyo.",
+      "vi": "Quý khách cũng có thể trả bằng tiền mặt."
+     },
+     {
+      "text": "죄송하지만 늦게 체크아웃할 수 없습니다.",
+      "reading": "Joesonghajiman neutge chekeuautal su eopseumnida.",
+      "vi": "Xin lỗi, chúng tôi không thể cho trả phòng muộn."
+     }
+    ],
+    "note_vi": "Khi từ chối khách, mở đầu bằng 죄송하지만 rồi mới nói 수 없습니다. Nói 안 돼요 một mình nghe rất cộc."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "미니바를 이용하",
+    "after": "어요?",
+    "vi": "Quý khách đã dùng minibar chưa ạ?",
+    "options": [
+     "시",
+     "셨",
+     "실"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "카드로 결제하실 ",
+    "after": " 있습니다.",
+    "vi": "Quý khách có thể thanh toán bằng thẻ.",
+    "options": [
+     "것",
+     "때",
+     "수"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Quý khách có thể thanh toán bằng thẻ.",
+    "tokens": [
+     "있습니다.",
+     "결제하실",
+     "수",
+     "카드로"
+    ],
+    "answer": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Trả phòng đến mười hai giờ.",
+    "tokens": [
+     "열두",
+     "체크아웃은",
+     "시까지입니다."
+    ],
+    "answer": [
+     1,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Làm thủ tục trả phòng",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "체크아웃할게요.",
+      "reading": "Chekeuautalgeyo.",
+      "vi": "Tôi muốn trả phòng."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 감사합니다. 객실 키를 부탁드립니다.",
+      "reading": "Ne, gamsahamnida. Gaeksil kireul butakdeurimnida.",
+      "vi": "Vâng, cảm ơn quý khách. Xin quý khách vui lòng đưa lại chìa khóa phòng."
+     },
+     {
+      "speaker": "Khách",
+      "text": "여기 있어요.",
+      "reading": "Yeogi isseoyo.",
+      "vi": "Đây ạ."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "미니바를 이용하셨어요?",
+      "reading": "Minibareul iyonghasyeosseoyo?",
+      "vi": "Quý khách có dùng minibar không ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 물 한 병하고 맥주 두 캔 마셨어요.",
+      "reading": "Ne, mul han byeonghago maekju du kaen masyeosseoyo.",
+      "vi": "Có, tôi đã uống một chai nước và hai lon bia."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "알겠습니다. 추가 요금은 만 이천 원입니다. 계산서를 확인해 주세요.",
+      "reading": "Algetseumnida. Chuga yogeumeun man icheon wonimnida. Gyesanseoreul hwaginhae juseyo.",
+      "vi": "Vâng. Phụ phí là mười hai nghìn won. Xin quý khách kiểm tra hóa đơn."
+     },
+     {
+      "speaker": "Khách",
+      "text": "카드로 결제할 수 있어요?",
+      "reading": "Kadeuro gyeoljehal su isseoyo?",
+      "vi": "Tôi thanh toán bằng thẻ được không?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 카드로 결제하실 수 있습니다. 영수증도 드릴까요?",
+      "reading": "Ne, kadeuro gyeoljehasil su itseumnida. Yeongsujeungdo deurilkkayo?",
+      "vi": "Được ạ, quý khách có thể thanh toán bằng thẻ. Tôi đưa cả biên lai nhé?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 주세요.",
+      "reading": "Ne, juseyo.",
+      "vi": "Vâng, cho tôi nhé."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách đã dùng gì ở minibar?",
+      "options": [
+       "Hai chai nước và một lon bia",
+       "Một chai nước và hai lon bia",
+       "Chỉ một lon bia",
+       "Hai chai nước"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Phụ phí là bao nhiêu?",
+      "options": [
+       "21.000 won",
+       "10.000 won",
+       "2.000 won",
+       "12.000 won"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Khách thanh toán bằng gì?",
+      "options": [
+       "Tiền mặt",
+       "Thẻ",
+       "Chuyển khoản",
+       "Chưa thanh toán"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách xin trả phòng lúc ba giờ chiều nhưng quy định là mười hai giờ. Bạn từ chối lịch sự:",
+    "options": [
+     "안 돼요. 열두 시예요.",
+     "네, 세 시까지 하세요.",
+     "죄송하지만 체크아웃은 열두 시까지입니다."
+    ],
+    "answer": 2,
+    "explain_vi": "Mở đầu bằng 죄송하지만 rồi nêu quy định. '안 돼요' nghe cộc lốc, còn câu cuối đồng ý sai quy định."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Quầy trả phòng",
+    "role_vi": "Bạn là lễ tân ở quầy trả phòng",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "체크아웃할게요. 방 열쇠 여기 있어요.",
+       "reading": "Chekeuautalgeyo. Bang yeolsoe yeogi isseoyo.",
+       "vi": "Tôi trả phòng. Chìa khóa đây ạ."
+      },
+      "options": [
+       "감사합니다. 방이 어디예요?",
+       "감사합니다. 방은 어떠셨어요?",
+       "방 열쇠는 여기에 없습니다."
+      ],
+      "answer": 1,
+      "why_vi": "Hỏi cảm nhận về phòng bằng quá khứ kính ngữ là nghi thức quen thuộc khi trả phòng."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "아주 좋았어요. 얼마예요?",
+       "reading": "Aju joasseoyo. Eolmayeyo?",
+       "vi": "Rất tốt. Hết bao nhiêu ạ?"
+      },
+      "options": [
+       "추가 요금은 없습니다. 객실 요금은 이미 결제하셨습니다.",
+       "미니바 요금은 아직 몰라요.",
+       "추가 요금은 없어요. 그냥 가세요."
+      ],
+      "answer": 0,
+      "why_vi": "Trả lời rõ ràng và lịch sự. Hai câu kia thiếu thông tin hoặc quá cộc."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "영수증도 주세요.",
+       "reading": "Yeongsujeungdo juseyo.",
+       "vi": "Cho tôi cả biên lai nữa."
+      },
+      "options": [
+       "영수증은 필요 없어요.",
+       "네, 여기 있습니다. 이메일로도 보내 드릴까요?",
+       "아니요, 영수증은 줄 수 없어요."
+      ],
+      "answer": 1,
+      "why_vi": "Đưa biên lai và đề nghị thêm gửi email là phục vụ chu đáo."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "정말 감사합니다. 안녕히 계세요.",
+       "reading": "Jeongmal gamsahamnida. Annyeonghi gyeseyo.",
+       "vi": "Cảm ơn rất nhiều. Tôi xin chào."
+      },
+      "options": [
+       "감사합니다. 안녕히 가세요. 또 오세요.",
+       "안녕히 계세요.",
+       "다음에 또 예약해요."
+      ],
+      "answer": 0,
+      "why_vi": "Khách ra về nên nhân viên nói 안녕히 가세요. Nhân viên ở lại nên không nói 안녕히 계세요."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "영수증",
+    "answers": [
+     "영수증",
+     "yeongsujeung"
+    ],
+    "display": "영수증 (yeongsujeung)",
+    "hint_vi": "biên lai"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "카드로 결제하실 수 있습니다.",
+    "reading": "Kadeuro gyeoljehasil su itseumnida.",
+    "vi": "Quý khách có thể thanh toán bằng thẻ."
+   }
+  ]
+ },
+ {
+  "title": "Dịch vụ: giặt là, báo thức, gọi taxi",
+  "objectives_vi": "Nhận yêu cầu dịch vụ của khách: giặt là, báo thức, gọi taxi; hỏi ý khách bằng -(으)시겠어요? và giải thích lý do bằng -아/어서.",
+  "est_minutes": 11,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "세탁",
+    "reading": "setak",
+    "meaning_vi": "giặt là",
+    "pos": "danh từ",
+    "example": {
+     "text": "세탁 서비스를 이용하시겠어요?",
+     "reading": "Setak seobiseureul iyonghasigesseoyo?",
+     "vi": "Quý khách có muốn dùng dịch vụ giặt là không ạ?"
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "세탁물",
+    "reading": "setangmul",
+    "meaning_vi": "đồ giặt",
+    "pos": "danh từ",
+    "example": {
+     "text": "세탁물은 내일 아침에 가져다 드립니다.",
+     "reading": "Setangmureun naeil achime gajyeoda deurimnida.",
+     "vi": "Đồ giặt sẽ được mang đến vào sáng mai."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "모닝콜",
+    "reading": "moningkol",
+    "meaning_vi": "báo thức (morning call)",
+    "pos": "danh từ",
+    "example": {
+     "text": "모닝콜을 신청하시겠어요?",
+     "reading": "Moningkoreul sincheonghasigesseoyo?",
+     "vi": "Quý khách có muốn đăng ký báo thức không ạ?"
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "택시",
+    "reading": "taeksi",
+    "meaning_vi": "taxi",
+    "pos": "danh từ",
+    "example": {
+     "text": "택시를 불러 드릴까요?",
+     "reading": "Taeksireul bulleo deurilkkayo?",
+     "vi": "Tôi gọi taxi cho quý khách nhé?"
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "부르다",
+    "reading": "bureuda",
+    "meaning_vi": "gọi (taxi, người)",
+    "pos": "động từ",
+    "example": {
+     "text": "택시를 불러 드리겠습니다.",
+     "reading": "Taeksireul bulleo deurigetseumnida.",
+     "vi": "Tôi sẽ gọi taxi cho quý khách."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "깨우다",
+    "reading": "kkaeuda",
+    "meaning_vi": "đánh thức",
+    "pos": "động từ",
+    "example": {
+     "text": "몇 시에 깨워 드릴까요?",
+     "reading": "Myeot sie kkaewo deurilkkayo?",
+     "vi": "Tôi đánh thức quý khách lúc mấy giờ ạ?"
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "택시",
+    "reading": "taeksi",
+    "vi": "택시 đọc [택씨]: ㅅ sau ㄱ cuối bị căng thành ㅆ; ㄱ cuối là âm tắc không bật hơi."
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "세탁",
+      "right": "giặt là"
+     },
+     {
+      "left": "세탁물",
+      "right": "đồ giặt"
+     },
+     {
+      "left": "모닝콜",
+      "right": "báo thức (morning call)"
+     },
+     {
+      "left": "택시",
+      "right": "taxi"
+     },
+     {
+      "left": "부르다",
+      "right": "gọi (taxi, người)"
+     },
+     {
+      "left": "깨우다",
+      "right": "đánh thức"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "모닝콜",
+    "options": [
+     "giặt là",
+     "báo thức",
+     "gọi taxi",
+     "trả phòng"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "일곱 시에 깨워 드릴까요?",
+    "options": [
+     "Tôi gọi taxi lúc bảy giờ nhé?",
+     "Bữa sáng bắt đầu từ bảy giờ.",
+     "Đồ giặt sẽ có lúc bảy giờ.",
+     "Tôi đánh thức quý khách lúc bảy giờ nhé?"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "서",
+    "options": [
+     "소",
+     "서",
+     "사"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅓ: miệng mở vừa, môi không tròn (gần 'ơ'). ㅗ: môi tròn, gần 'ô'. ㅏ: miệng mở rộng 'a'."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "-(으)시겠어요?",
+    "reading": "-(eu)sigesseoyo?",
+    "usage_vi": "Quý khách có muốn...? Hỏi ý định hoặc đề nghị dịch vụ một cách lịch sự. Kết hợp -(으)시- (tôn kính) và -겠- (ý định).",
+    "examples": [
+     {
+      "text": "세탁물을 맡기시겠어요?",
+      "reading": "Setangmureul matgisigesseoyo?",
+      "vi": "Quý khách có muốn gửi đồ giặt không ạ?"
+     },
+     {
+      "text": "카드로 결제하시겠어요?",
+      "reading": "Kadeuro gyeoljehasigesseoyo?",
+      "vi": "Quý khách thanh toán bằng thẻ chứ ạ?"
+     },
+     {
+      "text": "모닝콜을 신청하시겠어요?",
+      "reading": "Moningkoreul sincheonghasigesseoyo?",
+      "vi": "Quý khách có muốn đăng ký báo thức không ạ?"
+     }
+    ],
+    "note_vi": "Trong cuộc gọi, hỏi khách bằng -(으)시겠어요? nghe mềm hơn so với -(으)세요?. Đừng dùng -(으)시겠어요 khi nói về bản thân mình: mình nói -겠습니다."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "-아/어서 (vì ... nên)",
+    "reading": "-a/eoseo",
+    "usage_vi": "Nêu lý do hoặc hoàn cảnh dẫn đến vế sau. Thân có ㅏ/ㅗ + 아서, còn lại + 어서, 하다 thành 해서.",
+    "examples": [
+     {
+      "text": "세탁물이 많아서 내일 아침에 가져다 드리겠습니다.",
+      "reading": "Setangmuri manaseo naeil achime gajyeoda deurigetseumnida.",
+      "vi": "Vì đồ giặt nhiều nên sáng mai tôi sẽ mang đến."
+     },
+     {
+      "text": "내일 일찍 출발해서 모닝콜을 부탁합니다.",
+      "reading": "Naeil iljjik chulbalhaeseo moningkoreul butakamnida.",
+      "vi": "Vì mai khởi hành sớm nên tôi nhờ báo thức."
+     },
+     {
+      "text": "비가 와서 택시가 조금 늦습니다.",
+      "reading": "Biga waseo taeksiga jogeum neutseumnida.",
+      "vi": "Vì trời mưa nên taxi đến hơi muộn."
+     }
+    ],
+    "note_vi": "Sau -아/어서 không dùng thì quá khứ (비가 왔어서 là sai) và không đi với câu mệnh lệnh hay rủ rê. Người Việt hay nhầm sang -니까 (cấp 3)."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "세탁 서비스를 이용하",
+    "after": "?",
+    "vi": "Quý khách có muốn dùng dịch vụ giặt là không ạ?",
+    "options": [
+     "시겠습니다",
+     "시겠어요",
+     "십시오"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "세탁물이 많",
+    "after": " 내일 가져다 드리겠습니다.",
+    "vi": "Vì đồ giặt nhiều nên ngày mai tôi sẽ mang đến.",
+    "options": [
+     "어서",
+     "고",
+     "아서"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Quý khách có muốn gọi taxi đến sân bay không ạ?",
+    "tokens": [
+     "택시를",
+     "부르시겠어요?",
+     "공항까지"
+    ],
+    "answer": [
+     2,
+     0,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Vì mai khởi hành sớm nên tôi nhờ báo thức.",
+    "tokens": [
+     "내일",
+     "출발해서",
+     "모닝콜을",
+     "일찍",
+     "부탁합니다."
+    ],
+    "answer": [
+     0,
+     3,
+     1,
+     2,
+     4
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Khách gọi dịch vụ giặt là và báo thức",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "여보세요, 칠백일호예요. 세탁 서비스가 있어요?",
+      "reading": "Yeoboseyo, chilbaegilhoyeyo. Setak seobiseuga isseoyo?",
+      "vi": "A lô, phòng 701 đây. Khách sạn có dịch vụ giặt là không?"
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 있습니다. 세탁물을 맡기시겠어요?",
+      "reading": "Ne, itseumnida. Setangmureul matgisigesseoyo?",
+      "vi": "Có ạ. Quý khách có muốn gửi đồ giặt không ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 셔츠 세 장하고 바지 두 벌이에요.",
+      "reading": "Ne, syeocheu se janghago baji du beorieyo.",
+      "vi": "Có, ba cái áo sơ mi và hai cái quần."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "지금 가지러 가겠습니다. 내일 아침에 가져다 드리겠습니다.",
+      "reading": "Jigeum gajireo gagetseumnida. Naeil achime gajyeoda deurigetseumnida.",
+      "vi": "Tôi sẽ đến lấy ngay bây giờ và sáng mai mang đến cho quý khách."
+     },
+     {
+      "speaker": "Khách",
+      "text": "아, 그리고 내일 아침 여섯 시에 모닝콜 해 주세요. 일찍 출발해서요.",
+      "reading": "A, geurigo naeil achim yeoseot sie moningkol hae juseyo. Iljjik chulbalhaeseoyo.",
+      "vi": "À, và sáng mai sáu giờ làm ơn báo thức giúp tôi. Vì tôi khởi hành sớm."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "네, 여섯 시에 깨워 드리겠습니다. 택시도 부르시겠어요?",
+      "reading": "Ne, yeoseot sie kkaewo deurigetseumnida. Taeksido bureusigesseoyo?",
+      "vi": "Vâng, tôi sẽ đánh thức quý khách lúc sáu giờ. Quý khách có muốn gọi taxi không ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "네, 여섯 시 반에 택시를 불러 주세요. 공항에 가요.",
+      "reading": "Ne, yeoseot si bane taeksireul bulleo juseyo. Gonghange gayo.",
+      "vi": "Có, làm ơn gọi taxi lúc sáu giờ rưỡi. Tôi đi sân bay."
+     },
+     {
+      "speaker": "Nhân viên",
+      "text": "알겠습니다. 여섯 시 반에 택시를 불러 드리겠습니다.",
+      "reading": "Algetseumnida. Yeoseot si bane taeksireul bulleo deurigetseumnida.",
+      "vi": "Vâng ạ. Tôi sẽ gọi taxi cho quý khách lúc sáu giờ rưỡi."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách gửi giặt những gì?",
+      "options": [
+       "Hai áo sơ mi và ba quần",
+       "Ba áo sơ mi và hai quần",
+       "Ba quần",
+       "Năm áo sơ mi"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Nhân viên báo thức lúc mấy giờ?",
+      "options": [
+       "Sáu giờ rưỡi",
+       "Bảy giờ",
+       "Sáu giờ sáng",
+       "Năm giờ"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Khách đi taxi đến đâu?",
+      "options": [
+       "Ga tàu",
+       "Trung tâm thương mại",
+       "Bến xe",
+       "Sân bay"
+      ],
+      "answer": 3
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách nói muốn được báo thức. Bạn hỏi giờ:",
+    "options": [
+     "몇 시에 주무시겠어요?",
+     "몇 시에 깨워 드릴까요?",
+     "몇 시에 일어났어요?"
+    ],
+    "answer": 1,
+    "explain_vi": "깨워 드릴까요 là 'tôi đánh thức quý khách lúc mấy giờ'. 주무시다 là đi ngủ nên sai nghĩa, 일어났어요 hỏi việc đã xảy ra và không kính ngữ."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Khách cần taxi và báo thức",
+    "role_vi": "Bạn là lễ tân đang nhận yêu cầu dịch vụ",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "택시를 부르고 싶어요.",
+       "reading": "Taeksireul bureugo sipeoyo.",
+       "vi": "Tôi muốn gọi taxi."
+      },
+      "options": [
+       "네, 어디까지 가시겠어요?",
+       "네, 택시는 어디에 있어요?",
+       "택시는 부를 수 없어요."
+      ],
+      "answer": 0,
+      "why_vi": "Hỏi điểm đến bằng -(으)시겠어요? để gọi taxi cho đúng."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "김포공항까지 가요. 오늘 오후 네 시에요.",
+       "reading": "Gimpogonghangkkaji gayo. Oneul ohu ne sieyo.",
+       "vi": "Tôi đi sân bay Gimpo. Bốn giờ chiều nay."
+      },
+      "options": [
+       "알겠어요. 네 시에 불러요.",
+       "공항은 멀어서 갈 수 없습니다.",
+       "알겠습니다. 네 시에 택시를 불러 드리겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Nhắc lại giờ và hứa gọi taxi bằng -아/어 드리겠습니다."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "모닝콜도 부탁해요.",
+       "reading": "Moningkoldo butakaeyo.",
+       "vi": "Nhờ báo thức giúp tôi nữa."
+      },
+      "options": [
+       "네, 몇 시에 주무세요?",
+       "네, 몇 시에 깨워 드릴까요?",
+       "네, 모닝콜은 없어요."
+      ],
+      "answer": 1,
+      "why_vi": "Hỏi giờ báo thức. 주무세요 hỏi giờ khách đi ngủ nên lạc đề."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "내일 아침 일곱 시요.",
+       "reading": "Naeil achim ilgop siyo.",
+       "vi": "Bảy giờ sáng mai."
+      },
+      "options": [
+       "일곱 시에 모닝콜 하세요.",
+       "일곱 시는 너무 일러요.",
+       "일곱 시에 모닝콜 해 드리겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Xác nhận bằng 해 드리겠습니다. 하세요 là bảo khách tự làm, còn câu cuối là nhận xét không phù hợp."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "택시",
+    "answers": [
+     "택시",
+     "taeksi"
+    ],
+    "display": "택시 (taeksi)",
+    "hint_vi": "taxi"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "몇 시에 깨워 드릴까요?",
+    "reading": "Myeot sie kkaewo deurilkkayo?",
+    "vi": "Tôi đánh thức quý khách lúc mấy giờ ạ?"
+   }
+  ]
+ }
+]

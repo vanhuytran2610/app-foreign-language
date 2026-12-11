@@ -1,0 +1,1937 @@
+[
+  {
+    "title": "Email trang trọng & báo cáo",
+    "objectives_vi": "Soạn email và báo cáo trang trọng gửi đối tác, dùng kính ngữ nâng cao với -고자 và -(으)ㄴ/는 바.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "귀사",
+        "reading": "Gwisa",
+        "meaning_vi": "quý công ty",
+        "pos": "danh từ",
+        "example": {
+          "text": "귀사의 제안서를 잘 받았습니다.",
+          "reading": "Gwisaui jeanseoreul jal badatseumnida.",
+          "vi": "Chúng tôi đã nhận được đề xuất của quý công ty."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "송부하다",
+        "reading": "Songbuhada",
+        "meaning_vi": "gửi (văn bản, trang trọng)",
+        "pos": "động từ",
+        "example": {
+          "text": "관련 서류를 아래와 같이 송부드립니다.",
+          "reading": "Gwallyeon seoryureul araewa gachi songbudeurimnida.",
+          "vi": "Chúng tôi xin gửi hồ sơ liên quan như dưới đây."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "회신",
+        "reading": "Hoesin",
+        "meaning_vi": "hồi âm, phản hồi",
+        "pos": "danh từ",
+        "example": {
+          "text": "가능하시면 금주 내로 회신 부탁드립니다.",
+          "reading": "Ganeunghasimyeon geumju naero hoesin butakdeurimnida.",
+          "vi": "Nếu được, xin hồi âm trong tuần này."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "양해를 구하다",
+        "reading": "Yanghaereul guhada",
+        "meaning_vi": "xin thông cảm",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "일정 변경에 대해 양해를 구합니다.",
+          "reading": "Iljeong byeongyeonge daehae yanghaereul guhamnida.",
+          "vi": "Chúng tôi xin quý vị thông cảm về việc thay đổi lịch."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "검토하다",
+        "reading": "Geomtohada",
+        "meaning_vi": "xem xét, thẩm định",
+        "pos": "động từ",
+        "example": {
+          "text": "제안 내용을 내부적으로 검토한 후 연락드리겠습니다.",
+          "reading": "Jean naeyongeul naebujeogeuro geomtohan hu yeollakdeurigetseumnida.",
+          "vi": "Sau khi xem xét nội bộ đề xuất, chúng tôi sẽ liên hệ lại."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "결재",
+        "reading": "Gyeoljae",
+        "meaning_vi": "phê duyệt (của cấp trên)",
+        "pos": "danh từ",
+        "example": {
+          "text": "부장님의 결재를 받은 후에 발송하겠습니다.",
+          "reading": "Bujangnimui gyeoljaereul badeun hue balsonghagetseumnida.",
+          "vi": "Sau khi được trưởng phòng phê duyệt, tôi sẽ gửi đi."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "귀사",
+        "reading": "Gwisa",
+        "vi": "quý công ty (ㅟ trong 귀: môi chu tròn rồi kéo ra nhanh (wi); 귀사 đọc 'gwi-sa')"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "귀사",
+            "right": "quý công ty"
+          },
+          {
+            "left": "송부하다",
+            "right": "gửi (văn bản, trang trọng)"
+          },
+          {
+            "left": "회신",
+            "right": "hồi âm, phản hồi"
+          },
+          {
+            "left": "양해를 구하다",
+            "right": "xin thông cảm"
+          },
+          {
+            "left": "검토하다",
+            "right": "xem xét, thẩm định"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "양해를 구하다",
+        "options": [
+          "quý công ty",
+          "gửi (văn bản, trang trọng)",
+          "hồi âm, phản hồi",
+          "xin thông cảm"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "서",
+        "options": [
+          "소",
+          "서",
+          "수"
+        ],
+        "answer": 1,
+        "hint_vi": "2 âm tiết: quý công ty."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-고자",
+        "reading": "-goja",
+        "usage_vi": "Diễn đạt mục đích hoặc ý định ('nhằm, để') trong văn viết trang trọng. Thường đi với -(으)ㅂ니다: ~고자 합니다.",
+        "examples": [
+          {
+            "text": "문의드리고자 연락드렸습니다.",
+            "reading": "Munuideurigoja yeollakdeuryeotseumnida.",
+            "vi": "Tôi liên hệ nhằm hỏi về một việc."
+          },
+          {
+            "text": "일정을 안내해 드리고자 메일을 보냅니다.",
+            "reading": "Iljeongeul annaehae deurigoja meireul bonaemnida.",
+            "vi": "Tôi gửi email này để thông báo lịch trình."
+          },
+          {
+            "text": "서비스 품질을 높이고자 설문을 실시합니다.",
+            "reading": "Seobiseu pumjireul nopigoja seolmuneul silsihamnida.",
+            "vi": "Chúng tôi thực hiện khảo sát nhằm nâng cao chất lượng dịch vụ."
+          }
+        ],
+        "note_vi": "Chủ ngữ hai vế phải giống nhau. Tự nhiên hơn -(으)려고 trong email, báo cáo, bài phát biểu. Không dùng với vế sau là lời rủ hoặc mệnh lệnh."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㄴ/는 바",
+        "reading": "-(eu)n/neun ba",
+        "usage_vi": "Văn viết, nghĩa 'điều/việc mà ...'. Hay gặp: '말씀드린 바와 같이' (như đã trình bày), '검토한 바' (sau khi xem xét thì ...).",
+        "examples": [
+          {
+            "text": "지난번에 말씀드린 바와 같이 일정이 변경되었습니다.",
+            "reading": "Jinanbeone malsseumdeurin bawa gachi iljeongi byeongyeongdoeeotseumnida.",
+            "vi": "Như đã trình bày lần trước, lịch trình đã thay đổi."
+          },
+          {
+            "text": "검토한 바 다음과 같은 문제가 확인되었습니다.",
+            "reading": "Geomtohan ba daeumgwa gateun munjega hwagindoeeotseumnida.",
+            "vi": "Sau khi xem xét, chúng tôi xác nhận có các vấn đề sau."
+          },
+          {
+            "text": "이에 대해 아래와 같이 회신드리는 바입니다.",
+            "reading": "Ie daehae araewa gachi hoesindeurineun baimnida.",
+            "vi": "Về việc này, chúng tôi xin hồi âm như dưới đây."
+          }
+        ],
+        "note_vi": "Chỉ dùng trong văn bản trang trọng hoặc phát biểu chính thức. Trong hội thoại thông thường nghe sẽ cứng và xa cách."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "vi": "Tôi gửi email này nhằm thông báo lịch sản phẩm.",
+        "options": [
+          "고자",
+          "려면",
+          "는데"
+        ],
+        "answer": 0,
+        "before": "제품 일정을 안내해 드리",
+        "after": " 메일을 보냅니다."
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "vi": "Như đã trình bày lần trước, lịch trình đã thay đổi.",
+        "options": [
+          "바와 같이",
+          "대신에",
+          "덕분에"
+        ],
+        "answer": 0,
+        "before": "지난번에 말씀드린",
+        "after": " 일정이 변경되었습니다."
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi xin thông báo lịch sản phẩm.",
+        "tokens": [
+          "일정을",
+          "안내해",
+          "제품",
+          "합니다.",
+          "드리고자"
+        ],
+        "answer": [
+          2,
+          0,
+          1,
+          4,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Như đã trình bày lần trước, lịch trình đã thay đổi.",
+        "tokens": [
+          "지난번에",
+          "말씀드린",
+          "변경되었습니다.",
+          "바와",
+          "일정이",
+          "같이"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          5,
+          4,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Kiểm tra email gửi đối tác",
+        "lines": [
+          {
+            "speaker": "Ji-eun",
+            "text": "과장님, 귀사 담당자께 보낼 회신 메일 초안을 작성했습니다. 확인 부탁드립니다.",
+            "reading": "Gwajangnim, gwisa damdangjakke bonael hoesin meil choaneul jakseonghaetseumnida. Hwagin butakdeurimnida.",
+            "vi": "Thưa trưởng phòng, em đã soạn bản nháp email phản hồi gửi người phụ trách bên đối tác. Nhờ anh xem giúp ạ."
+          },
+          {
+            "speaker": "Park",
+            "text": "네, 읽어 볼게요. 첫 문장이 '안녕하세요'로 시작하네요. 거래처에는 좀 더 격식 있게 쓰는 게 좋아요.",
+            "reading": "Ne, ilgeo bolgeyo. Cheot munjangi 'annyeonghaseyo'ro sijakaneyo. Georaecheoeneun jom deo gyeoksik itge sseuneun ge joayo.",
+            "vi": "Ừ, để tôi đọc. Câu đầu mở bằng 'Xin chào'. Với đối tác nên viết trang trọng hơn."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "그렇군요. 그럼 '안녕하십니까? 한빛무역 영업팀 이지은입니다'로 시작할까요?",
+            "reading": "Geureokunyo. Geureom 'annyeonghasimnikka? Hanbinmuyeok yeongeoptim ijieunimnida'ro sijakalkkayo?",
+            "vi": "Vậy ạ. Thế em mở đầu bằng 'Xin kính chào. Tôi là Lee Ji-eun ở đội kinh doanh Hanbit' nhé?"
+          },
+          {
+            "speaker": "Park",
+            "text": "좋아요. 그리고 '그쪽 회사'는 너무 가벼워요. '귀사'라고 쓰세요.",
+            "reading": "Joayo. Geurigo 'geujjok hoesa'neun neomu gabyeowoyo. 'gwisa'rago sseuseyo.",
+            "vi": "Tốt. Còn 'công ty bên đó' thì quá nhẹ. Hãy viết 'quý công ty'."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "네. 일정 변경에 대해서는 어떻게 쓰면 좋을까요?",
+            "reading": "Ne. Iljeong byeongyeonge daehaeseoneun eotteoke sseumyeon joeulkkayo?",
+            "vi": "Vâng. Còn về việc thay đổi lịch thì viết thế nào ạ?"
+          },
+          {
+            "speaker": "Park",
+            "text": "'불가피한 사정으로 일정이 변경되어 양해를 구합니다'라고 쓰면 돼요.",
+            "reading": "'bulgapihan sajeongeuro iljeongi byeongyeongdoeeo yanghaereul guhamnida'rago sseumyeon dwaeyo.",
+            "vi": "Viết 'Do hoàn cảnh bất khả kháng nên lịch thay đổi, mong quý công ty thông cảm'."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "마지막에는 '회신 부탁드립니다' 대신 '회신해 주시면 감사하겠습니다'라고 할까요?",
+            "reading": "Majimageneun 'hoesin butakdeurimnida' daesin 'hoesinhae jusimyeon gamsahagetseumnida'rago halkkayo?",
+            "vi": "Phần cuối em viết 'Nếu quý công ty hồi âm thì chúng tôi rất biết ơn' thay vì 'Xin hồi âm' nhé?"
+          },
+          {
+            "speaker": "Park",
+            "text": "더 공손해서 좋네요. 서명에는 부서와 직급, 연락처도 꼭 넣으세요.",
+            "reading": "Deo gongsonhaeseo jonneyo. Seomyeongeneun buseowa jikgeup, yeollakcheodo kkok neoeuseyo.",
+            "vi": "Lịch sự hơn nên tốt. Phần chữ ký nhớ ghi phòng ban, chức vụ và thông tin liên lạc."
+          },
+          {
+            "speaker": "Ji-eun",
+            "text": "알겠습니다. 수정해서 다시 올리겠습니다. 결재는 언제까지 받아야 할까요?",
+            "reading": "Algetseumnida. Sujeonghaeseo dasi olligetseumnida. Gyeoljaeneun eonjekkaji badaya halkkayo?",
+            "vi": "Em hiểu rồi. Em sẽ sửa rồi trình lại. Em cần được phê duyệt trước khi nào ạ?"
+          },
+          {
+            "speaker": "Park",
+            "text": "오늘 오후 4 시까지 올려 주세요. 제가 바로 결재할게요.",
+            "reading": "Oneul ohu ne sikkaji ollyeo juseyo. Jega baro gyeoljaehalgeyo.",
+            "vi": "Trình lên trước 4 giờ chiều nay. Tôi sẽ phê duyệt ngay."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Park bảo Ji-eun sửa câu mở đầu vì sao?",
+            "options": [
+              "Vì quá dài",
+              "Vì cần trang trọng hơn với đối tác",
+              "Vì sai chính tả"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "'그쪽 회사' nên được thay bằng từ nào?",
+            "options": [
+              "당신 회사",
+              "귀사",
+              "우리 회사",
+              "저쪽 회사"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Câu kết nên dùng cách nói nào?",
+            "options": [
+              "회신 부탁드립니다",
+              "답장해요",
+              "회신해 주시면 감사하겠습니다"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Hạn chót trình duyệt là khi nào?",
+            "options": [
+              "Sáng nay",
+              "Chiều nay lúc 4 giờ",
+              "Ngày mai"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn mở đầu email gửi giám đốc đối tác. Câu phù hợp nhất là:",
+        "options": [
+          "안녕하세요, 저는 지은이에요.",
+          "안녕하십니까? 한빛무역 영업팀 이지은 대리입니다.",
+          "여러분, 안녕하세요!",
+          "메일 받았어요."
+        ],
+        "answer": 1,
+        "explain_vi": "Email với đối tác bắt đầu bằng '안녕하십니까?' kèm công ty, bộ phận, chức vụ và tên. Các câu khác quá thân mật."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Cuối email, bạn muốn nhờ đối tác trả lời. Câu trang trọng nhất là:",
+        "options": [
+          "빨리 답장하세요.",
+          "답장 꼭 주세요.",
+          "검토 후 회신해 주시면 감사하겠습니다.",
+          "답장은 필요 없어요."
+        ],
+        "answer": 2,
+        "explain_vi": "Dùng '-아/어 주시면 감사하겠습니다' kèm 검토 후 và 회신, vừa lịch sự vừa chuyên nghiệp."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trao đổi cách viết email",
+        "role_vi": "Bạn là Ji-eun, đang xin ý kiến trưởng phòng Park",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Park",
+              "text": "이 메일은 거래처 임원에게 보내는 거예요. 첫인사는 어떻게 할래요?",
+              "reading": "I meireun georaecheo imwonege bonaeneun geoyeyo. Cheosinsaneun eotteoke hallaeyo?",
+              "vi": "Email này gửi cho lãnh đạo bên đối tác. Em mở đầu thế nào?"
+            },
+            "options": [
+              "안녕! 이지은이야.",
+              "안녕하십니까? 한빛무역 영업팀 이지은입니다.",
+              "여보세요, 이지은입니다."
+            ],
+            "answer": 1,
+            "why_vi": "Lời chào trang trọng với giới thiệu đầy đủ. Hai câu còn lại thuộc văn nói thân mật hoặc điện thoại."
+          },
+          {
+            "partner": {
+              "speaker": "Park",
+              "text": "일정 변경 사실은 어떻게 알릴래요?",
+              "reading": "Iljeong byeongyeong sasireun eotteoke allillaeyo?",
+              "vi": "Còn việc thay đổi lịch thì thông báo thế nào?"
+            },
+            "options": [
+              "일정이 바뀌었어요. 알아서 하세요.",
+              "일정을 바꿨어요. 미안해요.",
+              "불가피한 사정으로 일정이 변경되어 양해를 구합니다."
+            ],
+            "answer": 2,
+            "why_vi": "Nêu lý do và xin thông cảm bằng văn phong trang trọng. Hai câu còn lại cộc hoặc quá đời thường."
+          },
+          {
+            "partner": {
+              "speaker": "Park",
+              "text": "답장을 부탁하는 문장은요?",
+              "reading": "Dapjangeul butakaneun munjangeunyo?",
+              "vi": "Câu nhờ phản hồi thì sao?"
+            },
+            "options": [
+              "빨리 답장하세요.",
+              "검토 후 회신해 주시면 감사하겠습니다.",
+              "답장 기다릴게요, 꼭요."
+            ],
+            "answer": 1,
+            "why_vi": "Câu nhờ chuẩn mực, lịch sự. Các câu khác thiếu trang trọng."
+          },
+          {
+            "partner": {
+              "speaker": "Park",
+              "text": "좋아요. 그럼 첨부 파일 이름도 확인하세요.",
+              "reading": "Joayo. Geureom cheombu pail ireumdo hwaginhaseyo.",
+              "vi": "Tốt. Vậy hãy kiểm tra cả tên tệp đính kèm."
+            },
+            "options": [
+              "파일 이름은 상관없어요.",
+              "네, 파일명과 내용을 다시 점검한 후 송부하겠습니다.",
+              "아니요, 보내기만 하면 돼요."
+            ],
+            "answer": 1,
+            "why_vi": "Cam kết kiểm tra lại rồi mới gửi, thể hiện sự cẩn trọng. Hai câu còn lại cẩu thả."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "귀사",
+        "answers": [
+          "귀사",
+          "gwisa"
+        ],
+        "display": "귀사 (Gwisa)",
+        "hint_vi": "2 âm tiết: quý công ty."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "지난번에 말씀드린 바와 같이 일정이 변경되었습니다.",
+        "reading": "Jinanbeone malsseumdeurin bawa gachi iljeongi byeongyeongdoeeotseumnida.",
+        "vi": "Như đã trình bày lần trước, lịch trình đã thay đổi."
+      }
+    ]
+  },
+  {
+    "title": "Phỏng vấn tuyển dụng",
+    "objectives_vi": "Tự giới thiệu, trả lời câu hỏi về động cơ, điểm mạnh, điểm yếu và hoài bão trong phỏng vấn bằng -도록 và -(으)ㅁ으로써.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "지원 동기",
+        "reading": "Jiwon donggi",
+        "meaning_vi": "động cơ ứng tuyển",
+        "pos": "danh từ",
+        "example": {
+          "text": "먼저 지원 동기를 말씀해 주시겠습니까?",
+          "reading": "Meonjeo jiwon donggireul malsseumhae jusigetseumnikka?",
+          "vi": "Trước hết, anh/chị cho biết động cơ ứng tuyển được không?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "경력",
+        "reading": "Gyeongnyeok",
+        "meaning_vi": "kinh nghiệm làm việc",
+        "pos": "danh từ",
+        "example": {
+          "text": "저는 마케팅 분야에서 3 년의 경력이 있습니다.",
+          "reading": "Jeoneun maketing bunyaeseo sam nyeonui gyeongnyeogi itseumnida.",
+          "vi": "Tôi có ba năm kinh nghiệm trong lĩnh vực marketing."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "강점",
+        "reading": "Gangjeom",
+        "meaning_vi": "điểm mạnh",
+        "pos": "danh từ",
+        "example": {
+          "text": "제 강점은 문제 해결 능력입니다.",
+          "reading": "Je gangjeomeun munje haegyeol neungnyeogimnida.",
+          "vi": "Điểm mạnh của tôi là khả năng giải quyết vấn đề."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "역량",
+        "reading": "Yeongnyang",
+        "meaning_vi": "năng lực",
+        "pos": "danh từ",
+        "example": {
+          "text": "다양한 프로젝트를 통해 역량을 키웠습니다.",
+          "reading": "Dayanghan peurojekteureul tonghae yeongnyangeul kiwotseumnida.",
+          "vi": "Tôi đã nâng cao năng lực qua nhiều dự án."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "기여하다",
+        "reading": "Giyeohada",
+        "meaning_vi": "đóng góp",
+        "pos": "động từ",
+        "example": {
+          "text": "회사 발전에 기여하고 싶습니다.",
+          "reading": "Hoesa baljeone giyeohago sipseumnida.",
+          "vi": "Tôi muốn đóng góp cho sự phát triển của công ty."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "포부",
+        "reading": "Pobu",
+        "meaning_vi": "hoài bão",
+        "pos": "danh từ",
+        "example": {
+          "text": "입사 후 포부를 말씀해 주십시오.",
+          "reading": "Ipsa hu pobureul malsseumhae jusipsio.",
+          "vi": "Xin hãy cho biết hoài bão của anh/chị sau khi vào công ty."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "경력",
+        "reading": "Gyeongnyeok",
+        "vi": "kinh nghiệm làm việc (ㄹ đầu của 력 đổi thành 'n' sau ㅇ: gyeong-nyeok)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "지원 동기",
+            "right": "động cơ ứng tuyển"
+          },
+          {
+            "left": "경력",
+            "right": "kinh nghiệm làm việc"
+          },
+          {
+            "left": "강점",
+            "right": "điểm mạnh"
+          },
+          {
+            "left": "역량",
+            "right": "năng lực"
+          },
+          {
+            "left": "기여하다",
+            "right": "đóng góp"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "강점",
+        "options": [
+          "động cơ ứng tuyển",
+          "điểm mạnh",
+          "kinh nghiệm làm việc",
+          "năng lực"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "새",
+        "options": [
+          "세",
+          "새",
+          "사"
+        ],
+        "answer": 1,
+        "hint_vi": "2 âm tiết: kinh nghiệm làm việc."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-도록",
+        "reading": "-dorok",
+        "usage_vi": "'Để, sao cho' hoặc 'đến mức'. Diễn tả mục đích hay kết quả mong muốn. Thường đi với 노력하다, 하다, 최선을 다하다.",
+        "examples": [
+          {
+            "text": "고객이 불편하지 않도록 정성껏 응대하겠습니다.",
+            "reading": "Gogaegi bulpyeonhaji antorok jeongseongkkeot eungdaehagetseumnida.",
+            "vi": "Tôi sẽ tiếp đón tận tình để khách không bị bất tiện."
+          },
+          {
+            "text": "회사에 기여할 수 있도록 최선을 다하겠습니다.",
+            "reading": "Hoesae giyeohal su itdorok choeseoneul dahagetseumnida.",
+            "vi": "Tôi sẽ cố gắng hết sức để có thể đóng góp cho công ty."
+          },
+          {
+            "text": "실수가 없도록 꼼꼼히 확인합니다.",
+            "reading": "Silsuga eopdorok kkomkkomhi hwaginhamnida.",
+            "vi": "Tôi kiểm tra kỹ để không có sai sót."
+          }
+        ],
+        "note_vi": "Chủ ngữ hai vế có thể khác nhau. Trong phỏng vấn, '-도록 노력하겠습니다' thể hiện thái độ nghiêm túc."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㅁ으로써",
+        "reading": "-(eu)meuroseo",
+        "usage_vi": "'Bằng việc, bằng cách ...' Nêu phương tiện hoặc phương pháp để đạt kết quả. Văn viết, trang trọng.",
+        "examples": [
+          {
+            "text": "다양한 프로젝트를 경험함으로써 역량을 키웠습니다.",
+            "reading": "Dayanghan peurojekteureul gyeongheomhameurosseo yeongnyangeul kiwotseumnida.",
+            "vi": "Tôi đã nâng cao năng lực nhờ trải qua nhiều dự án."
+          },
+          {
+            "text": "고객의 의견을 반영함으로써 만족도를 높였습니다.",
+            "reading": "Gogaegui uigyeoneul banyeonghameurosseo manjokdoreul nopyeotseumnida.",
+            "vi": "Chúng tôi đã tăng mức hài lòng bằng cách phản ánh ý kiến của khách hàng."
+          },
+          {
+            "text": "꾸준히 노력함으로써 목표를 달성했습니다.",
+            "reading": "Kkujunhi noryeokameurosseo mokpyoreul dalseonghaetseumnida.",
+            "vi": "Tôi đã đạt mục tiêu nhờ nỗ lực bền bỉ."
+          }
+        ],
+        "note_vi": "Danh từ hóa động từ bằng -(으)ㅁ rồi thêm 으로써. Đừng nhầm với -(으)므로 (vì...). Khi mô tả thành tích, cấu trúc này nghe rất chuyên nghiệp."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "vi": "Tôi sẽ tiếp đón tận tình để khách không bất tiện.",
+        "options": [
+          "도록",
+          "으려고",
+          "는데"
+        ],
+        "answer": 0,
+        "before": "고객이 불편하지 않",
+        "after": " 정성껏 응대하겠습니다."
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "vi": "Tôi đã đạt mục tiêu bằng nỗ lực bền bỉ.",
+        "options": [
+          "으로써",
+          "으면서",
+          "대신에"
+        ],
+        "answer": 0,
+        "before": "꾸준히 노력함",
+        "after": " 목표를 달성했습니다."
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi sẽ cố gắng hết sức để có thể đóng góp cho công ty.",
+        "tokens": [
+          "기여할",
+          "있도록",
+          "다하겠습니다.",
+          "수",
+          "회사에",
+          "최선을"
+        ],
+        "answer": [
+          4,
+          0,
+          3,
+          1,
+          5,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Chúng tôi đã tăng mức hài lòng bằng cách phản ánh ý kiến khách hàng.",
+        "tokens": [
+          "반영함으로써",
+          "고객의",
+          "만족도를",
+          "높였습니다.",
+          "의견을"
+        ],
+        "answer": [
+          1,
+          4,
+          0,
+          2,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Buổi phỏng vấn ở vị trí kinh doanh",
+        "lines": [
+          {
+            "speaker": "Phỏng vấn",
+            "text": "자기소개를 간단히 부탁드립니다.",
+            "reading": "Jagisogaereul gandanhi butakdeurimnida.",
+            "vi": "Xin vui lòng giới thiệu ngắn gọn về bản thân."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "안녕하십니까? 저는 영업 분야에서 5 년간 일해 온 김민수입니다.",
+            "reading": "Annyeonghasimnikka? Jeoneun yeongeop bunyaeseo o nyeongan ilhae on gimminsuimnida.",
+            "vi": "Xin kính chào. Tôi là Kim Minsu, đã làm việc năm năm trong lĩnh vực kinh doanh."
+          },
+          {
+            "speaker": "Phỏng vấn",
+            "text": "우리 회사에 지원하신 동기는 무엇입니까?",
+            "reading": "Uri hoesae jiwonhasin donggineun mueosimnikka?",
+            "vi": "Động cơ ứng tuyển vào công ty chúng tôi của anh là gì?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "귀사가 해외 시장 확대에 힘쓰고 있다는 점에 매력을 느꼈습니다. 제 경력으로 기여할 수 있다고 생각합니다.",
+            "reading": "Gwisaga haeoe sijang hwakdaee himsseugo itdaneun jeome maeryeogeul neukkyeotseumnida. Je gyeongnyeogeuro giyeohal su itdago saenggakamnida.",
+            "vi": "Tôi bị thu hút bởi việc quý công ty đang nỗ lực mở rộng thị trường nước ngoài. Tôi nghĩ mình có thể đóng góp bằng kinh nghiệm của mình."
+          },
+          {
+            "speaker": "Phỏng vấn",
+            "text": "본인의 가장 큰 강점은 무엇이라고 생각하십니까?",
+            "reading": "Boninui gajang keun gangjeomeun mueosirago saenggakasimnikka?",
+            "vi": "Theo anh, điểm mạnh lớn nhất của bản thân là gì?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "고객의 요구를 빠르게 파악하는 능력입니다. 이 능력으로 지난해 신규 고객을 30 퍼센트 늘렸습니다.",
+            "reading": "Gogaegui yogureul ppareuge paakaneun neungnyeogimnida. I neungnyeogeuro jinanhae singyu gogaegeul samsip peosenteu neullyeotseumnida.",
+            "vi": "Là khả năng nắm bắt nhanh nhu cầu của khách hàng. Nhờ đó năm ngoái tôi đã tăng khách hàng mới thêm 30%."
+          },
+          {
+            "speaker": "Phỏng vấn",
+            "text": "반대로 보완해야 할 점은 무엇입니까?",
+            "reading": "Bandaero bowanhaeya hal jeomeun mueosimnikka?",
+            "vi": "Ngược lại, điểm cần cải thiện là gì?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "업무를 혼자 끝내려는 경향이 있습니다. 그래서 요즘은 팀원들과 진행 상황을 자주 공유하도록 노력하고 있습니다.",
+            "reading": "Eommureul honja kkeunnaeryeoneun gyeonghyangi itseumnida. Geuraeseo yojeumeun timwondeulgwa jinhaeng sanghwangeul jaju gongyuhadorok noryeokago itseumnida.",
+            "vi": "Tôi có xu hướng tự làm xong việc một mình. Vì vậy gần đây tôi cố gắng thường xuyên chia sẻ tiến độ với đồng đội."
+          },
+          {
+            "speaker": "Phỏng vấn",
+            "text": "입사 후 포부를 말씀해 주십시오.",
+            "reading": "Ipsa hu pobureul malsseumhae jusipsio.",
+            "vi": "Xin hãy cho biết hoài bão của anh sau khi vào công ty."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "먼저 업무를 빠르게 익혀 팀에 도움이 되고, 장기적으로는 해외 영업팀을 이끌 수 있도록 성장하고 싶습니다.",
+            "reading": "Meonjeo eommureul ppareuge ikyeo time doumi doego, janggijeogeuroneun haeoe yeongeoptimeul ikkeul su itdorok seongjanghago sipseumnida.",
+            "vi": "Trước hết tôi muốn nhanh chóng làm quen công việc để giúp ích cho nhóm, về lâu dài muốn phát triển để có thể dẫn dắt đội kinh doanh nước ngoài."
+          },
+          {
+            "speaker": "Phỏng vấn",
+            "text": "마지막으로 하고 싶은 말씀이 있으십니까?",
+            "reading": "Majimageuro hago sipeun malsseumi isseusimnikka?",
+            "vi": "Cuối cùng, anh có điều gì muốn nói thêm không?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "이런 기회를 주셔서 감사합니다. 합격하게 된다면 최선을 다하겠습니다.",
+            "reading": "Ireon gihoereul jusyeoseo gamsahamnida. Hapgyeokage doendamyeon choeseoneul dahagetseumnida.",
+            "vi": "Cảm ơn quý vị đã cho tôi cơ hội này. Nếu trúng tuyển, tôi sẽ cố gắng hết sức."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Min-su có bao nhiêu năm kinh nghiệm?",
+            "options": [
+              "3 năm",
+              "5 năm",
+              "7 năm"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Điểm mạnh của Min-su là gì?",
+            "options": [
+              "Ngoại ngữ giỏi",
+              "Nắm bắt nhanh nhu cầu khách hàng",
+              "Làm việc nhóm tốt",
+              "Kỹ năng thuyết trình"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Điểm cần cải thiện mà Min-su nêu ra?",
+            "options": [
+              "Hay đi muộn",
+              "Có xu hướng tự làm một mình",
+              "Không giỏi số liệu"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Min-su muốn phát triển lâu dài theo hướng nào?",
+            "options": [
+              "Làm quản lý nhân sự",
+              "Dẫn dắt đội kinh doanh nước ngoài",
+              "Chuyển sang bộ phận IT"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Người phỏng vấn hỏi về điểm yếu của bạn. Câu trả lời phù hợp là:",
+        "options": [
+          "저는 단점이 없습니다.",
+          "업무를 혼자 끝내려는 경향이 있지만, 팀과 자주 공유하도록 노력하고 있습니다.",
+          "단점은 말씀드리기 어렵습니다.",
+          "잘 모르겠습니다."
+        ],
+        "answer": 1,
+        "explain_vi": "Thừa nhận một điểm yếu thật kèm hành động cải thiện, đó là cách trả lời được đánh giá cao. Nói 'không có' nghe thiếu trung thực."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn được yêu cầu tự giới thiệu. Câu mở đầu phù hợp là:",
+        "options": [
+          "안녕! 나는 민수야.",
+          "저 민수예요. 잘 부탁해요.",
+          "안녕하십니까? 영업 분야에서 5 년간 일해 온 김민수입니다.",
+          "면접 보러 왔어요."
+        ],
+        "answer": 2,
+        "explain_vi": "Chào trang trọng, nêu lĩnh vực và số năm kinh nghiệm ngay từ câu đầu để gây ấn tượng."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trả lời câu hỏi phỏng vấn",
+        "role_vi": "Bạn là ứng viên Min-su",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Phỏng vấn",
+              "text": "지원 동기를 말씀해 주십시오.",
+              "reading": "Jiwon donggireul malsseumhae jusipsio.",
+              "vi": "Xin hãy nói về động cơ ứng tuyển."
+            },
+            "options": [
+              "월급이 많아서 지원했습니다.",
+              "귀사의 해외 시장 확대 전략에 공감해서 지원했습니다.",
+              "친구가 추천해서 왔어요."
+            ],
+            "answer": 1,
+            "why_vi": "Nêu lý do gắn với định hướng công ty. Hai câu còn lại cho thấy thiếu sự chuẩn bị."
+          },
+          {
+            "partner": {
+              "speaker": "Phỏng vấn",
+              "text": "경력 중 가장 자랑스러운 성과는 무엇입니까?",
+              "reading": "Gyeongnyeok jung gajang jarangseureoun seonggwaneun mueosimnikka?",
+              "vi": "Trong sự nghiệp, thành tích đáng tự hào nhất là gì?"
+            },
+            "options": [
+              "특별한 성과는 없습니다.",
+              "고객의 의견을 반영함으로써 재계약률을 높인 것입니다.",
+              "그건 비밀이에요."
+            ],
+            "answer": 1,
+            "why_vi": "Nêu thành tích cụ thể bằng -(으)ㅁ으로써. Hai câu còn lại thiếu nội dung."
+          },
+          {
+            "partner": {
+              "speaker": "Phỏng vấn",
+              "text": "근무 조건에서 바라시는 점이 있습니까?",
+              "reading": "Geunmu jogeoneseo barasineun jeomi itseumnikka?",
+              "vi": "Anh có mong muốn gì về điều kiện làm việc không?"
+            },
+            "options": [
+              "연봉은 최대한 많이 주세요.",
+              "회사 규정에 따르겠습니다. 다만 성장할 수 있는 교육 기회가 있으면 좋겠습니다.",
+              "저는 아무 조건도 필요 없어요."
+            ],
+            "answer": 1,
+            "why_vi": "Linh hoạt, tập trung vào cơ hội phát triển. Câu 1 đòi hỏi quá đà, câu 3 thiếu thực tế."
+          },
+          {
+            "partner": {
+              "speaker": "Phỏng vấn",
+              "text": "오늘 면접은 여기까지입니다. 수고하셨습니다.",
+              "reading": "Oneul myeonjeobeun yeogikkajiimnida. Sugohasyeotseumnida.",
+              "vi": "Buổi phỏng vấn hôm nay kết thúc ở đây. Cảm ơn anh."
+            },
+            "options": [
+              "네, 감사합니다. 좋은 결과 기다리겠습니다.",
+              "그럼 언제 연락 주실 거예요? 빨리요.",
+              "네, 수고하세요."
+            ],
+            "answer": 0,
+            "why_vi": "Cảm ơn và để lại ấn tượng lịch sự. '수고하세요' không phù hợp khi nói với người phỏng vấn."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "경력",
+        "answers": [
+          "경력",
+          "gyeongnyeok"
+        ],
+        "display": "경력 (Gyeongnyeok)",
+        "hint_vi": "2 âm tiết: kinh nghiệm làm việc."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "회사 발전에 기여할 수 있도록 최선을 다하겠습니다.",
+        "reading": "Hoesa baljeone giyeohal su itdorok choeseoneul dahagetseumnida.",
+        "vi": "Tôi sẽ cố gắng hết sức để có thể đóng góp cho sự phát triển của công ty."
+      }
+    ]
+  },
+  {
+    "title": "Đánh giá hiệu suất & đặt mục tiêu",
+    "objectives_vi": "Trao đổi kết quả công việc, nhận đánh giá và đặt mục tiêu cụ thể bằng -기 마련이다 và -(으)ㄹ수록.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "성과",
+        "reading": "Seonggwa",
+        "meaning_vi": "thành quả, kết quả công việc",
+        "pos": "danh từ",
+        "example": {
+          "text": "올해 팀의 성과가 눈에 띄게 좋아졌습니다.",
+          "reading": "Olhae timui seonggwaga nune ttuige joajyeotseumnida.",
+          "vi": "Năm nay thành quả của nhóm cải thiện rõ rệt."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "목표 설정",
+        "reading": "Mokpyo seoljeong",
+        "meaning_vi": "đặt mục tiêu",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "분기별 목표 설정은 이번 주까지 마무리해 주세요.",
+          "reading": "Bungibyeol mokpyo seoljeongeun ibeon jukkaji mamurihae juseyo.",
+          "vi": "Hãy hoàn tất việc đặt mục tiêu theo quý trong tuần này."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "달성하다",
+        "reading": "Dalseonghada",
+        "meaning_vi": "đạt được",
+        "pos": "động từ",
+        "example": {
+          "text": "상반기 매출 목표를 초과 달성했습니다.",
+          "reading": "Sangbangi maechul mokpyoreul chogwa dalseonghaetseumnida.",
+          "vi": "Chúng tôi đã vượt mục tiêu doanh thu nửa đầu năm."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "면담",
+        "reading": "Myeondam",
+        "meaning_vi": "buổi trao đổi riêng",
+        "pos": "danh từ",
+        "example": {
+          "text": "연말에 팀장님과 성과 면담이 있습니다.",
+          "reading": "Yeonmare timjangnimgwa seonggwa myeondami itseumnida.",
+          "vi": "Cuối năm có buổi trao đổi về kết quả với trưởng nhóm."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "인사 고과",
+        "reading": "Insa gogwa",
+        "meaning_vi": "đánh giá thành tích nhân sự",
+        "pos": "danh từ",
+        "example": {
+          "text": "이번 프로젝트는 인사 고과에 반영됩니다.",
+          "reading": "Ibeon peurojekteuneun insa gogwae banyeongdoemnida.",
+          "vi": "Dự án lần này sẽ được phản ánh vào đánh giá thành tích."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "성장",
+        "reading": "Seongjang",
+        "meaning_vi": "sự phát triển, trưởng thành",
+        "pos": "danh từ",
+        "example": {
+          "text": "팀원의 성장을 돕는 것도 팀장의 역할입니다.",
+          "reading": "Timwonui seongjangeul domneun geotdo timjangui yeokarimnida.",
+          "vi": "Giúp thành viên trưởng thành cũng là vai trò của trưởng nhóm."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "달성하다",
+        "reading": "Dalseonghada",
+        "vi": "đạt được (ㄹ cuối của 달 và ㅅ sau 성 trong 달성: dal-seong; ㅅ nhẹ, không thành 'ss')"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "성과",
+            "right": "thành quả, kết quả công việc"
+          },
+          {
+            "left": "목표 설정",
+            "right": "đặt mục tiêu"
+          },
+          {
+            "left": "달성하다",
+            "right": "đạt được"
+          },
+          {
+            "left": "면담",
+            "right": "buổi trao đổi riêng"
+          },
+          {
+            "left": "인사 고과",
+            "right": "đánh giá thành tích nhân sự"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "성과",
+        "options": [
+          "đặt mục tiêu",
+          "đạt được",
+          "buổi trao đổi riêng",
+          "thành quả, kết quả công việc"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "죽",
+        "options": [
+          "쭉",
+          "축",
+          "죽"
+        ],
+        "answer": 2,
+        "hint_vi": "4 âm tiết: đạt được."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V/A-기 마련이다",
+        "reading": "-gi maryeonida",
+        "usage_vi": "Diễn tả điều tất nhiên, quy luật tự nhiên: 'thường sẽ, tất sẽ'. Thường dùng khi an ủi hoặc nêu nhận định chung.",
+        "examples": [
+          {
+            "text": "사람은 누구나 실수하기 마련입니다.",
+            "reading": "Sarameun nuguna silsuhagi maryeonimnida.",
+            "vi": "Ai cũng có lúc mắc sai lầm."
+          },
+          {
+            "text": "기대가 크면 실망도 크기 마련이에요.",
+            "reading": "Gidaega keumyeon silmangdo keugi maryeonieyo.",
+            "vi": "Kỳ vọng càng lớn thì thất vọng cũng lớn."
+          },
+          {
+            "text": "성과가 좋으면 인정받기 마련입니다.",
+            "reading": "Seonggwaga joeumyeon injeongbatgi maryeonimnida.",
+            "vi": "Có thành tích tốt thì tất sẽ được ghi nhận."
+          }
+        ],
+        "note_vi": "Dùng cho quy luật chung, không dùng cho sự việc đã xảy ra một lần. Vế đi trước thường có -(으)면 hoặc -(으)ㄹ수록."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V/A-(으)ㄹ수록",
+        "reading": "-(eu)lsurok",
+        "usage_vi": "'Càng ... càng ...' Mức độ ở vế sau tăng theo vế trước. Có patchim dùng -을수록; ㄹ patchim chỉ thêm -수록.",
+        "examples": [
+          {
+            "text": "경력이 쌓일수록 책임도 커집니다.",
+            "reading": "Gyeongnyeogi ssailsurok chaegimdo keojimnida.",
+            "vi": "Kinh nghiệm càng tích lũy thì trách nhiệm càng lớn."
+          },
+          {
+            "text": "목표가 구체적일수록 달성하기 쉽습니다.",
+            "reading": "Mokpyoga guchejeogilsurok dalseonghagi swipseumnida.",
+            "vi": "Mục tiêu càng cụ thể thì càng dễ đạt."
+          },
+          {
+            "text": "소통을 자주 할수록 오해가 줄어듭니다.",
+            "reading": "Sotongeul jaju halsurok ohaega jureodeumnida.",
+            "vi": "Càng trao đổi thường xuyên thì hiểu lầm càng giảm."
+          }
+        ],
+        "note_vi": "Thường kết hợp với -기 마련이다: '바쁠수록 기본을 놓치기 마련입니다'. Hai vế phải cùng xu hướng thay đổi."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "vi": "Ai cũng có lúc mắc sai lầm.",
+        "options": [
+          "기 마련입니다",
+          "는 중입니다",
+          "ㄹ 예정입니다"
+        ],
+        "answer": 0,
+        "before": "사람은 누구나 실수하",
+        "after": "."
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "vi": "Mục tiêu càng cụ thể thì càng dễ đạt.",
+        "options": [
+          "일수록",
+          "이니까",
+          "이라서"
+        ],
+        "answer": 0,
+        "before": "목표가 구체적",
+        "after": " 달성하기 쉽습니다."
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Kinh nghiệm càng tích lũy thì trách nhiệm càng lớn.",
+        "tokens": [
+          "쌓일수록",
+          "책임도",
+          "경력이",
+          "커집니다."
+        ],
+        "answer": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Kỳ vọng càng lớn thì thất vọng cũng lớn.",
+        "tokens": [
+          "크기",
+          "크면",
+          "기대가",
+          "마련입니다.",
+          "실망도"
+        ],
+        "answer": [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Buổi trao đổi đánh giá cuối năm",
+        "lines": [
+          {
+            "speaker": "Park",
+            "text": "민수 씨, 올해 업무 성과를 함께 돌아보는 면담을 시작하겠습니다.",
+            "reading": "Minsu ssi, olhae eommu seonggwareul hamkke doraboneun myeondameul sijakagetseumnida.",
+            "vi": "Min-su, chúng ta bắt đầu buổi trao đổi cùng nhìn lại kết quả công việc năm nay."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "네, 잘 부탁드립니다.",
+            "reading": "Ne, jal butakdeurimnida.",
+            "vi": "Vâng, nhờ trưởng nhóm giúp đỡ ạ."
+          },
+          {
+            "speaker": "Park",
+            "text": "상반기 목표였던 신규 고객 20 곳 유치를 23 곳으로 달성했네요. 수고했어요.",
+            "reading": "Sangbangi mokpyoyeotdeon singyu gogaek isip got yuchireul isipsam goseuro dalseonghaenneyo. Sugohaesseoyo.",
+            "vi": "Mục tiêu nửa đầu năm là 20 khách hàng mới, em đã đạt 23. Vất vả rồi."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "감사합니다. 다만 하반기에는 기존 고객 관리에 신경을 덜 써서 이탈이 조금 있었습니다.",
+            "reading": "Gamsahamnida. Daman habangieneun gijon gogaek gwallie singyeongeul deol sseoseo itari jogeum isseotseumnida.",
+            "vi": "Cảm ơn trưởng nhóm. Tuy nhiên nửa cuối năm em ít chú ý chăm sóc khách hàng cũ nên có một số khách rời đi."
+          },
+          {
+            "speaker": "Park",
+            "text": "바쁠수록 기존 고객 관리를 놓치기 마련이죠. 내년에는 어떤 목표를 세우고 싶어요?",
+            "reading": "Bappeulsurok gijon gogaek gwallireul notchigi maryeonijyo. Naenyeoneneun eotteon mokpyoreul seugo sipeoyo?",
+            "vi": "Càng bận thì càng dễ bỏ sót chăm sóc khách cũ. Sang năm em muốn đặt mục tiêu gì?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "신규 고객 25 곳 유치와 함께 기존 고객 재계약률을 90 퍼센트 이상으로 높이고 싶습니다.",
+            "reading": "Singyu gogaek isibo got yuchiwa hamkke gijon gogaek jaegyeyangnyureul gusip peosenteu isangeuro nopigo sipseumnida.",
+            "vi": "Em muốn thu hút 25 khách mới và nâng tỷ lệ tái ký hợp đồng của khách cũ lên trên 90%."
+          },
+          {
+            "speaker": "Park",
+            "text": "구체적이라서 좋네요. 목표가 명확할수록 달성하기 쉬우니까요. 필요한 지원은 뭐가 있을까요?",
+            "reading": "Guchejeogiraseo jonneyo. Mokpyoga myeonghwakalsurok dalseonghagi swiunikkayo. Piryohan jiwoneun mwoga isseulkkayo?",
+            "vi": "Cụ thể nên rất tốt. Mục tiêu càng rõ thì càng dễ đạt. Em cần hỗ trợ gì không?"
+          },
+          {
+            "speaker": "Min-su",
+            "text": "고객 관리 교육을 받을 수 있으면 좋겠습니다. 그리고 분기별로 중간 점검 면담을 해 주시면 감사하겠습니다.",
+            "reading": "Gogaek gwalli gyoyugeul badeul su isseumyeon joketseumnida. Geurigo bungibyeollo junggan jeomgeom myeondameul hae jusimyeon gamsahagetseumnida.",
+            "vi": "Em mong được tham gia khóa đào tạo chăm sóc khách hàng. Và nếu mỗi quý trưởng nhóm trao đổi kiểm tra giữa kỳ cho em thì em rất biết ơn."
+          },
+          {
+            "speaker": "Park",
+            "text": "좋아요. 인사 고과에는 이번 성과를 높게 반영하겠습니다.",
+            "reading": "Joayo. Insa gogwaeneun ibeon seonggwareul nopge banyeonghagetseumnida.",
+            "vi": "Được. Tôi sẽ phản ánh thành tích lần này ở mức cao trong đánh giá nhân sự."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "감사합니다. 내년에도 더 성장하는 모습을 보여 드리겠습니다.",
+            "reading": "Gamsahamnida. Naenyeonedo deo seongjanghaneun moseubeul boyeo deurigetseumnida.",
+            "vi": "Em cảm ơn. Sang năm em sẽ cho trưởng nhóm thấy em tiến bộ hơn nữa."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Mục tiêu khách hàng mới nửa đầu năm là bao nhiêu?",
+            "options": [
+              "15 khách",
+              "20 khách",
+              "23 khách",
+              "25 khách"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vấn đề của nửa cuối năm là gì?",
+            "options": [
+              "Doanh thu giảm",
+              "Một số khách cũ rời đi",
+              "Thiếu nhân sự"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Mục tiêu tái ký hợp đồng cho năm sau là bao nhiêu?",
+            "options": [
+              "70% trở lên",
+              "80% trở lên",
+              "90% trở lên"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Min-su nhờ trưởng nhóm hỗ trợ điều gì?",
+            "options": [
+              "Tăng lương",
+              "Đào tạo chăm sóc khách hàng và trao đổi giữa kỳ theo quý",
+              "Chuyển phòng ban"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Cấp trên khen bạn vì đạt vượt mục tiêu. Bạn đáp:",
+        "options": [
+          "당연히 제가 잘했죠.",
+          "감사합니다. 팀원들의 도움 덕분에 가능했습니다.",
+          "별거 아니에요.",
+          "다음에는 더 쉬운 목표를 주세요."
+        ],
+        "answer": 1,
+        "explain_vi": "Cảm ơn và ghi nhận sự giúp đỡ của đồng đội là phản ứng khiêm tốn, chuyên nghiệp. Các câu khác kiêu ngạo hoặc thiếu nghiêm túc."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn được hỏi mục tiêu cho năm sau. Bạn nên nói:",
+        "options": [
+          "내년에는 열심히 하겠습니다.",
+          "잘 모르겠어요.",
+          "내년에는 신규 고객 25 곳 유치를 목표로 하겠습니다.",
+          "목표는 없어요."
+        ],
+        "answer": 2,
+        "explain_vi": "Mục tiêu tốt phải cụ thể và đo lường được. Câu 1 chung chung, hai câu còn lại thiếu trách nhiệm."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trao đổi đánh giá với trưởng nhóm",
+        "role_vi": "Bạn là Min-su, đang trao đổi với trưởng nhóm Park",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Park",
+              "text": "올해 가장 보람 있었던 일은 무엇이에요?",
+              "reading": "Olhae gajang boram isseotdeon ireun mueosieyo?",
+              "vi": "Việc có ý nghĩa nhất năm nay của em là gì?"
+            },
+            "options": [
+              "별로 없었어요.",
+              "대형 고객과 재계약을 성사시킨 일이 가장 보람 있었습니다.",
+              "월급을 받은 거요."
+            ],
+            "answer": 1,
+            "why_vi": "Nêu thành tích cụ thể. Hai câu còn lại thiếu nghiêm túc."
+          },
+          {
+            "partner": {
+              "speaker": "Park",
+              "text": "아쉬웠던 점은요?",
+              "reading": "Aswiwotdeon jeomeunyo?",
+              "vi": "Còn điều gì khiến em tiếc nuối?"
+            },
+            "options": [
+              "하반기에 기존 고객 관리를 소홀히 한 점이 아쉽습니다.",
+              "아쉬운 점은 없습니다.",
+              "팀장님이 도와주지 않았어요."
+            ],
+            "answer": 0,
+            "why_vi": "Thành thật nhận điểm chưa tốt của bản thân, không đổ lỗi. Câu 2 thiếu tự đánh giá, câu 3 đổ lỗi."
+          },
+          {
+            "partner": {
+              "speaker": "Park",
+              "text": "그 문제를 어떻게 개선하면 좋을까요?",
+              "reading": "Geu munjereul eotteoke gaeseonhamyeon joeulkkayo?",
+              "vi": "Em cải thiện vấn đề đó bằng cách nào?"
+            },
+            "options": [
+              "신경 쓰겠습니다.",
+              "분기마다 고객 점검 일정을 정해 관리하겠습니다.",
+              "저는 모르겠습니다."
+            ],
+            "answer": 1,
+            "why_vi": "Nêu giải pháp cụ thể, có lịch trình. Câu 1 chung chung."
+          },
+          {
+            "partner": {
+              "speaker": "Park",
+              "text": "좋아요. 내년에도 기대할게요.",
+              "reading": "Joayo. Naenyeonedo gidaehalgeyo.",
+              "vi": "Tốt. Sang năm tôi cũng kỳ vọng ở em."
+            },
+            "options": [
+              "기대에 부응할 수 있도록 최선을 다하겠습니다.",
+              "그건 부담스러워요.",
+              "기대는 하지 마세요."
+            ],
+            "answer": 0,
+            "why_vi": "Dùng -도록 để thể hiện quyết tâm. Hai câu còn lại tiêu cực."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "달성하다",
+        "answers": [
+          "달성하다",
+          "dalseonghada"
+        ],
+        "display": "달성하다 (Dalseonghada)",
+        "hint_vi": "4 âm tiết: đạt được."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "목표가 구체적일수록 달성하기 쉽습니다.",
+        "reading": "Mokpyoga guchejeogilsurok dalseonghagi swipseumnida.",
+        "vi": "Mục tiêu càng cụ thể thì càng dễ đạt."
+      }
+    ]
+  },
+  {
+    "title": "Hợp đồng & điều khoản",
+    "objectives_vi": "Đọc, thảo luận và đề nghị sửa điều khoản hợp đồng bằng -(으)ㄹ 경우 và -(으)므로.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "조항",
+        "reading": "Johang",
+        "meaning_vi": "điều khoản",
+        "pos": "danh từ",
+        "example": {
+          "text": "제5조 납기 조항을 확인해 주세요.",
+          "reading": "Jeojo napgi johangeul hwaginhae juseyo.",
+          "vi": "Xin hãy xác nhận điều khoản về thời hạn giao hàng ở Điều 5."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "갑과 을",
+        "reading": "Gapgwa eul",
+        "meaning_vi": "bên A và bên B (các bên ký hợp đồng)",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "갑과 을은 상호 신뢰를 바탕으로 계약을 이행한다.",
+          "reading": "Gapgwa eureun sangho silloereul batangeuro gyeyageul ihaenghanda.",
+          "vi": "Bên A và bên B thực hiện hợp đồng trên cơ sở tin cậy lẫn nhau."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "효력",
+        "reading": "Hyoryeok",
+        "meaning_vi": "hiệu lực",
+        "pos": "danh từ",
+        "example": {
+          "text": "본 계약은 서명일부터 효력이 발생합니다.",
+          "reading": "Bon gyeyageun seomyeongilbuteo hyoryeogi balsaenghamnida.",
+          "vi": "Hợp đồng này có hiệu lực kể từ ngày ký."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "위반하다",
+        "reading": "Wibanhada",
+        "meaning_vi": "vi phạm",
+        "pos": "động từ",
+        "example": {
+          "text": "계약 내용을 위반하면 책임을 져야 합니다.",
+          "reading": "Gyeyak naeyongeul wibanhamyeon chaegimeul jyeoya hamnida.",
+          "vi": "Nếu vi phạm nội dung hợp đồng thì phải chịu trách nhiệm."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "해지하다",
+        "reading": "Haejihada",
+        "meaning_vi": "chấm dứt (hợp đồng)",
+        "pos": "động từ",
+        "example": {
+          "text": "중대한 위반이 있으면 계약을 해지할 수 있습니다.",
+          "reading": "Jungdaehan wibani isseumyeon gyeyageul haejihal su itseumnida.",
+          "vi": "Nếu có vi phạm nghiêm trọng thì có thể chấm dứt hợp đồng."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "손해 배상",
+        "reading": "Sonhae baesang",
+        "meaning_vi": "bồi thường thiệt hại",
+        "pos": "danh từ",
+        "example": {
+          "text": "지연에 따른 손해 배상을 요구할 수 있습니다.",
+          "reading": "Jiyeone ttareun sonhae baesangeul yoguhal su itseumnida.",
+          "vi": "Có thể yêu cầu bồi thường thiệt hại do chậm trễ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "해지하다",
+        "reading": "Haejihada",
+        "vi": "chấm dứt (hợp đồng) (ㅎ + ㅐ: 해지 đọc 'hae-ji', ㅎ nhẹ; ㅈ nhẹ, không bật hơi)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "조항",
+            "right": "điều khoản"
+          },
+          {
+            "left": "갑과 을",
+            "right": "bên A và bên B (các bên ký hợp đồng)"
+          },
+          {
+            "left": "효력",
+            "right": "hiệu lực"
+          },
+          {
+            "left": "위반하다",
+            "right": "vi phạm"
+          },
+          {
+            "left": "해지하다",
+            "right": "chấm dứt (hợp đồng)"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "손해 배상",
+        "options": [
+          "điều khoản",
+          "bên A và bên B (các bên ký hợp đồng)",
+          "bồi thường thiệt hại",
+          "hiệu lực"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "삐",
+        "options": [
+          "피",
+          "삐",
+          "비"
+        ],
+        "answer": 1,
+        "hint_vi": "4 âm tiết: chấm dứt (hợp đồng)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V/A-(으)ㄹ 경우",
+        "reading": "-(eu)l gyeongu",
+        "usage_vi": "'Trong trường hợp ...' Dùng trong văn bản, quy định, điều khoản để nêu điều kiện giả định. Trang trọng hơn -(으)면.",
+        "examples": [
+          {
+            "text": "계약을 위반할 경우 손해를 배상해야 합니다.",
+            "reading": "Gyeyageul wibanhal gyeongu sonhaereul baesanghaeya hamnida.",
+            "vi": "Trong trường hợp vi phạm hợp đồng, phải bồi thường thiệt hại."
+          },
+          {
+            "text": "납기가 지연될 경우 사전에 통보해야 합니다.",
+            "reading": "Napgiga jiyeondoel gyeongu sajeone tongbohaeya hamnida.",
+            "vi": "Trong trường hợp chậm giao hàng, phải thông báo trước."
+          },
+          {
+            "text": "분쟁이 발생할 경우 법원의 판단에 따릅니다.",
+            "reading": "Bunjaengi balsaenghal gyeongu beobwonui pandane ttareumnida.",
+            "vi": "Trong trường hợp phát sinh tranh chấp, sẽ theo phán quyết của tòa án."
+          }
+        ],
+        "note_vi": "Có patchim dùng -을 경우. Danh từ: N의 경우. Rất phổ biến trong hợp đồng, quy chế công ty."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V/A-(으)므로",
+        "reading": "-(eu)meuro",
+        "usage_vi": "Văn viết, nêu lý do: 'vì ... nên ...' Trang trọng hơn -아/어서 và -(으)니까; thường thấy trong công văn, hợp đồng, báo cáo.",
+        "examples": [
+          {
+            "text": "중요한 사항이므로 서면으로 남기겠습니다.",
+            "reading": "Jungyohan sahangimeuro seomyeoneuro namgigetseumnida.",
+            "vi": "Vì là việc quan trọng nên chúng tôi sẽ lưu bằng văn bản."
+          },
+          {
+            "text": "비용이 증가하였으므로 단가 조정이 필요합니다.",
+            "reading": "Biyongi jeunggahayeosseumeuro danga jojeongi piryohamnida.",
+            "vi": "Vì chi phí đã tăng nên cần điều chỉnh đơn giá."
+          },
+          {
+            "text": "계약 기간이 만료되므로 갱신 여부를 알려 주시기 바랍니다.",
+            "reading": "Gyeyak gigani mallyodoemeuro gaengsin yeobureul allyeo jusigi baramnida.",
+            "vi": "Vì hợp đồng sắp hết hạn, xin cho biết có gia hạn hay không."
+          }
+        ],
+        "note_vi": "Danh từ: N(이)므로. Vế sau có thể dùng -시기 바랍니다 (xin vui lòng) nhưng không dùng -(으)ㅂ시다."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "vi": "Trong trường hợp vi phạm hợp đồng, phải bồi thường thiệt hại.",
+        "options": [
+          "할 경우",
+          "하는 중에",
+          "하기 위해"
+        ],
+        "answer": 0,
+        "before": "계약을 위반",
+        "after": " 손해를 배상해야 합니다."
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "vi": "Vì là việc quan trọng nên chúng tôi sẽ lưu bằng văn bản.",
+        "options": [
+          "이므로",
+          "이라도",
+          "이더니"
+        ],
+        "answer": 0,
+        "before": "중요한 사항",
+        "after": " 서면으로 남기겠습니다."
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Trong trường hợp chậm giao hàng, phải thông báo trước.",
+        "tokens": [
+          "합니다.",
+          "지연될",
+          "경우",
+          "통보해야",
+          "납기가",
+          "사전에"
+        ],
+        "answer": [
+          4,
+          1,
+          2,
+          5,
+          3,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Vì chi phí đã tăng nên cần điều chỉnh đơn giá.",
+        "tokens": [
+          "증가하였으므로",
+          "필요합니다.",
+          "조정이",
+          "비용이",
+          "단가"
+        ],
+        "answer": [
+          3,
+          0,
+          4,
+          2,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Rà soát hợp đồng với pháp chế",
+        "lines": [
+          {
+            "speaker": "Min-su",
+            "text": "변호사님, 이번 공급 계약서 초안을 검토해 주실 수 있을까요?",
+            "reading": "Byeonhosanim, ibeon gonggeup gyeyakseo choaneul geomtohae jusil su isseulkkayo?",
+            "vi": "Thưa luật sư, anh xem giúp tôi bản nháp hợp đồng cung cấp lần này được không?"
+          },
+          {
+            "speaker": "Lee",
+            "text": "네, 먼저 제5조 납기 조항을 보시죠. 납기가 지연될 경우 지연 일수에 따라 배상금을 지급하도록 되어 있습니다.",
+            "reading": "Ne, meonjeo jeojo napgi johangeul bosijyo. Napgiga jiyeondoel gyeongu jiyeon ilsue ttara baesanggeumeul jigeupadorok doeeo itseumnida.",
+            "vi": "Vâng, trước hết hãy xem điều khoản về thời hạn giao hàng ở Điều 5. Nếu chậm giao hàng thì phải trả tiền bồi thường theo số ngày chậm."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "배상금이 하루에 계약 금액의 1 퍼센트인데, 너무 높지 않을까요?",
+            "reading": "Baesanggeumi harue gyeyak geumaegui il peosenteuinde, neomu nopji aneulkkayo?",
+            "vi": "Tiền bồi thường là 1% giá trị hợp đồng mỗi ngày, liệu có quá cao không?"
+          },
+          {
+            "speaker": "Lee",
+            "text": "일반적인 수준보다 높은 편이므로 협의가 필요합니다. 상한선을 정하는 것도 방법입니다.",
+            "reading": "Ilbanjeogin sujunboda nopeun pyeonimeuro hyeobuiga piryohamnida. Sanghanseoneul jeonghaneun geotdo bangbeobimnida.",
+            "vi": "Cao hơn mức thông thường nên cần thương lượng. Đặt mức trần cũng là một cách."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "그럼 최대 10 퍼센트까지로 제한하자고 제안하겠습니다.",
+            "reading": "Geureom choedae sip peosenteukkajiro jehanhajago jeanhagetseumnida.",
+            "vi": "Vậy tôi sẽ đề nghị giới hạn tối đa ở mức 10%."
+          },
+          {
+            "speaker": "Lee",
+            "text": "좋습니다. 그리고 제12조를 보면, 갑이 계약을 위반할 경우 을은 즉시 계약을 해지할 수 있다고 되어 있습니다.",
+            "reading": "Jotseumnida. Geurigo jesibijoreul bomyeon, gabi gyeyageul wibanhal gyeongu eureun jeuksi gyeyageul haejihal su itdago doeeo itseumnida.",
+            "vi": "Được. Và ở Điều 12, nếu bên A vi phạm hợp đồng thì bên B có thể chấm dứt hợp đồng ngay lập tức."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "우리 회사가 갑인데, 일방적으로 불리하지 않도록 수정해야겠네요.",
+            "reading": "Uri hoesaga gabinde, ilbangjeogeuro bullihaji antorok sujeonghaeyagenneyo.",
+            "vi": "Công ty chúng ta là bên A, vậy cần sửa để không bị bất lợi một chiều."
+          },
+          {
+            "speaker": "Lee",
+            "text": "네, 양측 모두 시정 기간 30 일을 준 뒤에 해지할 수 있도록 바꾸시길 권합니다.",
+            "reading": "Ne, yangcheuk modu sijeong gigan samsip ireul jun dwie haejihal su itdorok bakkusigil gwonhamnida.",
+            "vi": "Vâng, tôi khuyên sửa thành cả hai bên chỉ được chấm dứt sau khi cho 30 ngày khắc phục."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "알겠습니다. 계약서의 효력 발생 시점도 확인해야 하지요?",
+            "reading": "Algetseumnida. Gyeyakseoui hyoryeok balsaeng sijeomdo hwaginhaeya hajiyo?",
+            "vi": "Tôi hiểu. Chúng ta cũng cần xác nhận thời điểm hợp đồng có hiệu lực chứ?"
+          },
+          {
+            "speaker": "Lee",
+            "text": "서명일이 아니라 대금 지급일부터 효력이 발생하도록 되어 있으므로 일정을 꼭 확인하셔야 합니다.",
+            "reading": "Seomyeongiri anira daegeum jigeubilbuteo hyoryeogi balsaenghadorok doeeo isseumeuro iljeongeul kkok hwaginhasyeoya hamnida.",
+            "vi": "Hợp đồng có hiệu lực từ ngày thanh toán, không phải ngày ký, nên nhất định phải xác nhận lịch trình."
+          },
+          {
+            "speaker": "Min-su",
+            "text": "정리해서 상대방에게 수정안을 보내겠습니다.",
+            "reading": "Jeongnihaeseo sangdaebangege sujeonganeul bonaegetseumnida.",
+            "vi": "Tôi sẽ tổng hợp và gửi bản sửa đổi cho phía đối tác."
+          },
+          {
+            "speaker": "Lee",
+            "text": "수정안은 보내기 전에 저에게도 공유해 주세요.",
+            "reading": "Sujeonganeun bonaegi jeone jeoegedo gongyuhae juseyo.",
+            "vi": "Trước khi gửi bản sửa đổi, hãy chia sẻ cho tôi nữa."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Tiền bồi thường chậm giao hàng trong bản nháp là bao nhiêu?",
+            "options": [
+              "0,5% mỗi ngày",
+              "1% giá trị hợp đồng mỗi ngày",
+              "10% mỗi ngày"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Min-su đề nghị giới hạn tối đa bồi thường ở mức nào?",
+            "options": [
+              "5%",
+              "10%",
+              "20%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vấn đề ở Điều 12 là gì?",
+            "options": [
+              "Thời hạn hợp đồng quá dài",
+              "Điều kiện chấm dứt bất lợi một chiều cho bên A",
+              "Thiếu chữ ký"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Hợp đồng có hiệu lực từ khi nào?",
+            "options": [
+              "Ngày ký",
+              "Ngày thanh toán",
+              "Ngày giao hàng"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn nêu điều khoản về phạt chậm giao hàng với đối tác. Bạn nói:",
+        "options": [
+          "납기가 지연될 경우 지연 일수에 따라 배상금을 지급하는 조항이 있습니다.",
+          "납기는 중요하지 않아요.",
+          "지연되면 그냥 기다리면 돼요.",
+          "지연은 안 돼요. 끝."
+        ],
+        "answer": 0,
+        "explain_vi": "Nêu điều khoản rõ ràng bằng '-(으)ㄹ 경우' và văn phong hợp đồng. Các câu còn lại thiếu căn cứ hoặc cộc."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Điều khoản có lợi cho một bên. Bạn đề nghị chỉnh sửa lịch sự:",
+        "options": [
+          "이 조항은 마음에 안 들어요.",
+          "이 조항은 무조건 빼 주세요.",
+          "이 조항은 일방적이므로 양측에 공평하게 수정할 것을 제안드립니다.",
+          "수정은 안 됩니다."
+        ],
+        "answer": 2,
+        "explain_vi": "Nêu lý do bằng '-(으)므로' và đưa đề xuất cụ thể. Các câu khác thiếu lập luận."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Thương lượng điều khoản với đối tác",
+        "role_vi": "Bạn là Min-su, đang thương lượng với đại diện bên đối tác",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Đối tác",
+              "text": "제5조 배상금 조항은 저희 쪽에서는 수정이 어렵습니다.",
+              "reading": "Jeojo baesanggeum johangeun jeohui jjogeseoneun sujeongi eoryeopseumnida.",
+              "vi": "Điều khoản bồi thường ở Điều 5 thì phía chúng tôi khó sửa."
+            },
+            "options": [
+              "그럼 계약하지 않겠습니다.",
+              "그 조항이 일방적일 수 있으므로, 상한선을 두는 방안을 검토해 주시겠습니까?",
+              "수정하세요."
+            ],
+            "answer": 1,
+            "why_vi": "Giữ thái độ hợp tác, nêu lý do và đề xuất cụ thể (mức trần). Hai câu còn lại chấm dứt thương lượng."
+          },
+          {
+            "partner": {
+              "speaker": "Đối tác",
+              "text": "상한선은 얼마를 생각하고 계십니까?",
+              "reading": "Sanghanseoneun eolmareul saenggakago gyesimnikka?",
+              "vi": "Phía anh nghĩ mức trần là bao nhiêu?"
+            },
+            "options": [
+              "계약 금액의 10 퍼센트가 적정하다고 생각합니다.",
+              "얼마든지 상관없어요.",
+              "그건 모르겠어요."
+            ],
+            "answer": 0,
+            "why_vi": "Đưa con số cụ thể và có cơ sở. Hai câu còn lại thiếu chuẩn bị."
+          },
+          {
+            "partner": {
+              "speaker": "Đối tác",
+              "text": "그 정도라면 내부 검토 후에 답변드리겠습니다.",
+              "reading": "Geu jeongdoramyeon naebu geomto hue dapbyeondeurigetseumnida.",
+              "vi": "Nếu mức đó thì chúng tôi sẽ trả lời sau khi xem xét nội bộ."
+            },
+            "options": [
+              "그럼 지금 바로 답하세요.",
+              "네, 이번 주 금요일까지 회신 부탁드립니다.",
+              "마음대로 하세요."
+            ],
+            "answer": 1,
+            "why_vi": "Chấp nhận quy trình của đối tác và đặt thời hạn lịch sự. Hai câu còn lại gây áp lực hoặc buông xuôi."
+          },
+          {
+            "partner": {
+              "speaker": "Đối tác",
+              "text": "알겠습니다. 오늘 논의한 내용은 메일로 정리해 보내 드리겠습니다.",
+              "reading": "Algetseumnida. Oneul nonuihan naeyongeun meillo jeongnihae bonae deurigetseumnida.",
+              "vi": "Tôi hiểu rồi. Nội dung thảo luận hôm nay chúng tôi sẽ tổng hợp và gửi qua email."
+            },
+            "options": [
+              "네, 감사합니다. 기다리겠습니다.",
+              "메일은 필요 없습니다.",
+              "그럼 오늘은 이만."
+            ],
+            "answer": 0,
+            "why_vi": "Cảm ơn và xác nhận. Hai câu còn lại thiếu lịch sự."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "위반하다",
+        "answers": [
+          "위반하다",
+          "wibanhada"
+        ],
+        "display": "위반하다 (Wibanhada)",
+        "hint_vi": "4 âm tiết: vi phạm."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "계약을 위반할 경우 손해를 배상해야 합니다.",
+        "reading": "Gyeyageul wibanhal gyeongu sonhaereul baesanghaeya hamnida.",
+        "vi": "Trong trường hợp vi phạm hợp đồng, phải bồi thường thiệt hại."
+      }
+    ]
+  }
+]

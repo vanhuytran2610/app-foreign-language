@@ -1,0 +1,1926 @@
+[
+  {
+    "title": "Phản hồi đánh giá trực tuyến",
+    "objectives_vi": "Soạn phản hồi trang trọng cho đánh giá trên mạng: cảm ơn, xin lỗi, nêu sự việc và cam kết cải thiện mà không viện cớ hay hứa bồi thường vượt quy định.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "후기",
+        "reading": "hugi",
+        "meaning_vi": "bài đánh giá, nhận xét (review)",
+        "pos": "danh từ",
+        "example": {
+          "text": "소중한 후기를 남겨 주셔서 감사합니다.",
+          "reading": "Sojunghan hugireul namgyeo jusyeoseo gamsahamnida.",
+          "vi": "Cảm ơn quý khách đã để lại đánh giá quý báu ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "별점",
+        "reading": "byeoljeom",
+        "meaning_vi": "điểm sao (đánh giá)",
+        "pos": "danh từ",
+        "example": {
+          "text": "별점 두 개를 주신 이유를 확인했습니다.",
+          "reading": "Byeoljeom du gaereul jusin iyureul hwaginhaetseumnida.",
+          "vi": "Chúng tôi đã xem lý do quý khách chấm hai sao ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "개선",
+        "reading": "gaeseon",
+        "meaning_vi": "cải thiện",
+        "pos": "danh từ",
+        "example": {
+          "text": "서비스를 개선하겠습니다.",
+          "reading": "Seobiseureul gaeseonhagetseumnida.",
+          "vi": "Chúng tôi sẽ cải thiện dịch vụ ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "답글",
+        "reading": "dapgeul",
+        "meaning_vi": "phản hồi (dưới bình luận)",
+        "pos": "danh từ",
+        "example": {
+          "text": "고객님의 후기에 답글을 남겼습니다.",
+          "reading": "Gogaengnimui hugie dapgeureul namgyeotseumnida.",
+          "vi": "Chúng tôi đã để lại phản hồi dưới đánh giá của quý khách ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "지적",
+        "reading": "jijeok",
+        "meaning_vi": "sự chỉ ra, góp ý (lỗi)",
+        "pos": "danh từ",
+        "example": {
+          "text": "지적해 주신 부분은 겸허히 받아들이겠습니다.",
+          "reading": "Jijeokae jusin bubuneun gyeomheohi badadeurigetseumnida.",
+          "vi": "Chúng tôi xin khiêm tốn tiếp nhận những điểm quý khách đã chỉ ra ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "재방문",
+        "reading": "jaebangmun",
+        "meaning_vi": "quay lại lần nữa",
+        "pos": "danh từ",
+        "example": {
+          "text": "재방문해 주시면 더 나은 모습으로 모시겠습니다.",
+          "reading": "Jaebangmunhae jusimyeon deo naeun moseubeuro mosigetseumnida.",
+          "vi": "Nếu quý khách quay lại, chúng tôi sẽ phục vụ tốt hơn ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "별점",
+        "reading": "byeoljeom",
+        "vi": "điểm sao"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "후기",
+            "right": "bài đánh giá"
+          },
+          {
+            "left": "별점",
+            "right": "điểm sao"
+          },
+          {
+            "left": "개선",
+            "right": "cải thiện"
+          },
+          {
+            "left": "답글",
+            "right": "phản hồi"
+          },
+          {
+            "left": "지적",
+            "right": "chỉ ra lỗi"
+          },
+          {
+            "left": "재방문",
+            "right": "quay lại"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "후기에 답글을 남겼습니다.",
+        "options": [
+          "Chúng tôi đã xóa đánh giá.",
+          "Chúng tôi đã tặng phiếu giảm giá.",
+          "Chúng tôi đã gọi điện cho khách.",
+          "Chúng tôi đã để lại phản hồi dưới đánh giá."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "서",
+        "options": [
+          "소",
+          "서",
+          "수"
+        ],
+        "answer": 1,
+        "hint_vi": "ㅓ (서): miệng mở vừa, môi không tròn; ㅗ (소): môi tròn, nhô ra; ㅜ (수): môi tròn và nhô hẳn ra, lưỡi lùi sau."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-(으)ㄴ/는 바",
+        "reading": "-(eu)n/neun ba",
+        "usage_vi": "Danh từ phụ thuộc trang trọng: 'điều mà ...'. Hay gặp ở dạng -(으)ㄴ 바와 같이, -(으)ㄴ 바를, -(으)ㄴ 바에 따르면 trong văn bản trả lời khách.",
+        "examples": [
+          {
+            "text": "말씀하신 바와 같이 대기 시간이 길었던 점을 인정합니다.",
+            "reading": "Malsseumhasin bawa gachi daegi sigani gireotdeon jeomeul injeonghamnida.",
+            "vi": "Đúng như quý khách đã nói, chúng tôi thừa nhận thời gian chờ đã quá lâu ạ."
+          },
+          {
+            "text": "지적하신 바를 바탕으로 서비스 교육을 다시 실시하였습니다.",
+            "reading": "Jijeokasin bareul batangeuro seobiseu gyoyugeul dasi silsihayeotseumnida.",
+            "vi": "Dựa trên những điều quý khách chỉ ra, chúng tôi đã tổ chức lại đào tạo dịch vụ."
+          },
+          {
+            "text": "저희가 확인한 바에 따르면 당일 주방 인원이 부족했습니다.",
+            "reading": "Jeohuiga hwaginhan bae ttareumyeon dangil jubang inwoni bujokaetseumnida.",
+            "vi": "Theo những gì chúng tôi xác minh, hôm đó nhân sự bếp bị thiếu ạ."
+          }
+        ],
+        "note_vi": "Rất trang trọng, thiên về văn viết. Thường đi với 말씀하신/지적하신/확인한. Trong nói chuyện hằng ngày dùng 것 thay cho 바."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-고자",
+        "reading": "-goja",
+        "usage_vi": "'Nhằm ...' — nêu mục đích trang trọng của chính người nói. Chủ ngữ hai vế giống nhau.",
+        "examples": [
+          {
+            "text": "더 나은 서비스를 제공하고자 직원 교육을 강화하였습니다.",
+            "reading": "Deo naeun seobiseureul jegonghagoja jigwon gyoyugeul ganghwahayeotseumnida.",
+            "vi": "Nhằm cung cấp dịch vụ tốt hơn, chúng tôi đã tăng cường đào tạo nhân viên ạ."
+          },
+          {
+            "text": "불편을 드린 점에 대해 직접 사과드리고자 연락드렸습니다.",
+            "reading": "Bulpyeoneul deurin jeome daehae jikjeop sagwadeurigoja yeollakdeuryeotseumnida.",
+            "vi": "Chúng tôi liên hệ để trực tiếp xin lỗi về sự bất tiện đã gây ra ạ."
+          },
+          {
+            "text": "고객님의 의견을 반영하고자 메뉴를 일부 수정했습니다.",
+            "reading": "Gogaengnimui uigyeoneul banyeonghagoja menyureul ilbu sujeonghaetseumnida.",
+            "vi": "Để phản ánh ý kiến của quý khách, chúng tôi đã chỉnh sửa một phần thực đơn ạ."
+          }
+        ],
+        "note_vi": "Không dùng với câu mệnh lệnh hoặc rủ rê ở vế sau. Mang sắc thái văn viết/phát biểu chính thức, mạnh hơn -기 위해서 về độ trang trọng."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "말씀하신 ",
+        "after": " 같이 대기 시간이 길었던 점을 인정합니다.",
+        "vi": "Đúng như quý khách đã nói, chúng tôi thừa nhận thời gian chờ đã quá lâu ạ.",
+        "options": [
+          "것과",
+          "데와",
+          "바와"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "더 나은 서비스를 제공하",
+        "after": " 직원 교육을 강화했습니다.",
+        "vi": "Nhằm cung cấp dịch vụ tốt hơn, chúng tôi đã tăng cường đào tạo nhân viên ạ.",
+        "options": [
+          "고자",
+          "지만",
+          "거나"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Đúng như quý khách đã nói, chúng tôi thừa nhận thời gian chờ đã quá lâu ạ.",
+        "tokens": [
+          "점을",
+          "인정합니다.",
+          "같이",
+          "시간이",
+          "말씀하신",
+          "대기",
+          "바와",
+          "길었던"
+        ],
+        "answer": [
+          4,
+          6,
+          2,
+          5,
+          3,
+          7,
+          0,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Nhằm cải thiện dịch vụ, chúng tôi đã tăng cường đào tạo nhân viên ạ.",
+        "tokens": [
+          "개선하고자",
+          "교육을",
+          "강화했습니다.",
+          "서비스를",
+          "직원"
+        ],
+        "answer": [
+          3,
+          0,
+          4,
+          1,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Soạn phản hồi cho đánh giá một sao",
+        "lines": [
+          {
+            "speaker": "Quản lý",
+            "text": "어제 올라온 후기 봤어요? 별점이 한 개예요.",
+            "reading": "Eoje ollaon hugi bwasseoyo? Byeoljeomi han gaeyeyo.",
+            "vi": "Hôm qua có đánh giá mới đăng, em xem chưa? Chấm một sao đấy."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 확인했습니다. 음식이 늦게 나왔고 직원이 불친절했다는 내용입니다.",
+            "reading": "Ne, hwaginhaetseumnida. Eumsigi neutge nawatgo jigwoni bulchinjeolhaetdaneun naeyongimnida.",
+            "vi": "Vâng, em đã xem. Nội dung là món ra chậm và nhân viên thiếu thân thiện ạ."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "당일 기록을 보니 주문이 몰려서 지연된 것은 사실이에요.",
+            "reading": "Dangil girogeul boni jumuni mollyeoseo jiyeondoen geoseun sasirieyo.",
+            "vi": "Xem ghi chép hôm đó thì việc order dồn lại nên chậm là có thật."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "답글은 변명처럼 보이지 않도록 먼저 사과부터 하고 사실 관계를 설명합시다.",
+            "reading": "Dapgeureun byeonmyeongcheoreom boiji antorok meonjeo sagwabuteo hago sasil gwangyereul seolmyeonghapsida.",
+            "vi": "Phản hồi cần xin lỗi trước, rồi giải thích sự việc, để không giống như đang biện minh."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "이렇게 쓰면 어떨까요? '말씀하신 바와 같이 대기 시간이 길었던 점 진심으로 사과드립니다.'",
+            "reading": "Ireoke sseumyeon eotteolkkayo? 'Malsseumhasin bawa gachi daegi sigani gireotdeon jeom jinsimeuro sagwadeurimnida.'",
+            "vi": "Em viết thế này được không ạ? 'Đúng như quý khách đã nói, chúng tôi thành thật xin lỗi vì thời gian chờ quá lâu.'"
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "좋아요. 그다음에 개선 내용을 구체적으로 쓰는 게 중요해요.",
+            "reading": "Joayo. Geudaeume gaeseon naeyongeul guchejeogeuro sseuneun ge jungyohaeyo.",
+            "vi": "Được. Sau đó điều quan trọng là viết cụ thể nội dung cải thiện."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "서비스 품질을 높이고자 주말 저녁에는 주방 인원을 한 명 늘리기로 했다고 쓰겠습니다.",
+            "reading": "Seobiseu pumjireul nopigoja jumal jeonyeogeneun jubang inwoneul han myeong neulligiro haetdago sseugetseumnida.",
+            "vi": "Em sẽ viết rằng để nâng chất lượng, tối cuối tuần sẽ tăng thêm một nhân sự bếp."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "불친절했다는 부분도 겸허히 받아들이고 교육을 강화하겠다고 쓰세요.",
+            "reading": "Bulchinjeolhaetdaneun bubundo gyeomheohi badadeurigo gyoyugeul ganghwahagetdago sseuseyo.",
+            "vi": "Phần nói nhân viên thiếu thân thiện cũng hãy khiêm tốn tiếp nhận và viết sẽ tăng cường đào tạo."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "알겠습니다. 재방문해 주시면 더 나은 모습으로 모시겠다는 말도 넣을까요?",
+            "reading": "Algetseumnida. Jaebangmunhae jusimyeon deo naeun moseubeuro mosigetdaneun maldo neoeulkkayo?",
+            "vi": "Vâng. Em có nên thêm câu 'nếu quay lại chúng tôi sẽ phục vụ tốt hơn' không ạ?"
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "네, 다만 쿠폰을 약속하는 것은 피하세요. 규정상 후기 답글에는 보상 약속을 쓰지 않아요.",
+            "reading": "Ne, daman kuponeul yaksokaneun geoseun pihaseyo. Gyujeongsang hugi dapgeureneun bosang yaksogeul sseuji anayo.",
+            "vi": "Có, nhưng đừng hứa tặng phiếu. Theo quy định, phản hồi đánh giá không viết lời hứa bồi thường."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "알겠습니다. 초안을 작성해서 점심 전에 보여 드리겠습니다.",
+            "reading": "Algetseumnida. Choaneul jakseonghaeseo jeomsim jeone boyeo deurigetseumnida.",
+            "vi": "Vâng. Em sẽ soạn bản nháp và đưa chị/anh xem trước giờ trưa."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Đánh giá chính nói điều gì?",
+            "options": [
+              "Món ăn quá mặn",
+              "Giá quá đắt",
+              "Món ra chậm và nhân viên thiếu thân thiện"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Quản lý yêu cầu mở đầu phản hồi bằng gì?",
+            "options": [
+              "Lời xin lỗi",
+              "Lời giải thích",
+              "Lời quảng cáo"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Điều gì cần tránh trong phản hồi?",
+            "options": [
+              "Nêu nội dung cải thiện",
+              "Hứa tặng phiếu giảm giá",
+              "Cảm ơn khách"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Chọn bản phản hồi phù hợp nhất cho đánh giá phàn nàn món ra chậm:",
+        "options": [
+          "저희는 그날 손님이 많아서 어쩔 수 없었습니다. 직원들도 최선을 다했으니 이해해 주시기 바랍니다.",
+          "저희 기록에는 그런 일이 없었습니다. 다른 매장과 착각하신 것 같으니 확인 부탁드립니다.",
+          "불편을 드려 죄송합니다. 다음에 오시면 전 메뉴 20퍼센트 할인 쿠폰을 드리겠습니다.",
+          "소중한 후기 감사합니다. 말씀하신 바와 같이 대기 시간이 길었던 점 진심으로 사과드립니다. 서비스를 개선하고자 주말 주방 인원을 늘렸습니다. 다시 방문해 주시면 더 나은 모습으로 모시겠습니다."
+        ],
+        "answer": 3,
+        "explain_vi": "Bản đúng có đủ bốn phần: cảm ơn, xin lỗi, hành động cải thiện cụ thể, mời quay lại. Các bản kia biện minh, phủ nhận hoặc hứa bồi thường trái quy định."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách để lại đánh giá năm sao và khen nhân viên phục vụ. Bản phản hồi tốt nhất:",
+        "options": [
+          "후기 감사합니다. 또 오세요.",
+          "좋은 후기 감사합니다. 저희 직원은 원래 친절합니다.",
+          "방문해 주셔서 감사합니다. 특히 직원의 응대를 칭찬해 주셔서 큰 힘이 됩니다. 앞으로도 한결같은 서비스를 제공하고자 노력하겠습니다.",
+          "감사합니다! 다음에 오시면 서비스를 많이 드리겠습니다."
+        ],
+        "answer": 2,
+        "explain_vi": "Phản hồi tốt nhắc đúng điều khách khen và cam kết giữ chất lượng. Câu quá ngắn, tự khen mình hoặc hứa quà đều không phù hợp."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hướng dẫn viết phản hồi",
+        "role_vi": "Bạn là nhân viên phụ trách trả lời đánh giá",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Quản lý",
+              "text": "이 후기에는 어떤 순서로 답글을 쓸 거예요?",
+              "reading": "I hugieneun eotteon sunseoro dapgeureul sseul geoyeyo?",
+              "vi": "Với đánh giá này, em sẽ viết phản hồi theo thứ tự nào?"
+            },
+            "options": [
+              "변명을 먼저 쓰고 마지막에 사과하겠습니다.",
+              "감사 인사, 사과, 사실 확인, 개선 약속 순서로 쓰겠습니다.",
+              "별점이 낮으니까 답글은 쓰지 않겠습니다."
+            ],
+            "answer": 1,
+            "why_vi": "Thứ tự chuẩn: cảm ơn, xin lỗi, xác minh sự việc, cam kết cải thiện. Không phản hồi hay biện minh trước đều gây ấn tượng xấu."
+          },
+          {
+            "partner": {
+              "speaker": "Quản lý",
+              "text": "손님이 직원 이름을 언급했는데 답글에 이름을 써도 될까요?",
+              "reading": "Sonnimi jigwon ireumeul eongeupaenneunde dapgeure ireumeul sseodo doelkkayo?",
+              "vi": "Khách nhắc tên nhân viên, em có nên viết tên đó trong phản hồi không?"
+            },
+            "options": [
+              "개인 이름은 쓰지 않고 '해당 직원'이라고 표현하는 것이 좋겠습니다.",
+              "네, 이름을 써서 공개적으로 사과하겠습니다.",
+              "손님 이름을 불러서 사과하겠습니다."
+            ],
+            "answer": 0,
+            "why_vi": "Không nêu tên cá nhân công khai để bảo vệ nhân viên; dùng cách nói chung như 해당 직원."
+          },
+          {
+            "partner": {
+              "speaker": "Quản lý",
+              "text": "손님이 환불을 요구하는데 답글에 어떻게 쓸까요?",
+              "reading": "Sonnimi hwanbureul yoguhaneunde dapgeure eotteoke sseulkkayo?",
+              "vi": "Khách đòi hoàn tiền, em nên viết thế nào trong phản hồi?"
+            },
+            "options": [
+              "보상 문제는 답글이 아니라 따로 연락드려 협의하겠다고 안내하겠습니다.",
+              "환불해 드리겠다고 답글에 약속하겠습니다.",
+              "환불은 불가능하다고 단호하게 쓰겠습니다."
+            ],
+            "answer": 0,
+            "why_vi": "Vấn đề bồi thường xử lý riêng qua liên hệ trực tiếp, không cam kết hay từ chối cứng trước công chúng."
+          },
+          {
+            "partner": {
+              "speaker": "Quản lý",
+              "text": "마지막 문장은요?",
+              "reading": "Majimak munjangeunyo?",
+              "vi": "Còn câu cuối thì sao?"
+            },
+            "options": [
+              "다음에는 이런 불만이 없도록 손님도 협조해 달라고 쓰겠습니다.",
+              "다시 방문해 주시면 더 나은 모습으로 모시겠다는 인사로 마무리하겠습니다.",
+              "별점을 수정해 달라고 부탁하겠습니다."
+            ],
+            "answer": 1,
+            "why_vi": "Kết bằng lời mời quay lại nhã nhặn. Đừng yêu cầu khách sửa điểm hay đổ trách nhiệm sang khách."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "후기",
+        "answers": [
+          "후기",
+          "hugi"
+        ],
+        "display": "후기 (hugi)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "말씀하신 바와 같이 대기 시간이 길었던 점 진심으로 사과드립니다.",
+        "reading": "Malsseumhasin bawa gachi daegi sigani gireotdeon jeom jinsimeuro sagwadeurimnida.",
+        "vi": "Đúng như quý khách đã nói, chúng tôi thành thật xin lỗi vì thời gian chờ quá lâu."
+      }
+    ]
+  },
+  {
+    "title": "An toàn vệ sinh thực phẩm",
+    "objectives_vi": "Giải thích và yêu cầu tuân thủ quy tắc vệ sinh: bảo quản lạnh, hạn sử dụng, tránh lây nhiễm chéo, khử trùng và ghi chép kiểm tra.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "위생",
+        "reading": "wisaeng",
+        "meaning_vi": "vệ sinh",
+        "pos": "danh từ",
+        "example": {
+          "text": "주방 위생 점검을 매일 실시합니다.",
+          "reading": "Jubang wisaeng jeomgeomeul maeil silsihamnida.",
+          "vi": "Chúng tôi kiểm tra vệ sinh bếp mỗi ngày ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "식중독",
+        "reading": "sikjungdok",
+        "meaning_vi": "ngộ độc thực phẩm",
+        "pos": "danh từ",
+        "example": {
+          "text": "여름철에는 식중독 예방이 특히 중요합니다.",
+          "reading": "Yeoreumcheoreneun sikjungdok yebangi teukhi jungyohamnida.",
+          "vi": "Vào mùa hè, phòng ngừa ngộ độc thực phẩm đặc biệt quan trọng ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "소비기한",
+        "reading": "sobigihan",
+        "meaning_vi": "hạn sử dụng (hạn tiêu thụ)",
+        "pos": "danh từ",
+        "example": {
+          "text": "소비기한이 지난 재료는 즉시 폐기합니다.",
+          "reading": "Sobigihani jinan jaeryoneun jeuksi pyegihamnida.",
+          "vi": "Nguyên liệu quá hạn sử dụng sẽ bị loại bỏ ngay ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "냉장",
+        "reading": "naengjang",
+        "meaning_vi": "bảo quản lạnh",
+        "pos": "danh từ",
+        "example": {
+          "text": "육류는 반드시 냉장 보관해야 합니다.",
+          "reading": "Yungnyuneun bandeusi naengjang bogwanhaeya hamnida.",
+          "vi": "Thịt nhất định phải bảo quản trong tủ lạnh ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "교차 오염",
+        "reading": "gyocha oyeom",
+        "meaning_vi": "lây nhiễm chéo",
+        "pos": "danh từ",
+        "example": {
+          "text": "생고기와 채소의 도마를 구분해 교차 오염을 막습니다.",
+          "reading": "Saenggogiwa chaesoui domareul gubunhae gyocha oyeomeul makseumnida.",
+          "vi": "Chúng tôi dùng thớt riêng cho thịt sống và rau để ngăn lây nhiễm chéo ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "소독",
+        "reading": "sodok",
+        "meaning_vi": "khử trùng",
+        "pos": "danh từ",
+        "example": {
+          "text": "조리 도구는 사용 후 반드시 소독해 주세요.",
+          "reading": "Jori doguneun sayong hu bandeusi sodokae juseyo.",
+          "vi": "Dụng cụ chế biến sau khi dùng nhất định phải khử trùng."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "식중독",
+        "reading": "sikjungdok",
+        "vi": "ngộ độc thực phẩm"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "위생",
+            "right": "vệ sinh"
+          },
+          {
+            "left": "식중독",
+            "right": "ngộ độc thực phẩm"
+          },
+          {
+            "left": "소비기한",
+            "right": "hạn sử dụng"
+          },
+          {
+            "left": "냉장",
+            "right": "bảo quản lạnh"
+          },
+          {
+            "left": "교차 오염",
+            "right": "lây nhiễm chéo"
+          },
+          {
+            "left": "소독",
+            "right": "khử trùng"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "생고기는 냉장 보관하세요.",
+        "options": [
+          "Hãy rã đông thịt sống.",
+          "Hãy rửa thịt sống thật kỹ.",
+          "Hãy nấu thịt sống ngay.",
+          "Hãy bảo quản thịt sống trong tủ lạnh."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "독",
+        "options": [
+          "똑",
+          "독",
+          "톡"
+        ],
+        "answer": 1,
+        "hint_vi": "ㄷ thường (독 – độc): nhẹ; ㄸ căng (똑): siết cổ họng, âm cứng; ㅌ bật hơi (톡): có luồng hơi mạnh."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "V-기 마련이다",
+        "reading": "-gi maryeonida",
+        "usage_vi": "'Lẽ tự nhiên là ... / thường sẽ ...' — nêu quy luật hoặc điều tất yếu, dùng khi giải thích lý do cho quy định.",
+        "examples": [
+          {
+            "text": "관리하지 않으면 세균이 번식하기 마련입니다.",
+            "reading": "Gwallihaji aneumyeon segyuni beonsikagi maryeonimnida.",
+            "vi": "Nếu không quản lý thì vi khuẩn chắc chắn sẽ sinh sôi ạ."
+          },
+          {
+            "text": "바쁠수록 위생 수칙을 소홀히 하기 마련입니다.",
+            "reading": "Bappeulsurok wisaeng suchigeul soholhi hagi maryeonimnida.",
+            "vi": "Càng bận thì người ta càng dễ lơ là quy tắc vệ sinh ạ."
+          },
+          {
+            "text": "신입은 실수하기 마련이니 선배가 꼼꼼히 알려 줘야 합니다.",
+            "reading": "Sinibeun silsuhagi maryeonini seonbaega kkomkkomhi allyeo jwoya hamnida.",
+            "vi": "Người mới thì khó tránh sai sót nên đàn anh cần chỉ dẫn kỹ."
+          }
+        ],
+        "note_vi": "Chỉ dùng cho quy luật chung, không dùng cho một việc cụ thể trong tương lai. Câu sau thường là quy định hoặc biện pháp."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-는 한",
+        "reading": "-neun han",
+        "usage_vi": "'Chừng nào còn ...' — điều kiện kéo dài, vế sau là kết quả luôn đúng hoặc luôn xảy ra.",
+        "examples": [
+          {
+            "text": "수칙을 지키는 한 식중독은 충분히 예방할 수 있습니다.",
+            "reading": "Suchigeul jikineun han sikjungdogeun chungbunhi yebanghal su itseumnida.",
+            "vi": "Chừng nào còn tuân thủ quy tắc thì hoàn toàn có thể phòng ngừa ngộ độc ạ."
+          },
+          {
+            "text": "온도 관리를 철저히 하는 한 음식이 상할 염려는 없습니다.",
+            "reading": "Ondo gwallireul cheoljeohi haneun han eumsigi sanghal yeomnyeoneun eopseumnida.",
+            "vi": "Chừng nào quản lý nhiệt độ chặt chẽ thì không phải lo thức ăn bị hỏng ạ."
+          },
+          {
+            "text": "교육을 받지 않은 직원이 있는 한 사고 위험은 사라지지 않습니다.",
+            "reading": "Gyoyugeul batji aneun jigwoni inneun han sago wiheomeun sarajiji anseumnida.",
+            "vi": "Chừng nào còn nhân viên chưa được đào tạo thì nguy cơ tai nạn không biến mất ạ."
+          }
+        ],
+        "note_vi": "Khác -(으)면: -는 한 nhấn vào 'miễn là tình trạng đó còn tiếp diễn' và thường dùng với động từ ở thì hiện tại. Rất hay gặp trong quy chế, cảnh báo."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "관리하지 않으면 세균이 번식하",
+        "after": " 마련입니다.",
+        "vi": "Nếu không quản lý thì vi khuẩn chắc chắn sẽ sinh sôi ạ.",
+        "options": [
+          "는",
+          "고",
+          "기"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "수칙을 지키",
+        "after": " 한 식중독은 충분히 예방할 수 있습니다.",
+        "vi": "Chừng nào còn tuân thủ quy tắc thì hoàn toàn có thể phòng ngừa ngộ độc ạ.",
+        "options": [
+          "는",
+          "은",
+          "던"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Nếu không bảo quản lạnh thì vi khuẩn chắc chắn sẽ sinh sôi ạ.",
+        "tokens": [
+          "번식하기",
+          "냉장",
+          "마련입니다.",
+          "세균이",
+          "보관하지",
+          "않으면"
+        ],
+        "answer": [
+          1,
+          4,
+          5,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Chừng nào còn tuân thủ quy tắc thì có thể phòng ngừa ngộ độc ạ.",
+        "tokens": [
+          "지키는",
+          "수",
+          "식중독은",
+          "한",
+          "있습니다.",
+          "예방할",
+          "수칙을"
+        ],
+        "answer": [
+          6,
+          0,
+          3,
+          2,
+          5,
+          1,
+          4
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Họp sáng về vệ sinh mùa hè",
+        "lines": [
+          {
+            "speaker": "Quản lý",
+            "text": "오늘 아침 회의에서는 여름철 식중독 예방에 대해 말씀드리겠습니다.",
+            "reading": "Oneul achim hoeuieseoneun yeoreumcheol sikjungdok yebange daehae malsseumdeurigetseumnida.",
+            "vi": "Trong cuộc họp sáng nay, tôi xin nói về phòng ngừa ngộ độc thực phẩm mùa hè."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "먼저 냉장고 온도를 하루 두 번 기록해 주세요. 5도 이하로 유지해야 합니다.",
+            "reading": "Meonjeo naengjanggo ondoreul haru du beon girokae juseyo. O do iharo yujihaeya hamnida.",
+            "vi": "Trước hết xin ghi nhiệt độ tủ lạnh hai lần mỗi ngày. Phải duy trì ở mức 5 độ trở xuống."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "소비기한이 하루 남은 재료는 어떻게 할까요?",
+            "reading": "Sobigihani haru nameun jaeryoneun eotteoke halkkayo?",
+            "vi": "Nguyên liệu còn một ngày hạn thì xử lý thế nào ạ?"
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "그날 안에 사용하거나 폐기하세요. 소비기한이 지난 재료는 아깝더라도 쓰면 안 됩니다.",
+            "reading": "Geunal ane sayonghageona pyegihaseyo. Sobigihani jinan jaeryoneun akkapdeorado sseumyeon an doemnida.",
+            "vi": "Hãy dùng hết trong ngày hoặc bỏ đi. Nguyên liệu quá hạn dù tiếc cũng không được dùng."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "생고기를 썰던 도마를 채소에 그대로 써도 될까요?",
+            "reading": "Saenggogireul sseoldeon domareul chaesoe geudaero sseodo doelkkayo?",
+            "vi": "Thớt vừa thái thịt sống có dùng luôn cho rau được không ạ?"
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "절대 안 됩니다. 교차 오염을 막으려면 도마와 칼을 용도별로 구분해서 쓰고, 사용 후에는 소독해야 합니다.",
+            "reading": "Jeoldae an doemnida. Gyocha oyeomeul mageuryeomyeon domawa kareul yongdobyeollo gubunhaeseo sseugo, sayong hueneun sodokaeya hamnida.",
+            "vi": "Tuyệt đối không. Để ngăn lây nhiễm chéo, phải dùng thớt và dao riêng theo mục đích và khử trùng sau khi dùng."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "손 씻기도 마찬가지예요. 바쁠수록 위생 수칙을 소홀히 하기 마련이니까 서로 확인해 주세요.",
+            "reading": "Son ssitgido machangajiyeyo. Bappeulsurok wisaeng suchigeul soholhi hagi maryeoninikka seoro hwaginhae juseyo.",
+            "vi": "Rửa tay cũng vậy. Càng bận càng dễ lơ là quy tắc vệ sinh nên hãy nhắc nhau kiểm tra."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "손님 앞에서 조리하는 오픈 키친에서도 같은 기준을 적용하나요?",
+            "reading": "Sonnim apeseo jorihaneun opeun kichineseodo gateun gijuneul jeogyonghanayo?",
+            "vi": "Bếp mở nấu ngay trước mặt khách cũng áp dụng cùng tiêu chuẩn à?"
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "네, 오히려 더 엄격히 지켜야 해요. 고객에게 보이는 곳일수록 신뢰와 직결되니까요.",
+            "reading": "Ne, ohiryeo deo eomgyeoki jikyeoya haeyo. Gogaegege boineun gosilsurok sillwoewa jikgyeoldoenikkayo.",
+            "vi": "Có, thậm chí phải giữ nghiêm hơn. Nơi càng lộ ra trước khách thì càng gắn liền với niềm tin."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "알겠습니다. 점검표에 오늘 확인한 내용을 기록하겠습니다.",
+            "reading": "Algetseumnida. Jeomgeompyoe oneul hwaginhan naeyongeul girokagetseumnida.",
+            "vi": "Vâng. Em sẽ ghi nội dung kiểm tra hôm nay vào bảng kiểm tra."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "좋아요. 위생은 한 번 놓치면 회복하기 어려우니까 항상 기본부터 지킵시다.",
+            "reading": "Joayo. Wisaengeun han beon nochimyeon hoebokagi eoryeounikka hangsang gibonbuteo jikipsida.",
+            "vi": "Tốt. Vệ sinh một khi lơ là thì khó khôi phục, nên luôn giữ từ những điều cơ bản."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nhiệt độ tủ lạnh cần duy trì ở mức nào?",
+            "options": [
+              "10 độ trở xuống",
+              "0 độ",
+              "5 độ trở xuống"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Xử lý nguyên liệu quá hạn sử dụng thế nào?",
+            "options": [
+              "Bỏ đi, tuyệt đối không dùng",
+              "Dùng nốt trong ngày",
+              "Nấu chín kỹ rồi dùng"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao cần tách riêng thớt và dao?",
+            "options": [
+              "Để dễ phân biệt món",
+              "Để tránh lây nhiễm chéo",
+              "Để dụng cụ bền hơn"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn thấy đồng nghiệp vừa thái thịt sống xong định thái rau salad trên cùng chiếc thớt. Bạn nói:",
+        "options": [
+          "그냥 빨리 썰어요. 손님이 기다려요.",
+          "물로 한 번 헹구면 괜찮아요.",
+          "점장님께는 말하지 마세요.",
+          "잠깐만요. 교차 오염 위험이 있으니까 이 도마는 소독하고 채소용 도마로 바꿔 주세요."
+        ],
+        "answer": 3,
+        "explain_vi": "Ngăn kịp thời, nêu lý do (교차 오염) và đưa cách làm đúng. Chỉ tráng nước không khử trùng được vi khuẩn từ thịt sống."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Quản lý hỏi bạn đã ghi nhiệt độ tủ lạnh buổi sáng chưa, nhưng bạn quên. Bạn nói:",
+        "options": [
+          "어제 기록했으니까 괜찮을 것 같습니다.",
+          "아까 봤는데 적는 걸 깜빡했어요. 어제 온도를 그대로 쓸게요.",
+          "죄송합니다. 오전 기록을 누락했습니다. 지금 바로 온도를 확인하고 기록하겠습니다.",
+          "그건 제 담당이 아닙니다."
+        ],
+        "answer": 2,
+        "explain_vi": "Thành thật nhận thiếu sót và kiểm tra thực tế ngay. Không được chép số cũ hay chối trách nhiệm vì ghi chép vệ sinh phải phản ánh đúng thực tế."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hướng dẫn nhân viên mới",
+        "role_vi": "Bạn là trưởng ca đang hướng dẫn nhân viên mới",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Nhân viên mới",
+              "text": "손은 언제 씻어야 해요?",
+              "reading": "Soneun eonje ssiseoya haeyo?",
+              "vi": "Khi nào em phải rửa tay?"
+            },
+            "options": [
+              "손님이 오실 때만 씻으면 됩니다.",
+              "생고기를 만진 후, 화장실에 다녀온 후, 그리고 조리를 시작하기 전에는 반드시 씻어야 합니다.",
+              "더러워 보일 때 씻으면 됩니다."
+            ],
+            "answer": 1,
+            "why_vi": "Nêu các thời điểm bắt buộc rửa tay một cách cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Nhân viên mới",
+              "text": "냉장고에 넣으면 소비기한이 지나도 괜찮죠?",
+              "reading": "Naengjango neoeumyeon sobigihani jinado gwaenchanjyo?",
+              "vi": "Cho vào tủ lạnh thì quá hạn vẫn ổn đúng không ạ?"
+            },
+            "options": [
+              "아니요. 냉장 보관은 소비기한 안에서만 의미가 있습니다. 지난 재료는 폐기해야 합니다.",
+              "네, 냉장고에 있는 한 괜찮아요.",
+              "맛이 괜찮으면 써도 돼요."
+            ],
+            "answer": 0,
+            "why_vi": "Sửa quan niệm sai: tủ lạnh không kéo dài hạn sử dụng đã quá."
+          },
+          {
+            "partner": {
+              "speaker": "Nhân viên mới",
+              "text": "점심시간에 너무 바쁘면 소독은 나중에 해도 되나요?",
+              "reading": "Jeomsimsigane neomu bappeumyeon sodogeun najunge haedo doenayo?",
+              "vi": "Giờ trưa quá bận thì khử trùng làm sau được không ạ?"
+            },
+            "options": [
+              "바쁠수록 위생을 소홀히 하기 마련이라 오히려 더 철저히 해야 합니다. 번갈아 가며 소독하는 순서를 정합시다.",
+              "손님이 없을 때 한꺼번에 하면 됩니다.",
+              "눈에 안 보이는 도구는 안 해도 됩니다."
+            ],
+            "answer": 0,
+            "why_vi": "Giải thích quy luật -기 마련이다 và đưa biện pháp thực tế (luân phiên khử trùng)."
+          },
+          {
+            "partner": {
+              "speaker": "Nhân viên mới",
+              "text": "알겠습니다. 오늘부터 점검표를 직접 작성해 볼게요.",
+              "reading": "Algetseumnida. Oneulbuteo jeomgeompyoreul jikjeop jakseonghae bolgeyo.",
+              "vi": "Em hiểu rồi. Từ hôm nay em sẽ tự điền bảng kiểm tra."
+            },
+            "options": [
+              "작성은 제가 할 테니 보기만 하세요.",
+              "좋아요. 작성한 점검표는 퇴근 전에 저에게 보여 주세요.",
+              "점검표는 안 써도 돼요."
+            ],
+            "answer": 1,
+            "why_vi": "Khuyến khích và đặt mốc kiểm tra lại, để hình thành thói quen ghi chép."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "소독",
+        "answers": [
+          "소독",
+          "sodok"
+        ],
+        "display": "소독 (sodok)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "관리하지 않으면 세균이 번식하기 마련입니다.",
+        "reading": "Gwallihaji aneumyeon segyuni beonsikagi maryeonimnida.",
+        "vi": "Nếu không quản lý thì vi khuẩn chắc chắn sẽ sinh sôi ạ."
+      }
+    ]
+  },
+  {
+    "title": "Quản lý ca & đào tạo nhân viên",
+    "objectives_vi": "Điều phối đổi ca, bàn giao công việc, lập kế hoạch đào tạo nhân viên mới và góp ý, hướng dẫn nhân viên theo cách trang trọng nhưng khích lệ.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "교대",
+        "reading": "gyodae",
+        "meaning_vi": "đổi ca, thay ca",
+        "pos": "danh từ",
+        "example": {
+          "text": "교대 시간에는 인수인계를 꼼꼼히 해야 합니다.",
+          "reading": "Gyodae siganeneun insuingyereul kkomkkomhi haeya hamnida.",
+          "vi": "Vào giờ đổi ca phải bàn giao thật kỹ lưỡng ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "인수인계",
+        "reading": "insuingye",
+        "meaning_vi": "bàn giao (công việc)",
+        "pos": "danh từ",
+        "example": {
+          "text": "퇴근 전에 미결 사항을 인수인계해 주세요.",
+          "reading": "Toegeun jeone migyeol sahangeul insuingyehae juseyo.",
+          "vi": "Trước khi tan ca, xin bàn giao các việc chưa xong."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "숙지하다",
+        "reading": "sukjihada",
+        "meaning_vi": "nắm vững, thuộc nằm lòng",
+        "pos": "động từ",
+        "example": {
+          "text": "신입 직원은 서비스 매뉴얼을 숙지해야 합니다.",
+          "reading": "Sinip jigwoneun seobiseu maenyueoreul sukjihaeya hamnida.",
+          "vi": "Nhân viên mới phải nắm vững sổ tay dịch vụ ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "점검",
+        "reading": "jeomgeom",
+        "meaning_vi": "kiểm tra, rà soát",
+        "pos": "danh từ",
+        "example": {
+          "text": "오픈 전에 홀과 주방을 점검합니다.",
+          "reading": "Opeun jeone holgwa jubangeul jeomgeomhamnida.",
+          "vi": "Trước khi mở cửa, chúng tôi kiểm tra sảnh và bếp ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "신입",
+        "reading": "sinip",
+        "meaning_vi": "người mới vào làm",
+        "pos": "danh từ",
+        "example": {
+          "text": "신입 직원에게는 선배를 한 명씩 붙여 줍니다.",
+          "reading": "Sinip jigwonegeneun seonbaereul han myeongssik buchyeo jumnida.",
+          "vi": "Mỗi nhân viên mới được ghép với một đàn anh/chị ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "매뉴얼",
+        "reading": "maenyueol",
+        "meaning_vi": "sổ tay hướng dẫn (manual)",
+        "pos": "danh từ",
+        "example": {
+          "text": "응대 매뉴얼에 따라 단계별로 교육합니다.",
+          "reading": "Eungdae maenyueore ttara dangyebyeollo gyoyukamnida.",
+          "vi": "Chúng tôi đào tạo từng bước theo sổ tay ứng xử ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "인수인계",
+        "reading": "insuingye",
+        "vi": "bàn giao"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "교대",
+            "right": "đổi ca"
+          },
+          {
+            "left": "인수인계",
+            "right": "bàn giao"
+          },
+          {
+            "left": "숙지하다",
+            "right": "nắm vững"
+          },
+          {
+            "left": "점검",
+            "right": "kiểm tra"
+          },
+          {
+            "left": "신입",
+            "right": "người mới"
+          },
+          {
+            "left": "매뉴얼",
+            "right": "sổ tay"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "교대 전에 인수인계를 해 주세요.",
+        "options": [
+          "Xin kiểm tra tủ lạnh trước khi đổi ca.",
+          "Xin dọn bàn sau khi đổi ca.",
+          "Xin chấm công sau khi đổi ca.",
+          "Xin bàn giao trước khi đổi ca."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "술",
+        "options": [
+          "술",
+          "슬",
+          "솔"
+        ],
+        "answer": 1,
+        "hint_vi": "ㅡ (슬): môi dẹt, răng gần khép; ㅜ (술): môi tròn, nhô ra; ㅗ (솔): môi tròn nhưng miệng mở rộng hơn ㅜ."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "N-(으)ㅁ에 따라",
+        "reading": "-(eu)m-e ttara",
+        "usage_vi": "'Cùng với việc ... / theo đà ...' — hai sự việc thay đổi song song. Động từ chuyển thành danh từ bằng -(으)ㅁ. Văn phong trang trọng.",
+        "examples": [
+          {
+            "text": "고객이 늘어남에 따라 근무 인원을 조정했습니다.",
+            "reading": "Gogaegi neureoname ttara geunmu inwoneul jojeonghaetseumnida.",
+            "vi": "Cùng với việc khách tăng lên, chúng tôi đã điều chỉnh số nhân sự làm việc."
+          },
+          {
+            "text": "메뉴가 바뀜에 따라 교육 자료도 수정해야 합니다.",
+            "reading": "Menyuga bakkwime ttara gyoyuk jaryodo sujeonghaeya hamnida.",
+            "vi": "Cùng với việc thực đơn thay đổi, tài liệu đào tạo cũng phải chỉnh sửa ạ."
+          },
+          {
+            "text": "근무 경력이 쌓임에 따라 맡는 업무의 범위도 넓어집니다.",
+            "reading": "Geunmu gyeongnyeogi ssaime ttara manneun eommuui beomwido neolbeojimnida.",
+            "vi": "Cùng với việc kinh nghiệm tích lũy, phạm vi công việc đảm nhận cũng mở rộng."
+          }
+        ],
+        "note_vi": "Dạng thường gặp: 늘어남, 바뀜, 쌓임, 증가함. Với danh từ thì dùng N에 따라 (theo N). Chủ yếu dùng trong văn bản, thông báo, họp chính thức."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "V-는 데 있어서",
+        "reading": "-neun de isseoseo",
+        "usage_vi": "'Trong việc ...' — nêu tiêu chí hoặc điểm cần lưu ý khi thực hiện một công việc.",
+        "examples": [
+          {
+            "text": "신입 교육을 진행하는 데 있어서 가장 중요한 것은 일관성입니다.",
+            "reading": "Sinip gyoyugeul jinhaenghaneun de isseoseo gajang jungyohan geoseun ilgwanseongimnida.",
+            "vi": "Trong việc đào tạo người mới, điều quan trọng nhất là tính nhất quán."
+          },
+          {
+            "text": "손님을 응대하는 데 있어서 표정과 말투도 중요합니다.",
+            "reading": "Sonnimeul eungdaehaneun de isseoseo pyojeonggwa maltudo jungyohamnida.",
+            "vi": "Trong việc tiếp khách, nét mặt và giọng điệu cũng rất quan trọng ạ."
+          },
+          {
+            "text": "근무표를 짜는 데 있어서 직원들의 사정도 고려해야 합니다.",
+            "reading": "Geunmupyoreul jjaneun de isseoseo jigwondeurui sajeongdo goryeohaeya hamnida.",
+            "vi": "Khi xếp lịch làm việc, cũng phải cân nhắc hoàn cảnh của nhân viên."
+          }
+        ],
+        "note_vi": "Danh từ dùng N에 있어서. Câu sau thường là nhận định, tiêu chí hoặc lưu ý, không phải hành động cụ thể."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "고객이 늘어",
+        "after": " 따라 근무 인원을 조정했습니다.",
+        "vi": "Cùng với việc khách tăng lên, chúng tôi đã điều chỉnh số nhân sự làm việc.",
+        "options": [
+          "기에",
+          "는데",
+          "남에"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "신입 교육을 진행하는 ",
+        "after": " 있어서 가장 중요한 것은 일관성입니다.",
+        "vi": "Trong việc đào tạo người mới, điều quan trọng nhất là tính nhất quán.",
+        "options": [
+          "데",
+          "수",
+          "것"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Cùng với việc khách tăng lên, chúng tôi đã điều chỉnh nhân sự làm việc.",
+        "tokens": [
+          "인원을",
+          "고객이",
+          "조정했습니다.",
+          "근무",
+          "늘어남에",
+          "따라"
+        ],
+        "answer": [
+          1,
+          4,
+          5,
+          3,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Trong việc tiếp khách, nét mặt cũng rất quan trọng ạ.",
+        "tokens": [
+          "데",
+          "있어서",
+          "응대하는",
+          "중요합니다.",
+          "표정도",
+          "손님을"
+        ],
+        "answer": [
+          5,
+          2,
+          0,
+          1,
+          4,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Lập kế hoạch đào tạo nhân viên mới",
+        "lines": [
+          {
+            "speaker": "Quản lý",
+            "text": "다음 주에 신입 직원 세 명이 들어옵니다. 교육 계획은 세워 두셨어요?",
+            "reading": "Daeum jue sinip jigwon se myeongi deureoomnida. Gyoyuk gyehoegeun sewo dusyeosseoyo?",
+            "vi": "Tuần sau có ba nhân viên mới vào. Anh/chị đã lập kế hoạch đào tạo chưa?"
+          },
+          {
+            "speaker": "Phụ trách đào tạo",
+            "text": "네, 첫 주에는 매뉴얼 숙지와 홀 견학, 둘째 주부터 선배와 함께 실제 응대를 합니다.",
+            "reading": "Ne, cheot jueneun maenyueol sukjiwa hol gyeonhak, duljjae jubuteo seonbaewa hamkke silje eungdaereul hamnida.",
+            "vi": "Vâng, tuần đầu học sổ tay và tham quan sảnh, từ tuần hai cùng đàn anh/chị tiếp khách thực tế."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "좋습니다. 다만 신입은 매뉴얼을 외우기만 하고 실제 상황에서는 당황하기 마련이에요.",
+            "reading": "Joseumnida. Daman sinibeun maenyueoreul oeugiman hago silje sanghwangeseoneun danghwanghagi maryeonieyo.",
+            "vi": "Tốt. Có điều người mới thường chỉ học thuộc rồi lúng túng trong tình huống thật."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "그래서 롤플레이로 불만 응대 연습을 꼭 넣어 주세요.",
+            "reading": "Geuraeseo rolpeulleiro bulman eungdae yeonseubeul kkok neoeo juseyo.",
+            "vi": "Vì vậy hãy nhất định đưa vào phần diễn tập xử lý phàn nàn bằng đóng vai."
+          },
+          {
+            "speaker": "Phụ trách đào tạo",
+            "text": "알겠습니다. 평가는 어떤 기준으로 할까요?",
+            "reading": "Algetseumnida. Pyeongganeun eotteon gijuneuro halkkayo?",
+            "vi": "Vâng. Việc đánh giá sẽ dựa trên tiêu chí nào ạ?"
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "응대 태도, 메뉴 숙지도, 그리고 위생 수칙 준수 여부를 봅니다. 평가에 있어서 가장 중요한 것은 일관성이에요.",
+            "reading": "Eungdae taedo, menyu sukjido, geurigo wisaeng suchik junsu yeobureul bomnida. Pyeonggae isseoseo gajang jungyohan geoseun ilgwanseongieyo.",
+            "vi": "Xem thái độ ứng xử, mức độ thuộc thực đơn và việc tuân thủ vệ sinh. Trong đánh giá, điều quan trọng nhất là tính nhất quán."
+          },
+          {
+            "speaker": "Phụ trách đào tạo",
+            "text": "그렇다면 교대 때 인수인계 방식도 교육에 포함해야겠네요.",
+            "reading": "Geureotamyeon gyodae ttae insuingye bangsikdo gyoyuge pohamhaeyagenneyo.",
+            "vi": "Vậy thì cách bàn giao khi đổi ca cũng phải đưa vào đào tạo nhỉ."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "네, 손님이 늘어남에 따라 교대 인원도 늘어서 인수인계가 소홀해지기 쉬워요.",
+            "reading": "Ne, sonnimi neureoname ttara gyodae inwondo neureoseo insuingyega soholhaejigi swiwoyo.",
+            "vi": "Đúng, khi khách tăng thì nhân sự đổi ca cũng tăng nên bàn giao dễ bị sơ sài."
+          },
+          {
+            "speaker": "Phụ trách đào tạo",
+            "text": "체크리스트를 만들어서 교대할 때마다 서명하도록 하겠습니다.",
+            "reading": "Chekeuriseuteureul mandeureoseo gyodaehal ttaemada seomyeonghadorok hagetseumnida.",
+            "vi": "Tôi sẽ lập danh sách kiểm tra và cho ký tên mỗi lần đổi ca."
+          },
+          {
+            "speaker": "Quản lý",
+            "text": "좋은 생각이에요. 점검 항목에 재고, 예약 현황, 특이 사항을 꼭 넣으세요.",
+            "reading": "Joeun saenggagieyo. Jeomgeom hangmoge jaego, yeyak hyeonhwang, teugi sahangeul kkok neoeuseyo.",
+            "vi": "Ý hay. Hãy đưa vào mục kiểm tra tồn kho, tình hình đặt chỗ và các việc đặc biệt."
+          },
+          {
+            "speaker": "Phụ trách đào tạo",
+            "text": "네, 초안을 만들어 금요일까지 보고드리겠습니다.",
+            "reading": "Ne, choaneul mandeureo geumyoilkkaji bogodeurigetseumnida.",
+            "vi": "Vâng, tôi sẽ lập bản nháp và báo cáo trước thứ sáu."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Tuần đầu nhân viên mới làm gì?",
+            "options": [
+              "Tiếp khách thực tế",
+              "Làm bếp",
+              "Học sổ tay và tham quan sảnh"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Quản lý yêu cầu đưa thêm nội dung gì?",
+            "options": [
+              "Diễn tập xử lý phàn nàn",
+              "Học tiếng Anh",
+              "Thi viết"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Cách cải thiện việc bàn giao ca là gì?",
+            "options": [
+              "Giao tiếp miệng thôi",
+              "Lập danh sách kiểm tra có ký tên",
+              "Giảm số người đổi ca"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Cuối ca, bạn nhắc các nhân viên bàn giao công việc theo văn phong trang trọng:",
+        "options": [
+          "알아서 하고 가세요.",
+          "다음 사람이 알겠죠.",
+          "인수인계는 안 해도 돼요.",
+          "교대하기 전에 미결 사항을 점검표에 정리해서 다음 근무자에게 인수인계해 주시기 바랍니다."
+        ],
+        "answer": 3,
+        "explain_vi": "Nhắc việc trang trọng bằng -기 바랍니다, nêu rõ việc làm (ghi vào bảng kiểm tra, giao cho người nhận ca)."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Một nhân viên mới tiếp khách còn thiếu sót khi nhắc lại order. Bạn góp ý:",
+        "options": [
+          "어제 응대는 엉망이었어요. 다시 배우세요.",
+          "다른 신입들은 다 잘하던데요.",
+          "어제 응대는 전반적으로 좋았습니다. 다만 주문을 복창하는 부분은 보완하면 더 좋겠습니다.",
+          "실수하지 마세요."
+        ],
+        "answer": 2,
+        "explain_vi": "Góp ý hiệu quả: ghi nhận điểm tốt trước, nêu điểm cần cải thiện cụ thể rồi hướng dẫn. Chê chung chung hoặc so sánh với người khác làm nhân viên nản."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hướng dẫn nhân viên mới",
+        "role_vi": "Bạn là trưởng ca",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Nhân viên mới",
+              "text": "선배님, 매뉴얼이 너무 많아서 다 외우기 어려워요.",
+              "reading": "Seonbaenim, maenyueori neomu manaseo da oeugi eoryeowoyo.",
+              "vi": "Anh/chị ơi, sổ tay nhiều quá em khó học thuộc hết."
+            },
+            "options": [
+              "그래도 다 외워야 합니다.",
+              "처음부터 다 외우려고 하지 마세요. 핵심 응대 문구부터 숙지하고, 실제로 써 보면서 익히는 것이 좋습니다.",
+              "외우지 않아도 손님이 알아서 말해 줘요."
+            ],
+            "answer": 1,
+            "why_vi": "Chia nhỏ mục tiêu: học câu ứng xử cốt lõi trước rồi luyện qua thực hành."
+          },
+          {
+            "partner": {
+              "speaker": "Nhân viên mới",
+              "text": "주문을 받을 때 실수하면 어떡하죠?",
+              "reading": "Jumuneul badeul ttae silsuhamyeon eotteokajyo?",
+              "vi": "Khi nhận order mà em sai thì làm sao ạ?"
+            },
+            "options": [
+              "실수는 누구나 하기 마련이에요. 중요한 것은 바로 확인하고 주방과 공유하는 겁니다.",
+              "실수하면 사장님께 말하지 마세요.",
+              "실수하지 않도록 더 긴장하세요."
+            ],
+            "answer": 0,
+            "why_vi": "Trấn an và nhấn mạnh hành động đúng: xác nhận ngay và chia sẻ với bếp."
+          },
+          {
+            "partner": {
+              "speaker": "Nhân viên mới",
+              "text": "교대 때 뭘 인수인계해야 해요?",
+              "reading": "Gyodae ttae mwol insuingyehaeya haeyo?",
+              "vi": "Khi đổi ca em phải bàn giao những gì ạ?"
+            },
+            "options": [
+              "예약 현황, 재고 부족 품목, 그리고 손님 요청 사항을 점검표에 적어서 전달하세요.",
+              "구두로 간단히 말해 주면 돼요.",
+              "내가 한 일만 말하면 돼요."
+            ],
+            "answer": 0,
+            "why_vi": "Liệt kê cụ thể các mục cần bàn giao và yêu cầu ghi lại bằng văn bản."
+          },
+          {
+            "partner": {
+              "speaker": "Nhân viên mới",
+              "text": "알겠습니다. 오늘부터 열심히 하겠습니다!",
+              "reading": "Algetseumnida. Oneulbuteo yeolsimhi hagetseumnida!",
+              "vi": "Em hiểu rồi. Từ hôm nay em sẽ cố gắng ạ!"
+            },
+            "options": [
+              "열심히만 하면 되는 게 아니에요.",
+              "네, 모르는 것은 언제든 편하게 물어보세요. 함께 성장할 수 있도록 돕겠습니다.",
+              "질문은 하지 않는 게 좋아요."
+            ],
+            "answer": 1,
+            "why_vi": "Khích lệ và mở kênh hỏi đáp, nhấn mạnh mục tiêu cùng phát triển."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "인수인계",
+        "answers": [
+          "인수인계",
+          "insuingye"
+        ],
+        "display": "인수인계 (insuingye)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "손님을 응대하는 데 있어서 일관성이 가장 중요합니다.",
+        "reading": "Sonnimeul eungdaehaneun de isseoseo ilgwanseongi gajang jungyohamnida.",
+        "vi": "Trong việc tiếp khách, tính nhất quán là quan trọng nhất ạ."
+      }
+    ]
+  },
+  {
+    "title": "Upsell, set menu & khuyến mãi",
+    "objectives_vi": "Giới thiệu set menu và chương trình khuyến mãi một cách thuyết phục, nêu rõ lợi ích mà không ép buộc khách.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "세트 메뉴",
+        "reading": "seteu menyu",
+        "meaning_vi": "thực đơn set (combo)",
+        "pos": "danh từ",
+        "example": {
+          "text": "점심 세트 메뉴를 추천해 드립니다.",
+          "reading": "Jeomsim seteu menyureul chucheonhae deurimnida.",
+          "vi": "Tôi xin gợi ý thực đơn set bữa trưa ạ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "구성",
+        "reading": "guseong",
+        "meaning_vi": "cấu thành, thành phần",
+        "pos": "danh từ",
+        "example": {
+          "text": "세트 구성은 메인 요리와 사이드, 음료입니다.",
+          "reading": "Seteu guseongeun mein yoriwa saideu, eumnyoimnida.",
+          "vi": "Set gồm món chính, món phụ và đồ uống ạ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "증정",
+        "reading": "jeungjeong",
+        "meaning_vi": "tặng kèm",
+        "pos": "danh từ",
+        "example": {
+          "text": "저녁 세트를 주문하시면 디저트를 증정해 드립니다.",
+          "reading": "Jeonyeok seteureul jumunhasimyeon dijeoteureul jeungjeonghae deurimnida.",
+          "vi": "Nếu gọi set bữa tối, chúng tôi xin tặng kèm món tráng miệng ạ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "한정",
+        "reading": "hanjeong",
+        "meaning_vi": "có hạn, giới hạn",
+        "pos": "danh từ",
+        "example": {
+          "text": "오늘 한정 메뉴라서 수량이 많지 않습니다.",
+          "reading": "Oneul hanjeong menyuraseo suryangi manchi anseumnida.",
+          "vi": "Đây là món chỉ có hôm nay nên số lượng không nhiều ạ."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "프로모션",
+        "reading": "peuromosyeon",
+        "meaning_vi": "chương trình khuyến mãi",
+        "pos": "danh từ",
+        "example": {
+          "text": "이번 달 프로모션을 안내해 드리겠습니다.",
+          "reading": "Ibeon dal peuromosyeoneul annaehae deurigetseumnida.",
+          "vi": "Tôi xin giới thiệu chương trình khuyến mãi tháng này ạ."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "포함",
+        "reading": "poham",
+        "meaning_vi": "bao gồm",
+        "pos": "danh từ",
+        "example": {
+          "text": "가격에는 부가세가 포함되어 있습니다.",
+          "reading": "Gagyeogeneun bugasega pohamdoeeo itseumnida.",
+          "vi": "Trong giá đã bao gồm thuế giá trị gia tăng ạ."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "프로모션",
+        "reading": "peuromosyeon",
+        "vi": "khuyến mãi"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "세트 메뉴",
+            "right": "thực đơn set"
+          },
+          {
+            "left": "구성",
+            "right": "thành phần"
+          },
+          {
+            "left": "증정",
+            "right": "tặng kèm"
+          },
+          {
+            "left": "한정",
+            "right": "có hạn"
+          },
+          {
+            "left": "프로모션",
+            "right": "khuyến mãi"
+          },
+          {
+            "left": "포함",
+            "right": "bao gồm"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "세트에는 음료가 포함되어 있습니다.",
+        "options": [
+          "Set không có đồ uống.",
+          "Đồ uống được giảm nửa giá.",
+          "Đồ uống được tặng riêng.",
+          "Set đã bao gồm đồ uống."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn chữ bạn nghe được",
+        "audio_text": "싸",
+        "options": [
+          "싸",
+          "사",
+          "자"
+        ],
+        "answer": 1,
+        "hint_vi": "ㅅ thường (사): hơi gió nhẹ; ㅆ căng (싸 – rẻ): hơi gió mạnh, kéo dài, siết cổ họng; ㅈ (자): đầu lưỡi chạm ngạc, không phải âm gió."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "A/V-(으)ㄹ 뿐만 아니라",
+        "reading": "-(eu)l ppunman anira",
+        "usage_vi": "'Không chỉ ... mà còn ...' — chồng thêm lợi ích khi giới thiệu, rất hợp để upsell.",
+        "examples": [
+          {
+            "text": "이 세트는 가격이 합리적일 뿐만 아니라 양도 푸짐합니다.",
+            "reading": "I seteuneun gagyeogi hamnijeogil ppunman anira yangdo pujimhamnida.",
+            "vi": "Set này không chỉ giá hợp lý mà phần ăn cũng rất đầy đặn ạ."
+          },
+          {
+            "text": "음료가 포함될 뿐만 아니라 디저트도 증정해 드립니다.",
+            "reading": "Eumnyoga pohamdoel ppunman anira dijeoteudo jeungjeonghae deurimnida.",
+            "vi": "Không chỉ gồm đồ uống mà chúng tôi còn tặng kèm cả tráng miệng ạ."
+          },
+          {
+            "text": "맛있을 뿐만 아니라 건강에도 좋은 메뉴입니다.",
+            "reading": "Masisseul ppunman anira geongangedo joeun menyuimnida.",
+            "vi": "Đây là món không chỉ ngon mà còn tốt cho sức khỏe ạ."
+          }
+        ],
+        "note_vi": "Danh từ dùng N뿐만 아니라. Vế sau thường dùng 도 để nhấn thêm lợi ích. Đừng liệt kê quá nhiều lợi ích gây cảm giác chèo kéo."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "A/V-(으)ㄴ/는 만큼",
+        "reading": "-(eu)n/neun mankeum",
+        "usage_vi": "'Tương xứng với ... / vì ... nên (đương nhiên) ...' — nêu lý do tương xứng giúp lời thuyết phục có căn cứ.",
+        "examples": [
+          {
+            "text": "인기가 많은 만큼 일찍 소진될 수 있습니다.",
+            "reading": "Ingiga maneun mankeum iljjik sojindoel su itseumnida.",
+            "vi": "Vì được yêu thích nhiều nên có thể hết sớm ạ."
+          },
+          {
+            "text": "가격이 합리적인 만큼 구성도 알차게 준비했습니다.",
+            "reading": "Gagyeogi hamnijeogin mankeum guseongdo alchage junbihaetseumnida.",
+            "vi": "Giá hợp lý bao nhiêu thì thành phần chúng tôi cũng chuẩn bị đầy đặn bấy nhiêu ạ."
+          },
+          {
+            "text": "추가하시는 만큼 할인 폭도 커집니다.",
+            "reading": "Chugahasineun mankeum harin pokdo keojimnida.",
+            "vi": "Quý khách thêm bao nhiêu thì mức giảm cũng lớn bấy nhiêu ạ."
+          }
+        ],
+        "note_vi": "Tính từ: -(으)ㄴ 만큼; động từ hiện tại: -는 만큼; quá khứ: -(으)ㄴ 만큼. Không nhầm với N만큼 (bằng N). Dùng để giải thích, không dùng để dọa 'sẽ hối hận nếu không mua'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "이 세트는 가격이 합리적일 ",
+        "after": " 아니라 양도 푸짐합니다.",
+        "vi": "Set này không chỉ giá hợp lý mà phần ăn cũng đầy đặn ạ.",
+        "options": [
+          "만큼",
+          "동안",
+          "뿐만"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "인기가 많",
+        "after": " 만큼 일찍 소진될 수 있습니다.",
+        "vi": "Vì được yêu thích nhiều nên có thể hết sớm ạ.",
+        "options": [
+          "은",
+          "는",
+          "을"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Set này không chỉ giá hợp lý mà phần ăn cũng đầy đặn ạ.",
+        "tokens": [
+          "양도",
+          "푸짐합니다.",
+          "가격이",
+          "뿐만",
+          "이",
+          "합리적일",
+          "세트는",
+          "아니라"
+        ],
+        "answer": [
+          4,
+          6,
+          2,
+          5,
+          3,
+          7,
+          0,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Vì được yêu thích nhiều nên có thể hết sớm ạ.",
+        "tokens": [
+          "일찍",
+          "있습니다.",
+          "수",
+          "많은",
+          "인기가",
+          "소진될",
+          "만큼"
+        ],
+        "answer": [
+          4,
+          3,
+          6,
+          0,
+          5,
+          2,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Gợi ý set cho cặp đôi",
+        "lines": [
+          {
+            "speaker": "Khách",
+            "text": "스테이크 두 개랑 와인 한 잔씩 주문할게요.",
+            "reading": "Seuteikeu du gaerang wain han jansik jumunhalgeyo.",
+            "vi": "Cho tôi hai bít tết và mỗi người một ly vang."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "감사합니다. 혹시 디너 세트는 보셨어요? 지금 주문하신 구성과 비교해 보시면 좋을 것 같습니다.",
+            "reading": "Gamsahamnida. Hoksi dineo seteuneun bosyeosseoyo? Jigeum jumunhasin guseonggwa bigyohae bosimyeon joeul geot gatseumnida.",
+            "vi": "Cảm ơn quý khách. Quý khách đã xem set bữa tối chưa ạ? So sánh với phần quý khách vừa gọi có thể sẽ tốt hơn."
+          },
+          {
+            "speaker": "Khách",
+            "text": "세트에는 뭐가 포함돼요?",
+            "reading": "Seteueneun mwoga pohamdwaeyo?",
+            "vi": "Set gồm những gì?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "스테이크와 샐러드, 와인 한 잔, 그리고 디저트가 포함됩니다. 따로 주문하실 때보다 이만 원 정도 저렴합니다.",
+            "reading": "Seuteikeuwa saelleodeu, wain han jan, geurigo dijeoteuga pohamdoemnida. Ttaro jumunhasil ttaeboda iman won jeongdo jeoryeomhamnida.",
+            "vi": "Gồm bít tết, salad, một ly vang và tráng miệng. Rẻ hơn gọi riêng khoảng 20.000 won ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "더 저렴하다고요? 그럼 디저트는 뭐예요?",
+            "reading": "Deo jeoryeomhadagoyo? Geureom dijeoteuneun mwoyeyo?",
+            "vi": "Rẻ hơn à? Vậy tráng miệng là gì?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "오늘의 디저트는 한정 수량으로 준비한 초콜릿 케이크인데, 맛있을 뿐만 아니라 와인과도 잘 어울립니다.",
+            "reading": "Oneurui dijeoteuneun hanjeong suryangeuro junbihan chokollit keikeuinde, masisseul ppunman anira waingwado jal eoullimnida.",
+            "vi": "Tráng miệng hôm nay là bánh sô cô la số lượng có hạn, không chỉ ngon mà còn hợp với rượu vang ạ."
+          },
+          {
+            "speaker": "Khách",
+            "text": "그럼 세트로 바꿔 주세요. 그런데 와인을 다른 걸로 바꿀 수 있어요?",
+            "reading": "Geureom seteuro bakkwo juseyo. Geureonde waineul dareun geollo bakkul su isseoyo?",
+            "vi": "Vậy đổi sang set giúp tôi. Nhưng đổi sang loại vang khác được không?"
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "네, 오천 원만 추가하시면 프리미엄 와인으로 변경하실 수 있습니다.",
+            "reading": "Ne, ocheon wonman chugahasimyeon peurimieom waineuro byeongyeonghasil su itseumnida.",
+            "vi": "Được ạ, chỉ cần thêm 5.000 won là đổi được sang vang cao cấp."
+          },
+          {
+            "speaker": "Khách",
+            "text": "추가하는 만큼 더 좋은 와인이겠네요. 그걸로 할게요.",
+            "reading": "Chugahaneun mankeum deo joeun wainigenneyo. Geugeollo halgeyo.",
+            "vi": "Thêm tiền thì chắc rượu ngon hơn nhỉ. Tôi lấy loại đó."
+          },
+          {
+            "speaker": "Nhân viên",
+            "text": "감사합니다. 세트 메뉴로 변경해서 접수하겠습니다.",
+            "reading": "Gamsahamnida. Seteu menyuro byeongyeonghaeseo jeopsuhagetseumnida.",
+            "vi": "Cảm ơn quý khách. Tôi xin đổi sang set và ghi nhận order."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Ban đầu khách gọi gì?",
+            "options": [
+              "Hai set bữa tối",
+              "Salad và tráng miệng",
+              "Hai bít tết và vang mỗi người một ly"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Set rẻ hơn gọi riêng khoảng bao nhiêu?",
+            "options": [
+              "Khoảng 20.000 won",
+              "Khoảng 5.000 won",
+              "Khoảng 50.000 won"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Khách đổi thêm điều gì?",
+            "options": [
+              "Thêm một suất bít tết",
+              "Nâng cấp rượu vang cao cấp",
+              "Thêm món khai vị"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Khách phân vân giữa gọi món lẻ và gọi set. Bạn nói:",
+        "options": [
+          "세트가 더 비싸지만 양이 많아요.",
+          "무조건 세트를 주문하셔야 합니다.",
+          "저는 세트를 좋아해요.",
+          "세트로 드시면 음료와 디저트가 포함될 뿐만 아니라 따로 주문하실 때보다 저렴합니다."
+        ],
+        "answer": 3,
+        "explain_vi": "Nêu lợi ích cụ thể, đúng sự thật (bao gồm thêm, giá rẻ hơn) bằng -(으)ㄹ 뿐만 아니라. Ép buộc hoặc nói sở thích cá nhân không thuyết phục."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách đã nói rõ không cần tráng miệng. Bạn nên nói:",
+        "options": [
+          "오늘 한정이라 지금 안 드시면 후회하실 거예요.",
+          "다들 드시는데 한번 드셔 보세요.",
+          "알겠습니다. 필요하시면 언제든지 말씀해 주세요.",
+          "그럼 가격만 알려 드릴게요."
+        ],
+        "answer": 2,
+        "explain_vi": "Upsell chuyên nghiệp là gợi ý một lần và tôn trọng quyết định của khách. Gây áp lực hoặc dọa hối hận làm khách khó chịu."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Giới thiệu set trưa",
+        "role_vi": "Bạn là nhân viên phục vụ",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "점심 특선이 있다고 들었는데요.",
+              "reading": "Jeomsim teukseoni itdago deureonneundeyo.",
+              "vi": "Tôi nghe nói có set đặc biệt bữa trưa."
+            },
+            "options": [
+              "점심 특선은 없습니다.",
+              "네, 평일 점심 한정으로 메인과 사이드, 음료가 포함된 세트를 준비했습니다.",
+              "그건 직원에게만 해당돼요."
+            ],
+            "answer": 1,
+            "why_vi": "Xác nhận và nêu ngay thành phần và điều kiện (평일 점심 한정)."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "가격은 얼마예요?",
+              "reading": "Gagyeogeun eolmayeyo?",
+              "vi": "Giá bao nhiêu vậy?"
+            },
+            "options": [
+              "1만 2천 원이고, 부가세가 포함된 금액입니다.",
+              "비싸지 않아요.",
+              "나중에 계산할 때 알려 드릴게요."
+            ],
+            "answer": 0,
+            "why_vi": "Báo giá rõ ràng, nêu luôn việc thuế đã bao gồm để khách yên tâm."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "음료를 다른 걸로 바꿔도 돼요?",
+              "reading": "Eumnyoreul dareun geollo bakkwodo dwaeyo?",
+              "vi": "Đổi đồ uống sang loại khác được không?"
+            },
+            "options": [
+              "네, 같은 가격대의 음료로는 무료로 변경하실 수 있고, 프리미엄 음료는 추가 요금이 있습니다.",
+              "음료는 바꿀 수 없습니다.",
+              "바꾸려면 새로 주문하세요."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời đầy đủ điều kiện đổi miễn phí và trường hợp phải trả thêm."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "좋아요. 그럼 디저트도 같이 줘요.",
+              "reading": "Joayo. Geureom dijeoteudo gachi jwoyo.",
+              "vi": "Được. Vậy cho tôi thêm tráng miệng nữa."
+            },
+            "options": [
+              "디저트는 이미 다 팔렸어요.",
+              "감사합니다. 오늘의 디저트는 한정 수량이라 먼저 확보해 두겠습니다.",
+              "디저트는 추가 요금 없이 드릴 수 없어요."
+            ],
+            "answer": 1,
+            "why_vi": "Nhận thêm order và chủ động giữ phần món số lượng hạn chế cho khách."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "포함",
+        "answers": [
+          "포함",
+          "poham"
+        ],
+        "display": "포함 (poham)"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "이 세트는 가격이 합리적일 뿐만 아니라 양도 푸짐합니다.",
+        "reading": "I seteuneun gagyeogi hamnijeogil ppunman anira yangdo pujimhamnida.",
+        "vi": "Set này không chỉ giá hợp lý mà phần ăn cũng rất đầy đặn ạ."
+      }
+    ]
+  }
+]

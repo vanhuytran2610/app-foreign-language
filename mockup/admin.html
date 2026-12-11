@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup quản trị</title>
+<meta name="claude:search" content="Mockup web quản trị cho website học ngoại ngữ: tổng quan thống kê tuần so với tuần trước, bảng 15 khóa học và trình soạn bài, tạo khóa học bằng AI có các lớp kiểm tra dữ liệu, hàng chờ kiểm duyệt nội dung, tài liệu thực tế (bài báo, video), danh sách học viên với tiến độ và trang xử lý góp ý. Giao diện dạng bảng, tối giản, responsive.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet back-office tool; dense but calm, numbers first.
+   IDEA: an operations console — every table answers "what needs my attention".
+   PICTURE: KPI row + weekly chart, then working tables (QA queue, feedback, learners).
+   COLOUR and TYPE: same tokens as the learner app, ink sidebar marks the admin side. Be Vietnam Pro.
+   LAYOUT: ink sidebar ≥900px; below, top bar with scrolling nav; tables stack into cards under 600px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121316);--sf:light-dark(#f5f5f3,#1b1c20);--sf2:light-dark(#e6e6e1,#2a2b31);--ln:light-dark(#e4e4df,#2c2d33);
+--ink:light-dark(#15161a,#ececef);--mut:light-dark(#63656d,#9c9ea7);--side:light-dark(#15161a,#0b0c0e);
+--pri:light-dark(#2b59ff,#7393ff);--pri-s:light-dark(#eaf0ff,#1d2542);
+--en:light-dark(#2b59ff,#7393ff);--zh:light-dark(#d93a2b,#ff7a6b);--ko:light-dark(#0e8f80,#3cc9b6);
+--ok:light-dark(#178a4c,#4cd487);--ok-s:light-dark(#e6f6ec,#173324);--bad:light-dark(#c8362b,#ff8075);--bad-s:light-dark(#fdecea,#3a1d1b);--fire:light-dark(#c96a00,#ffab4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Be Vietnam Pro","Microsoft YaHei","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}
+h1{font-size:clamp(24px,3vw,30px);line-height:1.15;margin:0 0 4px}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0}
+.mut{color:var(--mut)}.sm{font-size:13px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;background:var(--side);color:#e9e9ec;padding:22px 14px;display:flex;flex-direction:column;gap:2px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;padding:0 10px 20px}.logo b{width:32px;height:32px;border-radius:9px;background:var(--pri);color:#fff;display:grid;place-items:center;font-size:14px}
+.logo small{font-weight:500;font-size:12px;opacity:.6;display:block}
+.nav{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:10px;color:#a9abb3;font-weight:500;min-height:44px}
+.nav:hover{background:rgba(255,255,255,.06)}.nav.on{background:rgba(255,255,255,.1);color:#fff}
+.nav .n{margin-left:auto;background:var(--bad);color:#fff;border-radius:99px;font-size:12px;padding:1px 8px}
+.side .foot{margin-top:auto;font-size:13px;color:#a9abb3;padding:0 12px}.side .foot a{color:#fff;text-decoration:underline}
+.top{display:none}
+main{padding:28px clamp(16px,3vw,40px) 64px;max-width:1280px;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border-radius:10px;border:0;background:var(--pri);color:#fff;font-weight:600;cursor:pointer;white-space:nowrap}
+.btn.gh{background:var(--sf);color:var(--ink)}.btn.sm2{min-height:34px;padding:0 12px;font-size:13px}.btn:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.card{background:var(--bg);border:1px solid var(--ln);border-radius:14px;padding:18px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}.sec{margin-top:28px}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:color-mix(in srgb,var(--c,var(--mut)) 13%,transparent);color:var(--c,var(--mut));white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:18px}.kpi b{display:block;font-size:26px;line-height:1.2;margin:2px 0}
+.dl{font-size:12px;font-weight:600;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.wk{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;align-items:end;height:170px;margin-top:14px}
+.wk div{display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}.wk i{width:min(28px,70%);border-radius:6px 6px 0 0;background:var(--sf2)}.wk div:last-child i{background:var(--pri)}
+.bar{height:7px;border-radius:9px;background:var(--sf2);overflow:hidden}.bar i{display:block;height:100%;background:var(--c,var(--pri))}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}.tbl th{text-align:left;font-size:12px;font-weight:600;color:var(--mut);padding:8px 10px;border-bottom:1px solid var(--ln);white-space:nowrap}
+.tbl td{padding:11px 10px;border-bottom:1px solid var(--ln);vertical-align:top}.tbl .r{text-align:right;white-space:nowrap}.tbl tr.go{cursor:pointer}.tbl tr.go:hover td{background:var(--sf)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:16px 0}
+.chip{min-height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--ln);background:var(--bg);cursor:pointer;font-size:14px}.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.inp,select.inp{min-height:40px;border:1px solid var(--ln);border-radius:10px;padding:0 12px;background:var(--bg);font-size:16px}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.f label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}.f.full{grid-column:1/-1}
+.f select,.f input[type=number],.f textarea{width:100%;min-height:42px;border:1px solid var(--ln);border-radius:10px;padding:8px 12px;background:var(--bg);font-size:16px}
+.ck{display:flex;gap:8px;align-items:center;min-height:32px}.ck input{width:18px;height:18px}
+.steps{list-style:none;padding:0;margin:14px 0 0}.steps li{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--ln)}
+.dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--ln);display:grid;place-items:center;flex:none}.dot.ok{background:var(--ok);border-color:var(--ok);color:#fff}.dot.run{border-color:var(--pri);border-top-color:transparent;animation:r .8s linear infinite}
+@keyframes r{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.dot.run{animation:none}}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--mut);font-weight:500;min-height:40px}
+details.lv{border:1px solid var(--ln);border-radius:12px;padding:0 14px;margin-top:8px}details.lv summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;justify-content:space-between;align-items:center;list-style:none}
+.fbx{border:1px solid var(--ln);border-radius:12px;padding:14px;margin-top:10px}.fbx textarea{width:100%;min-height:64px;border:1px solid var(--ln);border-radius:10px;padding:8px 12px;background:var(--bg);font-size:16px;margin-top:8px}
+.empty{padding:28px;text-align:center;color:var(--mut)}
+.note{background:var(--sf);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--mut);margin-top:12px}
+pre,.scroll{overflow-x:auto}
+@media(max-width:1100px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){
+ .app{grid-template-columns:minmax(0,1fr)}.side{display:none}
+ .top{display:block;position:sticky;top:0;z-index:5;background:var(--side);color:#fff}
+ .top .logo{padding:12px 16px 6px}.top nav{display:flex;overflow-x:auto;padding:0 10px 8px;gap:2px}.top .nav{flex:none;min-height:40px;padding:8px 12px}
+ main{padding:20px 16px 64px}
+}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.form{grid-template-columns:minmax(0,1fr)}
+ .tbl{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--ln)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start!important;white-space:normal!important}
+ .stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--mut);font-size:12px;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="top"><div class="logo"><b>H</b><span>Havoy<small>Quản trị</small></span></div><nav id="topNav"></nav></div>
+<div class="app">
+ <aside class="side"><div class="logo"><b>H</b><span>Havoy<small>Quản trị</small></span></div><nav id="sideNav"></nav>
+  <div class="foot">Dữ liệu mẫu, chưa gọi API.<br><a href="index.html">Mở web học viên</a></div></aside>
+ <main id="view">Đang tải trang quản trị…</main>
+</div>
+<script>
+{
+const P={dash:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',book:'<path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13"/>',
+ai:'<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><path d="M12 7.5 13.4 10.6 16.5 12 13.4 13.4 12 16.5 10.6 13.4 7.5 12 10.6 10.6z"/>',
+qa:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',news:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/>',
+users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5.5 6.5-5.5s5.5 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2 .8 3.2 2.6 3.8 5.5"/>',
+chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',back:'<path d="M15 5 8 12l7 7"/>',check:'<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'};
+const ic=n=>`<svg class="i" viewBox="0 0 24 24">${P[n]}</svg>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const V=document.getElementById('view');
+const L=[{id:'en',name:'Tiếng Anh',c:'var(--en)'},{id:'zh',name:'Tiếng Trung',c:'var(--zh)'},{id:'ko',name:'Tiếng Hàn',c:'var(--ko)'}];
+const D=[['talk','Giao tiếp'],['office','Văn phòng'],['hotel','Khách sạn/Resort'],['food','Nhà hàng'],['it','CNTT']];
+const PUB=[60,60,60,48,36,60,48,60,36,24,60,36,24,24,12],LRN=[812,265,190,240,505,330,120,410,150,95,560,140,180,90,60],CMP=[46,38,31,29,52,41,22,38,25,18,44,27,30,21,15],FLG=[2,0,1,3,1,4,2,6,1,0,1,2,3,0,2];
+const C=[];L.forEach(l=>D.forEach(([d,n])=>{const i=C.length;C.push({id:`${l.id}-${d}`,l,dn:n,pub:PUB[i],lrn:LRN[i],cmp:CMP[i],flg:FLG[i]})}));
+const SK=[['Từ vựng',48200,44000,84,83],['Ngữ pháp',21500,20900,79,80],['Hội thoại giao tiếp',14800,12100,86,84],['Bài tập thực tế',3900,2700,74,72],['Phát âm (điểm TB)',9600,8800,78,76]];
+let QA=[{id:1,it:'Bước "Phân biệt thanh điệu": 行',src:'Kiểm tra vòng audio',rule:'TTS đọc "xíng", văn bản ghi "háng"',sev:'error',w:'Tiếng Trung · Văn phòng · C2 B3',st:'open'},
+{id:2,it:'Từ 护照: phiên âm',src:'Học viên báo lỗi',rule:'"Sai phiên âm" — 2 báo cáo',sev:'warn',w:'Tiếng Trung · Khách sạn · C2 B5',st:'open'},
+{id:3,it:'Câu hỏi trắc nghiệm s9',src:'Thống kê',rule:'Tỷ lệ đúng 18% trên 126 lượt — nghi sai đáp án',sev:'error',w:'Tiếng Hàn · Nhà hàng · C1 B4',st:'open'},
+{id:4,it:'Từ "deploy"',src:'Validator',rule:'Ngoài danh sách từ của cấp (B2, bài ở cấp A2)',sev:'warn',w:'Tiếng Anh · CNTT · C1 B2',st:'open'},
+{id:5,it:'Hội thoại "Khách phàn nàn tiếng ồn"',src:'AI kiểm tra chéo',rule:'Câu đáp dùng 你 với khách, thiếu lịch sự',sev:'warn',w:'Tiếng Trung · Khách sạn · C4 B2',st:'open'},
+{id:6,it:'Bài điền từ s7',src:'Validator',rule:'Có 2 lựa chọn trùng nhau',sev:'error',w:'Tiếng Hàn · Văn phòng · C2 B8',st:'open'},
+{id:7,it:'Video "Daily stand-up meeting"',src:'Cron kiểm tra link',rule:'Video không còn cho phép nhúng',sev:'warn',w:'Tiếng Anh · CNTT · C2 B1',st:'open'}];
+const SRC=['Tất cả','Validator','AI kiểm tra chéo','Kiểm tra vòng audio','Học viên báo lỗi','Thống kê','Cron kiểm tra link'];
+let qf='Tất cả';
+const RES=[{k:'Bài báo',t:'Khách sạn ra mắt dịch vụ tự làm thủ tục nhận phòng',s:'Báo du lịch (mẫu)',w:'Tiếng Trung · Khách sạn · C2 B5',cov:'3/14',lk:'OK',st:'Đã duyệt'},
+{k:'Video',t:'Hội thoại lễ tân nhận phòng (0:45–2:10)',s:'YouTube',w:'Tiếng Trung · Khách sạn · C2 B5',cov:'6/14',lk:'OK',st:'Đã duyệt'},
+{k:'Video',t:'Ordering at a busy café',s:'YouTube',w:'Tiếng Anh · Nhà hàng · C1 B6',cov:'9/15',lk:'OK',st:'Ứng viên'},
+{k:'Bài báo',t:'Tin công nghệ: phát hành bản cập nhật bảo mật',s:'Trang tin CNTT (mẫu)',w:'Tiếng Hàn · CNTT · C3 B2',cov:'5/13',lk:'OK',st:'Ứng viên'},
+{k:'Video',t:'Daily stand-up meeting',s:'YouTube',w:'Tiếng Anh · CNTT · C2 B1',cov:'7/12',lk:'Không nhúng được',st:'Đã ẩn'},
+{k:'Bài báo',t:'Mùa du lịch biển tăng lượng khách',s:'Báo du lịch (mẫu)',w:'Tiếng Hàn · Khách sạn · C3 B4',cov:'4/14',lk:'404',st:'Đã ẩn'}];
+const U=[{id:1,n:'Nguyễn Minh',e:'minh.n@example.com',c:'Trung · Khách sạn; Anh · CNTT',m:90,pm:60,acc:86,pr:81,last:'Hôm nay'},
+{id:2,n:'Trần Thu Hà',e:'ha.tt@example.com',c:'Hàn · Văn phòng',m:145,pm:150,acc:91,pr:84,last:'Hôm nay'},
+{id:3,n:'Lê Quốc Bảo',e:'bao.lq@example.com',c:'Anh · CNTT',m:40,pm:95,acc:77,pr:72,last:'2 ngày trước'},
+{id:4,n:'Phạm Ngọc Anh',e:'anh.pn@example.com',c:'Trung · Nhà hàng',m:210,pm:130,acc:88,pr:79,last:'Hôm qua'},
+{id:5,n:'Võ Gia Huy',e:'huy.vg@example.com',c:'Anh · Khách sạn; Hàn · Giao tiếp',m:0,pm:55,acc:0,pr:0,last:'9 ngày trước'},
+{id:6,n:'Đặng Mai Linh',e:'linh.dm@example.com',c:'Hàn · Nhà hàng',m:75,pm:70,acc:83,pr:80,last:'Hôm nay'}];
+let FBK=[{id:1,u:'Nguyễn Minh',t:'Báo lỗi nội dung',r:4,m:'Pinyin của chữ 理 trong bài 5 hiển thị sai thanh.',w:'Tiếng Trung · Khách sạn · C2 B5',d:'02/12/2026',st:'resolved',rep:'Cảm ơn bạn, nội dung đã được sửa.'},
+{id:2,u:'Nguyễn Minh',t:'Góp ý tính năng',r:5,m:'Mong có chế độ chỉ nghe để học khi đi đường.',w:'',d:'05/12/2026',st:'in_progress',rep:''},
+{id:3,u:'Phạm Ngọc Anh',t:'Lỗi kỹ thuật',r:2,m:'Nút ghi âm không phản hồi trên Safari iPhone.',w:'Trình học bài',d:'09/12/2026',st:'new',rep:''},
+{id:4,u:'Trần Thu Hà',t:'Báo lỗi nội dung',r:null,m:'Audio câu 회의실이 어디예요? bị cắt mất chữ cuối.',w:'Tiếng Hàn · Văn phòng · C1 B7',d:'10/12/2026',st:'new',rep:''},
+{id:5,u:'Lê Quốc Bảo',t:'Khác',r:3,m:'Bài CNTT cấp 1 hơi khó so với người mới.',w:'Tiếng Anh · CNTT',d:'08/12/2026',st:'new',rep:''}];
+const FST={new:['Mới','var(--pri)'],in_progress:['Đang xử lý','var(--fire)'],resolved:['Đã xử lý','var(--ok)'],wont_fix:['Không xử lý','var(--mut)']};
+let ff='all',fbOpen=0;
+const dl=(a,b,pt)=>{const d=pt?a-b:(b?Math.round((a-b)/b*100):0);const c=d>0?'var(--ok)':d<0?'var(--bad)':'var(--mut)';return `<span class="dl" style="color:${c}">${d>0?'▲ +':d<0?'▼ ':'■ '}${d}${pt?' điểm':'%'}</span>`};
+const nf=n=>n.toLocaleString('vi-VN');
+const sev=s=>s==='error'?'<span class="tag" style="--c:var(--bad)">Lỗi</span>':'<span class="tag" style="--c:var(--fire)">Cảnh báo</span>';
+const NAV=()=>[['dash','Tổng quan','dash'],['courses','Khóa học','book'],['ai','Tạo bằng AI','ai'],['qa','Kiểm duyệt','qa',QA.filter(x=>x.st==='open').length],['res','Tài liệu thực tế','news'],['users','Học viên','users'],['feedback','Góp ý','chat',FBK.filter(x=>x.st==='new').length]];
+
+function skillTable(rows,label){return `<table class="tbl stack"><thead><tr><th>Kỹ năng</th><th class="r">${label} tuần này</th><th class="r">Tuần trước</th><th class="r">Thay đổi</th><th class="r">Đúng / điểm</th><th class="r">Tuần trước</th></tr></thead><tbody>
+ ${rows.map(r=>`<tr><td><b>${r[0]}</b></td><td class="r">${nf(r[1])}</td><td class="r">${nf(r[2])}</td><td class="r">${dl(r[1],r[2])}</td><td class="r">${r[3]}${r[0].startsWith('Phát âm')?'':'%'} ${dl(r[3],r[4],1)}</td><td class="r">${r[4]}${r[0].startsWith('Phát âm')?'':'%'}</td></tr>`).join('')}</tbody></table>`}
+
+function dash(){const wk=[780,820,860,910,980,1050,1102,1248],mx=1300;return `<h1>Tổng quan</h1><div class="mut">Tuần 07–13/12/2026 so với tuần trước · dữ liệu mẫu</div>
+ <div class="kpis">${[['Học viên hoạt động','1.248',dl(1248,1102)],['Bài hoàn thành','3.910',dl(3910,3480)],['Độ chính xác TB','83%',dl(83,82,1)],['Góp ý mới',FBK.filter(x=>x.st==='new').length,'<a class="dl" style="color:var(--pri)" href="#feedback">Xem →</a>'],['Chờ kiểm duyệt',QA.filter(x=>x.st==='open').length,'<a class="dl" style="color:var(--pri)" href="#qa">Xem →</a>']].map(k=>`<div class="card kpi"><div class="sm mut">${k[0]}</div><b>${k[1]}</b>${k[2]}</div>`).join('')}</div>
+ <div class="two"><div class="card"><h2>Học viên hoạt động 8 tuần gần nhất</h2><div class="wk">${wk.map((v,i)=>`<div><span class="sm mut">${nf(v)}</span><i style="height:${v/mx*100}%"></i><span class="sm mut">${i===7?'Tuần này':'T-'+(7-i)}</span></div>`).join('')}</div></div>
+  <div class="card"><h2>Khóa có nhiều học viên nhất</h2>${[...C].sort((a,b)=>b.lrn-a.lrn).slice(0,5).map(c=>`<a class="row sp" href="#course-${c.id}" style="padding:7px 0;border-top:1px solid var(--ln)"><span><span class="tag" style="--c:${c.l.c}">${c.l.name}</span> ${c.dn}</span><b>${nf(c.lrn)}</b></a>`).join('')}</div></div>
+ <div class="card sec"><h2>Theo kỹ năng (toàn hệ thống)</h2>${skillTable(SK,'Lượt làm')}</div>
+ <div class="card sec"><div class="row sp"><h2 style="margin:0">Bước có tỷ lệ đúng bất thường</h2><span class="sm mut">≥ 50 lượt làm · tự gắn cờ vào hàng chờ</span></div>
+  <table class="tbl stack" style="margin-top:8px"><thead><tr><th>Bước</th><th>Vị trí</th><th class="r">Lượt</th><th class="r">Tỷ lệ đúng</th><th>Nhận định</th></tr></thead><tbody>
+  <tr><td>Trắc nghiệm s9</td><td>Tiếng Hàn · Nhà hàng · C1 B4</td><td class="r">126</td><td class="r" style="color:var(--bad)">18%</td><td>Nghi sai đáp án</td></tr>
+  <tr><td>Ghép cặp s3</td><td>Tiếng Anh · Giao tiếp · C1 B1</td><td class="r">904</td><td class="r" style="color:var(--fire)">99%</td><td>Quá dễ, cân nhắc bỏ</td></tr>
+  <tr><td>Phát âm câu s14</td><td>Tiếng Trung · Văn phòng · C2 B3</td><td class="r">212</td><td class="r" style="color:var(--bad)">TB 54 điểm</td><td>Kiểm tra audio mẫu</td></tr></tbody></table></div>`}
+
+function courses(){return `<h1>Khóa học</h1><div class="mut">${C.length} khóa · 3 ngôn ngữ × 5 lĩnh vực · mỗi khóa 5 cấp, 60 bài</div>
+ <div class="tools"><a class="btn" href="#ai">${ic('ai')}Tạo khóa bằng AI</a><button class="btn gh">Thêm ngôn ngữ</button></div>
+ <div class="card" style="padding:6px 12px"><table class="tbl stack"><thead><tr><th>Khóa học</th><th>Bài đã xuất bản</th><th class="r">Học viên</th><th class="r">Hoàn thành TB</th><th class="r">Cờ mở</th><th>Trạng thái</th></tr></thead><tbody>
+ ${C.map(c=>`<tr class="go" data-href="#course-${c.id}"><td><span class="tag" style="--c:${c.l.c}">${c.l.name}</span> <b>${c.dn}</b></td><td><div class="row" style="gap:8px;flex-wrap:nowrap"><div class="bar" style="width:90px;--c:${c.l.c}"><i style="width:${c.pub/60*100}%"></i></div><span class="sm">${c.pub}/60</span></div></td>
+  <td class="r">${nf(c.lrn)}</td><td class="r">${c.cmp}%</td><td class="r" style="color:${c.flg?'var(--bad)':'var(--mut)'}">${c.flg}</td><td>${c.pub===60?'<span class="tag" style="--c:var(--ok)">Đã xuất bản</span>':'<span class="tag" style="--c:var(--fire)">Đang soạn</span>'}</td></tr>`).join('')}</tbody></table></div>`}
+
+const STEPS=[['Thẻ từ vựng','Từ vựng','办理入住 · bànlǐ rùzhù','ok','—'],['Thẻ từ vựng','Từ vựng','护照 · hùzhào','warn','—'],['Phát âm từ','Phát âm','护照','ok','TB 79'],['Ghép cặp','Từ vựng','4 cặp','ok','94%'],['Nghe và chọn','Từ vựng','早餐在二楼。','ok','88%'],['Phân biệt thanh điệu','Phát âm','房 fáng','ok','71%'],['Thẻ ngữ pháp','Ngữ pháp','请 + động từ','ok','—'],['Nghe tình huống','Giao tiếp','Khách hỏi về bữa sáng','ok','90%'],['Điền vào chỗ trống','Ngữ pháp','请出示您的___。','ok','85%'],['Sắp xếp câu','Ngữ pháp','我来帮您办理入住','ok','76%'],['Hội thoại tình huống','Giao tiếp','Khách muốn đổi phòng · 3 lượt','ok','82%'],['Chọn câu theo tình huống','Giao tiếp','Khách tới quầy lễ tân','ok','79%'],['Nghe và viết','Từ vựng','房卡','ok','68%'],['Phát âm câu','Phát âm','您好，我来帮您办理入住。','ok','TB 81'],['Tài liệu thực tế','Thực tế','1 bài báo + 1 video','ok','75%']];
+function course(c){return `<a class="back" href="#courses">${ic('back')}Khóa học</a>
+ <div class="row sp"><div><h1>${c.l.name} · ${c.dn}</h1><div class="mut">${c.pub}/60 bài đã xuất bản · ${nf(c.lrn)} học viên · hoàn thành TB ${c.cmp}%</div></div><div class="row"><button class="btn gh">Xem như học viên</button><button class="btn">Xuất bản thay đổi</button></div></div>
+ <div class="sec"><h2>Lộ trình</h2>${['Làm quen','Cơ bản','Mở rộng','Thành thạo','Vận dụng'].map((n,i)=>`<details class="lv" ${i===1?'open':''}><summary><b>Cấp ${i+1} · ${n}</b><span class="sm mut">12 bài · ${i<Math.ceil(c.pub/12)?'đã xuất bản':'đang soạn'}</span></summary>
+  ${i===1?`<table class="tbl stack" style="margin-bottom:12px"><thead><tr><th>Bài</th><th>Tiêu đề</th><th class="r">Bước</th><th>Trạng thái</th><th class="r">Cờ</th></tr></thead><tbody>${['Đặt phòng qua điện thoại','Giới thiệu tiện ích','Thanh toán và đặt cọc','Hỏi giờ dịch vụ','Nhận phòng cho khách','Gọi phòng & dọn phòng'].map((t,j)=>`<tr><td>B${j+1}</td><td>${j===4?'<b>'+t+'</b> <span class="sm mut">(đang xem)</span>':t}</td><td class="r">${14+j%3}</td><td><span class="tag" style="--c:var(--ok)">Đã xuất bản</span></td><td class="r" style="color:${j===4?'var(--bad)':'var(--mut)'}">${j===4?1:0}</td></tr>`).join('')}</tbody></table>`:''}</details>`).join('')}</div>
+ <div class="card sec"><div class="row sp"><h2 style="margin:0">Bài 5: Nhận phòng cho khách — 15 bước</h2><button class="btn gh sm2">Thêm bước</button></div>
+  <table class="tbl stack" style="margin-top:8px"><thead><tr><th>#</th><th>Dạng bài</th><th>Kỹ năng</th><th>Nội dung</th><th>Kiểm tra</th><th class="r">Tỷ lệ đúng</th></tr></thead><tbody>
+  ${STEPS.map((s,i)=>`<tr><td>${i+1}</td><td>${s[0]}</td><td>${s[1]}</td><td>${s[2]}</td><td>${s[3]==='ok'?'<span class="tag" style="--c:var(--ok)">Đạt 5 lớp</span>':'<a href="#qa"><span class="tag" style="--c:var(--fire)">1 cờ: học viên báo lỗi</span></a>'}</td><td class="r">${s[4]}</td></tr>`).join('')}</tbody></table></div>
+ <div class="card sec"><h2>Tài liệu thực tế của bài 5</h2><table class="tbl stack"><thead><tr><th>Loại</th><th>Tiêu đề</th><th class="r">Từ khớp</th><th>Link</th><th>Trạng thái</th></tr></thead><tbody>${RES.slice(0,2).map(r=>`<tr><td>${r.k}</td><td>${r.t}<div class="sm mut">${r.s}</div></td><td class="r">${r.cov}</td><td>${r.lk}</td><td><span class="tag" style="--c:var(--ok)">${r.st}</span></td></tr>`).join('')}</tbody></table></div>`}
+
+let G=null;
+function ai(){return `<h1>Tạo khóa học bằng AI</h1><div class="mut">AI sinh nội dung, hệ thống tự kiểm tra 4 lớp, mục bị gắn cờ vào hàng chờ để người duyệt xử lý.</div>
+ <form class="card form" id="gen" style="margin-top:18px">
+  <div class="f"><label for="gl">Ngôn ngữ</label><select id="gl">${L.map(l=>`<option>${l.name}</option>`).join('')}<option>Tiếng Nhật (ngôn ngữ mới)</option></select></div>
+  <div class="f"><label for="gd">Lĩnh vực</label><select id="gd">${D.map(d=>`<option>${d[1]}</option>`).join('')}</select></div>
+  <div class="f"><label for="gv">Cấp độ</label><select id="gv">${['Làm quen','Cơ bản','Mở rộng','Thành thạo','Vận dụng'].map((n,i)=>`<option>Cấp ${i+1} · ${n}</option>`).join('')}</select></div>
+  <div class="f"><label for="gn">Số bài</label><input id="gn" type="number" min="4" max="20" value="12"></div>
+  <div class="f full"><label>Tùy chọn</label><label class="ck"><input type="checkbox" checked>Tìm tài liệu thực tế (YouTube, báo trong danh sách cho phép)</label><label class="ck"><input type="checkbox" checked>Sinh audio TTS và kiểm tra vòng audio</label><label class="ck"><input type="checkbox" checked>Kiểm tra chéo bằng AI</label></div>
+  <div class="f full"><button class="btn" id="gb">${ic('ai')}Bắt đầu tạo</button></div></form><div id="go">${G?genView():''}</div>`}
+const GS=[['Sinh đề cương 12 bài','12 bài, 168 từ mới, 14 mẫu ngữ pháp'],['Sinh nội dung từng bài (12 job song song)','204 bước, 24 tình huống nghe'],['Lớp 1–2: kiểm tra cấu trúc và ngôn ngữ','9 cờ (3 lỗi, 6 cảnh báo)'],['Lớp 3: AI kiểm tra chéo','3 cờ cảnh báo'],['Lớp 4: TTS và kiểm tra vòng audio','168 file audio, 1 cờ lỗi'],['Tìm tài liệu thực tế','18 ứng viên, độ phủ TB 5/14 từ']];
+function genView(){return `<div class="card sec"><div class="row sp"><h2 style="margin:0">${esc(G.title)}</h2>${G.done>=GS.length?'<span class="tag" style="--c:var(--fire)">Bản nháp · chờ duyệt</span>':'<span class="tag" style="--c:var(--pri)">Đang chạy</span>'}</div>
+ <ul class="steps">${GS.map((s,i)=>`<li><span class="dot ${i<G.done?'ok':i===G.done?'run':''}">${i<G.done?ic('check'):''}</span><div><b>${s[0]}</b>${i<G.done?`<div class="sm mut">${s[1]}</div>`:''}</div></li>`).join('')}</ul>
+ ${G.done>=GS.length?`<div class="row" style="margin-top:14px"><a class="btn" href="#qa">Xem 13 mục bị gắn cờ</a><button class="btn gh">Xem trước bài học</button></div><div class="note">Mô phỏng, chưa gọi x.ai. Bản thật chạy bằng job QStash, mỗi bài một job, khoảng 20–60 phút cho cả khóa.</div>`:''}</div>`}
+
+function qa(){const list=QA.filter(x=>qf==='Tất cả'||x.src===qf);return `<h1>Kiểm duyệt nội dung</h1><div class="mut">Mục bị gắn cờ từ validator, AI kiểm tra chéo, kiểm tra vòng audio, học viên báo lỗi và thống kê.</div>
+ <div class="tools">${SRC.map(s=>`<button class="chip ${qf===s?'on':''}" data-qf="${s}">${s}</button>`).join('')}</div>
+ <div class="card" style="padding:6px 12px">${list.length?`<table class="tbl stack"><thead><tr><th>Mục</th><th>Nguồn</th><th>Quy tắc</th><th>Mức độ</th><th>Vị trí</th><th>Xử lý</th></tr></thead><tbody>
+ ${list.map(x=>`<tr><td><b>${x.it}</b></td><td>${x.src}</td><td>${x.rule}</td><td>${sev(x.sev)}</td><td class="sm">${x.w}</td><td>${x.st==='open'?`<div class="row" style="gap:6px;flex-wrap:nowrap"><button class="btn sm2" data-fix="${x.id}">Đã sửa</button><button class="btn gh sm2" data-dis="${x.id}">Bỏ qua</button></div>`:`<span class="tag" style="--c:${x.st==='fixed'?'var(--ok)':'var(--mut)'}">${x.st==='fixed'?'Đã sửa':'Đã bỏ qua'}</span>`}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">Không có mục nào từ nguồn này.</div>'}</div>`}
+
+function res(){return `<h1>Tài liệu thực tế</h1><div class="mut">Bài báo và video gắn với từng bài học. Cron kiểm tra link mỗi tuần. Chỉ lưu tiêu đề, link, tóm tắt tự viết.</div>
+ <div class="tools"><button class="btn gh">Quản lý nguồn được phép</button><span class="sm mut">Nguồn và tiêu đề trong bảng là mẫu.</span></div>
+ <div class="card" style="padding:6px 12px"><table class="tbl stack"><thead><tr><th>Loại</th><th>Tiêu đề</th><th>Bài học</th><th class="r">Từ khớp</th><th>Link</th><th>Trạng thái</th></tr></thead><tbody>
+ ${RES.map((r,i)=>`<tr><td>${r.k}</td><td><b>${r.t}</b><div class="sm mut">${r.s}</div></td><td class="sm">${r.w}</td><td class="r">${r.cov}</td><td>${r.lk==='OK'?'<span class="tag" style="--c:var(--ok)">OK</span>':`<span class="tag" style="--c:var(--bad)">${r.lk}</span>`}</td>
+  <td>${r.st==='Ứng viên'?`<div class="row" style="gap:6px;flex-wrap:nowrap"><button class="btn sm2" data-ra="${i}">Duyệt</button><button class="btn gh sm2" data-rr="${i}">Loại</button></div>`:`<span class="tag" style="--c:${r.st==='Đã duyệt'?'var(--ok)':'var(--mut)'}">${r.st}</span>`}</td></tr>`).join('')}</tbody></table></div>`}
+
+let uq='';
+function users(){return `<h1>Học viên</h1><div class="mut">Tiến độ tuần này so với tuần trước · dữ liệu mẫu</div>
+ <div class="tools"><label class="row inp" style="gap:8px;max-width:360px;flex:1">${ic('search')}<input id="uq" style="border:0;outline:0;background:none;flex:1;min-height:38px;font-size:16px" placeholder="Tìm tên hoặc email" value="${esc(uq)}" aria-label="Tìm học viên"></label></div>
+ <div class="card" style="padding:6px 12px"><table class="tbl stack"><thead><tr><th>Học viên</th><th>Đang học</th><th class="r">Phút tuần này</th><th class="r">Thay đổi</th><th class="r">Độ chính xác</th><th class="r">Phát âm TB</th><th>Hoạt động</th></tr></thead><tbody id="ub">${urows()}</tbody></table></div>`}
+function urows(){const r=U.filter(u=>!uq||(u.n+u.e).toLowerCase().includes(uq.toLowerCase()));return r.length?r.map(u=>`<tr class="go" data-href="#user-${u.id}"><td><b>${u.n}</b><div class="sm mut">${u.e}</div></td><td class="sm">${u.c}</td><td class="r">${u.m}</td><td class="r">${dl(u.m,u.pm)}</td><td class="r">${u.acc?u.acc+'%':'–'}</td><td class="r">${u.pr||'–'}</td><td>${u.last.includes('ngày')&&parseInt(u.last)>7?`<span class="tag" style="--c:var(--bad)">${u.last}</span>`:u.last}</td></tr>`).join(''):'<tr><td colspan="7" class="empty">Không tìm thấy học viên.</td></tr>'}
+function user(u){const k=1+u.id%3;const rows=[['Từ vựng',120*k/2|0,85*k/2|0,88,82],['Ngữ pháp',48,40,81,84],['Hội thoại giao tiếp',30,18,90,78],['Bài tập thực tế',8,4,75,75],['Phát âm (điểm TB)',35,22,u.pr||0,76]];
+ return `<a class="back" href="#users">${ic('back')}Học viên</a><h1>${u.n}</h1><div class="mut">${u.e} · đang học: ${u.c} · hoạt động: ${u.last}</div>
+ <div class="kpis">${[['Phút học tuần này',u.m,dl(u.m,u.pm)],['Độ chính xác',u.acc?u.acc+'%':'–',''],['Phát âm TB',u.pr||'–',''],['Chuỗi ngày','6',''],['Từ đã thuộc','138','']].map(x=>`<div class="card kpi"><div class="sm mut">${x[0]}</div><b>${x[1]}</b>${x[2]}</div>`).join('')}</div>
+ <div class="card sec"><h2>Theo kỹ năng: tuần này so với tuần trước</h2>${skillTable(rows,'Lượt')}</div>
+ <div class="card sec"><h2>Góp ý của học viên này</h2>${FBK.filter(f=>f.u===u.n).map(f=>`<div class="row sp" style="padding:8px 0;border-top:1px solid var(--ln)"><span>${esc(f.m)}</span><span class="tag" style="--c:${FST[f.st][1]}">${FST[f.st][0]}</span></div>`).join('')||'<div class="mut">Chưa có góp ý.</div>'}</div>
+ <div class="note">Sau này: mục "Gợi ý bài học" cho học viên này dựa trên kỹ năng yếu nhất (đang để dành cho tính năng recommendation).</div>`}
+
+function feedback(){const list=FBK.filter(f=>ff==='all'||f.st===ff);return `<h1>Góp ý</h1><div class="mut">Lưu trong bảng <code>feedback</code>. Góp ý loại "Báo lỗi nội dung" tự tạo một mục kiểm duyệt.</div>
+ <div class="tools">${[['all','Tất cả'],...Object.entries(FST).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<button class="chip ${ff===k?'on':''}" data-ff="${k}">${n} (${k==='all'?FBK.length:FBK.filter(f=>f.st===k).length})</button>`).join('')}</div>
+ ${list.length?list.map(f=>`<div class="fbx"><div class="row sp"><div class="row"><span class="tag" style="--c:${FST[f.st][1]}">${FST[f.st][0]}</span><b>${f.t}</b>${f.r?`<span class="sm mut">${'★'.repeat(f.r)}${'☆'.repeat(5-f.r)}</span>`:''}</div><span class="sm mut">${f.u} · ${f.d}</span></div>
+  <p style="margin:8px 0 4px">${esc(f.m)}</p>${f.w?`<div class="sm mut">${f.w}</div>`:''}${f.rep?`<div class="note" style="margin-top:8px">Đã phản hồi: ${esc(f.rep)}</div>`:''}
+  ${fbOpen===f.id?`<div class="row" style="margin-top:10px"><label class="sm" for="fs${f.id}">Trạng thái</label><select class="inp" id="fs${f.id}">${Object.entries(FST).map(([k,v])=>`<option value="${k}" ${f.st===k?'selected':''}>${v[0]}</option>`).join('')}</select></div>
+   <textarea id="fr${f.id}" placeholder="Phản hồi cho học viên (hiển thị ở trang Góp ý của họ)" aria-label="Phản hồi">${esc(f.rep)}</textarea><div class="row" style="margin-top:8px"><button class="btn sm2" data-fsave="${f.id}">Lưu</button><button class="btn gh sm2" data-fopen="0">Hủy</button></div>`
+  :`<div class="row" style="margin-top:8px"><button class="btn gh sm2" data-fopen="${f.id}">Xử lý</button></div>`}</div>`).join(''):'<div class="card empty">Không có góp ý ở trạng thái này.</div>'}`}
+
+function navs(r){const k=r.startsWith('course')?'courses':r.startsWith('user')?'users':r;const h=NAV().map(([a,n,i,c])=>`<a class="nav ${k===a?'on':''}" href="#${a}">${ic(i)}${n}${c?`<span class="n">${c}</span>`:''}</a>`).join('');
+ document.getElementById('sideNav').innerHTML=h;const tn=document.getElementById('topNav');tn.innerHTML=h;const o=tn.querySelector('.on');if(o)tn.scrollLeft=o.offsetLeft-16}
+function route(){const r=(location.hash||'#dash').slice(1);navs(r);let h;
+ if(r==='courses')h=courses();else if(r.startsWith('course-')&&C.find(c=>c.id===r.slice(7)))h=course(C.find(c=>c.id===r.slice(7)));
+ else if(r==='ai')h=ai();else if(r==='qa')h=qa();else if(r==='res')h=res();else if(r==='users')h=users();
+ else if(r.startsWith('user-')&&U.find(u=>u.id===+r.slice(5)))h=user(U.find(u=>u.id===+r.slice(5)));else if(r==='feedback')h=feedback();else h=dash();
+ V.innerHTML=h;window.scrollTo(0,0)}
+const re=()=>{const r=(location.hash||'#dash').slice(1);navs(r);V.innerHTML=r==='qa'?qa():r==='res'?res():r==='feedback'?feedback():r==='ai'?ai():V.innerHTML};
+
+V.addEventListener('click',e=>{const tr=e.target.closest('tr.go');if(tr&&!e.target.closest('button,a')){location.hash=tr.dataset.href;return}
+ const t=e.target.closest('button');if(!t)return;const d=t.dataset;
+ if(d.qf){qf=d.qf;re()}
+ if(d.fix){QA.find(x=>x.id==d.fix).st='fixed';re()}
+ if(d.dis){QA.find(x=>x.id==d.dis).st='dismissed';re()}
+ if(d.ra){RES[d.ra].st='Đã duyệt';re()}if(d.rr){RES[d.rr].st='Đã loại';re()}
+ if(d.ff){ff=d.ff;fbOpen=0;re()}
+ if(d.fopen!==undefined){fbOpen=+d.fopen;re()}
+ if(d.fsave){const f=FBK.find(x=>x.id==d.fsave);f.st=document.getElementById('fs'+f.id).value;f.rep=document.getElementById('fr'+f.id).value.trim();fbOpen=0;re()}
+ if(t.id==='gb'){e.preventDefault();G={title:`${document.getElementById('gl').value} · ${document.getElementById('gd').value} · ${document.getElementById('gv').value} · ${+document.getElementById('gn').value||12} bài`,done:0};
+  document.getElementById('go').innerHTML=genView();const tick=()=>{if(!G||G.done>=GS.length)return;G.done++;const g=document.getElementById('go');if(g)g.innerHTML=genView();setTimeout(tick,600)};setTimeout(tick,600)}
+});
+V.addEventListener('input',e=>{if(e.target.id==='uq'){uq=e.target.value;document.getElementById('ub').innerHTML=urows()}});
+V.addEventListener('submit',e=>e.preventDefault());
+addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>

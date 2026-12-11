@@ -1,0 +1,17 @@
+@layer theme, base, antd, components, utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #2b59ff;
+  --color-brand-soft: #eef2ff;
+  --color-ink: #0f172a;
+  --font-sans: Inter, "Segoe UI", system-ui, -apple-system, "Noto Sans SC", "Noto Sans KR", sans-serif;
+}
+
+body { @apply bg-slate-50 text-ink antialiased; }
+.card { @apply rounded-2xl border border-slate-200 bg-white; }
+.opt { @apply w-full rounded-xl border-2 border-slate-200 bg-white px-4 py-3 text-left transition hover:border-brand/50 disabled:cursor-default; }
+.opt-ok { @apply border-emerald-500 bg-emerald-50; }
+.opt-bad { @apply border-rose-400 bg-rose-50; }
+.opt-sel { @apply border-brand bg-brand-soft; }
+.target { font-family: "Noto Sans SC", "Noto Sans KR", "Microsoft YaHei", "Malgun Gothic", var(--font-sans); }

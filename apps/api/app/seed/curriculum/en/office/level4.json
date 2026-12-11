@@ -1,0 +1,1827 @@
+[
+  {
+    "title": "Thuyết trình & trình bày số liệu",
+    "objectives_vi": "Trình bày kết quả kinh doanh bằng biểu đồ và số liệu, mô tả xu hướng tăng giảm, dẫn dắt người nghe và trả lời câu hỏi sau phần thuyết trình.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "revenue",
+        "reading": "/ˈrevənuː/",
+        "meaning_vi": "doanh thu",
+        "pos": "danh từ",
+        "example": {
+          "text": "Revenue rose by 12% in the third quarter.",
+          "vi": "Doanh thu tăng 12% trong quý ba."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "quarter",
+        "reading": "/ˈkwɔːrtər/",
+        "meaning_vi": "quý (3 tháng)",
+        "pos": "danh từ",
+        "example": {
+          "text": "Sales were weak in the first quarter but recovered in the second.",
+          "vi": "Doanh số yếu trong quý một nhưng đã phục hồi trong quý hai."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "decline",
+        "reading": "/dɪˈklaɪn/",
+        "meaning_vi": "giảm, sụt giảm",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "Online orders declined slightly in March.",
+          "vi": "Đơn hàng trực tuyến giảm nhẹ trong tháng Ba."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "steadily",
+        "reading": "/ˈstedəli/",
+        "meaning_vi": "đều đặn, ổn định",
+        "pos": "trạng từ",
+        "example": {
+          "text": "Our customer base has grown steadily over the past two years.",
+          "vi": "Lượng khách hàng của chúng tôi tăng đều trong hai năm qua."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "peak",
+        "reading": "/piːk/",
+        "meaning_vi": "đạt đỉnh; đỉnh điểm",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "Sales peaked in December at $1.2 million.",
+          "vi": "Doanh số đạt đỉnh vào tháng Mười Hai ở mức 1,2 triệu đô la."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "as you can see",
+        "reading": "/əz ju kən ˈsiː/",
+        "meaning_vi": "như quý vị có thể thấy",
+        "pos": "cụm từ thuyết trình",
+        "example": {
+          "text": "As you can see from this chart, costs have fallen sharply.",
+          "vi": "Như quý vị có thể thấy trên biểu đồ này, chi phí đã giảm mạnh."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "revenue",
+        "reading": "/ˈrevənuː/",
+        "vi": "doanh thu (nhấn âm đầu: RÉ-vơ-nu)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "revenue",
+            "right": "doanh thu"
+          },
+          {
+            "left": "quarter",
+            "right": "quý"
+          },
+          {
+            "left": "decline",
+            "right": "sụt giảm"
+          },
+          {
+            "left": "steadily",
+            "right": "đều đặn"
+          },
+          {
+            "left": "peak",
+            "right": "đạt đỉnh"
+          },
+          {
+            "left": "as you can see",
+            "right": "như quý vị có thể thấy"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Sales peaked in December.",
+        "options": [
+          "Doanh số giảm mạnh vào tháng Mười Hai.",
+          "Doanh số ổn định cho đến tháng Mười Hai.",
+          "Doanh số đạt đỉnh vào tháng Mười Hai.",
+          "Doanh số tăng nhẹ vào tháng Mười Hai."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "rise",
+        "options": [
+          "rice",
+          "rise",
+          "rights"
+        ],
+        "answer": 1,
+        "hint_vi": "rise /raɪz/ kết thúc bằng /z/ rung như tiếng ong; rice /raɪs/ kết thúc bằng /s/ không rung; rights /raɪts/ kết thúc bằng /ts/."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "rise / fall / increase / decrease + by + mức thay đổi / to + mức cuối cùng",
+        "usage_vi": "Mô tả xu hướng và số liệu trên biểu đồ.",
+        "examples": [
+          {
+            "text": "Revenue rose by 15%, from $2 million to $2.3 million.",
+            "vi": "Doanh thu tăng 15%, từ 2 triệu lên 2,3 triệu đô la."
+          },
+          {
+            "text": "Costs fell to $800,000 in the third quarter.",
+            "vi": "Chi phí giảm xuống còn 800.000 đô la trong quý ba."
+          },
+          {
+            "text": "There was a sharp increase in online sales in May.",
+            "vi": "Doanh số trực tuyến tăng mạnh vào tháng Năm."
+          }
+        ],
+        "note_vi": "'by' = thay đổi bao nhiêu; 'to' = đạt đến mức nào. 'rise' (rose, risen) là nội động từ, không có tân ngữ; 'raise' cần tân ngữ: 'We raised prices', không nói 'Prices raised'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Let's move on to … / I'd like to draw your attention to … / To sum up, …",
+        "usage_vi": "Các cụm từ dẫn dắt giúp người nghe theo kịp bài thuyết trình.",
+        "examples": [
+          {
+            "text": "Let's move on to our sales figures for Asia.",
+            "vi": "Chúng ta chuyển sang số liệu bán hàng tại châu Á."
+          },
+          {
+            "text": "I'd like to draw your attention to this chart.",
+            "vi": "Tôi muốn quý vị chú ý đến biểu đồ này."
+          },
+          {
+            "text": "To sum up, we had a strong year despite rising costs.",
+            "vi": "Tóm lại, chúng ta đã có một năm tốt dù chi phí tăng."
+          }
+        ],
+        "note_vi": "Người Việt hay đọc nguyên văn chữ trên slide. Hãy dùng câu dẫn ('As you can see…', 'Let's move on to…') và chỉ nói ý chính của số liệu."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Revenue rose",
+        "after": "12%, from $5 million to $5.6 million.",
+        "vi": "Doanh thu tăng 12%, từ 5 triệu lên 5,6 triệu đô la.",
+        "options": [
+          "to",
+          "by",
+          "at",
+          "for"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Let's move",
+        "after": "to the next slide.",
+        "vi": "Chúng ta chuyển sang slide tiếp theo.",
+        "options": [
+          "in",
+          "up",
+          "on",
+          "over"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Như quý vị có thể thấy, chi phí đã giảm mạnh.",
+        "tokens": [
+          "costs",
+          "sharply.",
+          "As",
+          "have",
+          "can",
+          "fallen",
+          "you",
+          "see,"
+        ],
+        "answer": [
+          2,
+          6,
+          4,
+          7,
+          0,
+          3,
+          5,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Doanh thu đạt đỉnh vào quý bốn.",
+        "tokens": [
+          "the",
+          "quarter.",
+          "peaked",
+          "fourth",
+          "Revenue",
+          "in"
+        ],
+        "answer": [
+          4,
+          2,
+          5,
+          0,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Quarterly results",
+        "lines": [
+          {
+            "speaker": "Linh",
+            "text": "Good morning, everyone. Today I'd like to present our sales results for the third quarter.",
+            "vi": "Chào buổi sáng mọi người. Hôm nay tôi xin trình bày kết quả kinh doanh quý ba."
+          },
+          {
+            "speaker": "Linh",
+            "text": "As you can see from this chart, revenue rose by 18% compared to the same quarter last year.",
+            "vi": "Như quý vị thấy trên biểu đồ, doanh thu tăng 18% so với cùng quý năm ngoái."
+          },
+          {
+            "speaker": "Mr. Wilson",
+            "text": "That's impressive. What were the main reasons?",
+            "vi": "Ấn tượng đấy. Nguyên nhân chính là gì?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Mainly our new online store. Online orders increased steadily from July and peaked in September at around 4,000.",
+            "vi": "Chủ yếu nhờ cửa hàng trực tuyến mới. Đơn hàng online tăng đều từ tháng Bảy và đạt đỉnh vào tháng Chín với khoảng 4.000 đơn."
+          },
+          {
+            "speaker": "Mr. Wilson",
+            "text": "And what about the shops?",
+            "vi": "Còn các cửa hàng thì sao?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Sales in our shops declined slightly, by about 3%. Fewer customers came in during the rainy season.",
+            "vi": "Doanh số tại cửa hàng giảm nhẹ, khoảng 3%. Mùa mưa có ít khách đến hơn."
+          },
+          {
+            "speaker": "Mr. Wilson",
+            "text": "If that trend continued, would you recommend closing any shops?",
+            "vi": "Nếu xu hướng đó tiếp diễn, chị có đề xuất đóng bớt cửa hàng nào không?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "Not yet. If we closed shops now, we would lose loyal customers. I'd suggest improving the in-store experience first.",
+            "vi": "Chưa ạ. Nếu đóng cửa hàng bây giờ, chúng ta sẽ mất khách hàng trung thành. Tôi đề xuất cải thiện trải nghiệm tại cửa hàng trước."
+          },
+          {
+            "speaker": "Mr. Wilson",
+            "text": "Fair enough.",
+            "vi": "Hợp lý."
+          },
+          {
+            "speaker": "Linh",
+            "text": "To sum up, it was a strong quarter, and online sales are our biggest opportunity. Let's move on to our plans for the fourth quarter.",
+            "vi": "Tóm lại, đây là một quý tốt, và bán hàng trực tuyến là cơ hội lớn nhất của chúng ta. Chúng ta chuyển sang kế hoạch quý bốn."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Doanh thu quý ba tăng bao nhiêu so với cùng kỳ năm trước?",
+            "options": [
+              "8%",
+              "18%",
+              "3%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Đơn hàng trực tuyến đạt đỉnh vào tháng nào?",
+            "options": [
+              "Tháng Bảy",
+              "Tháng Tám",
+              "Tháng Chín"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vì sao doanh số tại cửa hàng giảm?",
+            "options": [
+              "Mùa mưa có ít khách đến hơn",
+              "Giá bán tăng",
+              "Cửa hàng đóng cửa sửa chữa"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Linh đề xuất gì?",
+            "options": [
+              "Đóng bớt cửa hàng",
+              "Cải thiện trải nghiệm tại cửa hàng trước",
+              "Ngừng bán trực tuyến"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đang thuyết trình thì một giám đốc hỏi một con số mà bạn không có sẵn. Bạn nói:",
+        "options": [
+          "I don't know.",
+          "That's not important.",
+          "That's a good question. I don't have the exact figure with me, but I'll email it to you after the meeting."
+        ],
+        "answer": 2,
+        "explain_vi": "Thừa nhận chưa có số liệu và hứa gửi sau; không đoán bừa hay gạt câu hỏi đi."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn đã trình bày xong phần doanh thu và muốn chuyển sang phần chi phí. Bạn nói:",
+        "options": [
+          "Now that we've looked at revenue, let's move on to costs.",
+          "OK, finished. Next.",
+          "Costs now."
+        ],
+        "answer": 0,
+        "explain_vi": "Tóm tắt phần vừa xong rồi giới thiệu phần tiếp theo giúp bài nói mạch lạc."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Q&A after the presentation",
+        "role_vi": "Bạn là Minh, vừa trình bày kết quả kinh doanh trước ban giám đốc",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Thanks, Minh. Could you explain why marketing costs went up so sharply in the second quarter?",
+              "vi": "Cảm ơn Minh. Em giải thích giúp vì sao chi phí marketing tăng mạnh trong quý hai?"
+            },
+            "options": [
+              "I'm not sure. It's not my department.",
+              "Because we launched two new products and spent more on online ads. Costs fell again in the third quarter.",
+              "Costs went up because they rose."
+            ],
+            "answer": 1,
+            "why_vi": "Giải thích nguyên nhân cụ thể và bổ sung xu hướng sau đó."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "I see. Was it worth it?",
+              "vi": "Chị hiểu. Có đáng không?"
+            },
+            "options": [
+              "Yes, it was expensive.",
+              "Worth what?",
+              "I think so. Every dollar we spent brought in about four dollars in revenue."
+            ],
+            "answer": 2,
+            "why_vi": "Chứng minh hiệu quả bằng số liệu, không chỉ trả lời có hoặc không."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "What would you do if we cut the marketing budget by 20% next year?",
+              "vi": "Nếu năm sau công ty cắt 20% ngân sách marketing, em sẽ làm gì?"
+            },
+            "options": [
+              "If that happened, I'd focus on our most effective channels, like email and social media.",
+              "I will be very sad.",
+              "I would cut the budget."
+            ],
+            "answer": 0,
+            "why_vi": "Câu hỏi giả định (loại 2) nên trả lời bằng 'I'd (would) + V' và đưa ra phương án cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Good answer. Could you send me the slides?",
+              "vi": "Trả lời hay. Em gửi chị bộ slide nhé?"
+            },
+            "options": [
+              "No, they're mine.",
+              "As you can see, yes.",
+              "I sent them last year.",
+              "Of course. I'll send them right after this meeting."
+            ],
+            "answer": 3,
+            "why_vi": "Nhận lời và nói rõ thời điểm gửi."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "revenue",
+        "answers": [
+          "revenue"
+        ],
+        "display": "revenue"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "As you can see from this chart, revenue rose by eighteen percent.",
+        "vi": "Như quý vị có thể thấy trên biểu đồ này, doanh thu đã tăng mười tám phần trăm."
+      }
+    ]
+  },
+  {
+    "title": "Đàm phán với đối tác",
+    "objectives_vi": "Đưa ra và đáp lại đề nghị, thương lượng giá và điều khoản thanh toán, đề xuất phương án thỏa hiệp; dùng câu điều kiện loại 2 và cách nói giảm nhẹ.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "proposal",
+        "reading": "/prəˈpoʊzl/",
+        "meaning_vi": "bản đề xuất, đề nghị",
+        "pos": "danh từ",
+        "example": {
+          "text": "We've reviewed your proposal carefully.",
+          "vi": "Chúng tôi đã xem xét kỹ bản đề xuất của quý công ty."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "discount",
+        "reading": "/ˈdɪskaʊnt/",
+        "meaning_vi": "chiết khấu, giảm giá",
+        "pos": "danh từ",
+        "example": {
+          "text": "Could you offer a 10% discount for orders over 1,000 units?",
+          "vi": "Quý công ty có thể chiết khấu 10% cho đơn hàng trên 1.000 sản phẩm không?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "compromise",
+        "reading": "/ˈkɑːmprəmaɪz/",
+        "meaning_vi": "sự thỏa hiệp; thỏa hiệp",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "Let's find a compromise that works for both sides.",
+          "vi": "Chúng ta hãy tìm một phương án thỏa hiệp có lợi cho cả hai bên."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "flexible",
+        "reading": "/ˈfleksəbl/",
+        "meaning_vi": "linh hoạt",
+        "pos": "tính từ",
+        "example": {
+          "text": "We're flexible on the delivery date.",
+          "vi": "Chúng tôi linh hoạt về ngày giao hàng."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "deal",
+        "reading": "/diːl/",
+        "meaning_vi": "thỏa thuận, giao dịch",
+        "pos": "danh từ",
+        "example": {
+          "text": "I think we have a deal.",
+          "vi": "Tôi nghĩ chúng ta đã đạt được thỏa thuận."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "payment terms",
+        "reading": "/ˈpeɪmənt tɜːrmz/",
+        "meaning_vi": "điều khoản thanh toán",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Our standard payment terms are 30 days.",
+          "vi": "Điều khoản thanh toán tiêu chuẩn của chúng tôi là trong vòng 30 ngày."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "compromise",
+        "reading": "/ˈkɑːmprəmaɪz/",
+        "vi": "thỏa hiệp (nhấn âm đầu: CÁM-prơ-mai)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "proposal",
+            "right": "bản đề xuất"
+          },
+          {
+            "left": "discount",
+            "right": "chiết khấu"
+          },
+          {
+            "left": "compromise",
+            "right": "thỏa hiệp"
+          },
+          {
+            "left": "flexible",
+            "right": "linh hoạt"
+          },
+          {
+            "left": "deal",
+            "right": "thỏa thuận"
+          },
+          {
+            "left": "payment terms",
+            "right": "điều khoản thanh toán"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "We're flexible on the delivery date.",
+        "options": [
+          "Chúng tôi không thể đổi ngày giao hàng.",
+          "Ngày giao hàng đã được xác nhận.",
+          "Chúng tôi giao hàng miễn phí.",
+          "Chúng tôi linh hoạt về ngày giao hàng."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "cost",
+        "options": [
+          "cast",
+          "coast",
+          "cost"
+        ],
+        "answer": 2,
+        "hint_vi": "cost /kɔːst/ (giọng Mỹ gần /kɑːst/) miệng mở tròn, âm ngắn; coast /koʊst/ đọc là 'âu'; cast /kæst/ miệng bè, gần 'e-a'."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "If + quá khứ đơn, … would / could + V (câu điều kiện loại 2)",
+        "usage_vi": "Đưa ra đề nghị giả định trong đàm phán: thăm dò ý đối phương mà chưa cam kết.",
+        "examples": [
+          {
+            "text": "If you ordered 2,000 units, we could offer a 12% discount.",
+            "vi": "Nếu quý công ty đặt 2.000 sản phẩm, chúng tôi có thể chiết khấu 12%."
+          },
+          {
+            "text": "If we paid in advance, would you lower the price?",
+            "vi": "Nếu chúng tôi thanh toán trước, quý công ty có giảm giá không?"
+          },
+          {
+            "text": "We would be able to deliver earlier if you confirmed the order this week.",
+            "vi": "Chúng tôi có thể giao sớm hơn nếu quý công ty xác nhận đơn trong tuần này."
+          }
+        ],
+        "note_vi": "Loại 2 nghe mềm và mang tính 'thăm dò' hơn loại 1. Không dùng 'would' trong mệnh đề If: 'If you ordered…', không nói 'If you would order…'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "I'm afraid … / We were hoping for … / That might be a little difficult …",
+        "usage_vi": "Cách nói giảm nhẹ để từ chối hoặc mặc cả mà không làm mất lòng đối tác.",
+        "examples": [
+          {
+            "text": "I'm afraid that's a little higher than we expected.",
+            "vi": "Tôi e là mức đó hơi cao hơn chúng tôi dự tính."
+          },
+          {
+            "text": "We were hoping for a slightly bigger discount.",
+            "vi": "Chúng tôi đã mong một mức chiết khấu cao hơn một chút."
+          },
+          {
+            "text": "That might be difficult for us, but let me see what I can do.",
+            "vi": "Việc đó có thể hơi khó với chúng tôi, nhưng để tôi xem có thể làm gì."
+          }
+        ],
+        "note_vi": "Người bản xứ ít khi nói thẳng 'No' hay 'Too expensive'. Dùng 'a little', 'slightly', 'might' và thì quá khứ tiếp diễn 'were hoping' để lời nói mềm hơn."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "If you",
+        "after": "a larger quantity, we could lower the price.",
+        "vi": "Nếu quý công ty đặt số lượng lớn hơn, chúng tôi có thể giảm giá.",
+        "options": [
+          "order",
+          "would order",
+          "ordered",
+          "will order"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "We were",
+        "after": "for a slightly bigger discount.",
+        "vi": "Chúng tôi đã mong mức chiết khấu cao hơn một chút.",
+        "options": [
+          "hope",
+          "hoping",
+          "hoped",
+          "hopes"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Nếu anh thanh toán trước, chúng tôi có thể giảm thêm 5%.",
+        "tokens": [
+          "we",
+          "paid",
+          "another",
+          "If",
+          "could",
+          "in",
+          "5%.",
+          "you",
+          "offer",
+          "advance,"
+        ],
+        "answer": [
+          3,
+          7,
+          1,
+          5,
+          9,
+          0,
+          4,
+          8,
+          2,
+          6
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi e là mức giá đó hơi cao đối với chúng tôi.",
+        "tokens": [
+          "that's",
+          "high",
+          "I'm",
+          "us.",
+          "a",
+          "afraid",
+          "for",
+          "little"
+        ],
+        "answer": [
+          2,
+          5,
+          0,
+          4,
+          7,
+          1,
+          6,
+          3
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Negotiating an order",
+        "lines": [
+          {
+            "speaker": "Ms. Johnson",
+            "text": "Thank you for your proposal, Minh. We're interested, but I'm afraid the price is a little higher than we expected.",
+            "vi": "Cảm ơn bản đề xuất của anh, Minh. Chúng tôi quan tâm, nhưng tôi e là giá hơi cao hơn chúng tôi dự tính."
+          },
+          {
+            "speaker": "Minh",
+            "text": "I understand. What price did you have in mind?",
+            "vi": "Tôi hiểu. Chị đã nghĩ đến mức giá nào?"
+          },
+          {
+            "speaker": "Ms. Johnson",
+            "text": "We were hoping for around $8 per unit, instead of $9.50.",
+            "vi": "Chúng tôi mong khoảng 8 đô la một sản phẩm, thay vì 9,50 đô la."
+          },
+          {
+            "speaker": "Minh",
+            "text": "That might be difficult for us. But if you ordered 5,000 units instead of 3,000, we could offer $8.80.",
+            "vi": "Mức đó có thể hơi khó với chúng tôi. Nhưng nếu chị đặt 5.000 sản phẩm thay vì 3.000, chúng tôi có thể đưa giá 8,80 đô la."
+          },
+          {
+            "speaker": "Ms. Johnson",
+            "text": "Hmm, 5,000 is a lot for us. What about payment terms?",
+            "vi": "Ừm, 5.000 là nhiều với chúng tôi. Còn điều khoản thanh toán thì sao?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "Our standard terms are 30 days. Is that a problem?",
+            "vi": "Điều khoản tiêu chuẩn của chúng tôi là 30 ngày. Như vậy có vấn đề gì không ạ?"
+          },
+          {
+            "speaker": "Ms. Johnson",
+            "text": "We'd prefer 60 days. If you agreed to that, we could consider a larger order.",
+            "vi": "Chúng tôi muốn 60 ngày hơn. Nếu anh đồng ý, chúng tôi có thể cân nhắc đặt nhiều hơn."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Let me suggest a compromise: 4,000 units at $8.90, with 45-day payment terms.",
+            "vi": "Tôi xin đề xuất phương án dung hòa: 4.000 sản phẩm giá 8,90 đô la, thanh toán trong 45 ngày."
+          },
+          {
+            "speaker": "Ms. Johnson",
+            "text": "That sounds more reasonable. Could you include free delivery?",
+            "vi": "Nghe hợp lý hơn. Anh có thể miễn phí giao hàng không?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "We're flexible on that. Delivery is free for orders of 4,000 units or more.",
+            "vi": "Về việc đó chúng tôi linh hoạt. Đơn từ 4.000 sản phẩm trở lên được miễn phí giao hàng."
+          },
+          {
+            "speaker": "Ms. Johnson",
+            "text": "Then I think we have a deal.",
+            "vi": "Vậy tôi nghĩ chúng ta đã thỏa thuận xong."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Ban đầu khách muốn giá bao nhiêu cho mỗi sản phẩm?",
+            "options": [
+              "9,50 đô la",
+              "8 đô la",
+              "8,90 đô la"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Khách muốn thời hạn thanh toán bao lâu?",
+            "options": [
+              "30 ngày",
+              "45 ngày",
+              "60 ngày"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Thỏa thuận cuối cùng là gì?",
+            "options": [
+              "4.000 sản phẩm, 8,90 đô la, thanh toán trong 45 ngày, miễn phí giao hàng",
+              "5.000 sản phẩm, 8,80 đô la, thanh toán trong 30 ngày",
+              "3.000 sản phẩm, 8 đô la, thanh toán trong 60 ngày"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đối tác đề nghị chiết khấu 25%, vượt mức công ty cho phép (tối đa 15%). Bạn từ chối khéo:",
+        "options": [
+          "No way. That's crazy.",
+          "OK, 25% is fine.",
+          "I'm afraid 25% would be difficult for us, but we might be able to offer 15% if you increased your order."
+        ],
+        "answer": 2,
+        "explain_vi": "Từ chối mềm bằng 'I'm afraid… would be difficult' và mở ra phương án khác bằng câu điều kiện loại 2."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Hai bên bế tắc về thời hạn giao hàng: bạn muốn tháng Sáu, đối tác cần tháng Năm. Bạn đề xuất phương án dung hòa:",
+        "options": [
+          "Let's meet halfway: how about delivering half the order in May and the rest in June?",
+          "You have to accept our date.",
+          "We'll think about it next year."
+        ],
+        "answer": 0,
+        "explain_vi": "'Let's meet halfway' (mỗi bên nhượng một nửa) là cách mở đầu đề xuất thỏa hiệp tự nhiên."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Discussing a price",
+        "role_vi": "Bạn là Linh, đại diện bên mua của công ty bạn",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Mr. Davis",
+              "text": "So, our price is $12 per unit. What do you think?",
+              "vi": "Vậy giá của chúng tôi là 12 đô la một sản phẩm. Chị thấy sao?"
+            },
+            "options": [
+              "That's too expensive. Goodbye.",
+              "Thank you. It's a good product, but I'm afraid that's a bit above our budget.",
+              "OK, $12 is perfect."
+            ],
+            "answer": 1,
+            "why_vi": "Khen sản phẩm trước rồi từ chối mềm bằng 'I'm afraid…'."
+          },
+          {
+            "partner": {
+              "speaker": "Mr. Davis",
+              "text": "What were you hoping to pay?",
+              "vi": "Chị mong muốn trả khoảng bao nhiêu?"
+            },
+            "options": [
+              "I want it for free.",
+              "$12 is fine.",
+              "Something closer to $10 would work better for us."
+            ],
+            "answer": 2,
+            "why_vi": "Đưa ra con số mục tiêu một cách mềm mỏng: 'Something closer to… would work better'."
+          },
+          {
+            "partner": {
+              "speaker": "Mr. Davis",
+              "text": "$10 is too low for us. But if you signed a one-year contract, we could do $11.",
+              "vi": "10 đô la thì quá thấp với chúng tôi. Nhưng nếu chị ký hợp đồng một năm, chúng tôi có thể để 11 đô la."
+            },
+            "options": [
+              "If we signed a one-year contract, would you also include free delivery?",
+              "No.",
+              "I'll sign anything."
+            ],
+            "answer": 0,
+            "why_vi": "Đáp lại đề nghị có điều kiện bằng một đề nghị có điều kiện khác để có thêm lợi ích."
+          },
+          {
+            "partner": {
+              "speaker": "Mr. Davis",
+              "text": "Yes, we could do that.",
+              "vi": "Vâng, chúng tôi có thể làm vậy."
+            },
+            "options": [
+              "Is that a compromise?",
+              "I'm afraid I disagree.",
+              "Let's move on to costs.",
+              "Great. Then I think we have a deal. I'll send you the contract this week."
+            ],
+            "answer": 3,
+            "why_vi": "Chốt thỏa thuận và nói rõ bước tiếp theo."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "discount",
+        "answers": [
+          "discount"
+        ],
+        "display": "discount"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "If you ordered five thousand units, we could offer a better price.",
+        "vi": "Nếu quý công ty đặt năm nghìn sản phẩm, chúng tôi có thể đưa ra mức giá tốt hơn."
+      }
+    ]
+  },
+  {
+    "title": "Xử lý khiếu nại của khách hàng",
+    "objectives_vi": "Lắng nghe và xin lỗi khách hàng, đề xuất giải pháp như đổi hàng, hoàn tiền, và thuật lại khiếu nại cho đồng nghiệp bằng câu gián tiếp.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "complaint",
+        "reading": "/kəmˈpleɪnt/",
+        "meaning_vi": "lời phàn nàn, khiếu nại",
+        "pos": "danh từ",
+        "example": {
+          "text": "We received a complaint about a late delivery.",
+          "vi": "Chúng tôi nhận được một khiếu nại về việc giao hàng trễ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "refund",
+        "reading": "/ˈriːfʌnd/",
+        "meaning_vi": "khoản tiền hoàn lại",
+        "pos": "danh từ",
+        "example": {
+          "text": "We'll give you a full refund.",
+          "vi": "Chúng tôi sẽ hoàn lại toàn bộ tiền cho quý khách."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "replacement",
+        "reading": "/rɪˈpleɪsmənt/",
+        "meaning_vi": "hàng thay thế, sự thay thế",
+        "pos": "danh từ",
+        "example": {
+          "text": "We'll send you a replacement free of charge.",
+          "vi": "Chúng tôi sẽ gửi hàng thay thế miễn phí cho quý khách."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "inconvenience",
+        "reading": "/ˌɪnkənˈviːniəns/",
+        "meaning_vi": "sự bất tiện, phiền toái",
+        "pos": "danh từ",
+        "example": {
+          "text": "We apologize for any inconvenience.",
+          "vi": "Chúng tôi xin lỗi vì mọi sự bất tiện."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "look into",
+        "reading": "/ˌlʊk ˈɪntuː/",
+        "meaning_vi": "tìm hiểu, xem xét (vấn đề)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "I'll look into the problem and call you back today.",
+          "vi": "Tôi sẽ tìm hiểu vấn đề và gọi lại cho anh/chị trong hôm nay."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "get back to",
+        "reading": "/ˌɡet ˈbæk tə/",
+        "meaning_vi": "liên lạc lại, phản hồi lại (ai)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "I'll get back to you by 5 p.m.",
+          "vi": "Tôi sẽ phản hồi lại anh/chị trước 5 giờ chiều."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "inconvenience",
+        "reading": "/ˌɪnkənˈviːniəns/",
+        "vi": "sự bất tiện (nhấn âm thứ ba: in-cần-VI-ni-ần)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "complaint",
+            "right": "khiếu nại"
+          },
+          {
+            "left": "refund",
+            "right": "tiền hoàn lại"
+          },
+          {
+            "left": "replacement",
+            "right": "hàng thay thế"
+          },
+          {
+            "left": "inconvenience",
+            "right": "sự bất tiện"
+          },
+          {
+            "left": "look into",
+            "right": "tìm hiểu, xem xét"
+          },
+          {
+            "left": "get back to",
+            "right": "phản hồi lại"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "I'll look into it right away.",
+        "options": [
+          "Tôi sẽ tìm hiểu việc này ngay.",
+          "Tôi sẽ gọi lại cho anh sau.",
+          "Tôi sẽ hoàn tiền ngay.",
+          "Tôi sẽ nhìn vào bên trong nó."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "wrong",
+        "options": [
+          "long",
+          "lung",
+          "wrong"
+        ],
+        "answer": 2,
+        "hint_vi": "wrong /rɔːŋ/ bắt đầu bằng /r/: cong lưỡi, không chạm vòm miệng (chữ w câm); long /lɔːŋ/: đầu lưỡi chạm lợi trên; lung /lʌŋ/ có âm gần 'ă'."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "He said (that) … / She told me (that) … / He asked if … — câu gián tiếp",
+        "usage_vi": "Thuật lại lời khách hàng cho đồng nghiệp hoặc quản lý; động từ thường lùi một thì.",
+        "examples": [
+          {
+            "text": "The customer said the package had arrived damaged.",
+            "vi": "Khách hàng nói kiện hàng đến nơi đã bị hư hỏng."
+          },
+          {
+            "text": "She told me she wanted a full refund.",
+            "vi": "Cô ấy nói với tôi là cô ấy muốn được hoàn toàn bộ tiền."
+          },
+          {
+            "text": "He asked if we could deliver by Friday.",
+            "vi": "Anh ấy hỏi chúng ta có thể giao hàng trước thứ Sáu không."
+          }
+        ],
+        "note_vi": "Lùi thì: is → was, arrived → had arrived, can → could, will → would. 'tell' cần tân ngữ (told me that…), 'say' thì không (said that…). Không nói 'said me'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "I do apologize for … / I completely understand … / What we can do is …",
+        "usage_vi": "Xin lỗi chân thành, thể hiện sự thấu hiểu và chuyển sang giải pháp.",
+        "examples": [
+          {
+            "text": "I do apologize for the delay.",
+            "vi": "Tôi thành thật xin lỗi vì sự chậm trễ."
+          },
+          {
+            "text": "I completely understand your frustration.",
+            "vi": "Tôi hoàn toàn hiểu sự bực bội của anh/chị."
+          },
+          {
+            "text": "What we can do is send you a replacement by express delivery.",
+            "vi": "Điều chúng tôi có thể làm là gửi hàng thay thế cho anh/chị bằng chuyển phát nhanh."
+          }
+        ],
+        "note_vi": "'I do apologize' (nhấn 'do') trang trọng và chân thành hơn 'Sorry'. Tránh đổ lỗi ('It's not our fault'); hãy tập trung vào giải pháp."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "The customer said the box",
+        "after": "damaged when it arrived.",
+        "vi": "Khách hàng nói chiếc hộp đã bị hư khi đến nơi.",
+        "options": [
+          "is",
+          "was",
+          "has been",
+          "be"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "She told",
+        "after": "that she wanted a refund.",
+        "vi": "Cô ấy nói với tôi là cô ấy muốn được hoàn tiền.",
+        "options": [
+          "to me",
+          "for me",
+          "me",
+          "with me"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi xin lỗi vì mọi sự bất tiện.",
+        "tokens": [
+          "any",
+          "We",
+          "inconvenience.",
+          "apologize",
+          "for"
+        ],
+        "answer": [
+          1,
+          3,
+          4,
+          0,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Anh ấy hỏi chúng tôi có thể giao hàng trước thứ Sáu không.",
+        "tokens": [
+          "deliver",
+          "if",
+          "Friday.",
+          "He",
+          "could",
+          "asked",
+          "by",
+          "we"
+        ],
+        "answer": [
+          3,
+          5,
+          1,
+          7,
+          4,
+          0,
+          6,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "A customer complaint",
+        "lines": [
+          {
+            "speaker": "Mr. Clark",
+            "text": "Hello, this is Robert Clark from Lakeside Hotel. I'm calling about our order of 200 coffee cups.",
+            "vi": "Xin chào, tôi là Robert Clark từ khách sạn Lakeside. Tôi gọi về đơn hàng 200 chiếc cốc cà phê của chúng tôi."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Good morning, Mr. Clark. How can I help?",
+            "vi": "Chào buổi sáng ông Clark. Tôi có thể giúp gì ạ?"
+          },
+          {
+            "speaker": "Mr. Clark",
+            "text": "The order arrived yesterday, but about thirty cups were broken. And it was three days late.",
+            "vi": "Hàng đến hôm qua, nhưng khoảng ba mươi chiếc cốc bị vỡ. Và hàng còn đến trễ ba ngày."
+          },
+          {
+            "speaker": "Linh",
+            "text": "I'm very sorry to hear that. I do apologize for the inconvenience.",
+            "vi": "Tôi rất tiếc khi nghe điều đó. Tôi thành thật xin lỗi vì sự bất tiện này."
+          },
+          {
+            "speaker": "Mr. Clark",
+            "text": "We have a big event this weekend, so we really need them by Friday.",
+            "vi": "Cuối tuần này chúng tôi có một sự kiện lớn, nên thật sự cần hàng trước thứ Sáu."
+          },
+          {
+            "speaker": "Linh",
+            "text": "I completely understand. What we can do is send thirty replacement cups by express delivery tomorrow, free of charge.",
+            "vi": "Tôi hoàn toàn hiểu. Chúng tôi có thể gửi ba mươi chiếc cốc thay thế bằng chuyển phát nhanh vào ngày mai, miễn phí."
+          },
+          {
+            "speaker": "Mr. Clark",
+            "text": "That would help. But what about the late delivery?",
+            "vi": "Vậy thì tốt. Nhưng còn việc giao hàng trễ thì sao?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "I'll look into what happened and get back to you this afternoon. We'd also like to offer you a 10% refund on this order.",
+            "vi": "Tôi sẽ tìm hiểu nguyên nhân và phản hồi ông trong chiều nay. Chúng tôi cũng xin hoàn lại 10% giá trị đơn hàng này."
+          },
+          {
+            "speaker": "Mr. Clark",
+            "text": "OK, thank you. That's fair.",
+            "vi": "Được, cảm ơn chị. Như vậy là thỏa đáng."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Daniel, Mr. Clark called. He said thirty cups had arrived broken and the order had been three days late. I told him we would send replacements tomorrow.",
+            "vi": "Anh Daniel, ông Clark vừa gọi. Ông ấy nói ba mươi chiếc cốc đến nơi bị vỡ và đơn hàng trễ ba ngày. Em đã nói với ông ấy là mai mình sẽ gửi hàng thay thế."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Good. Please find out why it was late and let me know.",
+            "vi": "Tốt. Em tìm hiểu vì sao hàng trễ rồi báo anh nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Có bao nhiêu chiếc cốc bị vỡ?",
+            "options": [
+              "Khoảng 20 chiếc",
+              "Khoảng 30 chiếc",
+              "200 chiếc"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vì sao ông Clark cần hàng trước thứ Sáu?",
+            "options": [
+              "Khách sạn có sự kiện lớn cuối tuần",
+              "Khách sạn sắp khai trương",
+              "Ông ấy sắp đi công tác"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Linh đưa ra giải pháp gì?",
+            "options": [
+              "Hoàn lại toàn bộ tiền",
+              "Hủy đơn hàng",
+              "Gửi cốc thay thế vào ngày mai và hoàn 10%"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Một khách hàng gọi đến rất bực vì hóa đơn bị tính sai. Câu mở đầu phù hợp nhất là:",
+        "options": [
+          "Calm down, please.",
+          "I'm sorry about that. Let me check your invoice right away.",
+          "That's not my department."
+        ],
+        "answer": 1,
+        "explain_vi": "Xin lỗi và hành động ngay. 'Calm down' thường khiến khách bực hơn."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hàng nói với bạn: \"The printer doesn't work.\" Bạn thuật lại cho quản lý:",
+        "options": [
+          "The customer said me the printer doesn't working.",
+          "The customer said the printer didn't work.",
+          "The customer told that the printer not work."
+        ],
+        "answer": 1,
+        "explain_vi": "Câu gián tiếp: said + lùi thì (doesn't work → didn't work). 'said me' và 'told that' đều sai."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "An angry client",
+        "role_vi": "Bạn là Minh, nhân viên chăm sóc khách hàng",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Ms. Lopez",
+              "text": "I ordered 50 office chairs two weeks ago, and they still haven't arrived! This is unacceptable.",
+              "vi": "Tôi đặt 50 chiếc ghế văn phòng từ hai tuần trước mà đến giờ vẫn chưa nhận được! Thật không chấp nhận được."
+            },
+            "options": [
+              "I'm very sorry, Ms. Lopez. Could you give me your order number so I can look into it?",
+              "That's not my fault.",
+              "Chairs are often late."
+            ],
+            "answer": 0,
+            "why_vi": "Xin lỗi trước, rồi xin thông tin để xử lý ngay."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Lopez",
+              "text": "It's 4471. Your website said delivery would take five days.",
+              "vi": "Số 4471. Trang web của các anh ghi là giao trong năm ngày."
+            },
+            "options": [
+              "Our website is wrong.",
+              "Why didn't you call earlier?",
+              "I see. It looks like there was a problem at our warehouse. I do apologize."
+            ],
+            "answer": 2,
+            "why_vi": "Giải thích nguyên nhân và xin lỗi chân thành; không trách khách."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Lopez",
+              "text": "So what are you going to do about it?",
+              "vi": "Vậy các anh định giải quyết thế nào?"
+            },
+            "options": [
+              "Nothing, sorry.",
+              "What we can do is deliver the chairs by Thursday and refund the shipping cost.",
+              "You can cancel if you want."
+            ],
+            "answer": 1,
+            "why_vi": "Đưa ra giải pháp cụ thể: thời hạn giao mới và khoản bồi hoàn."
+          },
+          {
+            "partner": {
+              "speaker": "Ms. Lopez",
+              "text": "Thursday is OK. But please make sure it doesn't happen again.",
+              "vi": "Thứ Năm thì được. Nhưng làm ơn đảm bảo chuyện này không lặp lại."
+            },
+            "options": [
+              "It might happen again.",
+              "OK. Bye.",
+              "I told you it was the warehouse.",
+              "Of course. I'll report this to our logistics manager, and I'll call you on Wednesday to confirm the delivery."
+            ],
+            "answer": 3,
+            "why_vi": "Cam kết hành động phòng ngừa và chủ động liên lạc lại để khách yên tâm."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "replacement",
+        "answers": [
+          "replacement"
+        ],
+        "display": "replacement"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I do apologize for the inconvenience. I'll look into it and get back to you today.",
+        "vi": "Tôi thành thật xin lỗi vì sự bất tiện. Tôi sẽ xem xét vấn đề và phản hồi anh/chị trong hôm nay."
+      }
+    ]
+  },
+  {
+    "title": "Góp ý & phản hồi trong nhóm",
+    "objectives_vi": "Đưa ra và tiếp nhận góp ý mang tính xây dựng: khen điểm mạnh, chỉ ra điểm cần cải thiện một cách tế nhị và rút kinh nghiệm bằng câu điều kiện loại 3.",
+    "est_minutes": 16,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "feedback",
+        "reading": "/ˈfiːdbæk/",
+        "meaning_vi": "nhận xét, góp ý, phản hồi",
+        "pos": "danh từ",
+        "example": {
+          "text": "Thanks for the feedback. It's really helpful.",
+          "vi": "Cảm ơn góp ý của anh. Nó thật sự hữu ích."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "constructive",
+        "reading": "/kənˈstrʌktɪv/",
+        "meaning_vi": "mang tính xây dựng",
+        "pos": "tính từ",
+        "example": {
+          "text": "Please keep your comments constructive.",
+          "vi": "Vui lòng giữ cho các nhận xét mang tính xây dựng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "strength",
+        "reading": "/streŋkθ/",
+        "meaning_vi": "điểm mạnh",
+        "pos": "danh từ",
+        "example": {
+          "text": "Your biggest strength is your attention to detail.",
+          "vi": "Điểm mạnh lớn nhất của bạn là sự tỉ mỉ."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "room for improvement",
+        "reading": "/ˌruːm fər ɪmˈpruːvmənt/",
+        "meaning_vi": "chỗ cần cải thiện",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "The report is good, but there's still some room for improvement.",
+          "vi": "Bản báo cáo tốt, nhưng vẫn còn chỗ cần cải thiện."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "point out",
+        "reading": "/ˌpɔɪnt ˈaʊt/",
+        "meaning_vi": "chỉ ra",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Thanks for pointing out the mistake in the budget.",
+          "vi": "Cảm ơn bạn đã chỉ ra lỗi trong bảng ngân sách."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "appreciate",
+        "reading": "/əˈpriːʃieɪt/",
+        "meaning_vi": "trân trọng, cảm kích",
+        "pos": "động từ",
+        "example": {
+          "text": "I really appreciate your help with the report.",
+          "vi": "Tôi rất cảm kích sự giúp đỡ của bạn với bản báo cáo."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "strength",
+        "reading": "/streŋkθ/",
+        "vi": "điểm mạnh (cụm /str/ ở đầu và /ŋkθ/ ở cuối, đừng thêm 'ơ')"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "feedback",
+            "right": "góp ý, phản hồi"
+          },
+          {
+            "left": "constructive",
+            "right": "mang tính xây dựng"
+          },
+          {
+            "left": "strength",
+            "right": "điểm mạnh"
+          },
+          {
+            "left": "room for improvement",
+            "right": "chỗ cần cải thiện"
+          },
+          {
+            "left": "point out",
+            "right": "chỉ ra"
+          },
+          {
+            "left": "appreciate",
+            "right": "cảm kích"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "There's some room for improvement.",
+        "options": [
+          "Phòng này cần sửa chữa.",
+          "Vẫn còn chỗ cần cải thiện.",
+          "Không có gì cần thay đổi.",
+          "Chúng ta cần thêm phòng họp."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "worst",
+        "options": [
+          "word",
+          "worse",
+          "worst"
+        ],
+        "answer": 2,
+        "hint_vi": "worst /wɜːrst/ kết thúc bằng /st/: bật rõ âm t; worse /wɜːrs/ dừng ở /s/; word /wɜːrd/ kết thúc bằng /d/."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "If + had + V3, … would have + V3 (câu điều kiện loại 3)",
+        "usage_vi": "Nói về việc đã không xảy ra trong quá khứ để rút kinh nghiệm.",
+        "examples": [
+          {
+            "text": "If we had tested the app earlier, we would have found the bug.",
+            "vi": "Nếu chúng ta kiểm thử ứng dụng sớm hơn, chúng ta đã phát hiện ra lỗi."
+          },
+          {
+            "text": "If I had known about the deadline, I would have started sooner.",
+            "vi": "Nếu tôi biết hạn chót, tôi đã bắt đầu sớm hơn."
+          },
+          {
+            "text": "We wouldn't have lost the client if we had replied faster.",
+            "vi": "Chúng ta đã không mất khách hàng đó nếu trả lời nhanh hơn."
+          }
+        ],
+        "note_vi": "Khi góp ý, nói 'we' thay vì 'you' để tránh đổ lỗi. Văn nói hay rút gọn: 'If we'd tested…, we'd have found…'. Không nói 'If we would have tested…'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "It might be better to … / Have you thought about …? / One thing you could do is …",
+        "usage_vi": "Góp ý tế nhị, gợi ý thay vì ra lệnh.",
+        "examples": [
+          {
+            "text": "It might be better to put the key numbers on the first slide.",
+            "vi": "Có lẽ nên đưa các con số chính lên slide đầu tiên."
+          },
+          {
+            "text": "Have you thought about asking the client for feedback earlier?",
+            "vi": "Bạn đã nghĩ đến việc xin ý kiến khách hàng sớm hơn chưa?"
+          },
+          {
+            "text": "Overall, it's great. One thing you could do is shorten the introduction.",
+            "vi": "Nhìn chung rất tốt. Có một điều bạn có thể làm là rút ngắn phần mở đầu."
+          }
+        ],
+        "note_vi": "Trình tự phổ biến: khen điểm cụ thể, góp ý cụ thể, kết bằng lời khích lệ. Tránh 'You're wrong' hay 'This is bad'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "If we had checked the figures, we",
+        "after": "the mistake.",
+        "vi": "Nếu chúng ta kiểm tra số liệu thì đã phát hiện ra lỗi.",
+        "options": [
+          "would notice",
+          "would have noticed",
+          "will notice",
+          "had noticed"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "It",
+        "after": "be better to send the report a day earlier.",
+        "vi": "Có lẽ nên gửi báo cáo sớm hơn một ngày.",
+        "options": [
+          "might",
+          "has",
+          "is",
+          "does"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Nếu chúng ta bắt đầu sớm hơn, chúng ta đã kịp hạn chót.",
+        "tokens": [
+          "we'd",
+          "If",
+          "the",
+          "started",
+          "have",
+          "we",
+          "deadline.",
+          "earlier,",
+          "had",
+          "met"
+        ],
+        "answer": [
+          1,
+          5,
+          8,
+          3,
+          7,
+          0,
+          4,
+          9,
+          2,
+          6
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Cảm ơn anh đã chỉ ra lỗi đó.",
+        "tokens": [
+          "pointing",
+          "mistake.",
+          "Thanks",
+          "that",
+          "for",
+          "out"
+        ],
+        "answer": [
+          2,
+          4,
+          0,
+          5,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Feedback after a presentation",
+        "lines": [
+          {
+            "speaker": "Sarah",
+            "text": "Minh, do you have a few minutes? I'd like to give you some feedback on yesterday's presentation.",
+            "vi": "Minh, em có vài phút không? Chị muốn góp ý cho em về bài thuyết trình hôm qua."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Sure. I'd really appreciate it.",
+            "vi": "Dạ có. Em rất trân trọng ạ."
+          },
+          {
+            "speaker": "Sarah",
+            "text": "First of all, your slides were very clear, and you knew the numbers well. That's a real strength.",
+            "vi": "Trước hết, slide của em rất rõ ràng và em nắm số liệu rất chắc. Đó là điểm mạnh thật sự."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Thank you. I spent a lot of time on the data.",
+            "vi": "Em cảm ơn chị. Em đã dành nhiều thời gian cho phần số liệu."
+          },
+          {
+            "speaker": "Sarah",
+            "text": "It showed. One thing you could improve is the timing. You went ten minutes over, so there was no time for questions.",
+            "vi": "Nhìn là thấy. Có một điều em có thể cải thiện là thời gian. Em nói quá mười phút nên không còn thời gian hỏi đáp."
+          },
+          {
+            "speaker": "Minh",
+            "text": "You're right. If I had practiced with a timer, I wouldn't have run over.",
+            "vi": "Chị nói đúng. Nếu em tập với đồng hồ bấm giờ thì đã không bị quá giờ."
+          },
+          {
+            "speaker": "Sarah",
+            "text": "Exactly. It might also be better to start with your main recommendation, not the background.",
+            "vi": "Đúng vậy. Có lẽ em cũng nên bắt đầu bằng đề xuất chính, thay vì phần bối cảnh."
+          },
+          {
+            "speaker": "Minh",
+            "text": "That makes sense. The client asked about the recommendation twice.",
+            "vi": "Hợp lý ạ. Khách hàng đã hỏi về đề xuất hai lần."
+          },
+          {
+            "speaker": "Sarah",
+            "text": "Overall, it was a good presentation. With a few changes, the next one will be even better.",
+            "vi": "Nhìn chung đó là một bài thuyết trình tốt. Chỉnh vài chỗ thì lần sau sẽ còn tốt hơn."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Thanks, Sarah. That's really constructive feedback.",
+            "vi": "Cảm ơn chị Sarah. Góp ý của chị thật sự mang tính xây dựng."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Sarah khen Minh điều gì?",
+            "options": [
+              "Slide rõ ràng và nắm chắc số liệu",
+              "Nói chuyện hài hước",
+              "Kết thúc đúng giờ"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Minh nói quá giờ bao lâu?",
+            "options": [
+              "5 phút",
+              "10 phút",
+              "15 phút"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Sarah gợi ý Minh nên mở đầu bài thuyết trình bằng gì?",
+            "options": [
+              "Phần bối cảnh",
+              "Phần hỏi đáp",
+              "Đề xuất chính"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp nhờ bạn góp ý bản báo cáo. Nội dung tốt nhưng quá dài (15 trang). Bạn nói:",
+        "options": [
+          "The content is really solid. It might be better to cut it to five pages so busy managers can read it quickly.",
+          "It's too long. Nobody will read it.",
+          "It's perfect."
+        ],
+        "answer": 0,
+        "explain_vi": "Khen điểm cụ thể rồi góp ý bằng 'It might be better to…' kèm lý do."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Quản lý chỉ ra một lỗi trong bảng tính của bạn. Bạn đáp:",
+        "options": [
+          "It's not my mistake.",
+          "Everybody makes mistakes.",
+          "Thanks for pointing that out. I'll fix it right away."
+        ],
+        "answer": 2,
+        "explain_vi": "Tiếp nhận góp ý cầu thị: cảm ơn và sửa ngay, không phòng thủ."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Giving feedback to a new colleague",
+        "role_vi": "Bạn là Linh, trưởng nhóm, góp ý cho nhân viên mới Kevin",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Kevin",
+              "text": "Hi Linh. Did you have a chance to read my report?",
+              "vi": "Chào chị Linh. Chị đã kịp đọc báo cáo của em chưa?"
+            },
+            "options": [
+              "Yes. It's bad.",
+              "Yes, I did. Overall, it's good work. Your analysis of the customer survey was excellent.",
+              "No, I didn't have time to read it."
+            ],
+            "answer": 1,
+            "why_vi": "Mở đầu bằng nhận xét tích cực và cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Kevin",
+              "text": "Thanks! Is there anything I should change?",
+              "vi": "Cảm ơn chị! Em có cần sửa gì không ạ?"
+            },
+            "options": [
+              "Everything.",
+              "Nothing, it's perfect.",
+              "There's some room for improvement in the conclusion. Have you thought about adding clear recommendations?"
+            ],
+            "answer": 2,
+            "why_vi": "Chỉ ra đúng phần cần cải thiện và gợi ý cách sửa bằng câu hỏi."
+          },
+          {
+            "partner": {
+              "speaker": "Kevin",
+              "text": "Oh, I see. I wasn't sure what the managers wanted.",
+              "vi": "À, em hiểu rồi. Em không chắc các quản lý muốn gì."
+            },
+            "options": [
+              "That's OK. If I had explained it better at the start, you would have known. I'll send you an example.",
+              "You should know that.",
+              "Ask HR."
+            ],
+            "answer": 0,
+            "why_vi": "Trưởng nhóm nhận một phần trách nhiệm (câu điều kiện loại 3) và hỗ trợ cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Kevin",
+              "text": "That would be great. Thanks for the feedback.",
+              "vi": "Vậy thì tốt quá. Cảm ơn chị đã góp ý."
+            },
+            "options": [
+              "Don't make that mistake again.",
+              "I appreciate.",
+              "Feedback is constructive.",
+              "You're welcome. Send me the new version by Thursday, and we can go through it together."
+            ],
+            "answer": 3,
+            "why_vi": "Kết thúc bằng thời hạn rõ ràng và lời đề nghị cùng xem lại. 'I appreciate' thiếu tân ngữ nên sai ngữ pháp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "feedback",
+        "answers": [
+          "feedback"
+        ],
+        "display": "feedback"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Overall, it's great work, but there's some room for improvement in the conclusion.",
+        "vi": "Nhìn chung bài làm rất tốt, nhưng phần kết luận vẫn còn chỗ cần cải thiện."
+      }
+    ]
+  }
+]

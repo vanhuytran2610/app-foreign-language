@@ -1,0 +1,1878 @@
+[
+  {
+    "title": "Thuyết trình kỹ thuật & demo sản phẩm",
+    "objectives_vi": "Thuyết trình và demo sản phẩm cho khách hàng bằng văn phong trang trọng: trình bày theo khía cạnh (就…而言), nêu giải pháp và hiệu quả (通过…，从而…).",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "演示",
+        "reading": "yǎnshì",
+        "meaning_vi": "trình diễn, demo",
+        "pos": "động từ",
+        "example": {
+          "text": "下面我为大家演示一下新功能。",
+          "reading": "Xiàmiàn wǒ wèi dàjiā yǎnshì yíxià xīn gōngnéng.",
+          "vi": "Sau đây tôi xin demo tính năng mới cho mọi người."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "性能",
+        "reading": "xìngnéng",
+        "meaning_vi": "hiệu năng",
+        "pos": "danh từ",
+        "example": {
+          "text": "新版本的性能提升了一倍。",
+          "reading": "Xīn bǎnběn de xìngnéng tíshēng le yí bèi.",
+          "vi": "Hiệu năng của phiên bản mới tăng gấp đôi."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "亮点",
+        "reading": "liàngdiǎn",
+        "meaning_vi": "điểm nổi bật",
+        "pos": "danh từ",
+        "example": {
+          "text": "这次更新有三个亮点。",
+          "reading": "Zhè cì gēngxīn yǒu sān ge liàngdiǎn.",
+          "vi": "Bản cập nhật lần này có ba điểm nổi bật."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "体验",
+        "reading": "tǐyàn",
+        "meaning_vi": "trải nghiệm",
+        "pos": "danh từ / động từ",
+        "example": {
+          "text": "我们重新设计了界面，用户体验更流畅。",
+          "reading": "Wǒmen chóngxīn shèjì le jièmiàn, yònghù tǐyàn gèng liúchàng.",
+          "vi": "Chúng tôi đã thiết kế lại giao diện, trải nghiệm người dùng mượt mà hơn."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "并发",
+        "reading": "bìngfā",
+        "meaning_vi": "đồng thời (concurrency)",
+        "pos": "danh từ / tính từ",
+        "example": {
+          "text": "系统可以支持一万个并发用户。",
+          "reading": "Xìtǒng kěyǐ zhīchí yíwàn ge bìngfā yònghù.",
+          "vi": "Hệ thống có thể hỗ trợ mười nghìn người dùng đồng thời."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "提升",
+        "reading": "tíshēng",
+        "meaning_vi": "nâng cao, cải thiện",
+        "pos": "động từ",
+        "example": {
+          "text": "我们的目标是提升页面加载速度。",
+          "reading": "Wǒmen de mùbiāo shì tíshēng yèmiàn jiāzài sùdù.",
+          "vi": "Mục tiêu của chúng tôi là cải thiện tốc độ tải trang."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "性能",
+        "reading": "xìngnéng",
+        "vi": "hiệu năng"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "演示",
+            "right": "trình diễn, demo"
+          },
+          {
+            "left": "性能",
+            "right": "hiệu năng"
+          },
+          {
+            "left": "亮点",
+            "right": "điểm nổi bật"
+          },
+          {
+            "left": "体验",
+            "right": "trải nghiệm"
+          },
+          {
+            "left": "并发",
+            "right": "đồng thời (concurrency)"
+          },
+          {
+            "left": "提升",
+            "right": "nâng cao, cải thiện"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "亮点",
+        "options": [
+          "hiệu năng",
+          "điểm nổi bật",
+          "trải nghiệm",
+          "trình diễn"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "新版本的性能提升了一倍。",
+        "options": [
+          "Phiên bản mới có thêm một tính năng.",
+          "Phiên bản mới chậm đi một nửa.",
+          "Phiên bản mới phát hành sớm một tuần.",
+          "Hiệu năng của phiên bản mới tăng gấp đôi."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "能",
+        "audio_text": "能",
+        "options": [
+          "nēng",
+          "néng",
+          "něng",
+          "nèng"
+        ],
+        "answer": 1,
+        "hint_vi": "Thanh 2 (´): giọng đi lên. 性能 là xìng-néng: thanh 4 rơi xuống rồi thanh 2 đi lên; cả hai đều kết thúc bằng âm mũi \"ng\"."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "就…而言",
+        "reading": "jiù … ér yán",
+        "usage_vi": "\"Xét về… / Riêng về… mà nói\" — văn phong trang trọng, dùng khi trình bày theo từng khía cạnh.",
+        "examples": [
+          {
+            "text": "就性能而言，新版本比旧版本快了一倍。",
+            "reading": "Jiù xìngnéng ér yán, xīn bǎnběn bǐ jiù bǎnběn kuài le yí bèi.",
+            "vi": "Xét về hiệu năng, phiên bản mới nhanh gấp đôi phiên bản cũ."
+          },
+          {
+            "text": "就用户体验而言，我们还有很多可以提升的地方。",
+            "reading": "Jiù yònghù tǐyàn ér yán, wǒmen hái yǒu hěn duō kěyǐ tíshēng de dìfang.",
+            "vi": "Về trải nghiệm người dùng, chúng tôi vẫn còn nhiều chỗ có thể cải thiện."
+          },
+          {
+            "text": "就成本而言，云服务器更合适。",
+            "reading": "Jiù chéngběn ér yán, yún fúwùqì gèng héshì.",
+            "vi": "Xét về chi phí, máy chủ đám mây phù hợp hơn."
+          }
+        ],
+        "note_vi": "Dùng trong thuyết trình, báo cáo; khi nói chuyện thân mật dùng 从…来说 / 说到…. Đừng viết thành 就…而说."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "通过…，从而…",
+        "reading": "tōngguò …, cóng'ér …",
+        "usage_vi": "\"Thông qua (biện pháp)…, nhờ đó…\" — trình bày giải pháp và hiệu quả đạt được.",
+        "examples": [
+          {
+            "text": "我们通过引入缓存，从而把响应时间缩短到一百毫秒以内。",
+            "reading": "Wǒmen tōngguò yǐnrù huǎncún, cóng'ér bǎ xiǎngyìng shíjiān suōduǎn dào yìbǎi háomiǎo yǐnèi.",
+            "vi": "Bằng cách đưa vào bộ nhớ đệm, chúng tôi đã rút thời gian phản hồi xuống dưới 100 mili giây."
+          },
+          {
+            "text": "通过优化数据库查询，从而提升了整体性能。",
+            "reading": "Tōngguò yōuhuà shùjùkù cháxún, cóng'ér tíshēng le zhěngtǐ xìngnéng.",
+            "vi": "Nhờ tối ưu truy vấn cơ sở dữ liệu mà hiệu năng tổng thể được nâng lên."
+          },
+          {
+            "text": "通过自动化测试，从而减少了人为错误。",
+            "reading": "Tōngguò zìdònghuà cèshì, cóng'ér jiǎnshǎo le rénwéi cuòwù.",
+            "vi": "Nhờ kiểm thử tự động mà giảm được lỗi do con người."
+          }
+        ],
+        "note_vi": "从而 đứng đầu vế sau, nối kết quả với biện pháp ở vế trước; không dùng để nối hai việc ngang hàng. Văn nói có thể thay bằng 这样就…."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "性能而言，新版本比旧版本快了一倍。",
+        "vi": "Xét về hiệu năng, phiên bản mới nhanh gấp đôi phiên bản cũ.",
+        "options": [
+          "就",
+          "关于",
+          "由于"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "通过优化数据库查询，",
+        "after": "提升了整体性能。",
+        "vi": "Nhờ tối ưu truy vấn cơ sở dữ liệu mà hiệu năng tổng thể được nâng lên.",
+        "options": [
+          "然而",
+          "否则",
+          "从而"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Xét về hiệu năng, phiên bản mới nhanh gấp đôi phiên bản cũ.",
+        "tokens": [
+          "新版本",
+          "就",
+          "而言，",
+          "旧版本",
+          "比",
+          "快了",
+          "性能",
+          "一倍。"
+        ],
+        "answer": [
+          1,
+          6,
+          2,
+          0,
+          4,
+          3,
+          5,
+          7
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Demo hệ thống đơn hàng phiên bản mới",
+        "lines": [
+          {
+            "speaker": "Nam",
+            "text": "各位好，下面我为大家演示一下新版本的订单系统。",
+            "reading": "Gèwèi hǎo, xiàmiàn wǒ wèi dàjiā yǎnshì yíxià xīn bǎnběn de dìngdān xìtǒng.",
+            "vi": "Xin chào mọi người, sau đây tôi xin demo hệ thống đơn hàng phiên bản mới."
+          },
+          {
+            "speaker": "Nam",
+            "text": "这次更新主要有三个亮点：速度更快、操作更简单、支持多语言。",
+            "reading": "Zhè cì gēngxīn zhǔyào yǒu sān ge liàngdiǎn: sùdù gèng kuài, cāozuò gèng jiǎndān, zhīchí duō yǔyán.",
+            "vi": "Bản cập nhật này có ba điểm nổi bật chính: nhanh hơn, thao tác đơn giản hơn và hỗ trợ đa ngôn ngữ."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "速度快了多少？",
+            "reading": "Sùdù kuài le duōshao?",
+            "vi": "Nhanh hơn bao nhiêu?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "就性能而言，页面加载时间从三秒缩短到了一秒以内。",
+            "reading": "Jiù xìngnéng ér yán, yèmiàn jiāzài shíjiān cóng sān miǎo suōduǎn dào le yì miǎo yǐnèi.",
+            "vi": "Xét về hiệu năng, thời gian tải trang đã giảm từ ba giây xuống dưới một giây."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "是怎么做到的？",
+            "reading": "Shì zěnme zuò dào de?",
+            "vi": "Làm thế nào được vậy?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "我们通过优化查询和引入缓存，从而大大减少了数据库的压力。",
+            "reading": "Wǒmen tōngguò yōuhuà cháxún hé yǐnrù huǎncún, cóng'ér dàdà jiǎnshǎo le shùjùkù de yālì.",
+            "vi": "Bằng cách tối ưu truy vấn và đưa vào bộ nhớ đệm, chúng tôi đã giảm mạnh tải cho cơ sở dữ liệu."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "促销活动的时候用户很多，系统扛得住吗？",
+            "reading": "Cùxiāo huódòng de shíhou yònghù hěn duō, xìtǒng káng de zhù ma?",
+            "vi": "Lúc chạy khuyến mãi người dùng rất đông, hệ thống có chịu nổi không?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "压力测试显示，系统可以支持两万个并发用户。",
+            "reading": "Yālì cèshì xiǎnshì, xìtǒng kěyǐ zhīchí liǎngwàn ge bìngfā yònghù.",
+            "vi": "Kiểm thử tải cho thấy hệ thống hỗ trợ được hai mươi nghìn người dùng đồng thời."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "不错。手机上的体验怎么样？",
+            "reading": "Búcuò. Shǒujī shang de tǐyàn zěnmeyàng?",
+            "vi": "Tốt. Trải nghiệm trên điện thoại thế nào?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "我现在用手机给您演示一下。您看，下单只需要三步。",
+            "reading": "Wǒ xiànzài yòng shǒujī gěi nín yǎnshì yíxià. Nín kàn, xiàdān zhǐ xūyào sān bù.",
+            "vi": "Tôi demo ngay trên điện thoại cho anh xem. Anh xem, đặt hàng chỉ cần ba bước."
+          },
+          {
+            "speaker": "Giám đốc Triệu",
+            "text": "很好，比以前方便多了。",
+            "reading": "Hěn hǎo, bǐ yǐqián fāngbiàn duō le.",
+            "vi": "Rất tốt, tiện hơn trước nhiều."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Bản cập nhật có mấy điểm nổi bật chính?",
+            "options": [
+              "Hai",
+              "Bốn",
+              "Ba"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Thời gian tải trang hiện nay là bao nhiêu?",
+            "options": [
+              "Dưới một giây",
+              "Ba giây",
+              "Khoảng hai giây"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Hệ thống hỗ trợ được bao nhiêu người dùng đồng thời?",
+            "options": [
+              "Hai mươi nghìn",
+              "Hai nghìn",
+              "Hai trăm nghìn"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đang thuyết trình, bạn muốn chuyển sang phần demo một cách trang trọng:",
+        "options": [
+          "好了，你们自己看吧。",
+          "下面我为大家演示一下具体操作。",
+          "演示不重要，我们跳过吧。",
+          "我先说一下我的周末。"
+        ],
+        "answer": 1,
+        "explain_vi": "下面我为大家演示一下… là câu chuyển ý chuẩn mực trong thuyết trình."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Khách hàng hỏi một câu mà bạn chưa thể trả lời chính xác ngay trong buổi demo:",
+        "options": [
+          "这个问题很好，我会后确认一下，再详细回复您。",
+          "这个问题不重要。",
+          "我不知道。",
+          "您问得太复杂了。"
+        ],
+        "answer": 0,
+        "explain_vi": "Ghi nhận câu hỏi và hẹn trả lời sau khi xác nhận — chuyên nghiệp hơn đoán bừa."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hỏi đáp sau buổi demo",
+        "role_vi": "Bạn là Nam, người trình bày sản phẩm",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "新系统和竞争对手的产品相比，有什么优势？",
+              "reading": "Xīn xìtǒng hé jìngzhēng duìshǒu de chǎnpǐn xiāngbǐ, yǒu shénme yōushì?",
+              "vi": "So với sản phẩm của đối thủ, hệ thống mới có ưu thế gì?"
+            },
+            "options": [
+              "我们的产品什么都好。",
+              "别人的产品我没用过。",
+              "就性能而言，我们的响应速度快一倍；就体验而言，操作步骤减少了一半。"
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời theo từng khía cạnh, có số liệu cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "数据迁移会不会影响现有业务？",
+              "reading": "Shùjù qiānyí huì bu huì yǐngxiǎng xiànyǒu yèwù?",
+              "vi": "Chuyển đổi dữ liệu có ảnh hưởng đến hoạt động hiện tại không?"
+            },
+            "options": [
+              "我们会在夜间分批迁移，从而把对业务的影响降到最低。",
+              "会影响，但是没办法。",
+              "迁移是你们的事。"
+            ],
+            "answer": 0,
+            "why_vi": "Nêu biện pháp và hiệu quả bằng 从而."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "培训怎么安排？",
+              "reading": "Péixùn zěnme ānpái?",
+              "vi": "Việc đào tạo sắp xếp thế nào?"
+            },
+            "options": [
+              "系统很简单，不需要培训。",
+              "上线前我们会安排两次线上培训，并提供操作手册。",
+              "培训要另外收很多钱。"
+            ],
+            "answer": 1,
+            "why_vi": "Đưa kế hoạch đào tạo cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Giám đốc Triệu",
+              "text": "好，今天的演示很清楚，谢谢。",
+              "reading": "Hǎo, jīntiān de yǎnshì hěn qīngchu, xièxie.",
+              "vi": "Được, buổi demo hôm nay rất rõ ràng, cảm ơn."
+            },
+            "options": [
+              "不客气，我讲得最好。",
+              "感谢各位的时间，演示资料我会后发给大家。",
+              "那我们明天再演示一次。"
+            ],
+            "answer": 1,
+            "why_vi": "Cảm ơn lịch sự và hứa gửi tài liệu."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "性能",
+        "answers": [
+          "性能",
+          "xingneng",
+          "xing neng"
+        ],
+        "display": "性能 (xìngnéng)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "就性能而言，页面加载时间从三秒缩短到了一秒以内。",
+        "reading": "Jiù xìngnéng ér yán, yèmiàn jiāzài shíjiān cóng sān miǎo suōduǎn dào le yì miǎo yǐnèi.",
+        "vi": "Xét về hiệu năng, thời gian tải trang đã giảm từ ba giây xuống dưới một giây."
+      }
+    ]
+  },
+  {
+    "title": "Viết tài liệu kỹ thuật",
+    "objectives_vi": "Thống nhất cách viết tài liệu API và tài liệu kỹ thuật; dùng văn viết trang trọng: 以便 (để tiện cho), 予以/加以 + động từ.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "文档",
+        "reading": "wéndàng",
+        "meaning_vi": "tài liệu",
+        "pos": "danh từ",
+        "example": {
+          "text": "接口文档要和代码同步更新。",
+          "reading": "Jiēkǒu wéndàng yào hé dàimǎ tóngbù gēngxīn.",
+          "vi": "Tài liệu API phải cập nhật đồng bộ với code."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "规范",
+        "reading": "guīfàn",
+        "meaning_vi": "quy chuẩn, chuẩn mực",
+        "pos": "danh từ / tính từ",
+        "example": {
+          "text": "请按照公司的编码规范写代码。",
+          "reading": "Qǐng ànzhào gōngsī de biānmǎ guīfàn xiě dàimǎ.",
+          "vi": "Hãy viết code theo quy chuẩn lập trình của công ty."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "参数",
+        "reading": "cānshù",
+        "meaning_vi": "tham số",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个接口有三个必填参数。",
+          "reading": "Zhège jiēkǒu yǒu sān ge bìtián cānshù.",
+          "vi": "API này có ba tham số bắt buộc."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "版本",
+        "reading": "bǎnběn",
+        "meaning_vi": "phiên bản",
+        "pos": "danh từ",
+        "example": {
+          "text": "文档里要写清楚适用的版本。",
+          "reading": "Wéndàng lǐ yào xiě qīngchu shìyòng de bǎnběn.",
+          "vi": "Trong tài liệu phải ghi rõ phiên bản áp dụng."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "示例",
+        "reading": "shìlì",
+        "meaning_vi": "ví dụ mẫu",
+        "pos": "danh từ",
+        "example": {
+          "text": "每个接口最好附上调用示例。",
+          "reading": "Měi ge jiēkǒu zuìhǎo fù shàng diàoyòng shìlì.",
+          "vi": "Mỗi API nên kèm ví dụ gọi mẫu."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "维护",
+        "reading": "wéihù",
+        "meaning_vi": "bảo trì, duy trì",
+        "pos": "động từ",
+        "example": {
+          "text": "这份文档由后端团队负责维护。",
+          "reading": "Zhè fèn wéndàng yóu hòuduān tuánduì fùzé wéihù.",
+          "vi": "Tài liệu này do đội back-end phụ trách duy trì."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "参数",
+        "reading": "cānshù",
+        "vi": "tham số"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "文档",
+            "right": "tài liệu"
+          },
+          {
+            "left": "规范",
+            "right": "quy chuẩn, chuẩn mực"
+          },
+          {
+            "left": "参数",
+            "right": "tham số"
+          },
+          {
+            "left": "版本",
+            "right": "phiên bản"
+          },
+          {
+            "left": "示例",
+            "right": "ví dụ mẫu"
+          },
+          {
+            "left": "维护",
+            "right": "bảo trì, duy trì"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "示例",
+        "options": [
+          "tham số",
+          "ví dụ mẫu",
+          "phiên bản",
+          "quy chuẩn"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "这个接口有三个必填参数。",
+        "options": [
+          "API này có ba phiên bản.",
+          "API này trả về ba trường.",
+          "API này có ba ví dụ mẫu.",
+          "API này có ba tham số bắt buộc."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "档",
+        "audio_text": "档",
+        "options": [
+          "dāng",
+          "dáng",
+          "dǎng",
+          "dàng"
+        ],
+        "answer": 3,
+        "hint_vi": "Thanh 4 (`): đi thẳng xuống. Người học hay đọc nhầm 档 thành dǎng; đúng là wén-dàng."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "…，以便…",
+        "reading": "…, yǐbiàn …",
+        "usage_vi": "\"…để (tiện cho)…\" — nêu mục đích, văn viết trang trọng, gặp rất nhiều trong tài liệu kỹ thuật.",
+        "examples": [
+          {
+            "text": "请在文档中注明版本号，以便后续维护。",
+            "reading": "Qǐng zài wéndàng zhōng zhùmíng bǎnběnhào, yǐbiàn hòuxù wéihù.",
+            "vi": "Hãy ghi rõ số phiên bản trong tài liệu để tiện bảo trì về sau."
+          },
+          {
+            "text": "每个参数都应附上示例，以便调用方理解。",
+            "reading": "Měi ge cānshù dōu yīng fù shàng shìlì, yǐbiàn diàoyòngfāng lǐjiě.",
+            "vi": "Mỗi tham số nên kèm ví dụ để bên gọi API dễ hiểu."
+          },
+          {
+            "text": "系统会记录所有操作，以便出现问题时快速排查。",
+            "reading": "Xìtǒng huì jìlù suǒyǒu cāozuò, yǐbiàn chūxiàn wèntí shí kuàisù páichá.",
+            "vi": "Hệ thống ghi lại mọi thao tác để khi có sự cố thì truy tìm nhanh."
+          }
+        ],
+        "note_vi": "以便 đứng đầu vế sau, chủ ngữ vế sau thường lược bỏ. Văn nói dùng 好让 / 方便…. Đừng nhầm với 以免 (để tránh)."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "对 + đối tượng + 予以 / 加以 + động từ",
+        "reading": "duì … yǔyǐ / jiāyǐ …",
+        "usage_vi": "Văn viết trang trọng: \"tiến hành (giải thích, sửa đổi, xử lý…) đối với…\" — dùng trong tài liệu, quy định.",
+        "examples": [
+          {
+            "text": "对已废弃的接口，文档中应予以说明。",
+            "reading": "Duì yǐ fèiqì de jiēkǒu, wéndàng zhōng yīng yǔyǐ shuōmíng.",
+            "vi": "Với các API đã ngừng dùng, tài liệu cần ghi chú rõ."
+          },
+          {
+            "text": "对不符合规范的代码，需加以修改。",
+            "reading": "Duì bù fúhé guīfàn de dàimǎ, xū jiāyǐ xiūgǎi.",
+            "vi": "Code không đúng quy chuẩn thì cần được sửa lại."
+          },
+          {
+            "text": "对用户反馈的问题，我们将及时予以答复。",
+            "reading": "Duì yònghù fǎnkuì de wèntí, wǒmen jiāng jíshí yǔyǐ dáfù.",
+            "vi": "Với các vấn đề người dùng phản hồi, chúng tôi sẽ trả lời kịp thời."
+          }
+        ],
+        "note_vi": "Sau 予以/加以 là động từ hai âm tiết (说明, 修改, 答复) và không có tân ngữ. 予以 nghiêng về \"đưa ra, dành cho\" (予以说明, 予以答复); 加以 nghiêng về \"tác động thêm\" (加以修改, 加以改进)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "请在文档中注明版本号，",
+        "after": "后续维护。",
+        "vi": "Hãy ghi rõ số phiên bản trong tài liệu để tiện bảo trì về sau.",
+        "options": [
+          "以便",
+          "以免",
+          "以前"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "对已废弃的接口，文档中应",
+        "after": "说明。",
+        "vi": "Với các API đã ngừng dùng, tài liệu cần ghi chú rõ.",
+        "options": [
+          "以便",
+          "关于",
+          "予以"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Mỗi tham số nên kèm ví dụ để bên gọi API dễ hiểu.",
+        "tokens": [
+          "示例，",
+          "应",
+          "理解。",
+          "附上",
+          "都",
+          "调用方",
+          "每个参数",
+          "以便"
+        ],
+        "answer": [
+          6,
+          4,
+          1,
+          3,
+          0,
+          7,
+          5,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Thống nhất cách viết tài liệu API",
+        "lines": [
+          {
+            "speaker": "Trương Vĩ",
+            "text": "下个月要把接口交给合作方使用，文档得抓紧写了。",
+            "reading": "Xià ge yuè yào bǎ jiēkǒu jiāo gěi hézuòfāng shǐyòng, wéndàng děi zhuājǐn xiě le.",
+            "vi": "Tháng sau phải giao API cho đối tác dùng, tài liệu phải gấp rút viết rồi."
+          },
+          {
+            "speaker": "Nam",
+            "text": "我建议统一用一个模板，以便合作方阅读。",
+            "reading": "Wǒ jiànyì tǒngyī yòng yí ge múbǎn, yǐbiàn hézuòfāng yuèdú.",
+            "vi": "Tôi đề nghị dùng chung một mẫu để đối tác dễ đọc."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "模板里需要包括哪些内容？",
+            "reading": "Múbǎn lǐ xūyào bāokuò nǎxiē nèiróng?",
+            "vi": "Mẫu cần gồm những nội dung gì?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "接口说明、请求参数、返回字段、错误码，还有调用示例。",
+            "reading": "Jiēkǒu shuōmíng, qǐngqiú cānshù, fǎnhuí zìduàn, cuòwùmǎ, hái yǒu diàoyòng shìlì.",
+            "vi": "Mô tả API, tham số request, các trường trả về, mã lỗi và ví dụ gọi mẫu."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "版本变化也要写吗？",
+            "reading": "Bǎnběn biànhuà yě yào xiě ma?",
+            "vi": "Thay đổi giữa các phiên bản cũng phải ghi ạ?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "要。每次修改都要记录版本号和变更内容，以便追溯。",
+            "reading": "Yào. Měi cì xiūgǎi dōu yào jìlù bǎnběnhào hé biàngēng nèiróng, yǐbiàn zhuīsù.",
+            "vi": "Có. Mỗi lần sửa đều phải ghi số phiên bản và nội dung thay đổi để tiện truy vết."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "那些已经不用的旧接口怎么办？",
+            "reading": "Nàxiē yǐjīng búyòng de jiù jiēkǒu zěnme bàn?",
+            "vi": "Còn những API cũ không dùng nữa thì sao?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "对已废弃的接口，要在文档中予以标注，并说明替代方案。",
+            "reading": "Duì yǐ fèiqì de jiēkǒu, yào zài wéndàng zhōng yǔyǐ biāozhù, bìng shuōmíng tìdài fāng'àn.",
+            "vi": "Với API đã ngừng dùng, phải đánh dấu trong tài liệu và nêu phương án thay thế."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "好。文档以后由谁维护？",
+            "reading": "Hǎo. Wéndàng yǐhòu yóu shéi wéihù?",
+            "vi": "Được. Sau này ai duy trì tài liệu?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "谁改接口，谁更新文档，代码审查的时候一起检查。",
+            "reading": "Shéi gǎi jiēkǒu, shéi gēngxīn wéndàng, dàimǎ shěnchá de shíhou yìqǐ jiǎnchá.",
+            "vi": "Ai sửa API thì người đó cập nhật tài liệu, khi review code kiểm tra luôn."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao nên dùng một mẫu thống nhất?",
+            "options": [
+              "Để viết nhanh hơn",
+              "Vì khách hàng bắt buộc",
+              "Để đối tác dễ đọc"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Với API cũ không dùng nữa thì làm gì?",
+            "options": [
+              "Đánh dấu trong tài liệu và nêu phương án thay thế",
+              "Xóa khỏi tài liệu",
+              "Giữ nguyên, không ghi gì"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Ai cập nhật tài liệu?",
+            "options": [
+              "Người sửa API",
+              "Trưởng nhóm",
+              "Tester"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn viết một quy định trong tài liệu: mọi lần sửa phải ghi số phiên bản để tiện truy vết.",
+        "options": [
+          "每次修改都应记录版本号，以免追溯。",
+          "每次修改都应记录版本号，以便追溯。",
+          "版本号不需要记录。",
+          "以便记录版本号，每次修改。"
+        ],
+        "answer": 1,
+        "explain_vi": "以便 + mục đích đứng ở vế sau. 以免 nghĩa là \"để tránh\" nên sai ý."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Góp ý tài liệu kỹ thuật của đồng nghiệp",
+        "role_vi": "Bạn là Nam, kỹ sư chính (tech lead)",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Lý Minh",
+              "text": "阮工，接口文档我写好了，你帮我看看？",
+              "reading": "Ruǎn gōng, jiēkǒu wéndàng wǒ xiě hǎo le, nǐ bāng wǒ kànkan?",
+              "vi": "Anh Nam, em viết xong tài liệu API rồi, anh xem giúp em?"
+            },
+            "options": [
+              "好，我今天看完，有问题在文档里给你留评论。",
+              "文档不重要，代码写好就行。",
+              "你写的我不用看。"
+            ],
+            "answer": 0,
+            "why_vi": "Nhận lời, hẹn thời gian và cách phản hồi."
+          },
+          {
+            "partner": {
+              "speaker": "Lý Minh",
+              "text": "有什么需要改的吗？",
+              "reading": "Yǒu shénme xūyào gǎi de ma?",
+              "vi": "Có chỗ nào cần sửa không ạ?"
+            },
+            "options": [
+              "全部重写吧。",
+              "没看出什么问题，我也没仔细看。",
+              "结构很清楚，不过参数说明缺少示例，最好补上。"
+            ],
+            "answer": 2,
+            "why_vi": "Khen điểm tốt, chỉ ra điểm thiếu cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Lý Minh",
+              "text": "示例要写几种情况？",
+              "reading": "Shìlì yào xiě jǐ zhǒng qíngkuàng?",
+              "vi": "Ví dụ cần viết mấy trường hợp ạ?"
+            },
+            "options": [
+              "至少写一个成功的和一个失败的，以便调用方处理错误。",
+              "一种就够了。",
+              "随便写写。"
+            ],
+            "answer": 0,
+            "why_vi": "Hướng dẫn cụ thể kèm mục đích (以便…)."
+          },
+          {
+            "partner": {
+              "speaker": "Lý Minh",
+              "text": "明白了，我改好以后再发给你。",
+              "reading": "Míngbai le, wǒ gǎi hǎo yǐhòu zài fā gěi nǐ.",
+              "vi": "Em hiểu rồi, sửa xong em gửi lại anh."
+            },
+            "options": [
+              "不用发了。",
+              "好，另外别忘了在开头注明适用的版本。",
+              "改不改都行。"
+            ],
+            "answer": 1,
+            "why_vi": "Nhắc thêm một điểm quan trọng: ghi phiên bản áp dụng."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "文档",
+        "answers": [
+          "文档",
+          "wendang",
+          "wen dang"
+        ],
+        "display": "文档 (wéndàng)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "请在文档中注明版本号，以便后续维护。",
+        "reading": "Qǐng zài wéndàng zhōng zhùmíng bǎnběnhào, yǐbiàn hòuxù wéihù.",
+        "vi": "Hãy ghi rõ số phiên bản trong tài liệu để tiện bảo trì về sau."
+      }
+    ]
+  },
+  {
+    "title": "Phỏng vấn kỹ thuật",
+    "objectives_vi": "Trả lời phỏng vấn kỹ thuật có lập luận: giải thích lựa chọn (之所以…，是因为…), so sánh phương án (与其…，不如…), nói về thuật toán, tối ưu và điểm nghẽn.",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "面试",
+        "reading": "miànshì",
+        "meaning_vi": "phỏng vấn",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "下午两点有个技术面试。",
+          "reading": "Xiàwǔ liǎng diǎn yǒu ge jìshù miànshì.",
+          "vi": "Hai giờ chiều có một buổi phỏng vấn kỹ thuật."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "算法",
+        "reading": "suànfǎ",
+        "meaning_vi": "thuật toán",
+        "pos": "danh từ",
+        "example": {
+          "text": "面试官让我现场写一个排序算法。",
+          "reading": "Miànshìguān ràng wǒ xiànchǎng xiě yí ge páixù suànfǎ.",
+          "vi": "Người phỏng vấn bảo tôi viết ngay một thuật toán sắp xếp."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "复杂度",
+        "reading": "fùzádù",
+        "meaning_vi": "độ phức tạp",
+        "pos": "danh từ",
+        "example": {
+          "text": "这个算法的时间复杂度是多少？",
+          "reading": "Zhège suànfǎ de shíjiān fùzádù shì duōshao?",
+          "vi": "Độ phức tạp thời gian của thuật toán này là bao nhiêu?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "优化",
+        "reading": "yōuhuà",
+        "meaning_vi": "tối ưu hóa",
+        "pos": "động từ",
+        "example": {
+          "text": "你能把这段代码再优化一下吗？",
+          "reading": "Nǐ néng bǎ zhè duàn dàimǎ zài yōuhuà yíxià ma?",
+          "vi": "Bạn có thể tối ưu đoạn code này thêm không?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "缓存",
+        "reading": "huǎncún",
+        "meaning_vi": "bộ nhớ đệm (cache)",
+        "pos": "danh từ",
+        "example": {
+          "text": "热点数据可以放在缓存里。",
+          "reading": "Rèdiǎn shùjù kěyǐ fàng zài huǎncún lǐ.",
+          "vi": "Dữ liệu được truy cập nhiều có thể để trong cache."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "瓶颈",
+        "reading": "píngjǐng",
+        "meaning_vi": "điểm nghẽn (bottleneck)",
+        "pos": "danh từ",
+        "example": {
+          "text": "系统的瓶颈在数据库。",
+          "reading": "Xìtǒng de píngjǐng zài shùjùkù.",
+          "vi": "Điểm nghẽn của hệ thống nằm ở cơ sở dữ liệu."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "瓶颈",
+        "reading": "píngjǐng",
+        "vi": "điểm nghẽn"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "面试",
+            "right": "phỏng vấn"
+          },
+          {
+            "left": "算法",
+            "right": "thuật toán"
+          },
+          {
+            "left": "复杂度",
+            "right": "độ phức tạp"
+          },
+          {
+            "left": "优化",
+            "right": "tối ưu hóa"
+          },
+          {
+            "left": "缓存",
+            "right": "bộ nhớ đệm (cache)"
+          },
+          {
+            "left": "瓶颈",
+            "right": "điểm nghẽn (bottleneck)"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "瓶颈",
+        "options": [
+          "độ phức tạp",
+          "điểm nghẽn",
+          "bộ nhớ đệm",
+          "tối ưu hóa"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "系统的瓶颈在数据库。",
+        "options": [
+          "Hệ thống không có cơ sở dữ liệu.",
+          "Cơ sở dữ liệu đã được tối ưu.",
+          "Hệ thống dùng bộ nhớ đệm.",
+          "Điểm nghẽn của hệ thống nằm ở cơ sở dữ liệu."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "缓",
+        "audio_text": "缓",
+        "options": [
+          "huān",
+          "huán",
+          "huǎn",
+          "huàn"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3: hạ giọng thấp. 缓存 là huǎn-cún; đừng đọc 缓 thành huàn (thanh 4)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "之所以…，是因为…",
+        "reading": "zhīsuǒyǐ …, shì yīnwèi …",
+        "usage_vi": "\"Sở dĩ… là vì…\" — nêu kết quả trước, lý do sau; giúp câu trả lời phỏng vấn có lập luận.",
+        "examples": [
+          {
+            "text": "我之所以选择这个方案，是因为它更容易扩展。",
+            "reading": "Wǒ zhīsuǒyǐ xuǎnzé zhège fāng'àn, shì yīnwèi tā gèng róngyì kuòzhǎn.",
+            "vi": "Sở dĩ tôi chọn phương án này là vì nó dễ mở rộng hơn."
+          },
+          {
+            "text": "系统之所以变慢，是因为缓存命中率太低。",
+            "reading": "Xìtǒng zhīsuǒyǐ biàn màn, shì yīnwèi huǎncún mìngzhònglǜ tài dī.",
+            "vi": "Hệ thống chậm đi là vì tỉ lệ trúng cache quá thấp."
+          },
+          {
+            "text": "我之所以离开上一家公司，是因为想在技术上有更大的发展。",
+            "reading": "Wǒ zhīsuǒyǐ líkāi shàng yì jiā gōngsī, shì yīnwèi xiǎng zài jìshù shang yǒu gèng dà de fāzhǎn.",
+            "vi": "Sở dĩ tôi rời công ty cũ là vì muốn phát triển hơn về kỹ thuật."
+          }
+        ],
+        "note_vi": "Thứ tự ngược với 因为…所以…: kết quả đứng trước (之所以…), nguyên nhân đứng sau (是因为…). Chủ ngữ đặt trước 之所以."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "与其…，不如…",
+        "reading": "yǔqí …, bùrú …",
+        "usage_vi": "\"Thay vì… chi bằng…\" — so sánh hai phương án và chọn vế sau.",
+        "examples": [
+          {
+            "text": "与其每次都查数据库，不如把结果放进缓存。",
+            "reading": "Yǔqí měi cì dōu chá shùjùkù, bùrú bǎ jiéguǒ fàng jìn huǎncún.",
+            "vi": "Thay vì lần nào cũng truy vấn cơ sở dữ liệu, chi bằng đưa kết quả vào cache."
+          },
+          {
+            "text": "与其一直加服务器，不如先找到真正的瓶颈。",
+            "reading": "Yǔqí yìzhí jiā fúwùqì, bùrú xiān zhǎo dào zhēnzhèng de píngjǐng.",
+            "vi": "Thay vì cứ thêm máy chủ, chi bằng tìm ra điểm nghẽn thực sự trước."
+          },
+          {
+            "text": "与其重写整个模块，不如先优化最慢的部分。",
+            "reading": "Yǔqí chóngxiě zhěnggè mókuài, bùrú xiān yōuhuà zuì màn de bùfen.",
+            "vi": "Thay vì viết lại cả mô-đun, chi bằng tối ưu phần chậm nhất trước."
+          }
+        ],
+        "note_vi": "Phương án được chọn luôn nằm sau 不如. 不如 đọc bùrú (如 là thanh 2 nên 不 giữ thanh 4)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "选择这个方案，是因为它更容易扩展。",
+        "vi": "Sở dĩ tôi chọn phương án này là vì nó dễ mở rộng hơn.",
+        "options": [
+          "之所以",
+          "所以",
+          "因此"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "与其每次都查数据库，",
+        "after": "把结果放进缓存。",
+        "vi": "Thay vì lần nào cũng truy vấn cơ sở dữ liệu, chi bằng đưa kết quả vào cache.",
+        "options": [
+          "不但",
+          "不过",
+          "不如"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Thay vì cứ thêm máy chủ, chi bằng tìm ra điểm nghẽn thực sự trước.",
+        "tokens": [
+          "加服务器，",
+          "一直",
+          "找到",
+          "真正的",
+          "与其",
+          "不如",
+          "瓶颈。",
+          "先"
+        ],
+        "answer": [
+          4,
+          1,
+          0,
+          5,
+          7,
+          2,
+          3,
+          6
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Phỏng vấn vị trí kỹ sư back-end",
+        "lines": [
+          {
+            "speaker": "Người phỏng vấn",
+            "text": "你好，先简单介绍一下你最近做的项目吧。",
+            "reading": "Nǐ hǎo, xiān jiǎndān jièshào yíxià nǐ zuìjìn zuò de xiàngmù ba.",
+            "vi": "Chào bạn, trước tiên hãy giới thiệu ngắn về dự án gần đây của bạn."
+          },
+          {
+            "speaker": "Nam",
+            "text": "我最近负责一个电商平台的订单系统，日订单量大约五十万。",
+            "reading": "Wǒ zuìjìn fùzé yí ge diànshāng píngtái de dìngdān xìtǒng, rì dìngdānliàng dàyuē wǔshí wàn.",
+            "vi": "Gần đây tôi phụ trách hệ thống đơn hàng của một sàn thương mại điện tử, khoảng năm trăm nghìn đơn mỗi ngày."
+          },
+          {
+            "speaker": "Người phỏng vấn",
+            "text": "你在项目中遇到过什么性能瓶颈？",
+            "reading": "Nǐ zài xiàngmù zhōng yùdào guo shénme xìngnéng píngjǐng?",
+            "vi": "Trong dự án bạn từng gặp điểm nghẽn hiệu năng nào?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "高峰期订单查询很慢，瓶颈主要在数据库。",
+            "reading": "Gāofēngqī dìngdān cháxún hěn màn, píngjǐng zhǔyào zài shùjùkù.",
+            "vi": "Giờ cao điểm tra cứu đơn hàng rất chậm, điểm nghẽn chủ yếu ở cơ sở dữ liệu."
+          },
+          {
+            "speaker": "Người phỏng vấn",
+            "text": "你是怎么优化的？",
+            "reading": "Nǐ shì zěnme yōuhuà de?",
+            "vi": "Bạn đã tối ưu thế nào?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "我们把热点数据放进了缓存，同时给常用字段加了索引，查询时间减少了百分之八十。",
+            "reading": "Wǒmen bǎ rèdiǎn shùjù fàng jìn le huǎncún, tóngshí gěi chángyòng zìduàn jiā le suǒyǐn, cháxún shíjiān jiǎnshǎo le bǎi fēn zhī bāshí.",
+            "vi": "Chúng tôi đưa dữ liệu truy cập nhiều vào cache, đồng thời đánh index cho các trường hay dùng; thời gian truy vấn giảm 80%."
+          },
+          {
+            "speaker": "Người phỏng vấn",
+            "text": "为什么不直接加服务器？",
+            "reading": "Wèishénme bù zhíjiē jiā fúwùqì?",
+            "vi": "Sao không thêm máy chủ luôn?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "与其一直加机器，不如先解决真正的瓶颈。这样成本更低，效果也更持久。",
+            "reading": "Yǔqí yìzhí jiā jīqì, bùrú xiān jiějué zhēnzhèng de píngjǐng. Zhèyàng chéngběn gèng dī, xiàoguǒ yě gèng chíjiǔ.",
+            "vi": "Thay vì cứ thêm máy, chi bằng giải quyết điểm nghẽn thực sự trước. Như vậy chi phí thấp hơn, hiệu quả cũng lâu dài hơn."
+          },
+          {
+            "speaker": "Người phỏng vấn",
+            "text": "好。下面做一道算法题：怎么找出数组中重复的数字？",
+            "reading": "Hǎo. Xiàmiàn zuò yí dào suànfǎ tí: zěnme zhǎo chū shùzǔ zhōng chóngfù de shùzì?",
+            "vi": "Được. Giờ làm một bài thuật toán: làm sao tìm ra các số bị lặp trong mảng?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "可以用哈希表遍历一遍，时间复杂度是线性的。",
+            "reading": "Kěyǐ yòng hāxībiǎo biànlì yí biàn, shíjiān fùzádù shì xiànxìng de.",
+            "vi": "Có thể dùng bảng băm duyệt một lượt, độ phức tạp thời gian là tuyến tính."
+          },
+          {
+            "speaker": "Người phỏng vấn",
+            "text": "思路很清楚。今天的面试就到这里，一周内会通知你结果。",
+            "reading": "Sīlù hěn qīngchu. Jīntiān de miànshì jiù dào zhèlǐ, yì zhōu nèi huì tōngzhī nǐ jiéguǒ.",
+            "vi": "Hướng tư duy rất rõ ràng. Buổi phỏng vấn hôm nay đến đây, trong vòng một tuần sẽ báo kết quả cho bạn."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Điểm nghẽn trong dự án của Nam nằm ở đâu?",
+            "options": [
+              "Mạng",
+              "Front-end",
+              "Cơ sở dữ liệu"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Thời gian truy vấn giảm bao nhiêu?",
+            "options": [
+              "80%",
+              "50%",
+              "8%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Vì sao Nam không chọn thêm máy chủ ngay?",
+            "options": [
+              "Chi phí thấp hơn, hiệu quả lâu dài hơn",
+              "Công ty không có máy chủ",
+              "Thêm máy chủ quá phức tạp"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Người phỏng vấn hỏi vì sao bạn chọn kiến trúc microservice. Bạn trả lời có lập luận:",
+        "options": [
+          "因为大家都用微服务。",
+          "我之所以选择微服务，是因为各个模块可以独立部署和扩展。",
+          "我之所以选择微服务，所以很好。",
+          "微服务是经理决定的，我不清楚。"
+        ],
+        "answer": 1,
+        "explain_vi": "之所以… phải đi với 是因为…, không đi với 所以; lý do cần mang tính kỹ thuật."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Trả lời câu hỏi phỏng vấn",
+        "role_vi": "Bạn là Nam, ứng viên kỹ sư back-end",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Người phỏng vấn",
+              "text": "你为什么想加入我们公司？",
+              "reading": "Nǐ wèishénme xiǎng jiārù wǒmen gōngsī?",
+              "vi": "Vì sao bạn muốn gia nhập công ty chúng tôi?"
+            },
+            "options": [
+              "之所以申请贵公司，是因为贵公司的业务规模大，技术挑战多。",
+              "因为你们工资高。",
+              "我也不太清楚，朋友推荐的。"
+            ],
+            "answer": 0,
+            "why_vi": "Lý do chuyên môn, dùng 贵公司 cho trang trọng."
+          },
+          {
+            "partner": {
+              "speaker": "Người phỏng vấn",
+              "text": "如果线上接口突然变慢，你会怎么排查？",
+              "reading": "Rúguǒ xiànshàng jiēkǒu tūrán biàn màn, nǐ huì zěnme páichá?",
+              "vi": "Nếu API trên production đột nhiên chậm, bạn sẽ điều tra thế nào?"
+            },
+            "options": [
+              "直接重启服务器。",
+              "让测试去查。",
+              "先看监控和日志，确定瓶颈在应用、数据库还是网络，再有针对性地优化。"
+            ],
+            "answer": 2,
+            "why_vi": "Trình bày quy trình điều tra có hệ thống."
+          },
+          {
+            "partner": {
+              "speaker": "Người phỏng vấn",
+              "text": "你最大的缺点是什么？",
+              "reading": "Nǐ zuì dà de quēdiǎn shì shénme?",
+              "vi": "Khuyết điểm lớn nhất của bạn là gì?"
+            },
+            "options": [
+              "有时候太追求细节，现在我会先保证进度，再逐步优化。",
+              "我没有缺点。",
+              "我的缺点是不喜欢加班，也不喜欢开会。"
+            ],
+            "answer": 0,
+            "why_vi": "Thừa nhận thật và nêu cách khắc phục."
+          },
+          {
+            "partner": {
+              "speaker": "Người phỏng vấn",
+              "text": "你有什么问题想问我们吗？",
+              "reading": "Nǐ yǒu shénme wèntí xiǎng wèn wǒmen ma?",
+              "vi": "Bạn có câu hỏi gì cho chúng tôi không?"
+            },
+            "options": [
+              "没有，什么时候发工资？",
+              "请问团队目前的技术栈和最大的技术挑战是什么？",
+              "你们加班多吗？我不加班。"
+            ],
+            "answer": 1,
+            "why_vi": "Đặt câu hỏi thể hiện sự quan tâm đến công việc."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "算法",
+        "answers": [
+          "算法",
+          "suanfa",
+          "suan fa"
+        ],
+        "display": "算法 (suànfǎ)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "与其一直加服务器，不如先找到真正的瓶颈。",
+        "reading": "Yǔqí yìzhí jiā fúwùqì, bùrú xiān zhǎo dào zhēnzhèng de píngjǐng.",
+        "vi": "Thay vì cứ thêm máy chủ, chi bằng tìm ra điểm nghẽn thực sự trước."
+      }
+    ]
+  },
+  {
+    "title": "Retrospective & cải tiến quy trình",
+    "objectives_vi": "Tham gia buổi retrospective: tổng kết theo từng mặt (在…方面), nói khéo điểm chưa tốt (有待…), đề xuất cải tiến có căn cứ (鉴于…).",
+    "est_minutes": 18,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "复盘",
+        "reading": "fùpán",
+        "meaning_vi": "rà soát lại, họp retrospective",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "每个迭代结束后，我们会做一次复盘。",
+          "reading": "Měi ge diédài jiéshù hòu, wǒmen huì zuò yí cì fùpán.",
+          "vi": "Sau mỗi sprint, chúng tôi đều họp retrospective một lần."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "流程",
+        "reading": "liúchéng",
+        "meaning_vi": "quy trình",
+        "pos": "danh từ",
+        "example": {
+          "text": "现在的发布流程太复杂了。",
+          "reading": "Xiànzài de fābù liúchéng tài fùzá le.",
+          "vi": "Quy trình phát hành hiện nay quá phức tạp."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "效率",
+        "reading": "xiàolǜ",
+        "meaning_vi": "hiệu suất, năng suất",
+        "pos": "danh từ",
+        "example": {
+          "text": "自动化以后，测试效率提高了很多。",
+          "reading": "Zìdònghuà yǐhòu, cèshì xiàolǜ tígāo le hěn duō.",
+          "vi": "Sau khi tự động hóa, hiệu suất kiểm thử tăng lên nhiều."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "沟通",
+        "reading": "gōutōng",
+        "meaning_vi": "giao tiếp, trao đổi",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "前后端之间的沟通还不够及时。",
+          "reading": "Qián-hòuduān zhījiān de gōutōng hái búgòu jíshí.",
+          "vi": "Trao đổi giữa front-end và back-end vẫn chưa kịp thời."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "改进",
+        "reading": "gǎijìn",
+        "meaning_vi": "cải tiến",
+        "pos": "động từ",
+        "example": {
+          "text": "这个问题需要在下个迭代改进。",
+          "reading": "Zhège wèntí xūyào zài xià ge diédài gǎijìn.",
+          "vi": "Vấn đề này cần được cải tiến trong sprint sau."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "自动化",
+        "reading": "zìdònghuà",
+        "meaning_vi": "tự động hóa",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "我们计划把部署流程全部自动化。",
+          "reading": "Wǒmen jìhuà bǎ bùshǔ liúchéng quánbù zìdònghuà.",
+          "vi": "Chúng tôi dự định tự động hóa toàn bộ quy trình triển khai."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "效率",
+        "reading": "xiàolǜ",
+        "vi": "hiệu suất"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "复盘",
+            "right": "rà soát lại, họp retrospective"
+          },
+          {
+            "left": "流程",
+            "right": "quy trình"
+          },
+          {
+            "left": "效率",
+            "right": "hiệu suất, năng suất"
+          },
+          {
+            "left": "沟通",
+            "right": "giao tiếp, trao đổi"
+          },
+          {
+            "left": "改进",
+            "right": "cải tiến"
+          },
+          {
+            "left": "自动化",
+            "right": "tự động hóa"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "复盘",
+        "options": [
+          "quy trình",
+          "họp retrospective",
+          "hiệu suất",
+          "cải tiến"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "前后端之间的沟通还不够及时。",
+        "options": [
+          "Front-end và back-end đã phối hợp rất tốt.",
+          "Back-end làm chậm hơn front-end.",
+          "Front-end chưa làm xong giao diện.",
+          "Trao đổi giữa front-end và back-end vẫn chưa kịp thời."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "率",
+        "audio_text": "率",
+        "options": [
+          "lǖ",
+          "lǘ",
+          "lǚ",
+          "lǜ"
+        ],
+        "answer": 3,
+        "hint_vi": "Thanh 4 (`): đi thẳng xuống. ü tròn môi như khi nói \"uy\" nhưng giữ lưỡi ở vị trí \"i\"; 效率 là xiào-lǜ, không đọc thành \"lu\"."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "鉴于…，…",
+        "reading": "jiànyú …, …",
+        "usage_vi": "\"Xét thấy… / Căn cứ vào…\" — mở đầu lập luận trang trọng trước khi đưa ra quyết định hoặc đề xuất.",
+        "examples": [
+          {
+            "text": "鉴于上个迭代出现了三次线上故障，我们决定加强代码审查。",
+            "reading": "Jiànyú shàng ge diédài chūxiàn le sān cì xiànshàng gùzhàng, wǒmen juédìng jiāqiáng dàimǎ shěnchá.",
+            "vi": "Xét thấy sprint trước xảy ra ba sự cố production, chúng tôi quyết định tăng cường review code."
+          },
+          {
+            "text": "鉴于手动部署容易出错，建议把流程自动化。",
+            "reading": "Jiànyú shǒudòng bùshǔ róngyì chūcuò, jiànyì bǎ liúchéng zìdònghuà.",
+            "vi": "Xét thấy triển khai thủ công dễ sai sót, đề nghị tự động hóa quy trình."
+          },
+          {
+            "text": "鉴于需求变更频繁，每周应安排一次需求确认会。",
+            "reading": "Jiànyú xūqiú biàngēng pínfán, měi zhōu yīng ānpái yí cì xūqiú quèrèn huì.",
+            "vi": "Xét thấy yêu cầu thay đổi thường xuyên, mỗi tuần nên có một buổi xác nhận yêu cầu."
+          }
+        ],
+        "note_vi": "鉴于 chỉ dùng với căn cứ đã là sự thật, đứng đầu câu; vế sau thường là quyết định/đề xuất (决定, 建议, 应…). Trò chuyện thường ngày dùng 因为 / 考虑到 cho tự nhiên."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "有待 + động từ / 在…方面",
+        "reading": "yǒudài … / zài … fāngmiàn",
+        "usage_vi": "有待 = \"còn cần (được)…\", nói khéo điểm chưa tốt; 在…方面 = \"về mặt…\" — hay dùng khi tổng kết ưu nhược điểm.",
+        "examples": [
+          {
+            "text": "测试覆盖率仍有待提高。",
+            "reading": "Cèshì fùgàilǜ réng yǒudài tígāo.",
+            "vi": "Độ bao phủ kiểm thử vẫn còn cần nâng cao."
+          },
+          {
+            "text": "在沟通方面，我们做得还不够好。",
+            "reading": "Zài gōutōng fāngmiàn, wǒmen zuò de hái búgòu hǎo.",
+            "vi": "Về mặt giao tiếp, chúng ta làm vẫn chưa đủ tốt."
+          },
+          {
+            "text": "在效率方面，自动化部署节省了大量时间。",
+            "reading": "Zài xiàolǜ fāngmiàn, zìdònghuà bùshǔ jiéshěng le dàliàng shíjiān.",
+            "vi": "Về hiệu suất, triển khai tự động đã tiết kiệm rất nhiều thời gian."
+          }
+        ],
+        "note_vi": "有待 + động từ hai âm tiết (有待提高, 有待改进, 有待确认), nhẹ nhàng hơn nhiều so với 很差 / 不好. Không nói 有待高."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "",
+        "after": "上个迭代出现了三次线上故障，我们决定加强代码审查。",
+        "vi": "Xét thấy sprint trước xảy ra ba sự cố production, chúng tôi quyết định tăng cường review code.",
+        "options": [
+          "鉴于",
+          "以便",
+          "从而"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "测试覆盖率仍",
+        "after": "提高。",
+        "vi": "Độ bao phủ kiểm thử vẫn còn cần nâng cao.",
+        "options": [
+          "等待",
+          "对待",
+          "有待"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Về mặt giao tiếp, chúng ta làm vẫn chưa đủ tốt.",
+        "tokens": [
+          "我们",
+          "好。",
+          "还",
+          "方面，",
+          "在",
+          "做得",
+          "不够",
+          "沟通"
+        ],
+        "answer": [
+          4,
+          7,
+          3,
+          0,
+          5,
+          2,
+          6,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Buổi retrospective cuối sprint",
+        "lines": [
+          {
+            "speaker": "Trương Vĩ",
+            "text": "今天我们对这个迭代做一次复盘。先说说做得好的地方。",
+            "reading": "Jīntiān wǒmen duì zhège diédài zuò yí cì fùpán. Xiān shuōshuo zuò de hǎo de dìfang.",
+            "vi": "Hôm nay chúng ta làm retrospective cho sprint này. Trước hết nói về những điểm làm tốt."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "在效率方面，自动化测试节省了很多时间，回归测试从两天缩短到半天。",
+            "reading": "Zài xiàolǜ fāngmiàn, zìdònghuà cèshì jiéshěng le hěn duō shíjiān, huíguī cèshì cóng liǎng tiān suōduǎn dào bàntiān.",
+            "vi": "Về hiệu suất, test tự động tiết kiệm nhiều thời gian, kiểm thử hồi quy giảm từ hai ngày xuống nửa ngày."
+          },
+          {
+            "speaker": "Trần Tịnh",
+            "text": "我同意。不过测试覆盖率仍有待提高，尤其是支付模块。",
+            "reading": "Wǒ tóngyì. Búguò cèshì fùgàilǜ réng yǒudài tígāo, yóuqí shì zhīfù mókuài.",
+            "vi": "Tôi đồng ý. Nhưng độ bao phủ test vẫn cần nâng cao, nhất là mô-đun thanh toán."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "好，那有哪些需要改进的？",
+            "reading": "Hǎo, nà yǒu nǎxiē xūyào gǎijìn de?",
+            "vi": "Được, vậy có những gì cần cải tiến?"
+          },
+          {
+            "speaker": "Nam",
+            "text": "我觉得在沟通方面还有问题。接口改了以后，前端经常第二天才知道。",
+            "reading": "Wǒ juéde zài gōutōng fāngmiàn hái yǒu wèntí. Jiēkǒu gǎi le yǐhòu, qiánduān jīngcháng dì-èr tiān cái zhīdào.",
+            "vi": "Tôi thấy về mặt giao tiếp vẫn còn vấn đề. API sửa rồi mà front-end thường hôm sau mới biết."
+          },
+          {
+            "speaker": "Lý Minh",
+            "text": "对，上周就因为这个返工了一次。",
+            "reading": "Duì, shàng zhōu jiù yīnwèi zhège fǎngōng le yí cì.",
+            "vi": "Đúng, tuần trước vì chuyện này mà phải làm lại một lần."
+          },
+          {
+            "speaker": "Nam",
+            "text": "鉴于这种情况，我建议接口变更必须在群里通知，并同步更新文档。",
+            "reading": "Jiànyú zhè zhǒng qíngkuàng, wǒ jiànyì jiēkǒu biàngēng bìxū zài qún lǐ tōngzhī, bìng tóngbù gēngxīn wéndàng.",
+            "vi": "Xét tình hình này, tôi đề nghị mọi thay đổi API phải thông báo trong nhóm chat và cập nhật tài liệu đồng thời."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "这个建议很好。还有吗？",
+            "reading": "Zhège jiànyì hěn hǎo. Hái yǒu ma?",
+            "vi": "Đề xuất rất hay. Còn gì nữa không?"
+          },
+          {
+            "speaker": "Trần Tịnh",
+            "text": "发布流程还是手动的，上次就出了错。我建议把部署也自动化。",
+            "reading": "Fābù liúchéng háishi shǒudòng de, shàng cì jiù chū le cuò. Wǒ jiànyì bǎ bùshǔ yě zìdònghuà.",
+            "vi": "Quy trình phát hành vẫn làm thủ công, lần trước đã bị sai. Tôi đề nghị tự động hóa cả việc triển khai."
+          },
+          {
+            "speaker": "Trương Vĩ",
+            "text": "好。我把这两条记下来，下个迭代由阮文南和陈静分别跟进。",
+            "reading": "Hǎo. Wǒ bǎ zhè liǎng tiáo jì xiàlai, xià ge diédài yóu Ruǎn Wénnán hé Chén Jìng fēnbié gēnjìn.",
+            "vi": "Được. Tôi ghi lại hai điểm này, sprint sau Nam và Trần Tịnh lần lượt theo dõi."
+          },
+          {
+            "speaker": "Nam",
+            "text": "没问题，下次复盘的时候我汇报进展。",
+            "reading": "Méi wèntí, xià cì fùpán de shíhou wǒ huìbào jìnzhǎn.",
+            "vi": "Không vấn đề gì, buổi retro sau tôi sẽ báo cáo tiến triển."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Điểm làm tốt trong sprint là gì?",
+            "options": [
+              "Không có lỗi nào",
+              "Giao tiếp rất tốt",
+              "Test tự động giúp tiết kiệm thời gian"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vấn đề giao tiếp mà Nam nêu ra là gì?",
+            "options": [
+              "API thay đổi mà front-end hôm sau mới biết",
+              "Họp quá nhiều",
+              "Tester không báo lỗi"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Trần Tịnh đề xuất gì?",
+            "options": [
+              "Tự động hóa việc triển khai",
+              "Thêm người kiểm thử",
+              "Bỏ review code"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Trong buổi retro, bạn muốn nói khéo rằng tài liệu kỹ thuật vẫn cần hoàn thiện:",
+        "options": [
+          "我们的文档太差了，没法看。",
+          "我觉得技术文档仍有待完善。",
+          "文档是别人的事。",
+          "技术文档已经很完美了。"
+        ],
+        "answer": 1,
+        "explain_vi": "有待完善 = còn cần hoàn thiện — chỉ ra vấn đề mà không gây căng thẳng."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn đề xuất chính thức: vì phát hành thủ công dễ sai sót nên cần tự động hóa.",
+        "options": [
+          "鉴于手动发布容易出错，建议把发布流程自动化。",
+          "鉴于自动化，手动发布容易出错。",
+          "手动发布出错是正常的。",
+          "以便手动发布，我们出错了。"
+        ],
+        "answer": 0,
+        "explain_vi": "鉴于 + căn cứ (sự thật) rồi mới đến đề xuất (建议…)."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Góp ý trong buổi retrospective",
+        "role_vi": "Bạn là Nam, kỹ sư back-end",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "这次迭代延期了两天，大家觉得原因是什么？",
+              "reading": "Zhè cì diédài yánqī le liǎng tiān, dàjiā juéde yuányīn shì shénme?",
+              "vi": "Sprint này trễ hai ngày, mọi người thấy nguyên nhân là gì?"
+            },
+            "options": [
+              "都是测试的问题。",
+              "延期两天没关系。",
+              "我觉得主要是需求中途变更，而且评估的时候没有考虑联调时间。"
+            ],
+            "answer": 2,
+            "why_vi": "Phân tích nguyên nhân khách quan, không đổ lỗi cho cá nhân."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "那下次怎么改进？",
+              "reading": "Nà xià cì zěnme gǎijìn?",
+              "vi": "Vậy lần sau cải tiến thế nào?"
+            },
+            "options": [
+              "建议需求确定以后如果再变更，必须重新评估工作量。",
+              "下次大家多加班就行了。",
+              "不用改进，下次运气会好一点。"
+            ],
+            "answer": 0,
+            "why_vi": "Đề xuất cải tiến cụ thể vào quy trình."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "你觉得我们在代码审查方面做得怎么样？",
+              "reading": "Nǐ juéde wǒmen zài dàimǎ shěnchá fāngmiàn zuò de zěnmeyàng?",
+              "vi": "Em thấy về mặt review code chúng ta làm thế nào?"
+            },
+            "options": [
+              "代码审查没用，可以取消。",
+              "整体不错，不过审查速度仍有待提高，有时一个合并请求要等两天。",
+              "我从来不看别人的代码。"
+            ],
+            "answer": 1,
+            "why_vi": "Ghi nhận điểm tốt, nêu điểm cần cải thiện kèm dẫn chứng."
+          },
+          {
+            "partner": {
+              "speaker": "Trương Vĩ",
+              "text": "好，这些我都记下来了。",
+              "reading": "Hǎo, zhèxiē wǒ dōu jì xiàlai le.",
+              "vi": "Được, những điều này tôi ghi lại hết rồi."
+            },
+            "options": [
+              "记不记都一样。",
+              "谢谢，下次复盘我们再看看改进的效果。",
+              "好，那就这样吧，散会。"
+            ],
+            "answer": 1,
+            "why_vi": "Kết thúc tích cực, hướng tới theo dõi hiệu quả cải tiến."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "流程",
+        "answers": [
+          "流程",
+          "liucheng",
+          "liu cheng"
+        ],
+        "display": "流程 (liúchéng)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "鉴于手动部署容易出错，建议把发布流程自动化。",
+        "reading": "Jiànyú shǒudòng bùshǔ róngyì chūcuò, jiànyì bǎ fābù liúchéng zìdònghuà.",
+        "vi": "Xét thấy triển khai thủ công dễ sai sót, đề nghị tự động hóa quy trình phát hành."
+      }
+    ]
+  }
+]

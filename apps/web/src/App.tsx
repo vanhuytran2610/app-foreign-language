@@ -1,0 +1,221 @@
+import {
+  ArrowDown01Icon,
+  BookOpen01Icon,
+  ChartLineData01Icon,
+  Home05Icon,
+  Logout01Icon,
+  Message01Icon,
+  UserIcon,
+} from "@hugeicons/core-free-icons";
+import { Icon } from "@polyglot/shared";
+import { Dropdown, Spin } from "antd";
+import { useDispatch } from "react-redux";
+import {
+  NavLink,
+  Navigate,
+  Route,
+  Routes,
+  useLocation,
+  useNavigate,
+} from "react-router-dom";
+import { api, useLogoutMutation, useMeQuery } from "./api";
+import UserAvatar from "./components/UserAvatar";
+import CoursePage from "./pages/Course";
+import CoursesPage from "./pages/Courses";
+import FeedbackPage from "./pages/Feedback";
+import HomePage from "./pages/Home";
+import LessonPage from "./pages/Lesson";
+import LoginPage from "./pages/Login";
+import ProfilePage from "./pages/Profile";
+import ProgressPage from "./pages/Progress";
+
+const NAV = [
+  { to: "/", label: "Trang chủ", icon: Home05Icon, end: true },
+  { to: "/courses", label: "Khóa học", icon: BookOpen01Icon },
+  { to: "/progress", label: "Tiến độ", icon: ChartLineData01Icon },
+  { to: "/feedback", label: "Góp ý", icon: Message01Icon },
+  { to: "/profile", label: "Hồ sơ", icon: UserIcon },
+];
+
+function UserMenu({ name, avatar }: { name: string; avatar: string | null }) {
+  const navigate = useNavigate();
+  const dispatch = useDispatch();
+  const [logout] = useLogoutMutation();
+  return (
+    <Dropdown
+      trigger={["click"]}
+      placement="bottomRight"
+      menu={{
+        items: [
+          {
+            key: "profile",
+            icon: <Icon icon={UserIcon} size={16} />,
+            label: "Hồ sơ",
+          },
+          { type: "divider" },
+          {
+            key: "logout",
+            icon: <Icon icon={Logout01Icon} size={16} />,
+            label: "Đăng xuất",
+            danger: true,
+          },
+        ],
+        onClick: async ({ key }) => {
+          if (key === "profile") navigate("/profile");
+          else {
+            await logout();
+            dispatch(api.util.resetApiState());
+          }
+        },
+      }}
+    >
+      <button
+        type="button"
+        className="flex max-w-[50%] shrink-0 items-center gap-2 rounded-full bg-white py-1.5 pl-1.5 pr-3 text-sm shadow-[0_1px_2px_rgba(0,0,0,0.05)] transition hover:bg-brand-soft"
+      >
+        <UserAvatar name={name} src={avatar} size={32} />
+        <span className="truncate">{name}</span>
+        <Icon icon={ArrowDown01Icon} size={14} />
+      </button>
+    </Dropdown>
+  );
+}
+
+export default function App() {
+  const { data: me, isLoading, isError } = useMeQuery();
+  const loc = useLocation();
+  if (isLoading)
+    return (
+      <div className="grid h-screen place-items-center">
+        <Spin size="large" />
+      </div>
+    );
+  if (isError || !me) {
+    return (
+      <Routes>
+        <Route path="/login" element={<LoginPage />} />
+        <Route
+          path="*"
+          element={
+            <Navigate to="/login" replace state={{ from: loc.pathname }} />
+          }
+        />
+      </Routes>
+    );
+  }
+  const inLesson = loc.pathname.startsWith("/lesson/");
+  return (
+    <div className="min-h-screen">
+      {!inLesson && (
+        <header className="sticky top-0 z-20 hidden bg-canvas/80 backdrop-blur md:block">
+          <div className="mx-auto flex h-20 max-w-6xl items-center gap-8 px-6">
+            <NavLink
+              to="/"
+              className="flex items-center gap-5 text-2xl font-medium"
+            >
+              <span className="grid h-10 w-0 place-items-center font-semibold text-blue-600">
+                H
+              </span>
+              <span className="grid h-10 w-0 place-items-center font-semibold text-cyan-500">
+                A
+              </span>
+              <span className="grid h-10 w-0 place-items-center font-semibold text-orange-400">
+                V
+              </span>
+              <span className="grid h-10 w-0 place-items-center font-semibold text-green-400">
+                O
+              </span>
+              <span className="grid h-10 w-0 place-items-center font-semibold text-yellow-400">
+                Y
+              </span>
+            </NavLink>
+            <nav className="ml-auto -mr-2 flex gap-1.5">
+              {NAV.filter((n) => n.to !== "/" && n.to !== "/profile").map(
+                (n) => (
+                  <NavLink
+                    key={n.to}
+                    to={n.to}
+                    className={({ isActive }) =>
+                      `flex items-center gap-2 rounded-full px-4 py-2.5 text-sm transition ${isActive ? "bg-nav" : "text-ink/70 hover:bg-white"}`
+                    }
+                  >
+                    <Icon icon={n.icon} size={20} />
+                    {n.label}
+                  </NavLink>
+                ),
+              )}
+            </nav>
+            <UserMenu name={me.name} avatar={me.avatar_url} />
+          </div>
+        </header>
+      )}
+      {!inLesson && (
+        <header className="sticky top-0 z-20 flex justify-center bg-canvas/90 py-3 backdrop-blur md:hidden">
+          <NavLink
+            to="/"
+            className="flex items-center gap-5 text-2xl font-medium"
+          >
+            <span className="grid h-10 w-0 place-items-center font-semibold text-blue-600">
+              H
+            </span>
+            <span className="grid h-10 w-0 place-items-center font-semibold text-cyan-500">
+              A
+            </span>
+            <span className="grid h-10 w-0 place-items-center font-semibold text-orange-400">
+              V
+            </span>
+            <span className="grid h-10 w-0 place-items-center font-semibold text-green-400">
+              O
+            </span>
+            <span className="grid h-10 w-0 place-items-center font-semibold text-yellow-400">
+              Y
+            </span>
+          </NavLink>
+        </header>
+      )}
+      <main
+        className={
+          inLesson
+            ? ""
+            : "mx-auto max-w-6xl px-5 pb-32 pt-2 md:px-6 md:pb-12 md:pt-4"
+        }
+      >
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/courses" element={<CoursesPage />} />
+          <Route path="/courses/:slug" element={<CoursePage />} />
+          <Route path="/lesson/:id" element={<LessonPage />} />
+          <Route path="/progress" element={<ProgressPage />} />
+          <Route path="/feedback" element={<FeedbackPage />} />
+          <Route path="/profile" element={<ProfilePage />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </main>
+      {!inLesson && (
+        <nav
+          className="dock fixed inset-x-0 bottom-0 z-20 flex items-center justify-between rounded-t-[28px] px-5 pb-5 pt-2.5 md:hidden"
+          aria-label="Điều hướng chính"
+        >
+          {NAV.map((n) => (
+            <NavLink
+              key={n.to}
+              to={n.to}
+              end={n.end}
+              aria-label={n.label}
+              className={({ isActive }) =>
+                `flex items-center gap-2 rounded-full p-3 text-sm transition ${isActive ? "bg-nav" : ""}`
+              }
+            >
+              {({ isActive }) => (
+                <>
+                  <Icon icon={n.icon} size={26} />
+                  {isActive && <span className="pr-1">{n.label}</span>}
+                </>
+              )}
+            </NavLink>
+          ))}
+        </nav>
+      )}
+    </div>
+  );
+}

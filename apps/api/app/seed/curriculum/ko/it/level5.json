@@ -1,0 +1,1908 @@
+[
+ {
+  "title": "Thuyết trình kỹ thuật & demo sản phẩm",
+  "objectives_vi": "Mở đầu và dẫn dắt một buổi thuyết trình/demo trang trọng, trả lời câu hỏi của khách hàng bằng -고자 và -(으)ㄴ/는 바.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "시연",
+    "reading": "siyeon",
+    "meaning_vi": "trình diễn, demo",
+    "pos": "danh từ",
+    "example": {
+     "text": "지금부터 제품 시연을 시작하겠습니다.",
+     "reading": "Jigeumbuteo jepum siyeoneul sijakagetseumnida.",
+     "vi": "Từ bây giờ chúng tôi xin bắt đầu phần demo sản phẩm."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "핵심",
+    "reading": "haeksim",
+    "meaning_vi": "cốt lõi, trọng tâm",
+    "pos": "danh từ",
+    "example": {
+     "text": "오늘은 세 가지 핵심 기능을 소개해 드리겠습니다.",
+     "reading": "Oneureun se gaji haeksim gineungeul sogaehae deurigetseumnida.",
+     "vi": "Hôm nay tôi xin giới thiệu ba chức năng cốt lõi."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "확장성",
+    "reading": "hwakjangseong",
+    "meaning_vi": "khả năng mở rộng (scalability)",
+    "pos": "danh từ",
+    "example": {
+     "text": "이 구조는 확장성이 뛰어납니다.",
+     "reading": "I gujoneun hwakjangseongi ttwieonamnida.",
+     "vi": "Cấu trúc này có khả năng mở rộng rất tốt."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "처리량",
+    "reading": "cheoriryang",
+    "meaning_vi": "lượng xử lý (throughput)",
+    "pos": "danh từ",
+    "example": {
+     "text": "초당 처리량이 기존보다 두 배 늘었습니다.",
+     "reading": "Chodang cheoriryangi gijonboda du bae neureotseumnida.",
+     "vi": "Lượng xử lý mỗi giây tăng gấp đôi so với trước."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "지표",
+    "reading": "jipyo",
+    "meaning_vi": "chỉ số, chỉ tiêu",
+    "pos": "danh từ",
+    "example": {
+     "text": "핵심 성과 지표를 먼저 보여 드리겠습니다.",
+     "reading": "Haeksim seonggwa jipyoreul meonjeo boyeo deurigetseumnida.",
+     "vi": "Trước hết tôi xin trình bày các chỉ số hiệu quả chính."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "도입하다",
+    "reading": "doipada",
+    "meaning_vi": "đưa vào áp dụng",
+    "pos": "động từ",
+    "example": {
+     "text": "새로운 캐시 구조를 도입한 결과입니다.",
+     "reading": "Saeroun kaesi gujoreul doipan gyeolgwaimnida.",
+     "vi": "Đây là kết quả của việc áp dụng cấu trúc cache mới."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "확장성",
+    "reading": "hwakjangseong",
+    "vi": "khả năng mở rộng — ㄱ cuối + ㅈ: 장 đọc căng [확짱성]; 성 đọc 'seong', không đọc 'xông'"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "시연",
+      "right": "trình diễn, demo"
+     },
+     {
+      "left": "핵심",
+      "right": "cốt lõi"
+     },
+     {
+      "left": "확장성",
+      "right": "khả năng mở rộng"
+     },
+     {
+      "left": "처리량",
+      "right": "lượng xử lý"
+     },
+     {
+      "left": "지표",
+      "right": "chỉ số"
+     },
+     {
+      "left": "도입하다",
+      "right": "áp dụng, đưa vào"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "초당 처리량이 기존보다 두 배 늘었습니다.",
+    "options": [
+     "Thời gian xử lý giảm một nửa so với trước.",
+     "Lượng xử lý mỗi giây tăng gấp đôi so với trước.",
+     "Số người dùng tăng gấp đôi.",
+     "Chi phí máy chủ tăng gấp đôi."
+    ],
+    "answer": 1
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "시연",
+    "options": [
+     "thử nghiệm",
+     "thiết kế",
+     "trình diễn (demo)",
+     "triển khai"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "여기",
+    "options": [
+     "어기",
+     "여기",
+     "오기"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅕ = ㅣ + ㅓ (có âm 'y' đầu), ㅓ không có 'y', ㅗ tròn môi. 여기 = ở đây."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-고자",
+    "reading": "-goja",
+    "usage_vi": "Để, nhằm… (mục đích, trang trọng). Rất hay dùng khi mở đầu bài thuyết trình hoặc viết báo cáo.",
+    "examples": [
+     {
+      "text": "사용자 경험을 개선하고자 새로운 인터페이스를 도입했습니다.",
+      "reading": "Sayongja gyeongheomeul gaeseonhagoja saeroun inteopeiseureul doipaetseumnida.",
+      "vi": "Nhằm cải thiện trải nghiệm người dùng, chúng tôi đã áp dụng giao diện mới."
+     },
+     {
+      "text": "오늘은 신규 아키텍처를 소개하고자 합니다.",
+      "reading": "Oneureun singyu akitekcheoreul sogaehagoja hamnida.",
+      "vi": "Hôm nay tôi xin được giới thiệu kiến trúc mới."
+     },
+     {
+      "text": "장애 시간을 줄이고자 자동 복구 기능을 추가했습니다.",
+      "reading": "Jangae siganeul jurigoja jadong bokgu gineungeul chugahaetseumnida.",
+      "vi": "Nhằm giảm thời gian sự cố, chúng tôi đã thêm chức năng tự động khôi phục."
+     }
+    ],
+    "note_vi": "-고자 ≈ -(으)려고 nhưng trang trọng hơn; chỉ đi với động từ và chủ ngữ hai vế phải giống nhau. Không đi với -(으)세요, -ㅂ시다. '-고자 합니다' là mẫu mở đầu bài thuyết trình rất phổ biến."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄴ/는 바",
+    "reading": "-(eu)n/neun ba",
+    "usage_vi": "Điều mà…, như… Nối câu trang trọng trong văn viết và thuyết trình; hay gặp trong -(으)ㄴ 바와 같이, -(으)ㄴ 바에 따르면.",
+    "examples": [
+     {
+      "text": "앞서 말씀드린 바와 같이 이 시스템은 확장성이 뛰어납니다.",
+      "reading": "Apseo malsseumdeurin bawa gachi i siseutemeun hwakjangseongi ttwieonamnida.",
+      "vi": "Như tôi đã trình bày ở trên, hệ thống này có khả năng mở rộng rất tốt."
+     },
+     {
+      "text": "보시는 바와 같이 응답 시간이 크게 줄었습니다.",
+      "reading": "Bosineun bawa gachi eungdap sigani keuge jureotseumnida.",
+      "vi": "Như quý vị thấy, thời gian phản hồi đã giảm rõ rệt."
+     },
+     {
+      "text": "테스트한 바에 따르면 동시 접속 만 명까지 처리할 수 있습니다.",
+      "reading": "Teseuteuhan bae ttareumyeon dongsi jeopsok man myeongkkaji cheorihal su itseumnida.",
+      "vi": "Theo kết quả đã kiểm thử, hệ thống xử lý được tới một vạn kết nối đồng thời."
+     }
+    ],
+    "note_vi": "Chỉ dùng trong văn viết và bối cảnh trang trọng, không dùng khi nói chuyện thân mật. Quá khứ -(으)ㄴ 바, hiện tại -는 바 (tính từ: -(으)ㄴ 바). '바' ở đây không phải nghĩa 'cách thức'."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "사용자 경험을 개선하",
+    "after": " 새로운 인터페이스를 도입했습니다.",
+    "vi": "Nhằm cải thiện trải nghiệm người dùng, chúng tôi đã áp dụng giao diện mới.",
+    "options": [
+     "다가",
+     "고자",
+     "면서"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "보시는 ",
+    "after": " 같이 응답 시간이 크게 줄었습니다.",
+    "vi": "Như quý vị thấy, thời gian phản hồi đã giảm rõ rệt.",
+    "options": [
+     "수와",
+     "데와",
+     "바와"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Hôm nay chúng tôi xin giới thiệu kiến trúc mới.",
+    "tokens": [
+     "소개하고자",
+     "오늘은",
+     "합니다.",
+     "아키텍처를",
+     "신규"
+    ],
+    "answer": [
+     1,
+     4,
+     3,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Như quý vị thấy, thời gian phản hồi đã giảm rõ rệt.",
+    "tokens": [
+     "응답 시간이",
+     "줄었습니다.",
+     "바와",
+     "보시는",
+     "크게",
+     "같이"
+    ],
+    "answer": [
+     3,
+     2,
+     5,
+     0,
+     4,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Thuyết trình demo trước khách hàng",
+    "lines": [
+     {
+      "speaker": "발표자 민",
+      "text": "안녕하십니까. 오늘은 신규 결제 플랫폼의 핵심 기능을 소개하고자 합니다.",
+      "reading": "Annyeonghasimnikka. Oneureun singyu gyeolje peullaetpomui haeksim gineungeul sogaehagoja hamnida.",
+      "vi": "Xin chào quý vị. Hôm nay tôi xin giới thiệu các chức năng cốt lõi của nền tảng thanh toán mới."
+     },
+     {
+      "speaker": "발표자 민",
+      "text": "먼저 시연부터 보여 드리겠습니다. 화면을 봐 주시기 바랍니다.",
+      "reading": "Meonjeo siyeonbuteo boyeo deurigetseumnida. Hwamyeoneul bwa jusigi baramnida.",
+      "vi": "Trước hết xin trình diễn demo. Kính mời quý vị xem màn hình."
+     },
+     {
+      "speaker": "발표자 민",
+      "text": "보시는 바와 같이 결제가 단 두 번의 터치로 완료됩니다.",
+      "reading": "Bosineun bawa gachi gyeoljega dan du beonui teochiro wallyodoemnida.",
+      "vi": "Như quý vị thấy, thanh toán hoàn tất chỉ với hai lần chạm."
+     },
+     {
+      "speaker": "고객 박 이사",
+      "text": "속도는 빠른데, 동시 접속자가 많을 때도 안정적인가요?",
+      "reading": "Sokdoneun ppareunde, dongsi jeopsokjaga maneul ttaedo anjeongjeogingayo?",
+      "vi": "Tốc độ nhanh thật, nhưng khi nhiều người truy cập đồng thời có ổn định không?"
+     },
+     {
+      "speaker": "발표자 민",
+      "text": "네. 신규 캐시 구조를 도입한 덕분에 초당 처리량이 기존보다 두 배 늘었습니다.",
+      "reading": "Ne. Singyu kaesi gujoreul doipan deokbune chodang cheoriryangi gijonboda du bae neureotseumnida.",
+      "vi": "Vâng. Nhờ áp dụng cấu trúc cache mới, lượng xử lý mỗi giây đã tăng gấp đôi so với trước."
+     },
+     {
+      "speaker": "고객 박 이사",
+      "text": "확장성은 어떻습니까? 사용자가 열 배로 늘어난다면요.",
+      "reading": "Hwakjangseongeun eotteoseumnikka? Sayongjaga yeol baero neureonandamyeonyo.",
+      "vi": "Còn khả năng mở rộng thì sao? Nếu người dùng tăng gấp mười lần?"
+     },
+     {
+      "speaker": "발표자 민",
+      "text": "서버를 추가하는 것만으로 선형적으로 확장할 수 있도록 설계했습니다.",
+      "reading": "Seobeoreul chugahaneun geonmaneuro seonhyeongjeogeuro hwakjanghal su itdorok seolgyehaetseumnida.",
+      "vi": "Chúng tôi thiết kế để chỉ cần thêm server là có thể mở rộng tuyến tính."
+     },
+     {
+      "speaker": "고객 박 이사",
+      "text": "그렇다면 도입 비용은 어느 정도로 예상하십니까?",
+      "reading": "Geureotamyeon doip biyongeun eoneu jeongdoro yesanghasimnikka?",
+      "vi": "Vậy chi phí triển khai dự kiến ở mức nào?"
+     },
+     {
+      "speaker": "발표자 민",
+      "text": "테스트한 바에 따르면 초기 구축 비용은 기존 대비 약 20퍼센트 절감됩니다.",
+      "reading": "Teseuteuhan bae ttareumyeon chogi guchuk biyongeun gijon daebi yak isip peosenteu jeolgamdoemnida.",
+      "vi": "Theo kết quả đã kiểm thử, chi phí xây dựng ban đầu giảm khoảng 20% so với trước."
+     },
+     {
+      "speaker": "고객 박 이사",
+      "text": "인상적이네요. 자세한 제안서를 보내 주시기 바랍니다.",
+      "reading": "Insangjeogineyo. Jasehan jeanseoreul bonae jusigi baramnida.",
+      "vi": "Ấn tượng đấy. Xin hãy gửi cho chúng tôi bản đề xuất chi tiết."
+     },
+     {
+      "speaker": "발표자 민",
+      "text": "네, 내일 오전까지 송부해 드리겠습니다. 경청해 주셔서 감사합니다.",
+      "reading": "Ne, naeil ojeonkkaji songbuhae deurigetseumnida. Gyeongcheonghae jusyeoseo gamsahamnida.",
+      "vi": "Vâng, sáng mai chúng tôi sẽ gửi. Cảm ơn quý vị đã lắng nghe."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Phần demo cho thấy thanh toán hoàn tất thế nào?",
+      "options": [
+       "Chỉ với hai lần chạm",
+       "Chỉ cần nhập mật khẩu",
+       "Sau 10 giây chờ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Nhờ đâu mà lượng xử lý mỗi giây tăng gấp đôi?",
+      "options": [
+       "Thay toàn bộ phần cứng",
+       "Giảm số người dùng",
+       "Áp dụng cấu trúc cache mới"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Chi phí xây dựng ban đầu thay đổi thế nào?",
+      "options": [
+       "Tăng khoảng 20%",
+       "Giảm khoảng 20% so với trước",
+       "Không thay đổi"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Mở đầu buổi thuyết trình trang trọng, bạn muốn nói mục đích là giới thiệu kiến trúc mới. Bạn nói:",
+    "options": [
+     "오늘은 신규 아키텍처를 소개해 주세요.",
+     "오늘은 신규 아키텍처를 소개했는데요.",
+     "오늘은 신규 아키텍처를 소개하고자 합니다.",
+     "오늘 신규 아키텍처를 소개하려고 해."
+    ],
+    "answer": 2,
+    "explain_vi": "-고자 합니다 là mẫu trang trọng chuẩn để nêu mục đích; phương án còn lại là mệnh lệnh, bỏ lửng hoặc văn nói thân mật."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn chỉ vào màn hình và nói: như quý vị thấy, thời gian phản hồi đã giảm. Bạn nói:",
+    "options": [
+     "본 바와 같이 응답 시간이 크게 줄어요.",
+     "보시는 바에 응답 시간이 크게 줄었습니다.",
+     "보시고자 응답 시간이 크게 줄었습니다.",
+     "보시는 바와 같이 응답 시간이 크게 줄었습니다."
+    ],
+    "answer": 3,
+    "explain_vi": "'-(으)시는 바와 같이' là cụm cố định, vừa kính ngữ vừa trang trọng."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Trả lời câu hỏi sau demo",
+    "role_vi": "Bạn là Minh, người thuyết trình",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "고객 박 이사",
+       "text": "이 기능을 도입하면 가장 큰 장점이 뭡니까?",
+       "reading": "I gineungeul doipamyeon gajang keun jangjeomi mwomnikka?",
+       "vi": "Nếu áp dụng chức năng này thì ưu điểm lớn nhất là gì?"
+      },
+      "options": [
+       "장점은 특별히 없습니다.",
+       "가장 큰 장점은 처리량 증가와 운영 비용 절감입니다.",
+       "장점은 다음 회의 때 말씀드리겠습니다."
+      ],
+      "answer": 1,
+      "why_vi": "Trả lời thẳng vào giá trị mang lại, ngắn gọn và có số liệu."
+     },
+     {
+      "partner": {
+       "speaker": "고객 박 이사",
+       "text": "장애가 났을 때는 어떻게 대응합니까?",
+       "reading": "Jangaega nasseul ttaeneun eotteoke daeeunghamnikka?",
+       "vi": "Khi xảy ra sự cố thì ứng phó thế nào?"
+      },
+      "options": [
+       "장애는 발생하지 않는다고 생각합니다.",
+       "장애가 나면 고객께서 직접 복구하셔야 합니다.",
+       "자동 복구 기능이 있어서 평균 5분 이내에 복구됩니다."
+      ],
+      "answer": 2,
+      "why_vi": "Khách cần phương án cụ thể; khẳng định 'không có sự cố' là thiếu thuyết phục."
+     },
+     {
+      "partner": {
+       "speaker": "고객 박 이사",
+       "text": "도입 일정은 어떻게 됩니까?",
+       "reading": "Doip iljeongeun eotteoke doemnikka?",
+       "vi": "Lịch triển khai như thế nào?"
+      },
+      "options": [
+       "승인해 주시는 즉시 착수하여 다음 달 말까지 완료하겠습니다.",
+       "일정은 아직 생각해 본 적이 없습니다.",
+       "승인과 상관없이 내일 바로 오픈하겠습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Cam kết mốc cụ thể gắn với điều kiện (sau khi khách phê duyệt)."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "시연",
+    "answers": [
+     "시연",
+     "siyeon"
+    ],
+    "display": "시연 (siyeon)",
+    "hint_vi": "trình diễn, demo"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "보시는 바와 같이 응답 시간이 크게 줄었습니다.",
+    "reading": "Bosineun bawa gachi eungdap sigani keuge jureotseumnida.",
+    "vi": "Như quý vị thấy, thời gian phản hồi đã giảm rõ rệt."
+   }
+  ]
+ },
+ {
+  "title": "Viết tài liệu kỹ thuật",
+  "objectives_vi": "Viết và nhận xét tài liệu kỹ thuật bằng văn phong chuẩn mực, dùng -(으)ㅁ에 따라 và -(으)시기 바랍니다.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "명세서",
+    "reading": "myeongseseo",
+    "meaning_vi": "tài liệu đặc tả (spec)",
+    "pos": "danh từ",
+    "example": {
+     "text": "API 명세서에는 요청과 응답 형식이 기재되어 있습니다.",
+     "reading": "Eipiai myeongseseoeneun yocheonggwa eungdap hyeongsigi gijaedoeeo itseumnida.",
+     "vi": "Tài liệu đặc tả API có ghi định dạng request và response."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "변경 이력",
+    "reading": "byeongyeong iryeok",
+    "meaning_vi": "lịch sử thay đổi (changelog)",
+    "pos": "danh từ",
+    "example": {
+     "text": "변경 이력을 확인하면 수정 시점과 사유를 알 수 있습니다.",
+     "reading": "Byeongyeong iryeogeul hwaginhamyeon sujeong sijeomgwa sayureul al su itseumnida.",
+     "vi": "Xem lịch sử thay đổi thì biết được thời điểm và lý do sửa đổi."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "예외 처리",
+    "reading": "yeoe cheori",
+    "meaning_vi": "xử lý ngoại lệ",
+    "pos": "danh từ",
+    "example": {
+     "text": "예외 처리 방식은 문서에 명확히 기술해야 합니다.",
+     "reading": "Yeoe cheori bangsigeun munseoe myeonghwaki gisulhaeya hamnida.",
+     "vi": "Cách xử lý ngoại lệ phải được mô tả rõ trong tài liệu."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "일관성",
+    "reading": "ilgwanseong",
+    "meaning_vi": "tính nhất quán",
+    "pos": "danh từ",
+    "example": {
+     "text": "용어의 일관성이 부족하면 독자가 혼란스러워합니다.",
+     "reading": "Yongeoui ilgwanseongi bujokamyeon dokjaga hollanseureowohamnida.",
+     "vi": "Thuật ngữ thiếu nhất quán thì người đọc sẽ bối rối."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "가이드라인",
+    "reading": "gaideurain",
+    "meaning_vi": "hướng dẫn, quy chuẩn (guideline)",
+    "pos": "danh từ",
+    "example": {
+     "text": "팀 문서 가이드라인에 따라 작성했습니다.",
+     "reading": "Tim munseo gaideuraine ttara jakseonghaetseumnida.",
+     "vi": "Tôi đã viết theo guideline tài liệu của nhóm."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "기술하다",
+    "reading": "gisulhada",
+    "meaning_vi": "mô tả, trình bày (bằng văn bản)",
+    "pos": "động từ",
+    "example": {
+     "text": "절차를 단계별로 기술해 주시기 바랍니다.",
+     "reading": "Jeolchareul dangyebyeollo gisulhae jusigi baramnida.",
+     "vi": "Xin hãy mô tả quy trình theo từng bước."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "일관성",
+    "reading": "ilgwanseong",
+    "vi": "tính nhất quán — ㅅ sau ㄴ thường đọc căng [일관썽]; 관 'gwan' tròn môi, không đọc 'quan'"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "명세서",
+      "right": "tài liệu đặc tả"
+     },
+     {
+      "left": "변경 이력",
+      "right": "lịch sử thay đổi"
+     },
+     {
+      "left": "예외 처리",
+      "right": "xử lý ngoại lệ"
+     },
+     {
+      "left": "일관성",
+      "right": "tính nhất quán"
+     },
+     {
+      "left": "가이드라인",
+      "right": "guideline, quy chuẩn"
+     },
+     {
+      "left": "기술하다",
+      "right": "mô tả, trình bày"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "변경 이력을 확인하면 수정 시점과 사유를 알 수 있습니다.",
+    "options": [
+     "Lịch sử thay đổi cho biết ai là người duyệt.",
+     "Lịch sử thay đổi bị xóa sau khi sửa.",
+     "Thời điểm sửa được ghi vào mã nguồn.",
+     "Xem lịch sử thay đổi sẽ biết thời điểm và lý do sửa đổi."
+    ],
+    "answer": 3
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "명세서",
+    "options": [
+     "biên bản họp",
+     "tài liệu đặc tả",
+     "hợp đồng",
+     "sơ đồ"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "써요",
+    "options": [
+     "서요",
+     "써요",
+     "소요"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅅ thường (như s nhẹ) và ㅆ căng (như ss, hơi gió mạnh); kết hợp ㅓ/ㅗ: 서요 = đứng, 써요 = viết/đắng, 소요 = sự tiêu tốn."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㅁ에 따라",
+    "reading": "-(eu)me ttara",
+    "usage_vi": "Cùng với việc… thì… (hai sự việc biến đổi tương ứng). Dùng trong văn viết, tài liệu.",
+    "examples": [
+     {
+      "text": "서비스 규모가 커짐에 따라 문서도 체계적으로 관리해야 합니다.",
+      "reading": "Seobiseu gyumoga keojime ttara munseodo chegyejeogeuro gwallihaeya hamnida.",
+      "vi": "Cùng với việc quy mô dịch vụ lớn lên, tài liệu cũng phải được quản lý có hệ thống."
+     },
+     {
+      "text": "버전이 올라감에 따라 변경 이력도 함께 갱신됩니다.",
+      "reading": "Beojeoni ollagame ttara byeongyeong iryeokdo hamkke gaengsindoemnida.",
+      "vi": "Khi phiên bản tăng lên, lịch sử thay đổi cũng được cập nhật theo."
+     },
+     {
+      "text": "기능이 추가됨에 따라 예외 처리 항목도 늘어났습니다.",
+      "reading": "Gineungi chugadoeme ttara yeoe cheori hangmokdo neureonatseumnida.",
+      "vi": "Cùng với việc chức năng được thêm, các mục xử lý ngoại lệ cũng tăng lên."
+     }
+    ],
+    "note_vi": "Danh từ hóa -(으)ㅁ: 커지다 → 커짐, 추가되다 → 추가됨, 있다 → 있음. Khác với N에 따라 (tùy theo N: 상황에 따라). Vế sau thường là sự thay đổi, không dùng mệnh lệnh."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-(으)시기 바랍니다",
+    "reading": "-(eu)sigi baramnida",
+    "usage_vi": "Kính mong (quý vị)… Cách đề nghị rất trang trọng trong thông báo, tài liệu, email chính thức.",
+    "examples": [
+     {
+      "text": "변경 사항은 반드시 이력에 기록하시기 바랍니다.",
+      "reading": "Byeongyeong sahangeun bandeusi iryeoge girokasigi baramnida.",
+      "vi": "Các thay đổi nhất định phải được ghi vào lịch sử."
+     },
+     {
+      "text": "문서를 수정하기 전에 담당자에게 문의하시기 바랍니다.",
+      "reading": "Munseoreul sujeonghagi jeone damdangjaege munuihasigi baramnida.",
+      "vi": "Trước khi sửa tài liệu, xin hãy liên hệ người phụ trách."
+     },
+     {
+      "text": "본 문서는 사내 한정이므로 외부로 반출하지 않기 바랍니다.",
+      "reading": "Bon munseoneun sanae hanjeongimeuro oeburo banchulhaji anki baramnida.",
+      "vi": "Tài liệu này chỉ lưu hành nội bộ, mong đừng đưa ra ngoài."
+     }
+    ],
+    "note_vi": "-(으)시기 바랍니다 có kính ngữ -(으)시 (với người đọc cần tôn trọng); -기 바랍니다 dùng cho nhóm chung hoặc cấp dưới. Là văn viết, nói trực tiếp với khách thì dùng -아/어 주시겠습니까?"
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "서비스 규모가 커짐",
+    "after": " 따라 문서도 체계적으로 관리해야 합니다.",
+    "vi": "Cùng với việc quy mô dịch vụ lớn lên, tài liệu cũng phải được quản lý có hệ thống.",
+    "options": [
+     "도",
+     "에",
+     "만"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "변경 사항은 반드시 이력에 기록하시",
+    "after": " 바랍니다.",
+    "vi": "Các thay đổi nhất định phải được ghi vào lịch sử.",
+    "options": [
+     "는",
+     "고",
+     "기"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Cùng với việc chức năng được thêm, các mục xử lý ngoại lệ cũng tăng.",
+    "tokens": [
+     "예외 처리",
+     "늘어났습니다.",
+     "추가됨에",
+     "기능이",
+     "항목도",
+     "따라"
+    ],
+    "answer": [
+     3,
+     2,
+     5,
+     0,
+     4,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Xin hãy ghi lại các thay đổi vào lịch sử thay đổi.",
+    "tokens": [
+     "이력에",
+     "바랍니다.",
+     "변경 사항은",
+     "기록하시기",
+     "반드시"
+    ],
+    "answer": [
+     2,
+     4,
+     0,
+     3,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Review tài liệu kỹ thuật",
+    "lines": [
+     {
+      "speaker": "팀장 윤",
+      "text": "민 씨가 작성한 API 명세서를 검토했습니다.",
+      "reading": "Min ssiga jakseonghan eipiai myeongseseoreul geomtohaetseumnida.",
+      "vi": "Tôi đã xem tài liệu đặc tả API do Minh viết."
+     },
+     {
+      "speaker": "팀장 윤",
+      "text": "전반적으로 잘 정리됐는데, 용어의 일관성이 부족한 부분이 있어요.",
+      "reading": "Jeonbanjeogeuro jal jeongnidwaenneunde, yongeoui ilgwanseongi bujokan bubuni isseoyo.",
+      "vi": "Nhìn chung được trình bày tốt, nhưng có chỗ thuật ngữ chưa nhất quán."
+     },
+     {
+      "speaker": "민",
+      "text": "어떤 부분인지 말씀해 주시겠습니까?",
+      "reading": "Eotteon bubuninji malsseumhae jusigetseumnikka?",
+      "vi": "Anh có thể cho em biết là phần nào không ạ?"
+     },
+     {
+      "speaker": "팀장 윤",
+      "text": "같은 기능을 어떤 곳에서는 '조회', 다른 곳에서는 '검색'이라고 표기했어요.",
+      "reading": "Gateun gineungeul eotteon goseseoneun 'johoe', dareun goseseoneun 'geomsaegirago pyogihaesseoyo.",
+      "vi": "Cùng một chức năng nhưng chỗ thì ghi là 'tra cứu', chỗ khác ghi là 'tìm kiếm'."
+     },
+     {
+      "speaker": "민",
+      "text": "죄송합니다. 가이드라인에 따라 '조회'로 통일하겠습니다.",
+      "reading": "Joesonghamnida. Gaideuraine ttara 'johoe'ro tongilhagetseumnida.",
+      "vi": "Em xin lỗi. Em sẽ thống nhất dùng 'tra cứu' theo guideline."
+     },
+     {
+      "speaker": "팀장 윤",
+      "text": "그리고 예외 처리에 대한 설명이 빠져 있습니다. 오류 코드별로 기술해 주시기 바랍니다.",
+      "reading": "Geurigo yeoe cheorie daehan seolmyeongi ppajyeo itseumnida. Oryu kodeubyeollo gisulhae jusigi baramnida.",
+      "vi": "Ngoài ra còn thiếu phần giải thích về xử lý ngoại lệ. Hãy mô tả theo từng mã lỗi."
+     },
+     {
+      "speaker": "민",
+      "text": "알겠습니다. 오류 코드와 원인, 대응 방법을 표로 정리하겠습니다.",
+      "reading": "Algetseumnida. Oryu kodeuwa wonin, daeeung bangbeobeul pyoro jeongnihagetseumnida.",
+      "vi": "Em hiểu rồi. Em sẽ tổng hợp mã lỗi, nguyên nhân và cách xử lý thành bảng."
+     },
+     {
+      "speaker": "팀장 윤",
+      "text": "변경 이력도 빠짐없이 기록하세요. 나중에 문제가 생기면 이력이 가장 중요한 단서가 되니까요.",
+      "reading": "Byeongyeong iryeokdo ppajimeopsi girokaseyo. Najunge munjega saenggimyeon iryeogi gajang jungyohan danseoga doenikkayo.",
+      "vi": "Hãy ghi lịch sử thay đổi đầy đủ. Sau này khi có vấn đề, lịch sử là manh mối quan trọng nhất."
+     },
+     {
+      "speaker": "민",
+      "text": "네, 버전이 올라감에 따라 이력도 함께 갱신하겠습니다.",
+      "reading": "Ne, beojeoni ollagame ttara iryeokdo hamkke gaengsinhagetseumnida.",
+      "vi": "Vâng, khi phiên bản tăng lên em sẽ cập nhật cả lịch sử."
+     },
+     {
+      "speaker": "팀장 윤",
+      "text": "예제 코드도 추가하면 좋겠어요. 독자가 바로 따라 해 볼 수 있도록요.",
+      "reading": "Yeje kodeudo chugahamyeon jokesseoyo. Dokjaga baro ttara hae bol su itdorogyo.",
+      "vi": "Nên thêm cả code ví dụ nữa. Để người đọc làm theo thử được ngay."
+     },
+     {
+      "speaker": "민",
+      "text": "좋은 의견 감사합니다. 수정해서 내일 다시 공유드리겠습니다.",
+      "reading": "Joeun uigyeon gamsahamnida. Sujeonghaeseo naeil dasi gongyudeurigetseumnida.",
+      "vi": "Cảm ơn góp ý của anh. Em sẽ sửa và chia sẻ lại vào ngày mai."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Vấn đề đầu tiên trưởng nhóm chỉ ra là gì?",
+      "options": [
+       "Tài liệu quá dài",
+       "Thuật ngữ chưa nhất quán",
+       "Thiếu hình minh họa"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Phần nào đang bị thiếu?",
+      "options": [
+       "Giải thích về xử lý ngoại lệ",
+       "Phần giới thiệu",
+       "Danh sách tác giả"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Trưởng nhóm đề nghị thêm gì để người đọc dễ làm theo?",
+      "options": [
+       "Video hướng dẫn",
+       "Bảng giá",
+       "Code ví dụ"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Trong tài liệu, bạn muốn yêu cầu trang trọng: xin hãy ghi thay đổi vào lịch sử. Bạn viết:",
+    "options": [
+     "변경 사항은 이력에 기록하고자 합니다.",
+     "변경 사항은 이력에 기록함에 따라 바랍니다.",
+     "변경 사항은 이력에 기록하기 마련입니다.",
+     "변경 사항은 이력에 기록하시기 바랍니다."
+    ],
+    "answer": 3,
+    "explain_vi": "-(으)시기 바랍니다 là mẫu yêu cầu trang trọng trong văn bản; -고자 합니다 là 'tôi muốn'."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn muốn viết: cùng với việc phiên bản tăng, tài liệu cũng được cập nhật. Bạn viết:",
+    "options": [
+     "버전이 올라가기 위해 문서도 갱신됩니다.",
+     "버전이 올라감에 따라 문서도 갱신됩니다.",
+     "버전이 올라간 바람에 문서도 갱신됩니다.",
+     "버전이 올라가도록 문서도 갱신됩니다."
+    ],
+    "answer": 1,
+    "explain_vi": "-(으)ㅁ에 따라 diễn tả hai sự việc thay đổi tương ứng nhau."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Nhận phản hồi về tài liệu",
+    "role_vi": "Bạn là Minh, tác giả của tài liệu",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "팀장 윤",
+       "text": "이 문서는 독자가 누구라고 생각하고 썼어요?",
+       "reading": "I munseoneun dokjaga nugurago saenggakago sseosseoyo?",
+       "vi": "Em viết tài liệu này với giả định người đọc là ai?"
+      },
+      "options": [
+       "신규 입사 개발자를 대상으로 작성했습니다.",
+       "독자는 생각해 본 적이 없습니다.",
+       "제가 읽으려고 작성했습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Tài liệu kỹ thuật phải xác định rõ đối tượng người đọc."
+     },
+     {
+      "partner": {
+       "speaker": "팀장 윤",
+       "text": "그럼 전문 용어에는 설명을 붙이는 게 좋겠네요.",
+       "reading": "Geureom jeonmun yongeoeneun seolmyeongeul buchineun ge jokenneyo.",
+       "vi": "Vậy thuật ngữ chuyên ngành nên kèm giải thích nhỉ."
+      },
+      "options": [
+       "전문 용어는 설명하지 않는 것이 원칙입니다.",
+       "독자가 알아서 찾아보시기 바랍니다.",
+       "네, 첫 등장 시 괄호 안에 설명을 덧붙이겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Chấp nhận góp ý và nêu cách làm cụ thể."
+     },
+     {
+      "partner": {
+       "speaker": "팀장 윤",
+       "text": "수정 후에는 동료 검토도 받으세요.",
+       "reading": "Sujeong hueneun dongnyo geomtodo badeuseyo.",
+       "vi": "Sau khi sửa hãy nhờ đồng nghiệp xem lại nữa."
+      },
+      "options": [
+       "검토 없이 바로 공개하겠습니다.",
+       "네, 검토를 거친 후에 최종본을 공유하겠습니다.",
+       "동료 검토는 불필요하다고 생각합니다."
+      ],
+      "answer": 1,
+      "why_vi": "Có bước review ngang hàng trước khi công bố là thông lệ tốt."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "명세서",
+    "answers": [
+     "명세서",
+     "myeongseseo"
+    ],
+    "display": "명세서 (myeongseseo)",
+    "hint_vi": "tài liệu đặc tả"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "서비스 규모가 커짐에 따라 문서도 체계적으로 관리해야 합니다.",
+    "reading": "Seobiseu gyumoga keojime ttara munseodo chegyejeogeuro gwallihaeya hamnida.",
+    "vi": "Cùng với việc quy mô dịch vụ lớn lên, tài liệu cũng phải được quản lý có hệ thống."
+   }
+  ]
+ },
+ {
+  "title": "Phỏng vấn kỹ thuật",
+  "objectives_vi": "Trả lời phỏng vấn kỹ thuật: giới thiệu kinh nghiệm, đóng góp và lập luận chọn giải pháp bằng -는 데 있어서 và -(으)ㄴ/는 만큼.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "지원 동기",
+    "reading": "jiwon donggi",
+    "meaning_vi": "động cơ ứng tuyển",
+    "pos": "danh từ",
+    "example": {
+     "text": "지원 동기를 말씀해 주시겠습니까?",
+     "reading": "Jiwon donggireul malsseumhae jusigetseumnikka?",
+     "vi": "Anh/chị có thể cho biết động cơ ứng tuyển không?"
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "경력",
+    "reading": "gyeongnyeok",
+    "meaning_vi": "kinh nghiệm làm việc",
+    "pos": "danh từ",
+    "example": {
+     "text": "저는 백엔드 개발자로 5년의 경력이 있습니다.",
+     "reading": "Jeoneun baegendeu gaebaljaro o nyeonui gyeongnyeogi itseumnida.",
+     "vi": "Tôi có 5 năm kinh nghiệm làm lập trình viên backend."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "담당하다",
+    "reading": "damdanghada",
+    "meaning_vi": "phụ trách",
+    "pos": "động từ",
+    "example": {
+     "text": "결제 시스템 개발을 담당했습니다.",
+     "reading": "Gyeolje siseutem gaebareul damdanghaetseumnida.",
+     "vi": "Tôi đã phụ trách phát triển hệ thống thanh toán."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "기여하다",
+    "reading": "giyeohada",
+    "meaning_vi": "đóng góp",
+    "pos": "động từ",
+    "example": {
+     "text": "서비스 성능 개선에 크게 기여했습니다.",
+     "reading": "Seobiseu seongneung gaeseone keuge giyeohaetseumnida.",
+     "vi": "Tôi đã đóng góp lớn vào việc cải thiện hiệu năng dịch vụ."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "역량",
+    "reading": "yeongnyang",
+    "meaning_vi": "năng lực",
+    "pos": "danh từ",
+    "example": {
+     "text": "팀을 이끄는 리더십 역량을 키우고 싶습니다.",
+     "reading": "Timeul ikkeuneun rideosip yeongnyangeul kiugo sipseumnida.",
+     "vi": "Tôi muốn phát triển năng lực lãnh đạo để dẫn dắt nhóm."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "트레이드오프",
+    "reading": "teureideuopeu",
+    "meaning_vi": "đánh đổi (trade-off)",
+    "pos": "danh từ",
+    "example": {
+     "text": "두 방식 사이에는 트레이드오프가 존재합니다.",
+     "reading": "Du bangsik saieneun teureideuopeuga jonjaehamnida.",
+     "vi": "Giữa hai cách này có sự đánh đổi."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "트레이드오프",
+    "reading": "teureideuopeu",
+    "vi": "trade-off — 7 âm tiết: teu-re-i-deu-o-peu; mỗi 'eu' là ㅡ (môi dẹt), đừng bỏ nguyên âm"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "지원 동기",
+      "right": "động cơ ứng tuyển"
+     },
+     {
+      "left": "경력",
+      "right": "kinh nghiệm làm việc"
+     },
+     {
+      "left": "담당하다",
+      "right": "phụ trách"
+     },
+     {
+      "left": "기여하다",
+      "right": "đóng góp"
+     },
+     {
+      "left": "역량",
+      "right": "năng lực"
+     },
+     {
+      "left": "트레이드오프",
+      "right": "đánh đổi"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "서비스 성능 개선에 크게 기여했습니다.",
+    "options": [
+     "Tôi đã làm giảm hiệu năng dịch vụ.",
+     "Tôi chỉ phụ trách phần thiết kế.",
+     "Tôi đã đóng góp lớn vào việc cải thiện hiệu năng dịch vụ.",
+     "Tôi sẽ cải thiện hiệu năng vào năm sau."
+    ],
+    "answer": 2
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "역량",
+    "options": [
+     "năng lực",
+     "kinh nghiệm",
+     "động lực",
+     "trách nhiệm"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "코",
+    "options": [
+     "고",
+     "꼬",
+     "코"
+    ],
+    "answer": 2,
+    "hint_vi": "ㄱ thường (giữa g và k), ㄲ căng (như k nén, không hơi), ㅋ bật hơi mạnh. 코 = mũi."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-는 데 있어서",
+    "reading": "-neun de isseoseo",
+    "usage_vi": "Trong việc…, khi (làm gì)… Nhấn vào lĩnh vực hoặc khía cạnh đang bàn; trang trọng hơn -(으)ㄹ 때.",
+    "examples": [
+     {
+      "text": "시스템을 설계하는 데 있어서 가장 중요한 것은 안정성입니다.",
+      "reading": "Siseutemeul seolgyehaneun de isseoseo gajang jungyohan geoseun anjeongseongimnida.",
+      "vi": "Trong việc thiết kế hệ thống, điều quan trọng nhất là tính ổn định."
+     },
+     {
+      "text": "팀원과 협업하는 데 있어서 소통을 중시합니다.",
+      "reading": "Timwongwa hyeobeopaneun de isseoseo sotongeul jungsihamnida.",
+      "vi": "Khi cộng tác với đồng đội, tôi coi trọng giao tiếp."
+     },
+     {
+      "text": "기술을 선택하는 데 있어서 팀의 숙련도도 고려해야 합니다.",
+      "reading": "Gisureul seontaekaneun de isseoseo timui sungnyeondodo goryeohaeya hamnida.",
+      "vi": "Trong việc chọn công nghệ, cũng phải cân nhắc mức độ thành thạo của nhóm."
+     }
+    ],
+    "note_vi": "Chỉ đi với động từ ở dạng -는 (không chia thì), thì thể hiện ở vế sau. Rất hợp để nêu quan điểm khi phỏng vấn: 'X 하는 데 있어서 저는 Y를 중시합니다'."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄴ/는 만큼",
+    "reading": "-(eu)n/neun mankeum",
+    "usage_vi": "Tương xứng với…, vì… nên (cũng)… Dùng để lập luận về mức độ tương ứng.",
+    "examples": [
+     {
+      "text": "서비스 규모가 큰 만큼 안정성이 무엇보다 중요합니다.",
+      "reading": "Seobiseu gyumoga keun mankeum anjeongseongi mueotboda jungyohamnida.",
+      "vi": "Quy mô dịch vụ lớn nên tính ổn định quan trọng hơn hết."
+     },
+     {
+      "text": "경력이 쌓인 만큼 책임감도 커졌습니다.",
+      "reading": "Gyeongnyeogi ssain mankeum chaegimgamdo keojyeotseumnida.",
+      "vi": "Kinh nghiệm tích lũy bao nhiêu thì trách nhiệm cũng lớn bấy nhiêu."
+     },
+     {
+      "text": "노력한 만큼 결과가 나온다고 생각합니다.",
+      "reading": "Noryeokan mankeum gyeolgwaga naondago saenggakamnida.",
+      "vi": "Tôi nghĩ nỗ lực bao nhiêu thì có kết quả bấy nhiêu."
+     }
+    ],
+    "note_vi": "Quá khứ: -(으)ㄴ 만큼; hiện tại: -는 만큼; tính từ: -(으)ㄴ 만큼; danh từ: N만큼. Hàm ý 'mức độ tương xứng' và 'lý do'. Đừng nhầm với 만큼 đứng sau danh từ trong so sánh (너만큼)."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "시스템을 설계하는 데 ",
+    "after": " 가장 중요한 것은 안정성입니다.",
+    "vi": "Trong việc thiết kế hệ thống, điều quan trọng nhất là tính ổn định.",
+    "options": [
+     "가서",
+     "와서",
+     "있어서"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "노력한 ",
+    "after": " 결과가 나온다고 생각합니다.",
+    "vi": "Tôi nghĩ nỗ lực bao nhiêu thì có kết quả bấy nhiêu.",
+    "options": [
+     "만에",
+     "만큼",
+     "때문"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Trong việc chọn công nghệ cũng phải cân nhắc mức độ thành thạo của nhóm.",
+    "tokens": [
+     "팀의",
+     "기술을",
+     "고려해야",
+     "데",
+     "합니다.",
+     "선택하는",
+     "숙련도도",
+     "있어서"
+    ],
+    "answer": [
+     1,
+     5,
+     3,
+     7,
+     0,
+     6,
+     2,
+     4
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Kinh nghiệm tích lũy bao nhiêu thì trách nhiệm cũng lớn bấy nhiêu.",
+    "tokens": [
+     "책임감도",
+     "경력이",
+     "커졌습니다.",
+     "만큼",
+     "쌓인"
+    ],
+    "answer": [
+     1,
+     4,
+     3,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Phỏng vấn kỹ thuật",
+    "lines": [
+     {
+      "speaker": "면접관 서",
+      "text": "먼저 지원 동기를 말씀해 주시겠습니까?",
+      "reading": "Meonjeo jiwon donggireul malsseumhae jusigetseumnikka?",
+      "vi": "Trước hết, anh có thể cho biết động cơ ứng tuyển không?"
+     },
+     {
+      "speaker": "민",
+      "text": "귀사의 결제 플랫폼이 대규모 트래픽을 안정적으로 처리하는 점에 깊은 인상을 받았습니다.",
+      "reading": "Gwisaui gyeolje peullaetpomi daegyumo teuraepigeul anjeongjeogeuro cheorihaneun jeome gipeun insangeul badatseumnida.",
+      "vi": "Tôi rất ấn tượng việc nền tảng thanh toán của quý công ty xử lý lượng truy cập lớn một cách ổn định."
+     },
+     {
+      "speaker": "면접관 서",
+      "text": "이전 직장에서는 어떤 업무를 담당하셨습니까?",
+      "reading": "Ijeon jikjangeseoneun eotteon eommureul damdanghasyeotseumnikka?",
+      "vi": "Ở nơi làm việc trước, anh đã phụ trách những công việc nào?"
+     },
+     {
+      "speaker": "민",
+      "text": "백엔드 개발자로서 결제 시스템 설계와 운영을 담당했습니다.",
+      "reading": "Baegendeu gaebaljaroseo gyeolje siseutem seolgyewa unyeongeul damdanghaetseumnida.",
+      "vi": "Với vai trò lập trình viên backend, tôi phụ trách thiết kế và vận hành hệ thống thanh toán."
+     },
+     {
+      "speaker": "면접관 서",
+      "text": "성과 중에서 가장 자랑스러운 것을 하나만 꼽는다면요?",
+      "reading": "Seonggwa jungeseo gajang jarangseureoun geoseul hanaman kkomneundamyeonyo?",
+      "vi": "Trong các thành tích, nếu chọn một điều anh tự hào nhất thì là gì?"
+     },
+     {
+      "speaker": "민",
+      "text": "쿼리 구조를 개선해서 응답 시간을 60퍼센트 줄이는 데 기여했습니다.",
+      "reading": "Kwori gujoreul gaeseonhaeseo eungdap siganeul yuksip peosenteu jurineun de giyeohaetseumnida.",
+      "vi": "Tôi đã đóng góp vào việc cải thiện cấu trúc truy vấn và giảm 60% thời gian phản hồi."
+     },
+     {
+      "speaker": "면접관 서",
+      "text": "그 과정에서 기술적으로 어떤 선택지를 고민하셨습니까?",
+      "reading": "Geu gwajeongeseo gisuljeogeuro eotteon seontaekjireul gominhasyeotseumnikka?",
+      "vi": "Trong quá trình đó, về mặt kỹ thuật anh đã cân nhắc những lựa chọn nào?"
+     },
+     {
+      "speaker": "민",
+      "text": "캐시를 도입하는 방안과 인덱스를 재설계하는 방안이 있었는데, 두 방식 사이에는 트레이드오프가 존재했습니다.",
+      "reading": "Kaesireul doipaneun bangangwa indekseureul jaeseolgyehaneun bangani isseonneunde, du bangsik saieneun teureideuopeuga jonjaehaetseumnida.",
+      "vi": "Có phương án đưa cache vào và phương án thiết kế lại index, giữa hai cách có sự đánh đổi."
+     },
+     {
+      "speaker": "민",
+      "text": "일관성이 중요한 데이터인 만큼 최종적으로는 인덱스 재설계를 선택했습니다.",
+      "reading": "Ilgwanseongi jungyohan deiteoin mankeum choejongjeogeuroneun indekseu jaeseolgyereul seontaekaetseumnida.",
+      "vi": "Vì đây là dữ liệu coi trọng tính nhất quán nên cuối cùng tôi chọn thiết kế lại index."
+     },
+     {
+      "speaker": "면접관 서",
+      "text": "합리적인 판단이네요. 마지막으로 입사 후 포부를 말씀해 주십시오.",
+      "reading": "Hamnijeogin pandanineyo. Majimageuro ipsa hu pobureul malsseumhae jusipsio.",
+      "vi": "Một phán đoán hợp lý. Cuối cùng, xin anh nói về hoài bão sau khi vào công ty."
+     },
+     {
+      "speaker": "민",
+      "text": "문제를 구조적으로 해결하는 데 있어서 팀에 기여하고 싶습니다. 감사합니다.",
+      "reading": "Munjereul gujojeogeuro haegyeolhaneun de isseoseo time giyeohago sipseumnida. Gamsahamnida.",
+      "vi": "Tôi muốn đóng góp cho nhóm trong việc giải quyết vấn đề một cách có cấu trúc. Xin cảm ơn."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Vì sao ứng viên muốn nộp đơn vào công ty?",
+      "options": [
+       "Ấn tượng vì xử lý ổn định lượng truy cập lớn",
+       "Vì mức lương cao",
+       "Vì công ty gần nhà"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Thành tích nổi bật mà ứng viên nêu là gì?",
+      "options": [
+       "Dẫn dắt nhóm 20 người",
+       "Giảm thời gian phản hồi nhờ cải thiện truy vấn",
+       "Xây dựng ứng dụng di động"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Cuối cùng ứng viên chọn phương án nào và vì sao?",
+      "options": [
+       "Đưa cache vào vì nhanh hơn",
+       "Không chọn phương án nào",
+       "Thiết kế lại index vì dữ liệu cần tính nhất quán"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Được hỏi về đóng góp, bạn muốn nói rằng đã đóng góp lớn vào việc cải thiện hiệu năng. Bạn nói:",
+    "options": [
+     "서비스 성능 개선에 크게 기여하세요.",
+     "서비스 성능 개선에 크게 기여했습니다.",
+     "서비스 성능 개선에 크게 기여할 수밖에 없었어요.",
+     "서비스 성능 개선에 크게 기여하는 바람에요."
+    ],
+    "answer": 1,
+    "explain_vi": "기여했습니다 là cách trả lời phỏng vấn tự nhiên; phương án khác là mệnh lệnh hoặc sai sắc thái."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn muốn nói: trong việc chọn kiến trúc, tính ổn định là quan trọng nhất. Bạn nói:",
+    "options": [
+     "아키텍처를 선택하는 데 있어서 안정성이 가장 중요합니다.",
+     "아키텍처를 선택하는 데 있어서 안정성이 가장 중요하세요.",
+     "아키텍처를 선택하고자 안정성이 가장 중요합니다.",
+     "아키텍처를 선택한 바람에 안정성이 가장 중요합니다."
+    ],
+    "answer": 0,
+    "explain_vi": "-는 데 있어서 nêu khía cạnh đang bàn; không dùng kính ngữ -(으)세요 cho vật."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Trả lời câu hỏi phỏng vấn",
+    "role_vi": "Bạn là Minh, ứng viên",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "면접관 서",
+       "text": "본인의 강점은 무엇이라고 생각하십니까?",
+       "reading": "Boninui gangjeomeun mueosirago saenggakasimnikka?",
+       "vi": "Anh nghĩ điểm mạnh của mình là gì?"
+      },
+      "options": [
+       "문제의 원인을 끝까지 파고드는 분석력이 강점입니다.",
+       "저는 강점이 딱히 없습니다.",
+       "남들보다 일찍 퇴근하는 것이 강점입니다."
+      ],
+      "answer": 0,
+      "why_vi": "Nêu điểm mạnh liên quan trực tiếp đến công việc."
+     },
+     {
+      "partner": {
+       "speaker": "면접관 서",
+       "text": "반대로 보완해야 할 점은 무엇입니까?",
+       "reading": "Bandaero bowanhaeya hal jeomeun mueosimnikka?",
+       "vi": "Ngược lại, điểm nào anh cần cải thiện?"
+      },
+      "options": [
+       "단점은 전혀 없습니다.",
+       "꼼꼼한 만큼 시간이 오래 걸리는 편이라 우선순위를 정하는 연습을 하고 있습니다.",
+       "시간이 오래 걸려도 어쩔 수 없다고 생각합니다."
+      ],
+      "answer": 1,
+      "why_vi": "Thừa nhận điểm yếu thật và nêu cách đang cải thiện; nói 'không có điểm yếu' thiếu thuyết phục."
+     },
+     {
+      "partner": {
+       "speaker": "면접관 서",
+       "text": "마지막으로 질문 있으십니까?",
+       "reading": "Majimageuro jilmun isseusimnikka?",
+       "vi": "Cuối cùng anh có câu hỏi nào không?"
+      },
+      "options": [
+       "연봉을 지금 바로 두 배로 올려 주실 수 있습니까?",
+       "질문은 없으니 빨리 끝내 주십시오.",
+       "입사하게 되면 처음 3개월 동안 어떤 업무를 맡게 되는지 여쭙고 싶습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Đặt câu hỏi về công việc cho thấy sự quan tâm thực sự."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "경력",
+    "answers": [
+     "경력",
+     "gyeongnyeok"
+    ],
+    "display": "경력 (gyeongnyeok)",
+    "hint_vi": "kinh nghiệm làm việc"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "시스템을 설계하는 데 있어서 안정성을 가장 중시합니다.",
+    "reading": "Siseutemeul seolgyehaneun de isseoseo anjeongseongeul gajang jungsihamnida.",
+    "vi": "Trong việc thiết kế hệ thống, tôi coi trọng tính ổn định nhất."
+   }
+  ]
+ },
+ {
+  "title": "Retrospective & cải tiến quy trình",
+  "objectives_vi": "Tham gia họp retrospective: nêu điểm tốt, nút thắt và đề xuất cải tiến có lập luận bằng -기 마련이다 và -에도 불구하고.",
+  "est_minutes": 18,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "회고",
+    "reading": "hoego",
+    "meaning_vi": "hồi cứu, họp nhìn lại (retrospective)",
+    "pos": "danh từ",
+    "example": {
+     "text": "스프린트가 끝나면 팀 회고를 진행합니다.",
+     "reading": "Seupeurinteuga kkeunnamyeon tim hoegoreul jinhaenghamnida.",
+     "vi": "Khi sprint kết thúc, nhóm tiến hành họp nhìn lại."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "병목",
+    "reading": "byeongmok",
+    "meaning_vi": "nút thắt cổ chai",
+    "pos": "danh từ",
+    "example": {
+     "text": "코드 리뷰 대기 시간이 가장 큰 병목입니다.",
+     "reading": "Kodeu ribyu daegi sigani gajang keun byeongmogimnida.",
+     "vi": "Thời gian chờ review code là nút thắt lớn nhất."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "개선안",
+    "reading": "gaeseonan",
+    "meaning_vi": "phương án cải tiến",
+    "pos": "danh từ",
+    "example": {
+     "text": "팀원들이 각자 개선안을 제출했습니다.",
+     "reading": "Timwondeuri gakja gaeseonaneul jechulhaetseumnida.",
+     "vi": "Mỗi thành viên đã nộp phương án cải tiến của mình."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "자동화",
+    "reading": "jadonghwa",
+    "meaning_vi": "tự động hóa",
+    "pos": "danh từ",
+    "example": {
+     "text": "반복 작업은 자동화하는 것이 좋습니다.",
+     "reading": "Banbok jageobeun jadonghwahaneun geosi joseumnida.",
+     "vi": "Công việc lặp đi lặp lại thì nên tự động hóa."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "협업",
+    "reading": "hyeobeop",
+    "meaning_vi": "cộng tác",
+    "pos": "danh từ",
+    "example": {
+     "text": "부서 간 협업이 원활하지 않으면 일정이 지연됩니다.",
+     "reading": "Buseo gan hyeobeobi wonhwalhaji aneumyeon iljeongi jiyeondoemnida.",
+     "vi": "Nếu sự cộng tác giữa các phòng ban không trôi chảy thì lịch sẽ bị chậm."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "프로세스",
+    "reading": "peuroseseu",
+    "meaning_vi": "quy trình (process)",
+    "pos": "danh từ",
+    "example": {
+     "text": "배포 프로세스를 단순화할 필요가 있습니다.",
+     "reading": "Baepo peuroseseureul dansunhwahal piryoga itseumnida.",
+     "vi": "Cần đơn giản hóa quy trình deploy."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "협업",
+    "reading": "hyeobeop",
+    "vi": "cộng tác — ㅂ cuối nối với 업 sau 협: [혀법]; ㅂ cuối âm tiết ngắt, không bật hơi"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "회고",
+      "right": "họp nhìn lại (retro)"
+     },
+     {
+      "left": "병목",
+      "right": "nút thắt cổ chai"
+     },
+     {
+      "left": "개선안",
+      "right": "phương án cải tiến"
+     },
+     {
+      "left": "자동화",
+      "right": "tự động hóa"
+     },
+     {
+      "left": "협업",
+      "right": "cộng tác"
+     },
+     {
+      "left": "프로세스",
+      "right": "quy trình"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "코드 리뷰 대기 시간이 가장 큰 병목입니다.",
+    "options": [
+     "Review code là bước nhanh nhất.",
+     "Thời gian chờ deploy là nút thắt lớn nhất.",
+     "Chúng ta cần thêm người review.",
+     "Thời gian chờ review code là nút thắt lớn nhất."
+    ],
+    "answer": 3
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "자동화",
+    "options": [
+     "đơn giản hóa",
+     "tự động hóa",
+     "tiêu chuẩn hóa",
+     "tối ưu hóa"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "술",
+    "options": [
+     "슬",
+     "술",
+     "설"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅡ môi dẹt (như 'ư'), ㅜ tròn môi (như 'u'), ㅓ miệng mở (như 'o' hở). 술 = rượu."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-기 마련이다",
+    "reading": "-gi maryeonida",
+    "usage_vi": "Tất yếu sẽ… (quy luật, lẽ thường). Dùng để lập luận khi giải thích nguyên nhân gốc của vấn đề.",
+    "examples": [
+     {
+      "text": "프로세스가 복잡해지면 병목이 생기기 마련입니다.",
+      "reading": "Peuroseseuga bokjapaejimyeon byeongmogi saenggigi maryeonimnida.",
+      "vi": "Quy trình mà phức tạp thì tất yếu sẽ sinh ra nút thắt."
+     },
+     {
+      "text": "수작업이 많으면 실수가 발생하기 마련이에요.",
+      "reading": "Sujageobi maneumyeon silsuga balsaenghagi maryeonieyo.",
+      "vi": "Làm thủ công nhiều thì thế nào cũng phát sinh sai sót."
+     },
+     {
+      "text": "소통이 부족하면 오해가 쌓이기 마련입니다.",
+      "reading": "Sotongi bujokamyeon ohaega ssaigi maryeonimnida.",
+      "vi": "Thiếu giao tiếp thì hiểu lầm tất yếu sẽ chồng chất."
+     }
+    ],
+    "note_vi": "Thường đi với điều kiện -(으)면 ở vế trước và kết quả không mong muốn ở vế sau. Chỉ đi với động từ. Diễn đạt như một quy luật chung, không phải chuyện nhất thời, nên rất thuyết phục khi lập luận."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "N에도 불구하고 / V-(으)ㅁ에도 불구하고",
+    "reading": "-edo bulguhago",
+    "usage_vi": "Mặc dù… vẫn… Nêu kết quả trái với kỳ vọng, rất hay gặp trong báo cáo, văn bản chính thức.",
+    "examples": [
+     {
+      "text": "여러 차례 개선했음에도 불구하고 배포 시간은 크게 줄지 않았습니다.",
+      "reading": "Yeoreo charye gaeseonhaesseumedo bulguhago baepo siganeun keuge julji anatseumnida.",
+      "vi": "Dù đã cải thiện nhiều lần, thời gian deploy vẫn không giảm đáng kể."
+     },
+     {
+      "text": "팀원들의 노력에도 불구하고 일정은 지연되었습니다.",
+      "reading": "Timwondeurui noryeogedo bulguhago iljeongeun jiyeondoeeotseumnida.",
+      "vi": "Dù các thành viên đã nỗ lực, lịch vẫn bị chậm."
+     },
+     {
+      "text": "바쁜 일정에도 불구하고 모든 팀원이 회고에 참여했습니다.",
+      "reading": "Bappeun iljeongedo bulguhago modeun timwoni hoegoe chamyeohaetseumnida.",
+      "vi": "Dù lịch bận rộn, toàn bộ thành viên vẫn tham gia buổi họp nhìn lại."
+     }
+    ],
+    "note_vi": "Danh từ: N에도 불구하고; động từ/tính từ: danh từ hóa -(으)ㅁ rồi + 에도 불구하고 (했음에도, 바쁨에도). Vế sau không dùng mệnh lệnh. Khẩu ngữ tương đương: -는데도, -아/어도."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "프로세스가 복잡해지면 병목이 생기",
+    "after": " 마련입니다.",
+    "vi": "Quy trình mà phức tạp thì tất yếu sẽ sinh ra nút thắt.",
+    "options": [
+     "는",
+     "기",
+     "ㄴ"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "팀원들의 노력",
+    "after": " 불구하고 일정은 지연되었습니다.",
+    "vi": "Dù các thành viên đã nỗ lực, lịch vẫn bị chậm.",
+    "options": [
+     "으로",
+     "만큼",
+     "에도"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Nếu quy trình phức tạp thì tất yếu sẽ phát sinh nút thắt.",
+    "tokens": [
+     "생기기",
+     "프로세스가",
+     "마련입니다.",
+     "병목이",
+     "복잡해지면"
+    ],
+    "answer": [
+     1,
+     4,
+     3,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Dù các thành viên đã nỗ lực, lịch vẫn bị chậm.",
+    "tokens": [
+     "일정은",
+     "팀원들의",
+     "지연되었습니다.",
+     "불구하고",
+     "노력에도"
+    ],
+    "answer": [
+     1,
+     4,
+     3,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Họp retrospective cuối sprint",
+    "lines": [
+     {
+      "speaker": "스크럼 마스터 한",
+      "text": "이번 스프린트 회고를 시작하겠습니다. 잘된 점과 개선할 점을 말씀해 주세요.",
+      "reading": "Ibeon seupeurinteu hoegoreul sijakagetseumnida. Jaldoen jeomgwa gaeseonhal jeomeul malsseumhae juseyo.",
+      "vi": "Chúng ta bắt đầu họp nhìn lại sprint này. Hãy nói về điểm tốt và điểm cần cải thiện."
+     },
+     {
+      "speaker": "민",
+      "text": "잘된 점은 자동화 테스트 덕분에 배포 후 오류가 크게 줄었다는 것입니다.",
+      "reading": "Jaldoen jeomeun jadonghwa teseuteu deokbune baepo hu oryuga keuge jureotdaneun geosimnida.",
+      "vi": "Điểm tốt là nhờ kiểm thử tự động mà lỗi sau deploy giảm hẳn."
+     },
+     {
+      "speaker": "준호",
+      "text": "반면 코드 리뷰 대기 시간이 평균 이틀이라 큰 병목이 되고 있습니다.",
+      "reading": "Banmyeon kodeu ribyu daegi sigani pyeonggyun iteurira keun byeongmogi doego itseumnida.",
+      "vi": "Ngược lại, thời gian chờ review code trung bình hai ngày, đang là nút thắt lớn."
+     },
+     {
+      "speaker": "스크럼 마스터 한",
+      "text": "원인은 리뷰어 부족인가요?",
+      "reading": "Wonineun ribyueo bujogingayo?",
+      "vi": "Nguyên nhân là do thiếu người review à?"
+     },
+     {
+      "speaker": "준호",
+      "text": "리뷰어 수보다 리뷰 요청이 특정 사람에게 몰리는 것이 문제입니다.",
+      "reading": "Ribyueo suboda ribyu yocheongi teukjeong saramege mollineun geosi munjeimnida.",
+      "vi": "Vấn đề là yêu cầu review dồn vào một số người nhất định, chứ không phải số lượng reviewer."
+     },
+     {
+      "speaker": "민",
+      "text": "리뷰 담당자를 순환제로 지정하는 개선안을 제안합니다.",
+      "reading": "Ribyu damdangjareul sunhwanjero jijeonghaneun gaeseonaneul jeanhamnida.",
+      "vi": "Tôi đề xuất phương án chỉ định người review luân phiên."
+     },
+     {
+      "speaker": "스크럼 마스터 한",
+      "text": "좋습니다. 그 외에 개선할 부분은 없습니까?",
+      "reading": "Joseumnida. Geu oee gaeseonhal bubuneun eopseumnikka?",
+      "vi": "Tốt. Ngoài ra còn phần nào cần cải thiện không?"
+     },
+     {
+      "speaker": "준호",
+      "text": "배포 프로세스에 수작업이 많아서, 자동화하지 않으면 실수가 발생하기 마련입니다.",
+      "reading": "Baepo peuroseseue sujageobi manaseo, jadonghwahaji aneumyeon silsuga balsaenghagi maryeonimnida.",
+      "vi": "Quy trình deploy có nhiều thao tác thủ công, nếu không tự động hóa thì tất yếu sẽ phát sinh sai sót."
+     },
+     {
+      "speaker": "스크럼 마스터 한",
+      "text": "여러 번 논의했음에도 불구하고 계속 미뤄진 안건이네요. 이번 스프린트에는 반드시 착수합시다.",
+      "reading": "Yeoreo beon nonuihaesseumedo bulguhago gyesok mirwojin angeonineyo. Ibeon seupeurinteueneun bandeusi chaksuhapsida.",
+      "vi": "Đây là hạng mục đã bàn nhiều lần mà vẫn bị hoãn. Sprint này nhất định phải bắt tay vào."
+     },
+     {
+      "speaker": "민",
+      "text": "네, 저와 준호 씨가 자동화 스크립트를 먼저 만들겠습니다.",
+      "reading": "Ne, jeowa Junho ssiga jadonghwa seukeuripteureul meonjeo mandeulgetseumnida.",
+      "vi": "Vâng, tôi và anh Junho sẽ làm script tự động hóa trước."
+     },
+     {
+      "speaker": "스크럼 마스터 한",
+      "text": "감사합니다. 결과는 다음 회고에서 함께 점검하겠습니다.",
+      "reading": "Gamsahamnida. Gyeolgwaneun daeum hoegoeseo hamkke jeomgeomhagetseumnida.",
+      "vi": "Cảm ơn. Kết quả ta sẽ cùng kiểm tra ở buổi họp nhìn lại sau."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Điều gì giúp lỗi sau khi deploy giảm hẳn?",
+      "options": [
+       "Thêm nhân sự review",
+       "Kiểm thử tự động",
+       "Giảm số lần deploy"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Nút thắt lớn nhất hiện nay là gì?",
+      "options": [
+       "Thời gian build",
+       "Thời gian họp",
+       "Thời gian chờ review code"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Đề xuất cải tiến của Minh là gì?",
+      "options": [
+       "Phân công người review luân phiên",
+       "Bỏ bước review",
+       "Kéo dài deadline"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn muốn lập luận rằng khi quy trình phức tạp thì tất yếu phát sinh nút thắt. Bạn nói:",
+    "options": [
+     "프로세스가 복잡해지면 병목이 생기고자 합니다.",
+     "프로세스가 복잡해지는 데 있어서 병목이 생깁니다.",
+     "프로세스가 복잡해지면 병목이 생기기 마련입니다.",
+     "프로세스가 복잡해지면 병목이 생기도록 합니다."
+    ],
+    "answer": 2,
+    "explain_vi": "-기 마련이다 diễn tả quy luật tất yếu; phương án còn lại có nghĩa mục đích hoặc sai ý."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn báo cáo: dù đã nỗ lực nhiều, lịch vẫn bị trễ. Bạn nói:",
+    "options": [
+     "많은 노력에도 불구하고 일정이 지연되었습니다.",
+     "많은 노력에도 불구하고 일정이 지연되세요.",
+     "많은 노력을 위해 일정이 지연되었습니다.",
+     "많은 노력만큼 불구하고 일정이 지연되었습니다."
+    ],
+    "answer": 0,
+    "explain_vi": "N에도 불구하고 nêu kết quả trái kỳ vọng; không dùng kính ngữ -(으)세요 cho sự việc."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Đóng góp ý kiến trong buổi retro",
+    "role_vi": "Bạn là Minh, thành viên nhóm phát triển",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "스크럼 마스터 한",
+       "text": "이번 스프린트에서 가장 아쉬웠던 점은 무엇입니까?",
+       "reading": "Ibeon seupeurinteueseo gajang aswiwotdeon jeomeun mueosimnikka?",
+       "vi": "Điều đáng tiếc nhất trong sprint này là gì?"
+      },
+      "options": [
+       "아쉬운 점은 전혀 없었습니다.",
+       "다른 팀이 잘못해서 우리 일정이 늦어졌습니다.",
+       "배포 전 수작업 검증이 많아서 시간이 오래 걸린 점입니다."
+      ],
+      "answer": 2,
+      "why_vi": "Nêu vấn đề cụ thể của chính quy trình, không đổ lỗi cho người khác."
+     },
+     {
+      "partner": {
+       "speaker": "스크럼 마스터 한",
+       "text": "그 문제를 어떻게 개선하면 좋겠습니까?",
+       "reading": "Geu munjereul eotteoke gaeseonhamyeon joketseumnikka?",
+       "vi": "Theo anh nên cải thiện vấn đề đó thế nào?"
+      },
+      "options": [
+       "반복되는 검증은 스크립트로 자동화하는 것이 좋겠습니다.",
+       "검증을 아예 생략하는 것이 좋겠습니다.",
+       "사람을 더 뽑을 수밖에 없습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Đề xuất giải pháp cụ thể, khả thi và gắn với nguyên nhân."
+     },
+     {
+      "partner": {
+       "speaker": "스크럼 마스터 한",
+       "text": "자동화에는 초기 비용이 드는데, 그만한 가치가 있을까요?",
+       "reading": "Jadonghwaeneun chogi biyongi deuneunde, geumanhan gachiga isseulkkayo?",
+       "vi": "Tự động hóa tốn chi phí ban đầu, vậy có đáng không?"
+      },
+      "options": [
+       "가치는 없지만 일단 해 보겠습니다.",
+       "초기 투자가 필요한 만큼 장기적으로는 시간과 실수를 크게 줄일 수 있습니다.",
+       "비용은 생각하지 않아도 됩니다."
+      ],
+      "answer": 1,
+      "why_vi": "Lập luận bằng lợi ích dài hạn tương xứng với chi phí."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "회고",
+    "answers": [
+     "회고",
+     "hoego"
+    ],
+    "display": "회고 (hoego)",
+    "hint_vi": "họp nhìn lại (retro)"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "수작업이 많으면 실수가 발생하기 마련입니다.",
+    "reading": "Sujageobi maneumyeon silsuga balsaenghagi maryeonimnida.",
+    "vi": "Làm thủ công nhiều thì tất yếu sẽ phát sinh sai sót."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1766 @@
+[
+  {
+    "title": "Chào hỏi & giới thiệu ở nơi làm việc",
+    "objectives_vi": "Chào đồng nghiệp, giới thiệu tên, quốc tịch và nơi làm việc; giới thiệu người mới với người khác.",
+    "est_minutes": 10,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "同事",
+        "reading": "tóngshì",
+        "meaning_vi": "đồng nghiệp",
+        "pos": "danh từ",
+        "example": {
+          "text": "他是我的同事。",
+          "reading": "Tā shì wǒ de tóngshì.",
+          "vi": "Anh ấy là đồng nghiệp của tôi."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "公司",
+        "reading": "gōngsī",
+        "meaning_vi": "công ty",
+        "pos": "danh từ",
+        "example": {
+          "text": "我在这家公司工作。",
+          "reading": "Wǒ zài zhè jiā gōngsī gōngzuò.",
+          "vi": "Tôi làm việc ở công ty này."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "工作",
+        "reading": "gōngzuò",
+        "meaning_vi": "làm việc; công việc",
+        "pos": "động từ / danh từ",
+        "example": {
+          "text": "你在哪里工作？",
+          "reading": "Nǐ zài nǎlǐ gōngzuò?",
+          "vi": "Bạn làm việc ở đâu?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "认识",
+        "reading": "rènshi",
+        "meaning_vi": "quen biết, làm quen",
+        "pos": "động từ",
+        "example": {
+          "text": "很高兴认识你。",
+          "reading": "Hěn gāoxìng rènshi nǐ.",
+          "vi": "Rất vui được làm quen với bạn."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "欢迎",
+        "reading": "huānyíng",
+        "meaning_vi": "chào mừng, hoan nghênh",
+        "pos": "động từ",
+        "example": {
+          "text": "欢迎你来我们公司！",
+          "reading": "Huānyíng nǐ lái wǒmen gōngsī!",
+          "vi": "Chào mừng bạn đến công ty chúng tôi!"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "介绍",
+        "reading": "jièshào",
+        "meaning_vi": "giới thiệu",
+        "pos": "động từ",
+        "example": {
+          "text": "我来介绍一下，这是王芳。",
+          "reading": "Wǒ lái jièshào yíxià, zhè shì Wáng Fāng.",
+          "vi": "Để tôi giới thiệu một chút, đây là Vương Phương."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "认识",
+        "reading": "rènshi",
+        "vi": "quen biết, làm quen — chú ý âm r: uốn lưỡi, không đọc thành “dờ” hay “rờ” rung lưỡi."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "同事",
+            "right": "đồng nghiệp"
+          },
+          {
+            "left": "公司",
+            "right": "công ty"
+          },
+          {
+            "left": "工作",
+            "right": "làm việc"
+          },
+          {
+            "left": "认识",
+            "right": "quen biết"
+          },
+          {
+            "left": "欢迎",
+            "right": "chào mừng"
+          },
+          {
+            "left": "介绍",
+            "right": "giới thiệu"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "同事",
+        "options": [
+          "công ty",
+          "đồng nghiệp",
+          "giới thiệu",
+          "chào mừng"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "事",
+        "audio_text": "事",
+        "options": [
+          "shī",
+          "shí",
+          "shǐ",
+          "shì"
+        ],
+        "answer": 3,
+        "hint_vi": "Thanh 4 (`) bắt đầu cao rồi rơi mạnh, dứt khoát xuống thấp — ngắn và mạnh hơn dấu huyền tiếng Việt."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "A 是 B",
+        "reading": "A shì B",
+        "usage_vi": "Nói “A là B”: giới thiệu tên, chức vụ, quốc tịch. Phủ định: A 不是 B (bú shì).",
+        "examples": [
+          {
+            "text": "我是新同事。",
+            "reading": "Wǒ shì xīn tóngshì.",
+            "vi": "Tôi là đồng nghiệp mới."
+          },
+          {
+            "text": "她是王芳。",
+            "reading": "Tā shì Wáng Fāng.",
+            "vi": "Cô ấy là Vương Phương."
+          },
+          {
+            "text": "我不是中国人，我是越南人。",
+            "reading": "Wǒ bú shì Zhōngguó rén, wǒ shì Yuènán rén.",
+            "vi": "Tôi không phải người Trung Quốc, tôi là người Việt Nam."
+          }
+        ],
+        "note_vi": "Không dùng 是 trước tính từ: nói 我很忙 (tôi rất bận), không nói 我是忙. 不 trước thanh 4 đọc thành bú: 不是 bú shì."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Chủ ngữ + 在 + nơi chốn + 工作",
+        "reading": "… zài … gōngzuò",
+        "usage_vi": "Nói mình làm việc ở đâu. 在 + nơi chốn luôn đứng TRƯỚC động từ.",
+        "examples": [
+          {
+            "text": "我在这家公司工作。",
+            "reading": "Wǒ zài zhè jiā gōngsī gōngzuò.",
+            "vi": "Tôi làm việc ở công ty này."
+          },
+          {
+            "text": "她在北京工作。",
+            "reading": "Tā zài Běijīng gōngzuò.",
+            "vi": "Cô ấy làm việc ở Bắc Kinh."
+          },
+          {
+            "text": "你在哪里工作？",
+            "reading": "Nǐ zài nǎlǐ gōngzuò?",
+            "vi": "Bạn làm việc ở đâu?"
+          }
+        ],
+        "note_vi": "Người Việt hay nói theo trật tự tiếng Việt “我工作在公司” — sai. Phải nói 我在公司工作. Lượng từ của công ty là 家: 一家公司."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "新同事，我叫阮兰。",
+        "vi": "Tôi là đồng nghiệp mới, tôi tên là Nguyễn Lan.",
+        "options": [
+          "有",
+          "在",
+          "是"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "我",
+        "after": "这家公司工作。",
+        "vi": "Tôi làm việc ở công ty này.",
+        "options": [
+          "是",
+          "在",
+          "叫"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi làm việc ở công ty này.",
+        "tokens": [
+          "公司",
+          "我",
+          "工作。",
+          "这家",
+          "在"
+        ],
+        "answer": [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Rất vui được làm quen với bạn.",
+        "tokens": [
+          "高兴",
+          "你。",
+          "很",
+          "认识"
+        ],
+        "answer": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Ngày đầu đi làm",
+        "lines": [
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "王芳，我来介绍一下，这是阮兰，我们的新同事。",
+            "reading": "Wáng Fāng, wǒ lái jièshào yíxià, zhè shì Ruǎn Lán, wǒmen de xīn tóngshì.",
+            "vi": "Phương ơi, để tôi giới thiệu, đây là Nguyễn Lan, đồng nghiệp mới của chúng ta."
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "你好，阮兰！欢迎你来我们公司！",
+            "reading": "Nǐ hǎo, Ruǎn Lán! Huānyíng nǐ lái wǒmen gōngsī!",
+            "vi": "Chào Lan! Chào mừng em đến công ty mình!"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "你好！很高兴认识你。",
+            "reading": "Nǐ hǎo! Hěn gāoxìng rènshi nǐ.",
+            "vi": "Chào chị! Rất vui được làm quen với chị."
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "我也很高兴认识你。你是越南人吗？",
+            "reading": "Wǒ yě hěn gāoxìng rènshi nǐ. Nǐ shì Yuènán rén ma?",
+            "vi": "Chị cũng rất vui được làm quen với em. Em là người Việt Nam à?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "是，我是越南人。请多关照！",
+            "reading": "Shì, wǒ shì Yuènán rén. Qǐng duō guānzhào!",
+            "vi": "Vâng, em là người Việt Nam. Mong chị giúp đỡ nhiều!"
+          },
+          {
+            "speaker": "Vương Phương",
+            "text": "不客气。有问题你可以问我。",
+            "reading": "Bú kèqi. Yǒu wèntí nǐ kěyǐ wèn wǒ.",
+            "vi": "Đừng khách sáo. Có gì không hiểu em cứ hỏi chị."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Ai giới thiệu Nguyễn Lan với Vương Phương?",
+            "options": [
+              "Trưởng phòng Trương",
+              "Một khách hàng",
+              "Đồng nghiệp Lưu Dương"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nguyễn Lan là người nước nào?",
+            "options": [
+              "Trung Quốc",
+              "Hàn Quốc",
+              "Việt Nam"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Vương Phương nói gì ở cuối?",
+            "options": [
+              "Có gì không hiểu cứ hỏi chị",
+              "Chị rất bận, hẹn gặp sau",
+              "Chị cũng là nhân viên mới"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Sáng đầu tiên đi làm, trưởng phòng giới thiệu bạn với một đồng nghiệp. Bạn nói:",
+        "options": [
+          "不客气，这是我的工作。",
+          "对不起，我不认识你。",
+          "你好，很高兴认识你。",
+          "再见，明天见。"
+        ],
+        "answer": 2,
+        "explain_vi": "很高兴认识你 = Rất vui được làm quen với bạn — câu chuẩn khi gặp lần đầu."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Một khách đến thăm công ty lần đầu. Bạn ra đón và nói:",
+        "options": [
+          "我是新同事，请多关照！",
+          "您的公司在哪里？",
+          "您在哪里工作？",
+          "欢迎您来我们公司！"
+        ],
+        "answer": 3,
+        "explain_vi": "欢迎您来我们公司 = Chào mừng quý khách đến công ty chúng tôi. Với khách dùng 您 thay cho 你."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Làm quen với đồng nghiệp",
+        "role_vi": "Bạn là Nguyễn Lan, nhân viên mới",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "你好！你是新同事吗？",
+              "reading": "Nǐ hǎo! Nǐ shì xīn tóngshì ma?",
+              "vi": "Chào bạn! Bạn là đồng nghiệp mới à?"
+            },
+            "options": [
+              "不是，我不认识你。",
+              "是的，我叫阮兰，请多关照！",
+              "谢谢，欢迎你！"
+            ],
+            "answer": 1,
+            "why_vi": "Xác nhận, nói tên và dùng câu xã giao 请多关照 khi mới vào làm."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "我叫刘洋。欢迎你！",
+              "reading": "Wǒ jiào Liú Yáng. Huānyíng nǐ!",
+              "vi": "Mình là Lưu Dương. Chào mừng bạn!"
+            },
+            "options": [
+              "对不起，我很忙。",
+              "谢谢！很高兴认识你。",
+              "不客气，再见。"
+            ],
+            "answer": 1,
+            "why_vi": "Đáp lời chào mừng bằng 谢谢 và 很高兴认识你."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "你是哪国人？",
+              "reading": "Nǐ shì nǎ guó rén?",
+              "vi": "Bạn là người nước nào?"
+            },
+            "options": [
+              "我是越南人。",
+              "我是你的同事。",
+              "我在公司工作。"
+            ],
+            "answer": 0,
+            "why_vi": "Câu hỏi về quốc tịch → trả lời 我是越南人."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "有问题可以问我。",
+              "reading": "Yǒu wèntí kěyǐ wèn wǒ.",
+              "vi": "Có gì cứ hỏi mình nhé."
+            },
+            "options": [
+              "没问题，你问吧。",
+              "我也很高兴认识你。",
+              "好的，谢谢你！"
+            ],
+            "answer": 2,
+            "why_vi": "Đồng nghiệp đề nghị giúp đỡ → cảm ơn."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "同事",
+        "answers": [
+          "同事",
+          "tongshi",
+          "tong shi"
+        ],
+        "display": "同事 (tóngshì)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我来介绍一下，这是我们的新同事。",
+        "reading": "Wǒ lái jièshào yíxià, zhè shì wǒmen de xīn tóngshì.",
+        "vi": "Để tôi giới thiệu một chút, đây là đồng nghiệp mới của chúng ta."
+      }
+    ]
+  },
+  {
+    "title": "Đồ dùng & khu vực văn phòng",
+    "objectives_vi": "Gọi tên đồ dùng, khu vực trong văn phòng; hỏi và chỉ chỗ bằng 在 / 有 với lượng từ đúng.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "办公室",
+        "reading": "bàngōngshì",
+        "meaning_vi": "văn phòng, phòng làm việc",
+        "pos": "danh từ",
+        "example": {
+          "text": "我的办公室在三楼。",
+          "reading": "Wǒ de bàngōngshì zài sān lóu.",
+          "vi": "Phòng làm việc của tôi ở tầng ba."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "会议室",
+        "reading": "huìyìshì",
+        "meaning_vi": "phòng họp",
+        "pos": "danh từ",
+        "example": {
+          "text": "会议室在办公室旁边。",
+          "reading": "Huìyìshì zài bàngōngshì pángbiān.",
+          "vi": "Phòng họp ở bên cạnh văn phòng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "电脑",
+        "reading": "diànnǎo",
+        "meaning_vi": "máy tính",
+        "pos": "danh từ",
+        "example": {
+          "text": "这台电脑是你的。",
+          "reading": "Zhè tái diànnǎo shì nǐ de.",
+          "vi": "Cái máy tính này là của bạn."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "打印机",
+        "reading": "dǎyìnjī",
+        "meaning_vi": "máy in",
+        "pos": "danh từ",
+        "example": {
+          "text": "打印机在哪里？",
+          "reading": "Dǎyìnjī zài nǎlǐ?",
+          "vi": "Máy in ở đâu?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "文件",
+        "reading": "wénjiàn",
+        "meaning_vi": "tài liệu, văn bản; tệp (file)",
+        "pos": "danh từ",
+        "example": {
+          "text": "请看一下这份文件。",
+          "reading": "Qǐng kàn yíxià zhè fèn wénjiàn.",
+          "vi": "Bạn xem qua tài liệu này nhé."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "茶水间",
+        "reading": "cháshuǐjiān",
+        "meaning_vi": "phòng pha trà (pantry)",
+        "pos": "danh từ",
+        "example": {
+          "text": "茶水间有咖啡和水。",
+          "reading": "Cháshuǐjiān yǒu kāfēi hé shuǐ.",
+          "vi": "Phòng pha trà có cà phê và nước."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "茶水间",
+        "reading": "cháshuǐjiān",
+        "vi": "phòng pha trà — ch, sh uốn lưỡi; j đọc gần “ch” tiếng Việt, mặt lưỡi chạm ngạc."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "办公室",
+            "right": "văn phòng"
+          },
+          {
+            "left": "会议室",
+            "right": "phòng họp"
+          },
+          {
+            "left": "电脑",
+            "right": "máy tính"
+          },
+          {
+            "left": "打印机",
+            "right": "máy in"
+          },
+          {
+            "left": "文件",
+            "right": "tài liệu"
+          },
+          {
+            "left": "茶水间",
+            "right": "phòng pha trà"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "打印机",
+        "options": [
+          "phòng họp",
+          "máy tính",
+          "tài liệu",
+          "máy in"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "会议室在办公室旁边。",
+        "options": [
+          "Văn phòng có hai máy tính.",
+          "Phòng pha trà ở tầng ba.",
+          "Máy in ở trong văn phòng.",
+          "Phòng họp ở bên cạnh văn phòng."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "文",
+        "audio_text": "文",
+        "options": [
+          "wēn",
+          "wén",
+          "wěn",
+          "wèn"
+        ],
+        "answer": 1,
+        "hint_vi": "Thanh 2 (´) đi lên từ giọng trung bình lên cao, giống dấu sắc kéo dài."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Vật + 在 + nơi chốn / Nơi chốn + 有 + vật",
+        "reading": "… zài … / … yǒu …",
+        "usage_vi": "在 cho biết vật ở đâu; 有 cho biết ở một nơi có cái gì. Hỏi vị trí: …在哪里？",
+        "examples": [
+          {
+            "text": "打印机在会议室旁边。",
+            "reading": "Dǎyìnjī zài huìyìshì pángbiān.",
+            "vi": "Máy in ở bên cạnh phòng họp."
+          },
+          {
+            "text": "办公室里有三台电脑。",
+            "reading": "Bàngōngshì lǐ yǒu sān tái diànnǎo.",
+            "vi": "Trong văn phòng có ba cái máy tính."
+          },
+          {
+            "text": "茶水间在哪里？",
+            "reading": "Cháshuǐjiān zài nǎlǐ?",
+            "vi": "Phòng pha trà ở đâu?"
+          },
+          {
+            "text": "会议室里没有打印机。",
+            "reading": "Huìyìshì lǐ méiyǒu dǎyìnjī.",
+            "vi": "Trong phòng họp không có máy in."
+          }
+        ],
+        "note_vi": "Phủ định của 有 là 没有, không bao giờ nói 不有. Sau danh từ chỉ đồ vật/phòng cần thêm 里 để thành nơi chốn: 办公室里."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Số + lượng từ + danh từ: 台 / 份 / 个",
+        "reading": "tái / fèn / ge",
+        "usage_vi": "Tiếng Trung bắt buộc có lượng từ giữa số (hoặc 这/那) và danh từ. 台: máy móc; 份: tài liệu, bản; 个: dùng chung.",
+        "examples": [
+          {
+            "text": "这里有两台打印机。",
+            "reading": "Zhèlǐ yǒu liǎng tái dǎyìnjī.",
+            "vi": "Ở đây có hai máy in."
+          },
+          {
+            "text": "我要打印一份文件。",
+            "reading": "Wǒ yào dǎyìn yí fèn wénjiàn.",
+            "vi": "Tôi cần in một tài liệu."
+          },
+          {
+            "text": "我们有一个大会议室。",
+            "reading": "Wǒmen yǒu yí ge dà huìyìshì.",
+            "vi": "Chúng tôi có một phòng họp lớn."
+          }
+        ],
+        "note_vi": "Số 2 trước lượng từ dùng 两, không dùng 二: 两台电脑. 一 trước thanh 4 đọc yí: 一份 yí fèn, 一个 yí ge."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "办公室里",
+        "after": "两台电脑。",
+        "vi": "Trong văn phòng có hai cái máy tính.",
+        "options": [
+          "在",
+          "是",
+          "有"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "我要打印一",
+        "after": "文件。",
+        "vi": "Tôi cần in một tài liệu.",
+        "options": [
+          "份",
+          "台",
+          "家"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Máy in ở bên cạnh phòng họp.",
+        "tokens": [
+          "旁边。",
+          "打印机",
+          "会议室",
+          "在"
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Hỏi đường trong văn phòng",
+        "lines": [
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "刘洋，请问打印机在哪里？",
+            "reading": "Liú Yáng, qǐngwèn dǎyìnjī zài nǎlǐ?",
+            "vi": "Dương ơi, cho mình hỏi máy in ở đâu?"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "打印机在会议室旁边。",
+            "reading": "Dǎyìnjī zài huìyìshì pángbiān.",
+            "vi": "Máy in ở cạnh phòng họp."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "会议室在几楼？",
+            "reading": "Huìyìshì zài jǐ lóu?",
+            "vi": "Phòng họp ở tầng mấy?"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "在二楼，茶水间也在二楼。",
+            "reading": "Zài èr lóu, cháshuǐjiān yě zài èr lóu.",
+            "vi": "Ở tầng hai, phòng pha trà cũng ở tầng hai."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "茶水间有咖啡吗？",
+            "reading": "Cháshuǐjiān yǒu kāfēi ma?",
+            "vi": "Phòng pha trà có cà phê không?"
+          },
+          {
+            "speaker": "Lưu Dương",
+            "text": "有，咖啡和茶都有。",
+            "reading": "Yǒu, kāfēi hé chá dōu yǒu.",
+            "vi": "Có, cà phê và trà đều có."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Máy in ở đâu?",
+            "options": [
+              "Trong phòng pha trà",
+              "Trong văn phòng trưởng phòng",
+              "Cạnh phòng họp"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Phòng pha trà ở tầng mấy?",
+            "options": [
+              "Tầng hai",
+              "Tầng ba",
+              "Tầng một"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Phòng pha trà có gì?",
+            "options": [
+              "Máy in và máy tính",
+              "Chỉ có nước",
+              "Cà phê và trà"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn là nhân viên mới, cần tìm phòng họp. Bạn hỏi đồng nghiệp:",
+        "options": [
+          "请问，会议室在哪里？",
+          "请问，你有电脑吗？",
+          "请问，你在会议室吗？",
+          "会议室在二楼。"
+        ],
+        "answer": 0,
+        "explain_vi": "Hỏi vị trí của một nơi: …在哪里？"
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp hỏi cái máy tính trên bàn là của ai. Nó là của bạn. Bạn nói:",
+        "options": [
+          "这个电脑在我的。",
+          "这台电脑有我的。",
+          "这台电脑是我的。",
+          "这份电脑是我的。"
+        ],
+        "answer": 2,
+        "explain_vi": "Máy móc dùng lượng từ 台; “là của tôi” dùng 是我的."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Hướng dẫn đồng nghiệp mới",
+        "role_vi": "Bạn là nhân viên hành chính, hướng dẫn đồng nghiệp mới Trần Tĩnh",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "你好，我是新同事陈静。我的办公室在哪里？",
+              "reading": "Nǐ hǎo, wǒ shì xīn tóngshì Chén Jìng. Wǒ de bàngōngshì zài nǎlǐ?",
+              "vi": "Chào bạn, mình là Trần Tĩnh, nhân viên mới. Phòng làm việc của mình ở đâu?"
+            },
+            "options": [
+              "你好！我的办公室很大。",
+              "你好！你的办公室在三楼，我们一起去吧。",
+              "你好，我不是新同事。"
+            ],
+            "answer": 1,
+            "why_vi": "Chỉ chỗ và chủ động dẫn đồng nghiệp mới đi."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "这台电脑是我的吗？",
+              "reading": "Zhè tái diànnǎo shì wǒ de ma?",
+              "vi": "Cái máy tính này là của mình à?"
+            },
+            "options": [
+              "不，这是一份文件。",
+              "是的，打印机在二楼。",
+              "是的，这台电脑是你的。"
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời đúng câu hỏi về máy tính."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "我想打印文件，打印机在哪里？",
+              "reading": "Wǒ xiǎng dǎyìn wénjiàn, dǎyìnjī zài nǎlǐ?",
+              "vi": "Mình muốn in tài liệu, máy in ở đâu?"
+            },
+            "options": [
+              "打印机在会议室旁边。",
+              "会议室里有三台电脑。",
+              "文件在我的电脑里。"
+            ],
+            "answer": 0,
+            "why_vi": "Hỏi vị trí máy in → trả lời bằng 在 + nơi chốn."
+          },
+          {
+            "partner": {
+              "speaker": "Trần Tĩnh",
+              "text": "谢谢你！",
+              "reading": "Xièxie nǐ!",
+              "vi": "Cảm ơn bạn!"
+            },
+            "options": [
+              "没关系，我很忙。",
+              "对不起，再见。",
+              "不客气，有问题可以问我。"
+            ],
+            "answer": 2,
+            "why_vi": "Đáp lại lời cảm ơn bằng 不客气."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "电脑",
+        "answers": [
+          "电脑",
+          "diannao",
+          "dian nao"
+        ],
+        "display": "电脑 (diànnǎo)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "请问，打印机在哪里？",
+        "reading": "Qǐngwèn, dǎyìnjī zài nǎlǐ?",
+        "vi": "Cho tôi hỏi, máy in ở đâu?"
+      }
+    ]
+  },
+  {
+    "title": "Phòng ban & chức danh",
+    "objectives_vi": "Nói tên các phòng ban, chức danh; hỏi ai làm ở phòng nào và xưng hô với cấp trên đúng cách.",
+    "est_minutes": 11,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "部门",
+        "reading": "bùmén",
+        "meaning_vi": "phòng ban, bộ phận",
+        "pos": "danh từ",
+        "example": {
+          "text": "你在哪个部门工作？",
+          "reading": "Nǐ zài nǎge bùmén gōngzuò?",
+          "vi": "Bạn làm ở phòng ban nào?"
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "经理",
+        "reading": "jīnglǐ",
+        "meaning_vi": "trưởng phòng, quản lý",
+        "pos": "danh từ",
+        "example": {
+          "text": "他是销售部的经理。",
+          "reading": "Tā shì xiāoshòubù de jīnglǐ.",
+          "vi": "Anh ấy là trưởng phòng kinh doanh."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "总经理",
+        "reading": "zǒngjīnglǐ",
+        "meaning_vi": "tổng giám đốc",
+        "pos": "danh từ",
+        "example": {
+          "text": "总经理今天不在公司。",
+          "reading": "Zǒngjīnglǐ jīntiān bú zài gōngsī.",
+          "vi": "Hôm nay tổng giám đốc không có ở công ty."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "人事部",
+        "reading": "rénshìbù",
+        "meaning_vi": "phòng nhân sự",
+        "pos": "danh từ",
+        "example": {
+          "text": "新同事要先去人事部。",
+          "reading": "Xīn tóngshì yào xiān qù rénshìbù.",
+          "vi": "Nhân viên mới phải đến phòng nhân sự trước."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "财务部",
+        "reading": "cáiwùbù",
+        "meaning_vi": "phòng tài chính – kế toán",
+        "pos": "danh từ",
+        "example": {
+          "text": "财务部在五楼。",
+          "reading": "Cáiwùbù zài wǔ lóu.",
+          "vi": "Phòng tài chính – kế toán ở tầng năm."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "销售部",
+        "reading": "xiāoshòubù",
+        "meaning_vi": "phòng kinh doanh (bán hàng)",
+        "pos": "danh từ",
+        "example": {
+          "text": "销售部有十个人。",
+          "reading": "Xiāoshòubù yǒu shí ge rén.",
+          "vi": "Phòng kinh doanh có mười người."
+        }
+      },
+      {
+        "id": "v7",
+        "type": "vocab_card",
+        "term": "助理",
+        "reading": "zhùlǐ",
+        "meaning_vi": "trợ lý",
+        "pos": "danh từ",
+        "example": {
+          "text": "我是王经理的助理。",
+          "reading": "Wǒ shì Wáng jīnglǐ de zhùlǐ.",
+          "vi": "Tôi là trợ lý của trưởng phòng Vương."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "助理",
+        "reading": "zhùlǐ",
+        "vi": "trợ lý — zh uốn lưỡi (giống “tr” tiếng Việt nhưng không bật hơi), lǐ thanh 3."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "部门",
+            "right": "phòng ban"
+          },
+          {
+            "left": "经理",
+            "right": "trưởng phòng"
+          },
+          {
+            "left": "人事部",
+            "right": "phòng nhân sự"
+          },
+          {
+            "left": "财务部",
+            "right": "phòng tài chính – kế toán"
+          },
+          {
+            "left": "销售部",
+            "right": "phòng kinh doanh"
+          },
+          {
+            "left": "助理",
+            "right": "trợ lý"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "财务部",
+        "options": [
+          "phòng kinh doanh",
+          "phòng tài chính – kế toán",
+          "phòng nhân sự",
+          "phòng hành chính"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "理",
+        "audio_text": "理",
+        "options": [
+          "lī",
+          "lí",
+          "lǐ",
+          "lì"
+        ],
+        "answer": 2,
+        "hint_vi": "Thanh 3 (ˇ) hạ xuống thấp rồi lên lại, giống dấu hỏi tiếng Việt."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "A 的 B (B của A)",
+        "reading": "A de B",
+        "usage_vi": "的 nối người/đơn vị sở hữu với vật/người thuộc về. Phần bổ nghĩa (A) đứng TRƯỚC — ngược với tiếng Việt.",
+        "examples": [
+          {
+            "text": "他是销售部的经理。",
+            "reading": "Tā shì xiāoshòubù de jīnglǐ.",
+            "vi": "Anh ấy là trưởng phòng của phòng kinh doanh."
+          },
+          {
+            "text": "这是总经理的办公室。",
+            "reading": "Zhè shì zǒngjīnglǐ de bàngōngshì.",
+            "vi": "Đây là văn phòng của tổng giám đốc."
+          },
+          {
+            "text": "我们部门的助理叫陈静。",
+            "reading": "Wǒmen bùmén de zhùlǐ jiào Chén Jìng.",
+            "vi": "Trợ lý của phòng chúng tôi tên là Trần Tĩnh."
+          }
+        ],
+        "note_vi": "Người Việt hay nói “经理的销售部” theo trật tự tiếng Việt — sai. Nhớ: người/đơn vị sở hữu đứng trước 的. Với quan hệ gần gũi có thể bỏ 的: 我们公司."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Họ + chức danh: 张经理, 王总",
+        "reading": "Zhāng jīnglǐ, Wáng zǒng",
+        "usage_vi": "Trong công ty Trung Quốc, gọi cấp trên bằng họ + chức danh, không gọi tên riêng. 王总 là cách gọi tắt, lịch sự của 王总经理.",
+        "examples": [
+          {
+            "text": "张经理，您好！",
+            "reading": "Zhāng jīnglǐ, nín hǎo!",
+            "vi": "Chào trưởng phòng Trương!"
+          },
+          {
+            "text": "王总今天不在公司。",
+            "reading": "Wáng zǒng jīntiān bú zài gōngsī.",
+            "vi": "Hôm nay giám đốc Vương không có ở công ty."
+          },
+          {
+            "text": "这是人事部的刘经理。",
+            "reading": "Zhè shì rénshìbù de Liú jīnglǐ.",
+            "vi": "Đây là trưởng phòng nhân sự Lưu."
+          }
+        ],
+        "note_vi": "Không nói “经理张” theo kiểu tiếng Việt; họ luôn đứng trước chức danh. Với cấp trên dùng 您."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "他是销售部",
+        "after": "经理。",
+        "vi": "Anh ấy là trưởng phòng kinh doanh.",
+        "options": [
+          "是",
+          "在",
+          "的"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "",
+        "after": "，您好！我是新来的助理。",
+        "vi": "Chào trưởng phòng Trương! Tôi là trợ lý mới đến.",
+        "options": [
+          "经理张",
+          "张的经理",
+          "张经理"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Bạn làm ở phòng ban nào?",
+        "tokens": [
+          "在",
+          "工作？",
+          "哪个",
+          "部门",
+          "你"
+        ],
+        "answer": [
+          4,
+          0,
+          2,
+          3,
+          1
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Gặp nhau trong thang máy",
+        "lines": [
+          {
+            "speaker": "Trần Tĩnh",
+            "text": "你好，你是新来的同事吗？",
+            "reading": "Nǐ hǎo, nǐ shì xīn lái de tóngshì ma?",
+            "vi": "Chào bạn, bạn là đồng nghiệp mới đến à?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "是的，我叫阮兰。你在哪个部门工作？",
+            "reading": "Shì de, wǒ jiào Ruǎn Lán. Nǐ zài nǎge bùmén gōngzuò?",
+            "vi": "Vâng, mình tên là Nguyễn Lan. Bạn làm ở phòng nào?"
+          },
+          {
+            "speaker": "Trần Tĩnh",
+            "text": "我在人事部。你呢？",
+            "reading": "Wǒ zài rénshìbù. Nǐ ne?",
+            "vi": "Mình ở phòng nhân sự. Còn bạn?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "我在销售部，我是张经理的助理。",
+            "reading": "Wǒ zài xiāoshòubù, wǒ shì Zhāng jīnglǐ de zhùlǐ.",
+            "vi": "Mình ở phòng kinh doanh, mình là trợ lý của trưởng phòng Trương."
+          },
+          {
+            "speaker": "Trần Tĩnh",
+            "text": "你们部门有几个人？",
+            "reading": "Nǐmen bùmén yǒu jǐ ge rén?",
+            "vi": "Phòng bạn có mấy người?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "有八个人。",
+            "reading": "Yǒu bā ge rén.",
+            "vi": "Có tám người."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Trần Tĩnh làm ở phòng nào?",
+            "options": [
+              "Phòng nhân sự",
+              "Phòng tài chính – kế toán",
+              "Phòng kinh doanh"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Nguyễn Lan là trợ lý của ai?",
+            "options": [
+              "Trưởng phòng Trương",
+              "Tổng giám đốc Vương",
+              "Trưởng phòng Lưu"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Phòng kinh doanh có mấy người?",
+            "options": [
+              "Mười người",
+              "Tám người",
+              "Sáu người"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn gặp tổng giám đốc họ Vương ở sảnh. Bạn chào:",
+        "options": [
+          "王总，您好！",
+          "王总，你是谁？",
+          "你好，总经理王！",
+          "王，你好！"
+        ],
+        "answer": 0,
+        "explain_vi": "Gọi cấp trên bằng họ + chức danh (王总) và dùng 您."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Một khách hỏi bạn phòng tài chính – kế toán ở đâu. Bạn trả lời:",
+        "options": [
+          "我在财务部工作。",
+          "财务部的经理姓王。",
+          "财务部有十个人。",
+          "财务部在五楼。"
+        ],
+        "answer": 3,
+        "explain_vi": "Hỏi vị trí → trả lời bằng 在 + tầng."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Khách đến gặp trưởng phòng",
+        "role_vi": "Bạn là trợ lý của trưởng phòng kinh doanh Trương",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "你好，我找销售部的张经理。",
+              "reading": "Nǐ hǎo, wǒ zhǎo xiāoshòubù de Zhāng jīnglǐ.",
+              "vi": "Chào cô, tôi tìm trưởng phòng kinh doanh Trương."
+            },
+            "options": [
+              "你好！张经理是谁？",
+              "您好！我是张经理的助理，请坐。",
+              "您好！我不是经理。"
+            ],
+            "answer": 1,
+            "why_vi": "Giới thiệu mình là trợ lý và mời khách ngồi, dùng 您."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "张经理在办公室吗？",
+              "reading": "Zhāng jīnglǐ zài bàngōngshì ma?",
+              "vi": "Trưởng phòng Trương có trong văn phòng không?"
+            },
+            "options": [
+              "在，我去叫他。",
+              "他在人事部工作。",
+              "我不知道，再见。"
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời đúng câu hỏi và chủ động đi báo cho trưởng phòng."
+          },
+          {
+            "partner": {
+              "speaker": "Khách",
+              "text": "好的。这是我的名片。",
+              "reading": "Hǎo de. Zhè shì wǒ de míngpiàn.",
+              "vi": "Được. Đây là danh thiếp của tôi."
+            },
+            "options": [
+              "谢谢！张经理马上来。",
+              "不客气，这是我的电脑。",
+              "对不起，我不要名片。"
+            ],
+            "answer": 0,
+            "why_vi": "Nhận danh thiếp, cảm ơn và báo trưởng phòng đến ngay."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "部门",
+        "answers": [
+          "部门",
+          "bumen",
+          "bu men"
+        ],
+        "display": "部门 (bùmén)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "我在销售部工作，是张经理的助理。",
+        "reading": "Wǒ zài xiāoshòubù gōngzuò, shì Zhāng jīnglǐ de zhùlǐ.",
+        "vi": "Tôi làm ở phòng kinh doanh, là trợ lý của trưởng phòng Trương."
+      }
+    ]
+  },
+  {
+    "title": "Lịch làm việc: giờ giấc & hẹn lịch",
+    "objectives_vi": "Nói giờ đi làm, tan làm, giờ họp; hỏi cấp trên có rảnh không và hẹn một thời điểm cụ thể.",
+    "est_minutes": 12,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "上班",
+        "reading": "shàngbān",
+        "meaning_vi": "đi làm, vào làm",
+        "pos": "động từ",
+        "example": {
+          "text": "我们九点上班。",
+          "reading": "Wǒmen jiǔ diǎn shàngbān.",
+          "vi": "Chúng tôi vào làm lúc chín giờ."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "下班",
+        "reading": "xiàbān",
+        "meaning_vi": "tan làm",
+        "pos": "động từ",
+        "example": {
+          "text": "你几点下班？",
+          "reading": "Nǐ jǐ diǎn xiàbān?",
+          "vi": "Mấy giờ bạn tan làm?"
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "开会",
+        "reading": "kāihuì",
+        "meaning_vi": "họp",
+        "pos": "động từ",
+        "example": {
+          "text": "明天上午十点开会。",
+          "reading": "Míngtiān shàngwǔ shí diǎn kāihuì.",
+          "vi": "Mười giờ sáng mai họp."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "星期",
+        "reading": "xīngqī",
+        "meaning_vi": "tuần; thứ (trong tuần)",
+        "pos": "danh từ",
+        "example": {
+          "text": "我们星期一到星期五上班。",
+          "reading": "Wǒmen xīngqīyī dào xīngqīwǔ shàngbān.",
+          "vi": "Chúng tôi làm việc từ thứ Hai đến thứ Sáu."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "有空",
+        "reading": "yǒu kòng",
+        "meaning_vi": "rảnh, có thời gian",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "您明天下午有空吗？",
+          "reading": "Nín míngtiān xiàwǔ yǒu kòng ma?",
+          "vi": "Chiều mai anh/chị có rảnh không?"
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "时间",
+        "reading": "shíjiān",
+        "meaning_vi": "thời gian",
+        "pos": "danh từ",
+        "example": {
+          "text": "您什么时间方便？",
+          "reading": "Nín shénme shíjiān fāngbiàn?",
+          "vi": "Lúc nào anh/chị tiện ạ?"
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "星期",
+        "reading": "xīngqī",
+        "vi": "tuần, thứ — x đọc gần “x” tiếng Việt nhưng mặt lưỡi nâng cao; q bật hơi mạnh."
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "上班",
+            "right": "đi làm"
+          },
+          {
+            "left": "下班",
+            "right": "tan làm"
+          },
+          {
+            "left": "开会",
+            "right": "họp"
+          },
+          {
+            "left": "星期",
+            "right": "tuần, thứ"
+          },
+          {
+            "left": "有空",
+            "right": "rảnh"
+          },
+          {
+            "left": "时间",
+            "right": "thời gian"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "下班",
+        "options": [
+          "nghỉ phép",
+          "họp",
+          "đi làm",
+          "tan làm"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "l2",
+        "type": "listen_choose",
+        "audio_text": "明天上午十点开会。",
+        "options": [
+          "Mười giờ sáng mai họp.",
+          "Mười giờ sáng nay họp.",
+          "Hai giờ chiều mai họp.",
+          "Mười giờ tối mai họp."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "班",
+        "audio_text": "班",
+        "options": [
+          "bān",
+          "bán",
+          "bǎn",
+          "bàn"
+        ],
+        "answer": 0,
+        "hint_vi": "Thanh 1 (¯) cao và ngang, giữ giọng cao đều — cao hơn thanh ngang tiếng Việt."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "Chủ ngữ + thời gian + động từ",
+        "reading": "… + thời gian + động từ",
+        "usage_vi": "Thời gian đứng TRƯỚC động từ (có thể đứng đầu câu). Thời gian lớn trước, nhỏ sau: 星期三 → 下午 → 三点.",
+        "examples": [
+          {
+            "text": "我九点上班。",
+            "reading": "Wǒ jiǔ diǎn shàngbān.",
+            "vi": "Tôi vào làm lúc chín giờ."
+          },
+          {
+            "text": "我们星期三下午三点开会。",
+            "reading": "Wǒmen xīngqīsān xiàwǔ sān diǎn kāihuì.",
+            "vi": "Chúng tôi họp lúc ba giờ chiều thứ Tư."
+          },
+          {
+            "text": "你几点下班？",
+            "reading": "Nǐ jǐ diǎn xiàbān?",
+            "vi": "Mấy giờ bạn tan làm?"
+          }
+        ],
+        "note_vi": "Người Việt hay nói “我上班九点” theo tiếng Việt — sai. Phải nói 我九点上班."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Nói giờ: …点 / …点半 / …点…分",
+        "reading": "diǎn / bàn / fēn",
+        "usage_vi": "点 = giờ, 半 = rưỡi, 分 = phút. Hỏi giờ: 现在几点？",
+        "examples": [
+          {
+            "text": "现在八点半。",
+            "reading": "Xiànzài bā diǎn bàn.",
+            "vi": "Bây giờ là tám giờ rưỡi."
+          },
+          {
+            "text": "我们两点十五分开会。",
+            "reading": "Wǒmen liǎng diǎn shíwǔ fēn kāihuì.",
+            "vi": "Chúng ta họp lúc hai giờ mười lăm."
+          },
+          {
+            "text": "下午五点半下班。",
+            "reading": "Xiàwǔ wǔ diǎn bàn xiàbān.",
+            "vi": "Năm giờ rưỡi chiều tan làm."
+          }
+        ],
+        "note_vi": "Hai giờ là 两点, không nói 二点. Nên thêm 上午 (sáng) / 下午 (chiều) để tránh nhầm khi hẹn."
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "现在",
+        "after": "点半。",
+        "vi": "Bây giờ là hai giờ rưỡi.",
+        "options": [
+          "俩",
+          "两",
+          "二"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chiều thứ Tư chúng ta họp.",
+        "tokens": [
+          "下午",
+          "星期三",
+          "开会。",
+          "我们"
+        ],
+        "answer": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Chiều mai anh/chị có rảnh không?",
+        "tokens": [
+          "明天",
+          "您",
+          "下午",
+          "有空",
+          "吗？"
+        ],
+        "answer": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "joiner": ""
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Hẹn gặp trưởng phòng",
+        "lines": [
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "张经理，您明天下午有空吗？我想问您几个问题。",
+            "reading": "Zhāng jīnglǐ, nín míngtiān xiàwǔ yǒu kòng ma? Wǒ xiǎng wèn nín jǐ ge wèntí.",
+            "vi": "Anh Trương, chiều mai anh có rảnh không ạ? Em muốn hỏi anh vài việc."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "明天下午我要开会。星期四上午可以吗？",
+            "reading": "Míngtiān xiàwǔ wǒ yào kāihuì. Xīngqīsì shàngwǔ kěyǐ ma?",
+            "vi": "Chiều mai anh phải họp. Sáng thứ Năm được không?"
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "可以。几点？",
+            "reading": "Kěyǐ. Jǐ diǎn?",
+            "vi": "Được ạ. Mấy giờ ạ?"
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "十点半吧，在我的办公室。",
+            "reading": "Shí diǎn bàn ba, zài wǒ de bàngōngshì.",
+            "vi": "Mười giờ rưỡi nhé, ở phòng làm việc của anh."
+          },
+          {
+            "speaker": "Nguyễn Lan",
+            "text": "好的，星期四上午十点半见。",
+            "reading": "Hǎo de, xīngqīsì shàngwǔ shí diǎn bàn jiàn.",
+            "vi": "Vâng, hẹn gặp anh mười giờ rưỡi sáng thứ Năm."
+          },
+          {
+            "speaker": "Trưởng phòng Trương",
+            "text": "好，星期四见。",
+            "reading": "Hǎo, xīngqīsì jiàn.",
+            "vi": "Ừ, thứ Năm gặp."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao chiều mai không gặp được?",
+            "options": [
+              "Lan tan làm sớm",
+              "Trưởng phòng phải họp",
+              "Trưởng phòng đi công tác"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Hai người hẹn gặp lúc nào?",
+            "options": [
+              "10:00 sáng thứ Tư",
+              "10:30 sáng thứ Năm",
+              "2:30 chiều thứ Năm"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Gặp ở đâu?",
+            "options": [
+              "Phòng pha trà",
+              "Phòng họp",
+              "Phòng làm việc của trưởng phòng"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp mới hỏi giờ làm việc. Công ty làm từ 8:30 đến 17:30. Bạn nói:",
+        "options": [
+          "我们星期一到星期五开会。",
+          "我们上班八点半，下班五点半。",
+          "我们八点半上班，五点半下班。",
+          "我们八点半下班，五点半上班。"
+        ],
+        "answer": 2,
+        "explain_vi": "Thời gian đứng trước động từ: 八点半上班."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn muốn hỏi trưởng phòng khi nào tiện để gặp. Câu lịch sự nhất là:",
+        "options": [
+          "经理，你几点下班？",
+          "经理，您什么时间方便？",
+          "经理，现在几点？",
+          "经理，您明天开会吗？"
+        ],
+        "answer": 1,
+        "explain_vi": "什么时间方便 hỏi thời điểm thuận tiện, kèm 您 để lịch sự."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Sắp lịch cho trưởng phòng",
+        "role_vi": "Bạn là trợ lý của trưởng phòng Trương",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "张经理今天下午有空吗？",
+              "reading": "Zhāng jīnglǐ jīntiān xiàwǔ yǒu kòng ma?",
+              "vi": "Chiều nay trưởng phòng Trương có rảnh không?"
+            },
+            "options": [
+              "有，他今天下午要开会。",
+              "对不起，我今天下午下班。",
+              "对不起，他今天下午要开会。"
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời rõ ràng, không mâu thuẫn: chiều nay trưởng phòng bận họp."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "那明天呢？",
+              "reading": "Nà míngtiān ne?",
+              "vi": "Thế còn ngày mai?"
+            },
+            "options": [
+              "明天是星期四。",
+              "明天上午他有空。",
+              "明天我九点上班。"
+            ],
+            "answer": 1,
+            "why_vi": "Trả lời đúng điều được hỏi: lịch của trưởng phòng ngày mai."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "明天上午十点可以吗？",
+              "reading": "Míngtiān shàngwǔ shí diǎn kěyǐ ma?",
+              "vi": "Mười giờ sáng mai được không?"
+            },
+            "options": [
+              "不可以，现在十点。",
+              "可以，今天下午十点见。",
+              "可以，明天上午十点见。"
+            ],
+            "answer": 2,
+            "why_vi": "Xác nhận đúng thời gian vừa hẹn."
+          },
+          {
+            "partner": {
+              "speaker": "Lưu Dương",
+              "text": "好，谢谢！",
+              "reading": "Hǎo, xièxie!",
+              "vi": "Được, cảm ơn nhé!"
+            },
+            "options": [
+              "对不起，再见！",
+              "没关系，再见！",
+              "不客气，再见！"
+            ],
+            "answer": 2,
+            "why_vi": "Đáp lại lời cảm ơn bằng 不客气."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "开会",
+        "answers": [
+          "开会",
+          "kaihui",
+          "kai hui"
+        ],
+        "display": "开会 (kāihuì)",
+        "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "您明天下午有空吗？",
+        "reading": "Nín míngtiān xiàwǔ yǒu kòng ma?",
+        "vi": "Chiều mai anh/chị có rảnh không?"
+      }
+    ]
+  }
+]

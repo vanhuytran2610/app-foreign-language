@@ -1,0 +1,35 @@
+@layer theme, base, antd, components, utilities;
+@import "tailwindcss";
+
+/* Bảng màu và kiểu chữ theo bộ UI "Learn-Up": nền xám nhạt, thẻ xanh xám pastel, nút pastel bo tròn. */
+@theme {
+  --color-brand: #3b6fe0;
+  --color-brand-soft: #d0e3ff;
+  --color-nav: #c7d7ff;
+  --color-surface: #e6eff2;
+  --color-canvas: #f7f7f7;
+  --color-ink: #212121;
+  --color-muted: #a1a1a1;
+  --color-mint: #5be04a;
+  --color-pink: #fad1ff;
+  --color-peach: #ffe6cf;
+  --font-sans: Poppins, Inter, "Segoe UI", system-ui, -apple-system, "Noto Sans SC", "Noto Sans KR", sans-serif;
+}
+
+body { @apply bg-canvas text-ink antialiased; font-family: var(--font-sans); }
+
+/* Thẻ trắng và thẻ pastel */
+.card { @apply rounded-3xl bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04)]; }
+.tile { @apply rounded-[20px] bg-surface; }
+.chip { @apply inline-flex items-center rounded-full bg-white px-3.5 py-1.5 text-xs text-ink; }
+.round-btn { @apply grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white text-ink transition hover:bg-brand-soft; }
+
+/* Đáp án trong bài học */
+.opt { @apply w-full rounded-2xl border-2 border-transparent bg-white px-4 py-3.5 text-left shadow-[0_1px_2px_rgba(0,0,0,0.05)] transition hover:border-brand-soft hover:bg-brand-soft/40 disabled:cursor-default; }
+.opt-ok { @apply !border-emerald-500 !bg-emerald-50; }
+.opt-bad { @apply !border-rose-400 !bg-rose-50; }
+.opt-sel { @apply !border-brand !bg-brand-soft; }
+.target { font-family: Poppins, "Noto Sans SC", "Noto Sans KR", "Microsoft YaHei", "Malgun Gothic", var(--font-sans); }
+
+/* Thanh điều hướng dưới (mobile): nền trắng mờ, đổ bóng */
+.dock { @apply bg-white/70 backdrop-blur-md shadow-[0_4px_20px_rgba(75,75,75,0.25)]; }

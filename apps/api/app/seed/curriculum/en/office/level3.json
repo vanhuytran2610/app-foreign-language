@@ -1,0 +1,1793 @@
+[
+  {
+    "title": "Báo cáo tiến độ công việc",
+    "objectives_vi": "Cập nhật tiến độ dự án cho quản lý: việc đã xong, việc đang làm, việc bị chậm và bước tiếp theo; dùng thì hiện tại hoàn thành với already, yet, so far.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "progress",
+        "reading": "/ˈprɑːɡres/",
+        "meaning_vi": "tiến độ, sự tiến triển",
+        "pos": "danh từ",
+        "example": {
+          "text": "We've made good progress this week.",
+          "vi": "Tuần này chúng tôi đã có nhiều tiến triển."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "on track",
+        "reading": "/ˌɑːn ˈtræk/",
+        "meaning_vi": "đúng tiến độ, đúng kế hoạch",
+        "pos": "cụm tính từ",
+        "example": {
+          "text": "The website project is on track for the June launch.",
+          "vi": "Dự án website đang đúng tiến độ để ra mắt vào tháng Sáu."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "behind schedule",
+        "reading": "/bɪˌhaɪnd ˈskedʒuːl/",
+        "meaning_vi": "chậm tiến độ",
+        "pos": "cụm tính từ",
+        "example": {
+          "text": "We're two days behind schedule because of the supplier.",
+          "vi": "Chúng tôi đang chậm hai ngày vì nhà cung cấp."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "update",
+        "reading": "/ˈʌpdeɪt/",
+        "meaning_vi": "thông tin cập nhật",
+        "pos": "danh từ",
+        "example": {
+          "text": "Here's a quick update on the marketing campaign.",
+          "vi": "Đây là thông tin cập nhật nhanh về chiến dịch marketing."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "milestone",
+        "reading": "/ˈmaɪlstoʊn/",
+        "meaning_vi": "cột mốc (quan trọng của dự án)",
+        "pos": "danh từ",
+        "example": {
+          "text": "We've reached the first milestone: the design is finished.",
+          "vi": "Chúng tôi đã đạt cột mốc đầu tiên: phần thiết kế đã xong."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "so far",
+        "reading": "/ˌsoʊ ˈfɑːr/",
+        "meaning_vi": "cho đến nay",
+        "pos": "cụm trạng từ",
+        "example": {
+          "text": "So far, we've interviewed twelve customers.",
+          "vi": "Cho đến nay, chúng tôi đã phỏng vấn mười hai khách hàng."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "progress",
+        "reading": "/ˈprɑːɡres/",
+        "vi": "tiến độ (danh từ, nhấn âm đầu: PRÁ-grét)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "progress",
+            "right": "tiến độ"
+          },
+          {
+            "left": "on track",
+            "right": "đúng tiến độ"
+          },
+          {
+            "left": "behind schedule",
+            "right": "chậm tiến độ"
+          },
+          {
+            "left": "update",
+            "right": "thông tin cập nhật"
+          },
+          {
+            "left": "milestone",
+            "right": "cột mốc"
+          },
+          {
+            "left": "so far",
+            "right": "cho đến nay"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "We're two days behind schedule.",
+        "options": [
+          "Chúng tôi đi trước kế hoạch hai ngày.",
+          "Chúng tôi đang chậm tiến độ hai ngày.",
+          "Chúng tôi cần thêm hai ngày nghỉ.",
+          "Lịch họp bị dời hai ngày."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "worked",
+        "options": [
+          "works",
+          "work",
+          "worked"
+        ],
+        "answer": 2,
+        "hint_vi": "Đuôi -ed sau âm /k/ đọc là /t/: worked /wɜːrkt/. Người Việt hay nuốt âm cuối nên nghe thành 'work'. works /wɜːrks/ kết thúc bằng /s/."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "have / has + V3 (already, yet, so far)",
+        "usage_vi": "Thì hiện tại hoàn thành: báo việc đã xong tính đến bây giờ, không nói thời điểm cụ thể.",
+        "examples": [
+          {
+            "text": "We've already finished the design.",
+            "vi": "Chúng tôi đã làm xong phần thiết kế rồi."
+          },
+          {
+            "text": "Have you sent the invoice yet? — Not yet.",
+            "vi": "Bạn gửi hóa đơn chưa? — Chưa."
+          },
+          {
+            "text": "So far, we've signed three new clients.",
+            "vi": "Cho đến nay, chúng tôi đã ký với ba khách hàng mới."
+          }
+        ],
+        "note_vi": "Có thời điểm cụ thể (yesterday, last week) thì dùng quá khứ đơn: 'I sent it yesterday', không nói 'I've sent it yesterday'. 'already' đứng giữa have và V3; 'yet' đứng cuối câu hỏi và câu phủ định."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "We're currently + V-ing … / We're still + V-ing … / The next step is to + V",
+        "usage_vi": "Báo cáo việc đang làm, việc chưa xong và bước tiếp theo.",
+        "examples": [
+          {
+            "text": "We're currently testing the new website.",
+            "vi": "Hiện chúng tôi đang chạy thử website mới."
+          },
+          {
+            "text": "We're still waiting for the supplier's reply.",
+            "vi": "Chúng tôi vẫn đang chờ nhà cung cấp trả lời."
+          },
+          {
+            "text": "The next step is to train the sales team.",
+            "vi": "Bước tiếp theo là đào tạo đội kinh doanh."
+          }
+        ],
+        "note_vi": "'still' = vẫn đang (chưa xong); 'already' = đã xong (có khi sớm hơn dự kiến); 'yet' dùng trong câu hỏi, phủ định: 'not … yet' = chưa."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Have you finished the report",
+        "after": "?",
+        "vi": "Bạn đã viết xong báo cáo chưa?",
+        "options": [
+          "already",
+          "yet",
+          "still",
+          "so far"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "We",
+        "after": "already contacted all the suppliers.",
+        "vi": "Chúng tôi đã liên hệ với tất cả các nhà cung cấp rồi.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "did"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chúng tôi đã hoàn thành cột mốc đầu tiên.",
+        "tokens": [
+          "the",
+          "milestone.",
+          "We've",
+          "first",
+          "completed"
+        ],
+        "answer": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Tôi chưa nhận được báo giá.",
+        "tokens": [
+          "yet.",
+          "received",
+          "I",
+          "quote",
+          "haven't",
+          "the"
+        ],
+        "answer": [
+          2,
+          4,
+          1,
+          5,
+          3,
+          0
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Weekly progress update",
+        "lines": [
+          {
+            "speaker": "Rachel",
+            "text": "Thanks for coming, Minh. Can you give me an update on the website project?",
+            "vi": "Cảm ơn em đã đến, Minh. Em cập nhật cho chị về dự án website nhé?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "Sure. We've finished the home page and the product pages.",
+            "vi": "Dạ. Bọn em đã làm xong trang chủ và các trang sản phẩm."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "Great. What about the online payment system?",
+            "vi": "Tốt. Còn hệ thống thanh toán trực tuyến thì sao?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "We're still testing it. We've found a few bugs, but we've already fixed most of them.",
+            "vi": "Bọn em vẫn đang chạy thử. Bọn em tìm ra vài lỗi, nhưng đã sửa được gần hết rồi."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "Are we on track for the launch on May 20th?",
+            "vi": "Mình có kịp ra mắt vào ngày 20 tháng Năm không?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "I'm afraid we're about three days behind schedule. Our designer was sick last week.",
+            "vi": "Em e là mình đang chậm khoảng ba ngày. Tuần trước nhà thiết kế của bọn em bị ốm."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "I see. Is there anything I can do to help?",
+            "vi": "Chị hiểu. Chị có thể giúp gì không?"
+          },
+          {
+            "speaker": "Minh",
+            "text": "Could we get one more tester this week? Then we can catch up.",
+            "vi": "Tuần này mình có thể thêm một người kiểm thử không ạ? Như vậy bọn em sẽ bắt kịp tiến độ."
+          },
+          {
+            "speaker": "Rachel",
+            "text": "OK, I'll ask Kevin to join you. Please send me another update on Friday.",
+            "vi": "Được, chị sẽ bảo Kevin vào hỗ trợ. Thứ Sáu em gửi chị bản cập nhật tiếp nhé."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Nhóm của Minh đã hoàn thành phần nào?",
+            "options": [
+              "Trang chủ và các trang sản phẩm",
+              "Hệ thống thanh toán",
+              "Toàn bộ website"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Dự án đang thế nào so với kế hoạch?",
+            "options": [
+              "Đúng tiến độ",
+              "Chậm khoảng ba ngày",
+              "Nhanh hơn ba ngày"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Vì sao dự án bị chậm?",
+            "options": [
+              "Thiếu máy tính",
+              "Khách hàng đổi yêu cầu",
+              "Nhà thiết kế bị ốm tuần trước"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Rachel sẽ làm gì?",
+            "options": [
+              "Dời ngày ra mắt",
+              "Tự kiểm thử hệ thống",
+              "Bảo Kevin vào hỗ trợ"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Quản lý hỏi tiến độ đơn hàng. Đơn đang chậm vì nhà cung cấp giao hàng trễ, nhưng bạn đã có kế hoạch bù lại. Bạn nói:",
+        "options": [
+          "Everything is fine. Don't worry.",
+          "It's not my fault. Ask the supplier.",
+          "We're a bit behind schedule because the supplier delivered late, but we'll catch up by Friday."
+        ],
+        "answer": 2,
+        "explain_vi": "Báo cáo trung thực: nêu tình trạng, lý do và cách khắc phục. Đổ lỗi hoặc giấu vấn đề đều không chuyên nghiệp."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp hỏi: \"Have you finished the slides yet?\" Bạn mới làm được một nửa. Bạn nói:",
+        "options": [
+          "Yes, I finished them yesterday.",
+          "Not yet. I've done about half, and I'll finish them this afternoon.",
+          "Already. They're perfect."
+        ],
+        "answer": 1,
+        "explain_vi": "'Not yet' + phần đã làm được (thì hiện tại hoàn thành) + thời điểm sẽ xong."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A quick update for the boss",
+        "role_vi": "Bạn là Linh, phụ trách sự kiện ra mắt sản phẩm",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Hi Linh. How's the product launch event going?",
+              "vi": "Chào Linh. Sự kiện ra mắt sản phẩm đến đâu rồi em?"
+            },
+            "options": [
+              "It's going well. We've already booked the venue and sent the invitations.",
+              "I went to the venue.",
+              "It's on track yesterday."
+            ],
+            "answer": 0,
+            "why_vi": "Trả lời tổng quan rồi nêu những việc đã xong bằng thì hiện tại hoàn thành."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Great. Have the speakers confirmed yet?",
+              "vi": "Tốt. Các diễn giả đã xác nhận chưa?"
+            },
+            "options": [
+              "Yes, they confirmed yet.",
+              "Two of them have confirmed. We're still waiting for Dr. Hall.",
+              "No problem."
+            ],
+            "answer": 1,
+            "why_vi": "Nêu rõ ai đã xác nhận và ai chưa. 'yet' không dùng trong câu khẳng định như 'they confirmed yet'."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "OK. What if Dr. Hall can't come?",
+              "vi": "Được. Nếu tiến sĩ Hall không đến được thì sao?"
+            },
+            "options": [
+              "Then it's a problem.",
+              "She has already come.",
+              "I'll call her office again today. If she can't come, Mr. Lee is ready to speak instead."
+            ],
+            "answer": 2,
+            "why_vi": "Quản lý muốn biết phương án dự phòng; câu trả lời có hành động cụ thể và kế hoạch B."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Good plan. Is everything on budget so far?",
+              "vi": "Kế hoạch tốt. Đến giờ chi phí có nằm trong ngân sách không?"
+            },
+            "options": [
+              "Yes, we spend it tomorrow.",
+              "The budget is a milestone.",
+              "I'm not sure. Ask Accounting.",
+              "Yes. So far, we've spent about 60% of the budget."
+            ],
+            "answer": 3,
+            "why_vi": "Người phụ trách cần nắm số liệu; trả lời bằng con số cụ thể với 'so far'."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "behind schedule",
+        "answers": [
+          "behind schedule"
+        ],
+        "display": "behind schedule"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "We've finished the design, but we're still testing the payment system.",
+        "vi": "Chúng tôi đã làm xong phần thiết kế, nhưng vẫn đang chạy thử hệ thống thanh toán."
+      }
+    ]
+  },
+  {
+    "title": "Trong cuộc họp: nêu ý kiến, đồng ý, phản đối",
+    "objectives_vi": "Nêu ý kiến, đồng ý, phản đối lịch sự, đưa ra đề xuất trong cuộc họp và nói về hệ quả bằng câu điều kiện loại 1.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "opinion",
+        "reading": "/əˈpɪnjən/",
+        "meaning_vi": "ý kiến, quan điểm",
+        "pos": "danh từ",
+        "example": {
+          "text": "In my opinion, we should hire two more people.",
+          "vi": "Theo tôi, chúng ta nên tuyển thêm hai người."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "agree with",
+        "reading": "/əˈɡriː wɪð/",
+        "meaning_vi": "đồng ý với (ai, điều gì)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "I completely agree with you.",
+          "vi": "Tôi hoàn toàn đồng ý với anh."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "disagree",
+        "reading": "/ˌdɪsəˈɡriː/",
+        "meaning_vi": "không đồng ý",
+        "pos": "động từ",
+        "example": {
+          "text": "I'm afraid I disagree. The price is too high.",
+          "vi": "Tôi e là tôi không đồng ý. Giá đó quá cao."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "suggestion",
+        "reading": "/səɡˈdʒestʃən/",
+        "meaning_vi": "đề xuất, gợi ý",
+        "pos": "danh từ",
+        "example": {
+          "text": "Can I make a suggestion?",
+          "vi": "Tôi xin đưa ra một đề xuất được không?"
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "That's a good point.",
+        "reading": "/ðæts ə ˌɡʊd ˈpɔɪnt/",
+        "meaning_vi": "Ý đó hay đấy. / Anh/chị nói có lý.",
+        "pos": "cụm từ giao tiếp",
+        "example": {
+          "text": "That's a good point. Let's look at the costs too.",
+          "vi": "Ý đó hay. Chúng ta cũng xem xét chi phí nữa nhé."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "concern",
+        "reading": "/kənˈsɜːrn/",
+        "meaning_vi": "mối lo ngại",
+        "pos": "danh từ",
+        "example": {
+          "text": "My main concern is the deadline.",
+          "vi": "Điều tôi lo ngại nhất là hạn chót."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "suggestion",
+        "reading": "/səɡˈdʒestʃən/",
+        "vi": "đề xuất (nhấn âm giữa: sợg-GIÉT-chần)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "opinion",
+            "right": "ý kiến"
+          },
+          {
+            "left": "agree with",
+            "right": "đồng ý với"
+          },
+          {
+            "left": "disagree",
+            "right": "không đồng ý"
+          },
+          {
+            "left": "suggestion",
+            "right": "đề xuất"
+          },
+          {
+            "left": "concern",
+            "right": "mối lo ngại"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "I'm afraid I disagree.",
+        "options": [
+          "Tôi hoàn toàn đồng ý.",
+          "Tôi sợ là mình đến muộn.",
+          "Tôi e là tôi không đồng ý.",
+          "Tôi có một đề xuất."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "seat",
+        "options": [
+          "sit",
+          "seat",
+          "set"
+        ],
+        "answer": 1,
+        "hint_vi": "seat /siːt/ có âm i dài, miệng bè sang hai bên; sit /sɪt/ có âm i ngắn, dứt khoát; set /set/ là âm 'e'. Nhớ bật âm cuối /t/."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "I think we should + V / Why don't we + V? / How about + V-ing?",
+        "usage_vi": "Nêu ý kiến và đưa ra đề xuất trong cuộc họp.",
+        "examples": [
+          {
+            "text": "I think we should start with the Hanoi market.",
+            "vi": "Tôi nghĩ chúng ta nên bắt đầu với thị trường Hà Nội."
+          },
+          {
+            "text": "Why don't we ask our customers first?",
+            "vi": "Sao chúng ta không hỏi khách hàng trước?"
+          },
+          {
+            "text": "How about moving the deadline to next Friday?",
+            "vi": "Hay là chúng ta dời hạn chót sang thứ Sáu tuần sau?"
+          }
+        ],
+        "note_vi": "Sau 'How about' dùng V-ing; sau 'should' và 'Why don't we' dùng động từ nguyên mẫu. Không nói 'I think we should to…'. Phản đối lịch sự: 'I see your point, but…'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "If + hiện tại đơn, … will + V (câu điều kiện loại 1)",
+        "usage_vi": "Nói hệ quả có thể xảy ra của một đề xuất hay quyết định.",
+        "examples": [
+          {
+            "text": "If we lower the price, we'll get more customers.",
+            "vi": "Nếu chúng ta giảm giá, chúng ta sẽ có thêm khách hàng."
+          },
+          {
+            "text": "If we don't finish by Friday, the client will be unhappy.",
+            "vi": "Nếu không xong trước thứ Sáu, khách hàng sẽ không hài lòng."
+          },
+          {
+            "text": "We won't meet the deadline if we don't hire more people.",
+            "vi": "Chúng ta sẽ không kịp hạn chót nếu không tuyển thêm người."
+          }
+        ],
+        "note_vi": "Không dùng 'will' trong mệnh đề 'If': nói 'If we lower the price', không nói 'If we will lower the price'. Mệnh đề If đứng đầu câu thì có dấu phẩy."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Why don't we",
+        "after": "the client for feedback?",
+        "vi": "Sao chúng ta không hỏi ý kiến phản hồi của khách hàng?",
+        "options": [
+          "asking",
+          "to ask",
+          "ask",
+          "asked"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "If we",
+        "after": "the price, we'll lose customers.",
+        "vi": "Nếu chúng ta tăng giá, chúng ta sẽ mất khách.",
+        "options": [
+          "raise",
+          "will raise",
+          "raised",
+          "raising"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Tôi hiểu ý anh, nhưng chi phí quá cao.",
+        "tokens": [
+          "but",
+          "I",
+          "cost",
+          "your",
+          "too",
+          "see",
+          "high.",
+          "point,",
+          "the",
+          "is"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          7,
+          0,
+          8,
+          2,
+          9,
+          4,
+          6
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Nếu chúng ta bắt đầu sớm, chúng ta sẽ xong đúng hạn.",
+        "tokens": [
+          "we'll",
+          "time.",
+          "If",
+          "start",
+          "on",
+          "we",
+          "finish",
+          "early,"
+        ],
+        "answer": [
+          2,
+          5,
+          3,
+          7,
+          0,
+          6,
+          4,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Choosing a supplier",
+        "lines": [
+          {
+            "speaker": "Daniel",
+            "text": "OK, everyone. We need to choose a new packaging supplier. Sarah, what's your opinion?",
+            "vi": "Được rồi mọi người. Chúng ta cần chọn nhà cung cấp bao bì mới. Sarah, ý kiến của em thế nào?"
+          },
+          {
+            "speaker": "Sarah",
+            "text": "I think we should choose PackPro. Their price is the lowest.",
+            "vi": "Em nghĩ mình nên chọn PackPro. Giá của họ thấp nhất."
+          },
+          {
+            "speaker": "Minh",
+            "text": "That's a good point, but my main concern is quality. Their samples were quite thin.",
+            "vi": "Ý đó có lý, nhưng điều em lo nhất là chất lượng. Hàng mẫu của họ khá mỏng."
+          },
+          {
+            "speaker": "Sarah",
+            "text": "I see your point. But if we choose a more expensive supplier, our costs will go up by 15%.",
+            "vi": "Mình hiểu ý bạn. Nhưng nếu chọn nhà cung cấp đắt hơn, chi phí của mình sẽ tăng 15%."
+          },
+          {
+            "speaker": "Laura",
+            "text": "I agree with Minh. If the boxes break, we'll lose customers.",
+            "vi": "Chị đồng ý với Minh. Nếu hộp bị vỡ, mình sẽ mất khách."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Can I make a suggestion? Why don't we ask PackPro for better samples?",
+            "vi": "Anh đề xuất thế này được không? Sao mình không đề nghị PackPro gửi mẫu tốt hơn?"
+          },
+          {
+            "speaker": "Sarah",
+            "text": "That sounds good. If the new samples are OK, we can sign with them.",
+            "vi": "Nghe hay đấy ạ. Nếu mẫu mới ổn, mình có thể ký với họ."
+          },
+          {
+            "speaker": "Minh",
+            "text": "I agree. And we should check their delivery times too.",
+            "vi": "Em đồng ý. Và mình cũng nên kiểm tra thời gian giao hàng của họ."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Great. Sarah, can you contact them this week?",
+            "vi": "Tốt. Sarah, tuần này em liên hệ với họ được không?"
+          },
+          {
+            "speaker": "Sarah",
+            "text": "Sure. I'll call them tomorrow.",
+            "vi": "Vâng. Ngày mai em sẽ gọi cho họ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Vì sao Sarah muốn chọn PackPro?",
+            "options": [
+              "Họ giao hàng nhanh nhất",
+              "Giá của họ thấp nhất",
+              "Hàng mẫu của họ tốt nhất"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Minh lo ngại điều gì?",
+            "options": [
+              "Chất lượng",
+              "Thời gian giao hàng",
+              "Giá cả"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Cuộc họp quyết định gì?",
+            "options": [
+              "Ký hợp đồng với PackPro ngay",
+              "Tìm một nhà cung cấp khác",
+              "Đề nghị PackPro gửi mẫu tốt hơn"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Trong cuộc họp, giám đốc đề xuất giảm giá 30%. Bạn tính ra như vậy công ty sẽ lỗ. Bạn phản đối lịch sự:",
+        "options": [
+          "I see your point, but if we cut the price by 30%, we'll lose money on every order.",
+          "No, that's a bad idea.",
+          "OK, I agree with you."
+        ],
+        "answer": 0,
+        "explain_vi": "Ghi nhận ý người khác ('I see your point') rồi đưa lý do bằng câu điều kiện. 'That's a bad idea' quá thẳng với cấp trên."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp đang trình bày, bạn muốn xen vào góp một ý quan trọng. Bạn nói:",
+        "options": [
+          "Stop. Listen to me.",
+          "I disagree with everything.",
+          "Sorry to interrupt, but could I add something?"
+        ],
+        "answer": 2,
+        "explain_vi": "'Sorry to interrupt, but…' là cách xen vào lịch sự trong cuộc họp."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A marketing meeting",
+        "role_vi": "Bạn là Minh, nhân viên marketing",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "I think we should spend the whole budget on TV ads. What do you think, Minh?",
+              "vi": "Chị nghĩ mình nên dồn toàn bộ ngân sách cho quảng cáo truyền hình. Em thấy sao, Minh?"
+            },
+            "options": [
+              "I see your point, but TV is very expensive. Why don't we try social media too?",
+              "Yes, TV.",
+              "You're wrong."
+            ],
+            "answer": 0,
+            "why_vi": "Ghi nhận ý kiến rồi đề xuất phương án khác, không phản bác thẳng 'You're wrong'."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "Hmm. But will social media reach enough people?",
+              "vi": "Ừm. Nhưng mạng xã hội có tiếp cận đủ người không?"
+            },
+            "options": [
+              "I don't know.",
+              "Social media is a suggestion.",
+              "Yes, it will. Most of our customers are 18 to 30, and they're online every day."
+            ],
+            "answer": 2,
+            "why_vi": "Thuyết phục bằng thông tin về khách hàng mục tiêu."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "That's a good point. What about the cost?",
+              "vi": "Ý đó có lý. Thế còn chi phí?"
+            },
+            "options": [
+              "The cost is a concern.",
+              "If we move 30% of the budget to online ads, we'll save money and reach more young people.",
+              "I agree with the cost."
+            ],
+            "answer": 1,
+            "why_vi": "Dùng câu điều kiện loại 1 để nêu lợi ích cụ thể của đề xuất."
+          },
+          {
+            "partner": {
+              "speaker": "Laura",
+              "text": "OK, I agree. Can you prepare a plan for Friday's meeting?",
+              "vi": "Được, chị đồng ý. Em chuẩn bị kế hoạch cho cuộc họp thứ Sáu nhé?"
+            },
+            "options": [
+              "I disagree.",
+              "No problem, I prepared it last year.",
+              "Why don't we?",
+              "Sure. I'll send it to you by Thursday."
+            ],
+            "answer": 3,
+            "why_vi": "Nhận việc và hẹn thời hạn cụ thể trước cuộc họp."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "suggestion",
+        "answers": [
+          "suggestion"
+        ],
+        "display": "suggestion"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "I see your point, but if we lower the price, we'll lose money.",
+        "vi": "Tôi hiểu ý anh, nhưng nếu giảm giá, chúng ta sẽ bị lỗ."
+      }
+    ]
+  },
+  {
+    "title": "Đi công tác: vé, khách sạn, chi phí",
+    "objectives_vi": "Sắp xếp chuyến công tác, hỏi về vé máy bay, chỗ ở và công tác phí; hiểu quy định hoàn ứng viết ở thể bị động.",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "business trip",
+        "reading": "/ˈbɪznəs trɪp/",
+        "meaning_vi": "chuyến công tác",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "I'm going on a business trip to Singapore next week.",
+          "vi": "Tuần sau tôi đi công tác Singapore."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "flight",
+        "reading": "/flaɪt/",
+        "meaning_vi": "chuyến bay",
+        "pos": "danh từ",
+        "example": {
+          "text": "My flight leaves at 7:40 a.m.",
+          "vi": "Chuyến bay của tôi cất cánh lúc 7 giờ 40 sáng."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "accommodation",
+        "reading": "/əˌkɑːməˈdeɪʃn/",
+        "meaning_vi": "chỗ ở",
+        "pos": "danh từ",
+        "example": {
+          "text": "Accommodation is booked by the travel team.",
+          "vi": "Chỗ ở do nhóm phụ trách đi lại đặt."
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "expenses",
+        "reading": "/ɪkˈspensɪz/",
+        "meaning_vi": "chi phí, công tác phí",
+        "pos": "danh từ số nhiều",
+        "example": {
+          "text": "Please keep a record of all your expenses.",
+          "vi": "Vui lòng ghi lại tất cả các khoản chi của bạn."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "receipt",
+        "reading": "/rɪˈsiːt/",
+        "meaning_vi": "hóa đơn, biên lai",
+        "pos": "danh từ",
+        "example": {
+          "text": "Don't forget to ask for a receipt.",
+          "vi": "Đừng quên lấy hóa đơn nhé."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "reimburse",
+        "reading": "/ˌriːɪmˈbɜːrs/",
+        "meaning_vi": "hoàn tiền, thanh toán lại (khoản đã chi)",
+        "pos": "động từ",
+        "example": {
+          "text": "The company will reimburse your taxi fares.",
+          "vi": "Công ty sẽ hoàn lại tiền taxi cho bạn."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "receipt",
+        "reading": "/rɪˈsiːt/",
+        "vi": "hóa đơn (chữ p câm: ri-XÍT)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "business trip",
+            "right": "chuyến công tác"
+          },
+          {
+            "left": "flight",
+            "right": "chuyến bay"
+          },
+          {
+            "left": "accommodation",
+            "right": "chỗ ở"
+          },
+          {
+            "left": "expenses",
+            "right": "chi phí"
+          },
+          {
+            "left": "receipt",
+            "right": "hóa đơn"
+          },
+          {
+            "left": "reimburse",
+            "right": "hoàn tiền"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Accommodation is included.",
+        "options": [
+          "Chưa bao gồm vé máy bay.",
+          "Bữa sáng được miễn phí.",
+          "Khách sạn đã hết phòng.",
+          "Đã bao gồm chỗ ở."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "flight",
+        "options": [
+          "fright",
+          "flight",
+          "fight"
+        ],
+        "answer": 1,
+        "hint_vi": "flight /flaɪt/ có cụm /fl/: đọc liền f và l, không chèn 'ơ'; fright /fraɪt/ có /fr/; fight /faɪt/ không có l. Nhớ bật âm cuối /t/."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "am / is / are + V3 (by …) — bị động thì hiện tại",
+        "usage_vi": "Dùng nhiều trong quy định và quy trình, khi người thực hiện không quan trọng.",
+        "examples": [
+          {
+            "text": "Flights are booked by the travel team.",
+            "vi": "Vé máy bay do nhóm phụ trách đi lại đặt."
+          },
+          {
+            "text": "Meals are not included in the hotel price.",
+            "vi": "Giá khách sạn không bao gồm các bữa ăn."
+          },
+          {
+            "text": "Receipts must be submitted within seven days.",
+            "vi": "Hóa đơn phải được nộp trong vòng bảy ngày."
+          }
+        ],
+        "note_vi": "Đừng quên 'be': 'Flights are booked', không nói 'Flights booked'. Sau must / can / will thì dùng 'be + V3': 'must be submitted'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "has / have been + V3 · was / were + V3",
+        "usage_vi": "Bị động ở thì hiện tại hoàn thành (báo việc vừa xong) và quá khứ đơn (kể việc đã xảy ra).",
+        "examples": [
+          {
+            "text": "Your hotel has been booked for three nights.",
+            "vi": "Khách sạn của anh/chị đã được đặt ba đêm."
+          },
+          {
+            "text": "My flight was cancelled because of the storm.",
+            "vi": "Chuyến bay của tôi bị hủy vì bão."
+          },
+          {
+            "text": "The tickets have been sent to your email.",
+            "vi": "Vé đã được gửi vào email của anh/chị."
+          }
+        ],
+        "note_vi": "Tiếng Việt dùng 'được' cho việc tốt và 'bị' cho việc xấu, nhưng tiếng Anh dùng chung một cấu trúc: 'was booked' (được đặt), 'was cancelled' (bị hủy)."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "Taxi fares",
+        "after": "reimbursed by the company.",
+        "vi": "Tiền taxi được công ty hoàn lại.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "do"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Your hotel has been",
+        "after": "for three nights.",
+        "vi": "Khách sạn của bạn đã được đặt ba đêm.",
+        "options": [
+          "book",
+          "booking",
+          "booked",
+          "books"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Vé máy bay của bạn đã được gửi vào email.",
+        "tokens": [
+          "sent",
+          "Your",
+          "your",
+          "has",
+          "email.",
+          "ticket",
+          "been",
+          "to"
+        ],
+        "answer": [
+          1,
+          5,
+          3,
+          6,
+          0,
+          7,
+          2,
+          4
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Vui lòng giữ lại tất cả hóa đơn.",
+        "tokens": [
+          "all",
+          "receipts.",
+          "Please",
+          "your",
+          "keep"
+        ],
+        "answer": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Planning a business trip",
+        "lines": [
+          {
+            "speaker": "Minh",
+            "text": "Hi Grace. I'm going on a business trip to Singapore next Monday. Could you help me with the arrangements?",
+            "vi": "Chào chị Grace. Thứ Hai tới em đi công tác Singapore. Chị giúp em sắp xếp được không ạ?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "Of course. Your flight has already been booked. It leaves Ho Chi Minh City at 7:40 a.m.",
+            "vi": "Tất nhiên rồi. Vé máy bay của em đã được đặt. Chuyến bay rời TP. Hồ Chí Minh lúc 7 giờ 40 sáng."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Great. What about accommodation?",
+            "vi": "Tốt quá. Còn chỗ ở thì sao ạ?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "You're staying at the Harbor View Hotel for three nights. Breakfast is included.",
+            "vi": "Em ở khách sạn Harbor View ba đêm. Đã bao gồm bữa sáng."
+          },
+          {
+            "speaker": "Minh",
+            "text": "And how are other expenses paid, like taxis and meals?",
+            "vi": "Còn các chi phí khác như taxi và ăn uống thì thanh toán thế nào ạ?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "You pay first, and then you're reimbursed. Meals are covered up to $50 a day.",
+            "vi": "Em tự trả trước, sau đó sẽ được hoàn lại. Tiền ăn được chi tối đa 50 đô la mỗi ngày."
+          },
+          {
+            "speaker": "Minh",
+            "text": "OK. Do I need receipts for everything?",
+            "vi": "Vâng. Em có cần hóa đơn cho mọi khoản không ạ?"
+          },
+          {
+            "speaker": "Grace",
+            "text": "Yes. All receipts must be submitted within seven days after you return. If you lose a receipt, that expense won't be reimbursed.",
+            "vi": "Có. Tất cả hóa đơn phải nộp trong vòng bảy ngày sau khi em về. Nếu làm mất hóa đơn, khoản đó sẽ không được hoàn tiền."
+          },
+          {
+            "speaker": "Minh",
+            "text": "Got it. I'll keep them all in one folder.",
+            "vi": "Em hiểu rồi. Em sẽ để tất cả vào một bìa hồ sơ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Minh ở khách sạn mấy đêm?",
+            "options": [
+              "Hai đêm",
+              "Ba đêm",
+              "Bảy đêm"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Tiền ăn được chi tối đa bao nhiêu mỗi ngày?",
+            "options": [
+              "15 đô la",
+              "30 đô la",
+              "50 đô la"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Hóa đơn phải nộp trong thời hạn nào?",
+            "options": [
+              "Trong vòng 7 ngày sau khi về",
+              "Trước chuyến đi",
+              "Cuối tháng"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Bạn làm mất hóa đơn taxi trong chuyến công tác. Bạn hỏi phòng Kế toán:",
+        "options": [
+          "Give me my money back.",
+          "I don't have receipts. Pay me, please.",
+          "I'm afraid I lost one of my taxi receipts. Is there any other way to get it reimbursed?"
+        ],
+        "answer": 2,
+        "explain_vi": "Thừa nhận vấn đề và hỏi lịch sự về cách giải quyết; hai câu kia nghe như ra lệnh."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "A cancelled flight",
+        "role_vi": "Bạn là Linh, nhân viên hành chính lo việc đi lại cho sếp",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Mr. Wilson",
+              "text": "Linh, my flight to Bangkok has been cancelled. What should I do?",
+              "vi": "Linh, chuyến bay đi Bangkok của tôi bị hủy rồi. Tôi nên làm gì đây?"
+            },
+            "options": [
+              "Don't worry. I'll call the airline now and book you on the next flight.",
+              "Your flight is cancelled.",
+              "Why did you cancel it?"
+            ],
+            "answer": 0,
+            "why_vi": "Trấn an sếp và chủ động đưa ra hành động cụ thể."
+          },
+          {
+            "partner": {
+              "speaker": "Mr. Wilson",
+              "text": "Thanks. I have a meeting there at 2 p.m. tomorrow.",
+              "vi": "Cảm ơn. Tôi có cuộc họp ở đó lúc 2 giờ chiều mai."
+            },
+            "options": [
+              "OK, have a nice trip.",
+              "There's a flight at 6 a.m. tomorrow. If I book it, you'll arrive at 7:30, in time for the meeting.",
+              "Meetings are booked by the travel team."
+            ],
+            "answer": 1,
+            "why_vi": "Đưa ra phương án cụ thể và cho thấy sếp vẫn kịp cuộc họp."
+          },
+          {
+            "partner": {
+              "speaker": "Mr. Wilson",
+              "text": "Perfect. And the hotel?",
+              "vi": "Tuyệt. Còn khách sạn thì sao?"
+            },
+            "options": [
+              "The hotel was cancelled yesterday.",
+              "You can sleep at the airport.",
+              "I'll call the hotel and change your booking to start tomorrow."
+            ],
+            "answer": 2,
+            "why_vi": "Khi chuyến bay đổi, đặt phòng cũng phải dời ngày nhận phòng."
+          },
+          {
+            "partner": {
+              "speaker": "Mr. Wilson",
+              "text": "Great. Do I need to pay for the new ticket?",
+              "vi": "Tốt. Tôi có phải trả tiền vé mới không?"
+            },
+            "options": [
+              "Yes, flights are expensive.",
+              "I don't know. Ask Accounting.",
+              "No, it's paid by the company. I'll send the e-ticket to your email."
+            ],
+            "answer": 2,
+            "why_vi": "Trả lời rõ ràng và cho biết bước tiếp theo (gửi vé điện tử)."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "receipt",
+        "answers": [
+          "receipt"
+        ],
+        "display": "receipt"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Your flight has been booked, and your taxi fares will be reimbursed.",
+        "vi": "Vé máy bay của anh/chị đã được đặt, và tiền taxi sẽ được hoàn lại."
+      }
+    ]
+  },
+  {
+    "title": "Xin nghỉ phép & quy định công ty",
+    "objectives_vi": "Xin nghỉ phép, báo nghỉ ốm, hỏi về quy định nghỉ phép và phân biệt điều bắt buộc, không bắt buộc, bị cấm (have to, don't have to, mustn't).",
+    "est_minutes": 14,
+    "steps": [
+      {
+        "id": "v1",
+        "type": "vocab_card",
+        "term": "annual leave",
+        "reading": "/ˌænjuəl ˈliːv/",
+        "meaning_vi": "nghỉ phép năm",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Employees get 15 days of annual leave a year.",
+          "vi": "Nhân viên được nghỉ phép năm 15 ngày."
+        }
+      },
+      {
+        "id": "v2",
+        "type": "vocab_card",
+        "term": "sick leave",
+        "reading": "/ˈsɪk liːv/",
+        "meaning_vi": "nghỉ ốm",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "For more than two days of sick leave, you need a doctor's note.",
+          "vi": "Nghỉ ốm quá hai ngày thì bạn cần có giấy của bác sĩ."
+        }
+      },
+      {
+        "id": "v3",
+        "type": "vocab_card",
+        "term": "day off",
+        "reading": "/ˌdeɪ ˈɔːf/",
+        "meaning_vi": "ngày nghỉ",
+        "pos": "cụm danh từ",
+        "example": {
+          "text": "Can I take a day off next Friday?",
+          "vi": "Thứ Sáu tuần sau tôi xin nghỉ một ngày được không?"
+        }
+      },
+      {
+        "id": "v4",
+        "type": "vocab_card",
+        "term": "policy",
+        "reading": "/ˈpɑːləsi/",
+        "meaning_vi": "chính sách, quy định",
+        "pos": "danh từ",
+        "example": {
+          "text": "Please read the company's leave policy.",
+          "vi": "Vui lòng đọc quy định nghỉ phép của công ty."
+        }
+      },
+      {
+        "id": "v5",
+        "type": "vocab_card",
+        "term": "approve",
+        "reading": "/əˈpruːv/",
+        "meaning_vi": "phê duyệt, chấp thuận",
+        "pos": "động từ",
+        "example": {
+          "text": "Your request has been approved by your manager.",
+          "vi": "Đơn của bạn đã được quản lý phê duyệt."
+        }
+      },
+      {
+        "id": "v6",
+        "type": "vocab_card",
+        "term": "cover for",
+        "reading": "/ˈkʌvər fɔːr/",
+        "meaning_vi": "làm thay (ai đó khi họ vắng mặt)",
+        "pos": "cụm động từ",
+        "example": {
+          "text": "Kevin will cover for me while I'm away.",
+          "vi": "Kevin sẽ làm thay tôi trong thời gian tôi vắng mặt."
+        }
+      },
+      {
+        "id": "p1",
+        "type": "pron_word",
+        "text": "policy",
+        "reading": "/ˈpɑːləsi/",
+        "vi": "chính sách (nhấn âm đầu: PÁ-lơ-xi)"
+      },
+      {
+        "id": "m1",
+        "type": "match_pairs",
+        "pairs": [
+          {
+            "left": "annual leave",
+            "right": "nghỉ phép năm"
+          },
+          {
+            "left": "sick leave",
+            "right": "nghỉ ốm"
+          },
+          {
+            "left": "day off",
+            "right": "ngày nghỉ"
+          },
+          {
+            "left": "policy",
+            "right": "quy định"
+          },
+          {
+            "left": "approve",
+            "right": "phê duyệt"
+          },
+          {
+            "left": "cover for",
+            "right": "làm thay"
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "type": "listen_choose",
+        "audio_text": "Can I take a day off next Friday?",
+        "options": [
+          "Thứ Sáu này tôi làm thêm được không?",
+          "Thứ Sáu tuần sau tôi xin nghỉ một ngày được không?",
+          "Tôi nghỉ ốm từ thứ Sáu tuần trước.",
+          "Thứ Sáu tuần sau công ty có nghỉ không?"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "t1",
+        "type": "tone_pick",
+        "display": "Nghe và chọn từ bạn nghe được",
+        "audio_text": "leave",
+        "options": [
+          "leaf",
+          "live",
+          "leave"
+        ],
+        "answer": 2,
+        "hint_vi": "leave /liːv/ có âm i dài và kết thúc bằng /v/ (rung); live /lɪv/ có âm i ngắn; leaf /liːf/ kết thúc bằng /f/ (không rung)."
+      },
+      {
+        "id": "g1",
+        "type": "grammar_card",
+        "pattern": "have to / don't have to / must / mustn't + V",
+        "usage_vi": "Nói điều bắt buộc, không bắt buộc và bị cấm theo quy định công ty.",
+        "examples": [
+          {
+            "text": "You have to submit leave requests two weeks in advance.",
+            "vi": "Bạn phải gửi đơn xin nghỉ trước hai tuần."
+          },
+          {
+            "text": "You don't have to bring a doctor's note for one day of sick leave.",
+            "vi": "Nghỉ ốm một ngày thì không cần nộp giấy bác sĩ."
+          },
+          {
+            "text": "You mustn't share your password with anyone.",
+            "vi": "Bạn không được chia sẻ mật khẩu với bất kỳ ai."
+          }
+        ],
+        "note_vi": "'don't have to' = không bắt buộc; 'mustn't' = cấm. Người Việt hay nhầm vì cả hai đều có thể dịch là 'không phải / không được'."
+      },
+      {
+        "id": "g2",
+        "type": "grammar_card",
+        "pattern": "Would it be possible to + V? / Is it OK if I + hiện tại đơn?",
+        "usage_vi": "Xin phép quản lý một cách lịch sự.",
+        "examples": [
+          {
+            "text": "Would it be possible to take Thursday and Friday off?",
+            "vi": "Tôi có thể xin nghỉ thứ Năm và thứ Sáu được không ạ?"
+          },
+          {
+            "text": "Is it OK if I leave an hour early today?",
+            "vi": "Hôm nay tôi về sớm một tiếng có được không?"
+          },
+          {
+            "text": "I was wondering if I could work from home on Monday.",
+            "vi": "Tôi muốn hỏi liệu thứ Hai tôi có thể làm việc ở nhà không."
+          }
+        ],
+        "note_vi": "Những câu này lịch sự hơn nhiều so với 'I want a day off'. Sau 'Is it OK if I' dùng hiện tại đơn, không dùng 'will'."
+      },
+      {
+        "id": "f1",
+        "type": "fill_blank",
+        "before": "You",
+        "after": "bring a doctor's note for just one day of sick leave.",
+        "vi": "Nghỉ ốm chỉ một ngày thì bạn không cần nộp giấy bác sĩ.",
+        "options": [
+          "mustn't",
+          "don't have to",
+          "has to"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "f2",
+        "type": "fill_blank",
+        "before": "Would it be possible",
+        "after": "take next Monday off?",
+        "vi": "Tôi có thể xin nghỉ thứ Hai tuần sau được không?",
+        "options": [
+          "for",
+          "that",
+          "of",
+          "to"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "a1",
+        "type": "arrange",
+        "vi": "Chiều thứ Sáu tôi xin nghỉ có được không?",
+        "tokens": [
+          "take",
+          "Is",
+          "off?",
+          "if",
+          "it",
+          "Friday",
+          "OK",
+          "afternoon",
+          "I"
+        ],
+        "answer": [
+          1,
+          4,
+          6,
+          3,
+          8,
+          0,
+          5,
+          7,
+          2
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "a2",
+        "type": "arrange",
+        "vi": "Bạn phải gửi đơn trước hai tuần.",
+        "tokens": [
+          "submit",
+          "in",
+          "You",
+          "request",
+          "have",
+          "advance.",
+          "to",
+          "two",
+          "your",
+          "weeks"
+        ],
+        "answer": [
+          2,
+          4,
+          6,
+          0,
+          8,
+          3,
+          7,
+          9,
+          1,
+          5
+        ],
+        "joiner": " "
+      },
+      {
+        "id": "d1",
+        "type": "listen_dialogue",
+        "title": "Asking for leave",
+        "lines": [
+          {
+            "speaker": "Linh",
+            "text": "Daniel, do you have a minute?",
+            "vi": "Anh Daniel, anh có rảnh một chút không ạ?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Sure, Linh. What's up?",
+            "vi": "Có chứ Linh. Có chuyện gì thế?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "My sister is getting married in Da Nang next month. Would it be possible to take three days off, from the 14th to the 16th?",
+            "vi": "Tháng sau chị gái em cưới ở Đà Nẵng. Em có thể xin nghỉ ba ngày, từ ngày 14 đến ngày 16 được không ạ?"
+          },
+          {
+            "speaker": "Daniel",
+            "text": "Congratulations to her! Let me check the calendar. Hmm, we have the client audit on the 15th.",
+            "vi": "Chúc mừng chị em nhé! Để anh xem lịch. Ừm, ngày 15 mình có đợt kiểm toán của khách hàng."
+          },
+          {
+            "speaker": "Linh",
+            "text": "I know. I've already asked Minh, and he's happy to cover for me. I'll also finish the audit documents before I leave.",
+            "vi": "Em biết ạ. Em đã hỏi Minh và bạn ấy sẵn lòng làm thay em. Em cũng sẽ làm xong hồ sơ kiểm toán trước khi nghỉ."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "That sounds fine, then. How many days of annual leave do you have left?",
+            "vi": "Vậy thì ổn. Em còn bao nhiêu ngày phép năm?"
+          },
+          {
+            "speaker": "Linh",
+            "text": "I've used five days, so I still have ten.",
+            "vi": "Em đã dùng năm ngày, nên vẫn còn mười ngày ạ."
+          },
+          {
+            "speaker": "Daniel",
+            "text": "OK. Please submit the request in the HR system, and I'll approve it today.",
+            "vi": "Được. Em gửi đơn trên hệ thống nhân sự nhé, hôm nay anh sẽ duyệt."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Thank you so much, Daniel.",
+            "vi": "Em cảm ơn anh nhiều ạ."
+          }
+        ],
+        "questions": [
+          {
+            "q": "Linh xin nghỉ để làm gì?",
+            "options": [
+              "Đi du lịch",
+              "Dự đám cưới của chị gái",
+              "Đi khám bệnh"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Ai sẽ làm thay Linh?",
+            "options": [
+              "Daniel",
+              "Phòng Nhân sự",
+              "Minh"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Linh còn bao nhiêu ngày phép năm?",
+            "options": [
+              "10 ngày",
+              "5 ngày",
+              "15 ngày"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Linh cần làm gì tiếp theo?",
+            "options": [
+              "Gửi email cho Minh",
+              "Gặp khách hàng vào ngày 15",
+              "Gửi đơn trên hệ thống nhân sự"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": "s1",
+        "type": "situation_choice",
+        "prompt_vi": "Sáng nay bạn bị sốt cao và không thể đi làm. Bạn nhắn tin cho quản lý Laura:",
+        "options": [
+          "Hi Laura, I'm sorry, but I have a high fever and can't come in today. I'll keep my phone on if anything urgent comes up.",
+          "I'm sick. No work today.",
+          "Can I take annual leave next month?"
+        ],
+        "answer": 0,
+        "explain_vi": "Báo sớm, xin lỗi, nêu lý do ngắn gọn và cho biết vẫn có thể liên lạc khi cần."
+      },
+      {
+        "id": "s2",
+        "type": "situation_choice",
+        "prompt_vi": "Đồng nghiệp mới hỏi có bắt buộc mặc vest mỗi ngày không. Theo quy định, chỉ cần ăn mặc lịch sự, khi gặp khách mới phải mặc vest. Bạn nói:",
+        "options": [
+          "You have to wear a suit every day.",
+          "You mustn't wear a suit.",
+          "You don't have to wear a suit every day, but you have to wear one when you meet clients."
+        ],
+        "answer": 2,
+        "explain_vi": "'don't have to' = không bắt buộc; 'have to' = bắt buộc trong trường hợp gặp khách."
+      },
+      {
+        "id": "c1",
+        "type": "convo_choice",
+        "title": "Calling in sick",
+        "role_vi": "Bạn là Minh, gọi điện báo ốm cho quản lý Rachel",
+        "turns": [
+          {
+            "partner": {
+              "speaker": "Rachel",
+              "text": "Hello, Rachel speaking.",
+              "vi": "A lô, Rachel nghe."
+            },
+            "options": [
+              "Hi Rachel, it's Minh. I'm afraid I'm not feeling well today.",
+              "Hi, I want a day off.",
+              "Hello, can I take a message?"
+            ],
+            "answer": 0,
+            "why_vi": "Giới thiệu mình và báo tình hình một cách nhẹ nhàng bằng 'I'm afraid…'."
+          },
+          {
+            "partner": {
+              "speaker": "Rachel",
+              "text": "Oh no, I'm sorry to hear that. What's wrong?",
+              "vi": "Ôi, chị rất tiếc. Em bị sao thế?"
+            },
+            "options": [
+              "Nothing. I just want to rest.",
+              "I have a bad cold and a high fever. I don't think I can come in today.",
+              "It's the leave policy."
+            ],
+            "answer": 1,
+            "why_vi": "Nêu triệu chứng ngắn gọn và xác nhận không thể đi làm."
+          },
+          {
+            "partner": {
+              "speaker": "Rachel",
+              "text": "Don't worry. Do you have anything urgent today?",
+              "vi": "Đừng lo. Hôm nay em có việc gì gấp không?"
+            },
+            "options": [
+              "No, nothing.",
+              "Yes, you have to do it.",
+              "I have a call with Sunrise Foods at 10. Could Kevin cover for me? I'll send him my notes."
+            ],
+            "answer": 2,
+            "why_vi": "Chủ động sắp xếp người làm thay và bàn giao tài liệu, thể hiện trách nhiệm."
+          },
+          {
+            "partner": {
+              "speaker": "Rachel",
+              "text": "Sure, I'll ask him. Remember, if you're off for more than two days, you have to bring a doctor's note.",
+              "vi": "Được, chị sẽ bảo cậu ấy. Nhớ là nếu nghỉ quá hai ngày, em phải nộp giấy bác sĩ nhé."
+            },
+            "options": [
+              "I mustn't bring it.",
+              "Is it OK if I don't?",
+              "Yes, I approved it.",
+              "Understood. I'll see a doctor today and keep you updated."
+            ],
+            "answer": 3,
+            "why_vi": "Xác nhận đã hiểu quy định và hứa cập nhật tình hình."
+          }
+        ]
+      },
+      {
+        "id": "dc1",
+        "type": "dictation",
+        "audio_text": "annual leave",
+        "answers": [
+          "annual leave"
+        ],
+        "display": "annual leave"
+      },
+      {
+        "id": "ps1",
+        "type": "pron_sentence",
+        "text": "Would it be possible to take three days off next month?",
+        "vi": "Tôi có thể xin nghỉ ba ngày vào tháng sau được không ạ?"
+      }
+    ]
+  }
+]

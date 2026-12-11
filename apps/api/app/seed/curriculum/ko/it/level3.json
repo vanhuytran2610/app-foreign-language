@@ -1,0 +1,1825 @@
+[
+ {
+  "title": "Lập kế hoạch sprint & ước lượng",
+  "objectives_vi": "Cùng nhóm lập kế hoạch sprint: ước lượng công sức, sắp xếp thứ tự ưu tiên và nói mức chắc chắn bằng -(으)ㄹ 것 같다, -아/어야 하다.",
+  "est_minutes": 14,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "스프린트",
+    "reading": "seupeurinteu",
+    "meaning_vi": "sprint (chu kỳ phát triển ngắn)",
+    "pos": "danh từ",
+    "example": {
+     "text": "이번 스프린트는 2주 동안 진행돼요.",
+     "reading": "Ibeon seupeurinteuneun i ju dongan jinhaengdwaeyo.",
+     "vi": "Sprint lần này kéo dài 2 tuần."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "백로그",
+    "reading": "baengnogeu",
+    "meaning_vi": "backlog (danh sách việc cần làm)",
+    "pos": "danh từ",
+    "example": {
+     "text": "백로그에서 중요한 작업부터 골라요.",
+     "reading": "Baengnogeueseo jungyohan jageopbuteo gollayo.",
+     "vi": "Ta chọn từ backlog những task quan trọng trước."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "우선순위",
+    "reading": "useonsunwi",
+    "meaning_vi": "thứ tự ưu tiên",
+    "pos": "danh từ",
+    "example": {
+     "text": "결제 오류가 우선순위가 가장 높아요.",
+     "reading": "Gyeolje oryuga useonsunwiga gajang nopayo.",
+     "vi": "Lỗi thanh toán có độ ưu tiên cao nhất."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "추정하다",
+    "reading": "chujeonghada",
+    "meaning_vi": "ước lượng",
+    "pos": "động từ",
+    "example": {
+     "text": "각 작업의 공수를 먼저 추정해 봅시다.",
+     "reading": "Gak jageobui gongsureul meonjeo chujeonghae bopsida.",
+     "vi": "Trước hết hãy thử ước lượng công sức của từng task."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "공수",
+    "reading": "gongsu",
+    "meaning_vi": "công sức (man-day)",
+    "pos": "danh từ",
+    "example": {
+     "text": "이 작업은 공수가 3일 정도 들 것 같아요.",
+     "reading": "I jageobeun gongsuga sam il jeongdo deul geot gatayo.",
+     "vi": "Task này chắc tốn khoảng 3 ngày công."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "일정",
+    "reading": "iljeong",
+    "meaning_vi": "lịch trình, tiến độ",
+    "pos": "danh từ",
+    "example": {
+     "text": "다음 주 일정을 확인해 보세요.",
+     "reading": "Daeum ju iljeongeul hwaginhae boseyo.",
+     "vi": "Hãy xem lại lịch tuần sau."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "우선순위",
+    "reading": "useonsunwi",
+    "vi": "thứ tự ưu tiên — 위 đọc nhanh 'u-i' liền thành [wi], không tách thành hai âm"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "스프린트",
+      "right": "sprint"
+     },
+     {
+      "left": "백로그",
+      "right": "backlog"
+     },
+     {
+      "left": "우선순위",
+      "right": "thứ tự ưu tiên"
+     },
+     {
+      "left": "추정하다",
+      "right": "ước lượng"
+     },
+     {
+      "left": "공수",
+      "right": "công sức (man-day)"
+     },
+     {
+      "left": "일정",
+      "right": "lịch trình"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "이 작업은 공수가 3일 정도 들 것 같아요.",
+    "options": [
+     "Task này đã xong sau 3 ngày.",
+     "Tôi nghĩ task này tốn khoảng 3 ngày công.",
+     "Sprint này kéo dài 3 ngày.",
+     "Ngày mai tôi sẽ nộp task này."
+    ],
+    "answer": 1
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "우선순위",
+    "options": [
+     "Thứ tự ưu tiên",
+     "Lịch trình",
+     "Ước lượng",
+     "Backlog"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "빨리",
+    "options": [
+     "발리",
+     "빨리",
+     "팔리"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅂ thường (giữa b và p), ㅃ căng (như p tiếng Việt, không hơi), ㅍ bật hơi mạnh (như ph kèm hơi thở)."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄹ 것 같다",
+    "reading": "-(eu)l geot gatda",
+    "usage_vi": "Tôi nghĩ là… / chắc là… (phỏng đoán về tương lai). Nghe khiêm tốn hơn khẳng định, rất hợp khi ước lượng thời gian.",
+    "examples": [
+     {
+      "text": "이 기능은 이틀 정도 걸릴 것 같아요.",
+      "reading": "I gineungeun iteul jeongdo geollil geot gatayo.",
+      "vi": "Chức năng này chắc mất khoảng hai ngày."
+     },
+     {
+      "text": "이번 스프린트에 다 끝낼 수 있을 것 같아요.",
+      "reading": "Ibeon seupeurinteue da kkeunnael su isseul geot gatayo.",
+      "vi": "Tôi nghĩ sprint này làm xong hết được."
+     },
+     {
+      "text": "테스트까지 하면 일정이 늦어질 것 같아요.",
+      "reading": "Teseuteukkaji hamyeon iljeongi neujeojil geot gatayo.",
+      "vi": "Nếu test nữa thì lịch chắc sẽ trễ."
+     }
+    ],
+    "note_vi": "Gốc có patchim thêm -을: 먹을 것 같아요; không patchim dùng -ㄹ: 걸릴 것 같아요. Khi ước lượng, đừng khẳng định chắc nịch bằng -ㄹ 거예요 vì lỡ trễ sẽ mất uy tín."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-아/어야 하다",
+    "reading": "-a/eoya hada",
+    "usage_vi": "Phải… (nghĩa vụ, việc bắt buộc). Khẩu ngữ cũng nói -아/어야 돼요.",
+    "examples": [
+     {
+      "text": "이번 주까지 설계를 끝내야 해요.",
+      "reading": "Ibeon jukkaji seolgyereul kkeunnaeya haeyo.",
+      "vi": "Phải xong phần thiết kế trước hết tuần này."
+     },
+     {
+      "text": "우선순위가 높은 작업부터 해야 합니다.",
+      "reading": "Useonsunwiga nopeun jageopbuteo haeya hamnida.",
+      "vi": "Phải làm task có độ ưu tiên cao trước."
+     },
+     {
+      "text": "출시 전에 리뷰를 받아야 해요.",
+      "reading": "Chulsi jeone ribyureul badaya haeyo.",
+      "vi": "Trước khi phát hành phải được review."
+     }
+    ],
+    "note_vi": "Nguyên âm ㅏ/ㅗ → -아야, còn lại → -어야, 하다 → 해야. Với cấp trên hoặc khi báo cáo, dùng 해야 합니다 cho trang trọng."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "이 기능은 이틀 정도 걸릴",
+    "after": " 같아요.",
+    "vi": "Chức năng này chắc mất khoảng hai ngày.",
+    "options": [
+     "것",
+     "수",
+     "때"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "출시 전에 코드 리뷰를 받",
+    "after": " 해요.",
+    "vi": "Trước khi phát hành phải được review code.",
+    "options": [
+     "으면",
+     "아서",
+     "아야"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Phải làm task có độ ưu tiên cao trước.",
+    "tokens": [
+     "끝내야",
+     "높은",
+     "해요.",
+     "우선순위가",
+     "작업부터"
+    ],
+    "answer": [
+     3,
+     1,
+     4,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Họp lập kế hoạch sprint",
+    "lines": [
+     {
+      "speaker": "PM 이서연",
+      "text": "다음 스프린트 계획을 세워 봅시다. 백로그부터 볼까요?",
+      "reading": "Daeum seupeurinteu gyehoegeul sewo bopsida. Baengnogeubuteo bolkkayo?",
+      "vi": "Ta lập kế hoạch sprint tới nhé. Xem backlog trước nhé?"
+     },
+     {
+      "speaker": "준호",
+      "text": "결제 오류 수정이 우선순위가 가장 높아요.",
+      "reading": "Gyeolje oryu sujeongi useonsunwiga gajang nopayo.",
+      "vi": "Sửa lỗi thanh toán có ưu tiên cao nhất."
+     },
+     {
+      "speaker": "PM 이서연",
+      "text": "맞아요. 민 씨, 이 작업은 얼마나 걸릴 것 같아요?",
+      "reading": "Majayo. Min ssi, i jageobeun eolmana geollil geot gatayo?",
+      "vi": "Đúng rồi. Minh, em nghĩ task này mất bao lâu?"
+     },
+     {
+      "speaker": "민",
+      "text": "원인을 먼저 분석해야 해서 이틀 정도 걸릴 것 같아요.",
+      "reading": "Wonineul meonjeo bunseokaeya haeseo iteul jeongdo geollil geot gatayo.",
+      "vi": "Phải phân tích nguyên nhân trước nên em nghĩ mất khoảng hai ngày."
+     },
+     {
+      "speaker": "준호",
+      "text": "테스트까지 하면 3일은 필요할 것 같은데요.",
+      "reading": "Teseuteukkaji hamyeon sam ireun piryohal geot gateundeyo.",
+      "vi": "Nếu tính cả test thì tôi nghĩ cần 3 ngày."
+     },
+     {
+      "speaker": "PM 이서연",
+      "text": "그럼 3일로 추정하고 일정에 반영합시다.",
+      "reading": "Geureom sam illo chujeonghago iljeonge banyeonghapsida.",
+      "vi": "Vậy ước lượng 3 ngày và đưa vào lịch nhé."
+     },
+     {
+      "speaker": "민",
+      "text": "네. 그런데 이번 스프린트에 알림 기능도 넣어야 해요?",
+      "reading": "Ne. Geureonde ibeon seupeurinteue allim gineungdo neoeoya haeyo?",
+      "vi": "Vâng. Nhưng sprint này có phải đưa cả chức năng thông báo vào không?"
+     },
+     {
+      "speaker": "PM 이서연",
+      "text": "시간이 부족할 것 같아요. 알림 기능은 다음 스프린트로 미룹시다.",
+      "reading": "Sigani bujokal geot gatayo. Allim gineungeun daeum seupeurinteuro mirupsida.",
+      "vi": "Tôi nghĩ không đủ thời gian. Dời chức năng thông báo sang sprint sau nhé."
+     },
+     {
+      "speaker": "준호",
+      "text": "좋아요. 이번 스프린트 목표는 결제 오류 수정으로 정하죠.",
+      "reading": "Joayo. Ibeon seupeurinteu mokpyoneun gyeolje oryu sujeongeuro jeonghajyo.",
+      "vi": "Được. Chốt mục tiêu sprint này là sửa lỗi thanh toán."
+     },
+     {
+      "speaker": "PM 이서연",
+      "text": "네, 정리해서 공유할게요.",
+      "reading": "Ne, jeongnihaeseo gongyuhalgeyo.",
+      "vi": "Vâng, tôi sẽ tổng hợp rồi chia sẻ."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Task nào có thứ tự ưu tiên cao nhất?",
+      "options": [
+       "Chức năng thông báo",
+       "Sửa lỗi thanh toán",
+       "Viết tài liệu"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Ước lượng cuối cùng của task là bao lâu?",
+      "options": [
+       "3 ngày",
+       "2 ngày",
+       "2 tuần"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Chức năng thông báo được xử lý thế nào?",
+      "options": [
+       "Làm ngay trong sprint này",
+       "Bỏ hẳn",
+       "Dời sang sprint sau"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Sếp hỏi task này mất bao lâu. Bạn chưa chắc chắn và muốn đưa ước lượng khiêm tốn: khoảng 3 ngày. Bạn nói:",
+    "options": [
+     "3일 걸렸어요.",
+     "3일 걸려야 해요.",
+     "3일 정도 걸릴 것 같아요.",
+     "3일 걸릴 수 없어요."
+    ],
+    "answer": 2,
+    "explain_vi": "Dùng -(으)ㄹ 것 같다 để ước lượng mềm mỏng. -았어요 là quá khứ, -아야 해요 là nghĩa vụ, không hợp ý."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn muốn nhắc đồng nghiệp rằng phải review xong trước khi phát hành. Bạn nói:",
+    "options": [
+     "출시 후에 리뷰를 끝낼 거예요.",
+     "출시 전에 리뷰가 끝났어요.",
+     "리뷰는 안 해도 돼요.",
+     "출시 전에 리뷰를 끝내야 해요."
+    ],
+    "answer": 3,
+    "explain_vi": "끝내야 해요 diễn tả việc bắt buộc; các câu còn lại nói sau khi phát hành, đã xong hoặc không cần."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Trả lời PM về ước lượng",
+    "role_vi": "Bạn là Minh, lập trình viên trong nhóm",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "PM 이서연",
+       "text": "이 작업, 공수를 어느 정도로 추정해요?",
+       "reading": "I jageop, gongsureul eoneu jeongdoro chujeonghaeyo?",
+       "vi": "Task này em ước lượng khoảng bao nhiêu công?"
+      },
+      "options": [
+       "4일 전에 끝냈어요.",
+       "공수는 중요하지 않아요.",
+       "4일 정도 걸릴 것 같아요."
+      ],
+      "answer": 2,
+      "why_vi": "Hỏi ước lượng thì trả lời bằng -(으)ㄹ 것 같아요."
+     },
+     {
+      "partner": {
+       "speaker": "PM 이서연",
+       "text": "일정이 좀 빡빡한데 이번 주 안에 가능해요?",
+       "reading": "Iljeongi jom ppakppakande ibeon ju ane ganeunghaeyo?",
+       "vi": "Lịch hơi gấp, trong tuần này có làm được không?"
+      },
+      "options": [
+       "이번 주는 어려울 것 같아요. 다음 주 월요일까지는 끝낼 수 있어요.",
+       "네, 이번 주에 끝낼 거예요. 하지만 테스트는 안 할 거예요.",
+       "일정을 추정하지 않았어요."
+      ],
+      "answer": 0,
+      "why_vi": "Nói thẳng là khó nhưng đưa mốc thay thế. Bỏ test để kịp là giải pháp tồi."
+     },
+     {
+      "partner": {
+       "speaker": "PM 이서연",
+       "text": "그럼 우선순위를 어떻게 정할까요?",
+       "reading": "Geureom useonsunwireul eotteoke jeonghalkkayo?",
+       "vi": "Vậy ta sắp xếp thứ tự ưu tiên thế nào?"
+      },
+      "options": [
+       "알림 기능부터 해야 해요.",
+       "결제 오류부터 해야 해요. 알림 기능은 나중에 해도 돼요.",
+       "우선순위는 없어요."
+      ],
+      "answer": 1,
+      "why_vi": "Lỗi thanh toán ảnh hưởng người dùng nên làm trước."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "일정",
+    "answers": [
+     "일정",
+     "iljeong"
+    ],
+    "display": "일정 (iljeong)",
+    "hint_vi": "lịch trình, tiến độ"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "우선순위가 높은 작업부터 끝내야 해요.",
+    "reading": "Useonsunwiga nopeun jageopbuteo kkeunnaeya haeyo.",
+    "vi": "Phải làm xong task có độ ưu tiên cao trước."
+   }
+  ]
+ },
+ {
+  "title": "Review code & góp ý",
+  "objectives_vi": "Góp ý khi review code một cách lịch sự và phản hồi lại góp ý, dùng -는데/-(으)ㄴ데 để mở lời và -(으)니까 để nêu lý do.",
+  "est_minutes": 14,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "코드 리뷰",
+    "reading": "kodeu ribyu",
+    "meaning_vi": "review code",
+    "pos": "danh từ",
+    "example": {
+     "text": "오늘 오후에 코드 리뷰가 있어요.",
+     "reading": "Oneul ohue kodeu ribyuga isseoyo.",
+     "vi": "Chiều nay có buổi review code."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "가독성",
+    "reading": "gadokseong",
+    "meaning_vi": "độ dễ đọc (của code)",
+    "pos": "danh từ",
+    "example": {
+     "text": "이 함수는 가독성이 좀 떨어지는 것 같아요.",
+     "reading": "I hamsuneun gadokseongi jom tteoreojineun geot gatayo.",
+     "vi": "Tôi thấy hàm này hơi khó đọc."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "리팩터링",
+    "reading": "ripaekteoring",
+    "meaning_vi": "refactoring (cải tổ code)",
+    "pos": "danh từ",
+    "example": {
+     "text": "중복 코드는 리팩터링하는 게 좋겠어요.",
+     "reading": "Jungbok kodeuneun ripaekteoringhaneun ge jokesseoyo.",
+     "vi": "Code trùng lặp thì nên refactor."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "반영하다",
+    "reading": "banyeonghada",
+    "meaning_vi": "áp dụng, đưa vào (góp ý)",
+    "pos": "động từ",
+    "example": {
+     "text": "말씀하신 의견을 반영해서 수정했어요.",
+     "reading": "Malsseumhasin uigyeoneul banyeonghaeseo sujeonghaesseoyo.",
+     "vi": "Tôi đã sửa theo ý kiến anh/chị góp ý."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "승인하다",
+    "reading": "seunginhada",
+    "meaning_vi": "phê duyệt (approve)",
+    "pos": "động từ",
+    "example": {
+     "text": "문제가 없으면 승인할게요.",
+     "reading": "Munjega eopseumyeon seunginhalgeyo.",
+     "vi": "Nếu không có vấn đề thì tôi sẽ approve."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "변수",
+    "reading": "byeonsu",
+    "meaning_vi": "biến (trong code)",
+    "pos": "danh từ",
+    "example": {
+     "text": "변수 이름이 너무 짧아서 의미를 알기 어려워요.",
+     "reading": "Byeonsu ireumi neomu jjalbaseo uimireul algi eoryeowoyo.",
+     "vi": "Tên biến ngắn quá nên khó hiểu ý nghĩa."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "가독성",
+    "reading": "gadokseong",
+    "vi": "độ dễ đọc — ㅅ sau patchim ㄱ đọc căng: [가독썽]; ㄱ cuối âm tiết 'dok' ngắt, không bật hơi"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "코드 리뷰",
+      "right": "review code"
+     },
+     {
+      "left": "가독성",
+      "right": "độ dễ đọc"
+     },
+     {
+      "left": "리팩터링",
+      "right": "refactor"
+     },
+     {
+      "left": "반영하다",
+      "right": "áp dụng góp ý"
+     },
+     {
+      "left": "승인하다",
+      "right": "phê duyệt"
+     },
+     {
+      "left": "변수",
+      "right": "biến"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "말씀하신 의견을 반영해서 수정했어요.",
+    "options": [
+     "Tôi đã sửa theo ý kiến anh/chị góp ý.",
+     "Tôi sẽ không áp dụng ý kiến đó.",
+     "Tôi đã phê duyệt PR rồi.",
+     "Anh/chị hãy sửa lại code giúp tôi."
+    ],
+    "answer": 0
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "변수",
+    "options": [
+     "hàm",
+     "kiểu dữ liệu",
+     "lỗi",
+     "biến"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "차요",
+    "options": [
+     "자요",
+     "짜요",
+     "차요"
+    ],
+    "answer": 2,
+    "hint_vi": "ㅈ thường (như ch nhẹ), ㅉ căng (như ch nén chặt, không hơi), ㅊ bật hơi mạnh. 차요 = lạnh, 짜요 = mặn, 자요 = ngủ."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "A/V-는데 / -(으)ㄴ데",
+    "reading": "-neunde / -(eu)nde",
+    "usage_vi": "Nêu bối cảnh rồi mới đề nghị hoặc hỏi. Rất hay dùng để góp ý nhẹ nhàng khi review.",
+    "examples": [
+     {
+      "text": "이 함수가 너무 긴데 나눠 보면 어때요?",
+      "reading": "I hamsuga neomu ginde nanwo bomyeon eottaeyo?",
+      "vi": "Hàm này dài quá, thử tách ra thì sao?"
+     },
+     {
+      "text": "변수 이름이 헷갈리는데 좀 바꿀 수 있어요?",
+      "reading": "Byeonsu ireumi hetgallineunde jom bakkul su isseoyo?",
+      "vi": "Tên biến dễ nhầm, bạn đổi được không?"
+     },
+     {
+      "text": "테스트는 통과했는데 성능이 걱정돼요.",
+      "reading": "Teseuteuneun tonggwahaenneunde seongneungi geokjeongdwaeyo.",
+      "vi": "Test thì qua rồi nhưng tôi lo về hiệu năng."
+     }
+    ],
+    "note_vi": "Động từ: -는데; tính từ: -(으)ㄴ데; quá khứ: -았/었는데. -는데 không nhất thiết là 'nhưng', nó chỉ mở bối cảnh để người nghe đáp lại. Thêm -요 (…는데요) cho nghe mềm hơn."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-(으)니까",
+    "reading": "-(eu)nikka",
+    "usage_vi": "Vì… nên… Nêu lý do cho lời đề nghị, mệnh lệnh hoặc rủ rê.",
+    "examples": [
+     {
+      "text": "중복 코드가 많으니까 리팩터링해 주세요.",
+      "reading": "Jungbok kodeuga maneunikka ripaekteoringhae juseyo.",
+      "vi": "Code trùng lặp nhiều nên hãy refactor giúp tôi."
+     },
+     {
+      "text": "시간이 없으니까 오늘 안에 승인해 주세요.",
+      "reading": "Sigani eopseunikka oneul ane seunginhae juseyo.",
+      "vi": "Vì không còn thời gian, hãy duyệt trong hôm nay."
+     },
+     {
+      "text": "아직 테스트가 없으니까 머지하지 마세요.",
+      "reading": "Ajik teseuteuga eopseunikka meojihaji maseyo.",
+      "vi": "Chưa có test nên đừng merge."
+     }
+    ],
+    "note_vi": "-(으)니까 đi được với mệnh lệnh (-세요, -ㅂ시다, -(으)ㄹ게요), còn -아/어서 thì không. Sai: '바빠서 확인해 주세요'. Đúng: '바쁘니까 나중에 확인해 주세요'."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "이 함수가 너무 긴",
+    "after": " 나눠 보면 어때요?",
+    "vi": "Hàm này dài quá, thử tách ra thì sao?",
+    "options": [
+     "니까",
+     "고",
+     "데"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "시간이 없",
+    "after": " 오늘 안에 승인해 주세요.",
+    "vi": "Vì không còn thời gian, hãy duyệt trong hôm nay.",
+    "options": [
+     "으니까",
+     "으려고",
+     "으러"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Vì có nhiều code trùng lặp nên hãy refactor.",
+    "tokens": [
+     "리팩터링해",
+     "중복 코드가",
+     "주세요.",
+     "많으니까"
+    ],
+    "answer": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Test thì qua rồi nhưng tôi lo về hiệu năng.",
+    "tokens": [
+     "걱정돼요.",
+     "통과했는데",
+     "테스트는",
+     "성능이"
+    ],
+    "answer": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Review PR",
+    "lines": [
+     {
+      "speaker": "리뷰어 박",
+      "text": "민 씨, PR 잘 봤어요. 전체적으로 좋은데 몇 가지 의견이 있어요.",
+      "reading": "Min ssi, pia jal bwasseoyo. Jeonchejeogeuro joeunde myeot gaji uigyeoni isseoyo.",
+      "vi": "Minh, tôi đã xem PR rồi. Nhìn chung tốt, nhưng có vài ý kiến."
+     },
+     {
+      "speaker": "민",
+      "text": "네, 말씀해 주세요.",
+      "reading": "Ne, malsseumhae juseyo.",
+      "vi": "Vâng, anh cứ nói ạ."
+     },
+     {
+      "speaker": "리뷰어 박",
+      "text": "이 함수가 너무 길어서 가독성이 떨어지는 것 같아요.",
+      "reading": "I hamsuga neomu gireoseo gadokseongi tteoreojineun geot gatayo.",
+      "vi": "Hàm này dài quá nên tôi thấy khó đọc."
+     },
+     {
+      "speaker": "민",
+      "text": "그렇군요. 두 개 함수로 나눌까요?",
+      "reading": "Geureokunyo. Du gae hamsuro nanulkkayo?",
+      "vi": "Ra vậy. Em tách thành hai hàm nhé?"
+     },
+     {
+      "speaker": "리뷰어 박",
+      "text": "네, 그렇게 하면 테스트도 쉬워질 거예요. 그리고 변수 이름이 헷갈리는데 좀 더 명확하게 바꿔 주세요.",
+      "reading": "Ne, geureoke hamyeon teseuteudo swiwojil geoyeyo. Geurigo byeonsu ireumi hetgallineunde jom deo myeonghwakage bakkwo juseyo.",
+      "vi": "Ừ, làm vậy thì test cũng dễ hơn. Còn tên biến dễ nhầm, em đổi cho rõ hơn nhé."
+     },
+     {
+      "speaker": "민",
+      "text": "알겠습니다. 오늘 안에 반영해서 다시 올릴게요.",
+      "reading": "Algetseumnida. Oneul ane banyeonghaeseo dasi ollilgeyo.",
+      "vi": "Em hiểu rồi. Trong hôm nay em sửa xong rồi đẩy lên lại."
+     },
+     {
+      "speaker": "리뷰어 박",
+      "text": "서두르지 않아도 돼요. 내일 오전까지만 올리면 돼요.",
+      "reading": "Seodureuji anado dwaeyo. Naeil ojeonkkajiman ollimyeon dwaeyo.",
+      "vi": "Không cần vội. Chỉ cần đẩy lên trước sáng mai là được."
+     },
+     {
+      "speaker": "민",
+      "text": "감사합니다. 다른 부분은 문제 없을까요?",
+      "reading": "Gamsahamnida. Dareun bubuneun munje eopseulkkayo?",
+      "vi": "Cảm ơn anh. Các phần khác không có vấn đề chứ ạ?"
+     },
+     {
+      "speaker": "리뷰어 박",
+      "text": "나머지는 괜찮아 보여요. 수정하면 바로 승인할게요.",
+      "reading": "Nameojineun gwaenchana boyeoyo. Sujeonghamyeon baro seunginhalgeyo.",
+      "vi": "Phần còn lại trông ổn. Sửa xong là tôi approve ngay."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Reviewer nhận xét gì về hàm?",
+      "options": [
+       "Chạy quá chậm",
+       "Quá dài nên khó đọc",
+       "Có lỗi bảo mật"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Ngoài việc tách hàm, Minh cần sửa gì?",
+      "options": [
+       "Đặt tên biến rõ ràng hơn",
+       "Thêm tài liệu",
+       "Xóa test"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Hạn nộp lại PR là khi nào?",
+      "options": [
+       "Ngay trong giờ này",
+       "Cuối tuần sau",
+       "Trước sáng mai"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn là reviewer, muốn góp ý nhẹ nhàng rằng hàm quá dài và gợi ý tách ra. Bạn nói:",
+    "options": [
+     "함수가 좀 긴데 두 개로 나누면 어떨까요?",
+     "함수가 너무 길어요. 다시 쓰세요.",
+     "함수가 길어서 승인했어요.",
+     "함수를 나눴는데요."
+    ],
+    "answer": 0,
+    "explain_vi": "Mở bối cảnh bằng -(으)ㄴ데 rồi gợi ý bằng -(으)면 어떨까요? nghe lịch sự, không áp đặt."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Reviewer đã góp ý, bạn sửa xong và muốn báo lại. Bạn nói:",
+    "options": [
+     "말씀하신 부분은 반영하지 않을게요.",
+     "말씀하신 부분을 승인했어요.",
+     "말씀하신 부분은 반영해서 다시 올렸어요.",
+     "이미 다 반영하니까 보세요."
+    ],
+    "answer": 2,
+    "explain_vi": "Dùng 반영하다 để báo đã áp dụng góp ý; 승인하다 là việc của reviewer."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Phản hồi góp ý review",
+    "role_vi": "Bạn là Minh, tác giả của PR",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "리뷰어 박",
+       "text": "이 변수 이름은 좀 모호한데요.",
+       "reading": "I byeonsu ireumeun jom mohohandeyo.",
+       "vi": "Tên biến này hơi mơ hồ."
+      },
+      "options": [
+       "아니요, 바꾸지 않을 거예요.",
+       "아, 그렇네요. 더 명확한 이름으로 바꿀게요.",
+       "변수는 이미 승인했어요."
+      ],
+      "answer": 1,
+      "why_vi": "Chấp nhận góp ý hợp lý và hứa sửa bằng -(으)ㄹ게요."
+     },
+     {
+      "partner": {
+       "speaker": "리뷰어 박",
+       "text": "그리고 같은 코드가 세 군데나 있어요.",
+       "reading": "Geurigo gateun kodeuga se gundena isseoyo.",
+       "vi": "Với lại cùng một đoạn code xuất hiện tới ba chỗ."
+      },
+      "options": [
+       "중복이 많으니까 하나로 합쳐서 리팩터링하겠습니다.",
+       "세 군데나 있으니까 그냥 두겠습니다.",
+       "세 군데에서 테스트했어요."
+      ],
+      "answer": 0,
+      "why_vi": "Nêu lý do bằng -(으)니까 và đề xuất cách xử lý cụ thể."
+     },
+     {
+      "partner": {
+       "speaker": "리뷰어 박",
+       "text": "수정하고 다시 요청해 주세요.",
+       "reading": "Sujeonghago dasi yocheonghae juseyo.",
+       "vi": "Sửa xong thì yêu cầu review lại nhé."
+      },
+      "options": [
+       "네, 어제 올렸습니다.",
+       "아니요, 요청하지 않아도 승인해 주세요.",
+       "네, 오늘 안에 반영해서 다시 올리겠습니다."
+      ],
+      "answer": 2,
+      "why_vi": "Hứa thời hạn rõ ràng với reviewer."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "리팩터링",
+    "answers": [
+     "리팩터링",
+     "ripaekteoring"
+    ],
+    "display": "리팩터링 (ripaekteoring)",
+    "hint_vi": "refactoring"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "함수가 길어서 두 개로 나누면 어떨까요?",
+    "reading": "Hamsuga gireoseo du gaero nanumyeon eotteolkkayo?",
+    "vi": "Hàm dài nên tách thành hai hàm thì sao nhỉ?"
+   }
+  ]
+ },
+ {
+  "title": "Giải thích kiến trúc & quy trình triển khai",
+  "objectives_vi": "Mô tả cấu trúc hệ thống và các bước triển khai (trước/sau khi deploy, rollback) bằng -기 위해(서) và -기 전에/-(으)ㄴ 후에.",
+  "est_minutes": 14,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "서버",
+    "reading": "seobeo",
+    "meaning_vi": "máy chủ (server)",
+    "pos": "danh từ",
+    "example": {
+     "text": "서버는 클라우드에 있어요.",
+     "reading": "Seobeoneun keullaudeue isseoyo.",
+     "vi": "Server nằm trên cloud."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "배포하다",
+    "reading": "baepohada",
+    "meaning_vi": "triển khai, deploy",
+    "pos": "động từ",
+    "example": {
+     "text": "금요일 오후에는 배포하지 않아요.",
+     "reading": "Geumyoil ohueneun baepohaji anayo.",
+     "vi": "Chiều thứ Sáu chúng tôi không deploy."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "환경",
+    "reading": "hwangyeong",
+    "meaning_vi": "môi trường (dev, staging, production)",
+    "pos": "danh từ",
+    "example": {
+     "text": "운영 환경과 개발 환경은 서버가 달라요.",
+     "reading": "Unyeong hwangyeonggwa gaebal hwangyeongeun seobeoga dallayo.",
+     "vi": "Môi trường vận hành và môi trường phát triển dùng server khác nhau."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "구조",
+    "reading": "gujo",
+    "meaning_vi": "cấu trúc, kiến trúc",
+    "pos": "danh từ",
+    "example": {
+     "text": "서비스 구조를 간단히 설명할게요.",
+     "reading": "Seobiseu gujoreul gandanhi seolmyeonghalgeyo.",
+     "vi": "Tôi sẽ giải thích đơn giản về cấu trúc dịch vụ."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "롤백하다",
+    "reading": "rolbaekada",
+    "meaning_vi": "rollback, quay về phiên bản trước",
+    "pos": "động từ",
+    "example": {
+     "text": "문제가 생기면 바로 롤백해야 해요.",
+     "reading": "Munjega saenggimyeon baro rolbaekaeya haeyo.",
+     "vi": "Nếu có vấn đề thì phải rollback ngay."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "파이프라인",
+    "reading": "paipeurain",
+    "meaning_vi": "pipeline (CI/CD)",
+    "pos": "danh từ",
+    "example": {
+     "text": "배포 파이프라인이 자동으로 실행돼요.",
+     "reading": "Baepo paipeuraini jadongeuro silhaengdwaeyo.",
+     "vi": "Pipeline deploy chạy tự động."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "롤백",
+    "reading": "rolbaek",
+    "vi": "rollback — patchim ㄱ cuối âm tiết đọc ngắt, không bật hơi, nghe như 'rôn-bec' dứt khoát"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "서버",
+      "right": "máy chủ"
+     },
+     {
+      "left": "배포하다",
+      "right": "triển khai (deploy)"
+     },
+     {
+      "left": "환경",
+      "right": "môi trường"
+     },
+     {
+      "left": "구조",
+      "right": "cấu trúc"
+     },
+     {
+      "left": "롤백하다",
+      "right": "quay về bản trước"
+     },
+     {
+      "left": "파이프라인",
+      "right": "pipeline"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "배포하기 전에 테스트를 해야 해요.",
+    "options": [
+     "Sau khi deploy phải test.",
+     "Tôi đã deploy xong rồi.",
+     "Trước khi deploy phải test.",
+     "Khi deploy thì không cần test."
+    ],
+    "answer": 2
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "롤백",
+    "options": [
+     "triển khai",
+     "quay lại phiên bản trước",
+     "sao lưu",
+     "khởi động lại"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "꿀",
+    "options": [
+     "굴",
+     "꿀",
+     "쿨"
+    ],
+    "answer": 1,
+    "hint_vi": "ㄱ thường (giữa g và k), ㄲ căng (như k nén, không hơi), ㅋ bật hơi mạnh. 굴 = hàu, 꿀 = mật ong."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-기 위해(서)",
+    "reading": "-gi wihae(seo)",
+    "usage_vi": "Để… (mục đích). Danh từ thì dùng N을/를 위해(서).",
+    "examples": [
+     {
+      "text": "안정적으로 서비스하기 위해서 서버를 두 대로 늘렸어요.",
+      "reading": "Anjeongjeogeuro seobiseuhagi wihaeseo seobeoreul du daero neullyeosseoyo.",
+      "vi": "Để vận hành ổn định, chúng tôi đã tăng server lên hai máy."
+     },
+     {
+      "text": "배포 시간을 줄이기 위해 파이프라인을 만들었어요.",
+      "reading": "Baepo siganeul jurigi wihae paipeuraineul mandeureosseoyo.",
+      "vi": "Để giảm thời gian deploy, chúng tôi đã dựng pipeline."
+     },
+     {
+      "text": "오류를 빨리 찾기 위해서 로그를 확인해요.",
+      "reading": "Oryureul ppalli chatgi wihaeseo rogeureul hwaginhaeyo.",
+      "vi": "Để tìm lỗi nhanh, tôi xem log."
+     }
+    ],
+    "note_vi": "Chỉ đi với động từ (không đi với tính từ). Câu chính ở phía sau phải là hành động, không dùng -세요/-ㅂ시다 với dạng này. Khẩu ngữ hay rút gọn thành -(으)려고."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-기 전에 / V-(으)ㄴ 후에",
+    "reading": "-gi jeone / -(eu)n hue",
+    "usage_vi": "Trước khi… / Sau khi… Chỉ thứ tự hai việc.",
+    "examples": [
+     {
+      "text": "배포하기 전에 스테이징에서 확인해야 해요.",
+      "reading": "Baepohagi jeone seuteijingeseo hwaginhaeya haeyo.",
+      "vi": "Trước khi deploy phải kiểm tra trên staging."
+     },
+     {
+      "text": "배포한 후에 로그를 모니터링해요.",
+      "reading": "Baepohan hue rogeureul moniteoringhaeyo.",
+      "vi": "Sau khi deploy, chúng tôi theo dõi log."
+     },
+     {
+      "text": "코드를 머지한 후에 파이프라인이 자동으로 실행돼요.",
+      "reading": "Kodeureul meojihan hue paipeuraini jadongeuro silhaengdwaeyo.",
+      "vi": "Sau khi merge code, pipeline tự động chạy."
+     }
+    ],
+    "note_vi": "-기 전에 giữ nguyên gốc động từ, không chia thì. -(으)ㄴ 후에: gốc có patchim thêm -은 (먹은 후에), không patchim dùng -ㄴ (배포한 후에). Đừng nói '배포하기 후에' hay '배포한 전에'."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "서비스를 안정적으로 운영하",
+    "after": " 위해서 서버를 늘렸어요.",
+    "vi": "Để vận hành dịch vụ ổn định, chúng tôi đã tăng server.",
+    "options": [
+     "는",
+     "기",
+     "ㄴ"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "배포하",
+    "after": " 전에 스테이징에서 확인해야 해요.",
+    "vi": "Trước khi deploy phải kiểm tra trên staging.",
+    "options": [
+     "기",
+     "ㄴ",
+     "ㄹ"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Sau khi deploy, tôi theo dõi log.",
+    "tokens": [
+     "로그를",
+     "배포한",
+     "모니터링해요.",
+     "후에"
+    ],
+    "answer": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Để giảm thời gian deploy, tôi đã dựng pipeline.",
+    "tokens": [
+     "줄이기 위해",
+     "만들었어요.",
+     "배포 시간을",
+     "파이프라인을"
+    ],
+    "answer": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Giải thích quy trình deploy cho người mới",
+    "lines": [
+     {
+      "speaker": "팀장 이",
+      "text": "신입 분들을 위해 배포 과정을 간단히 설명할게요.",
+      "reading": "Sinip bundeureul wihae baepo gwajeongeul gandanhi seolmyeonghalgeyo.",
+      "vi": "Tôi sẽ giải thích đơn giản quy trình deploy cho các bạn mới."
+     },
+     {
+      "speaker": "팀장 이",
+      "text": "먼저 코드를 머지하면 파이프라인이 자동으로 실행돼요.",
+      "reading": "Meonjeo kodeureul meojihamyeon paipeuraini jadongeuro silhaengdwaeyo.",
+      "vi": "Đầu tiên, khi merge code thì pipeline tự động chạy."
+     },
+     {
+      "speaker": "린",
+      "text": "그럼 바로 운영 서버에 올라가는 거예요?",
+      "reading": "Geureom baro unyeong seobeoe ollaganeun geoyeyo?",
+      "vi": "Vậy là nó lên thẳng server vận hành ạ?"
+     },
+     {
+      "speaker": "팀장 이",
+      "text": "아니요, 먼저 개발 환경에서 테스트하고, 스테이징에서 한 번 더 확인해요.",
+      "reading": "Aniyo, meonjeo gaebal hwangyeongeseo teseuteuhago, seuteijingeseo han beon deo hwaginhaeyo.",
+      "vi": "Không, trước hết test ở môi trường dev, rồi kiểm tra thêm một lần trên staging."
+     },
+     {
+      "speaker": "팀장 이",
+      "text": "운영에 배포하기 전에 팀장 승인이 꼭 필요해요.",
+      "reading": "Unyeonge baepohagi jeone timjang seungini kkok piryohaeyo.",
+      "vi": "Trước khi deploy lên vận hành nhất định cần trưởng nhóm duyệt."
+     },
+     {
+      "speaker": "린",
+      "text": "배포한 후에는 어떤 것을 확인해야 해요?",
+      "reading": "Baepohan hueneun eotteon geoseul hwaginhaeya haeyo?",
+      "vi": "Sau khi deploy thì phải kiểm tra những gì ạ?"
+     },
+     {
+      "speaker": "팀장 이",
+      "text": "로그와 응답 시간을 모니터링해야 해요. 오류가 늘어나면 바로 알려 주세요.",
+      "reading": "Rogeuwa eungdap siganeul moniteoringhaeya haeyo. Oryuga neureonamyeon baro allyeo juseyo.",
+      "vi": "Phải theo dõi log và thời gian phản hồi. Nếu lỗi tăng lên thì báo ngay cho tôi."
+     },
+     {
+      "speaker": "린",
+      "text": "문제가 생기면 어떻게 해요?",
+      "reading": "Munjega saenggimyeon eotteoke haeyo?",
+      "vi": "Nếu có vấn đề thì làm thế nào ạ?"
+     },
+     {
+      "speaker": "팀장 이",
+      "text": "이전 버전으로 롤백하면 돼요. 5분이면 끝나요.",
+      "reading": "Ijeon beojeoneuro rolbaekamyeon dwaeyo. O bunimyeon kkeunnayo.",
+      "vi": "Chỉ cần rollback về phiên bản trước. 5 phút là xong."
+     },
+     {
+      "speaker": "린",
+      "text": "잘 알겠습니다. 첫 배포 때 옆에서 도와주실 수 있으세요?",
+      "reading": "Jal algetseumnida. Cheot baepo ttae yeopeseo dowajusil su isseuseyo?",
+      "vi": "Em hiểu rồi ạ. Lần deploy đầu, anh ngồi cạnh giúp em được không?"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Sau khi merge code thì chuyện gì xảy ra?",
+      "options": [
+       "Pipeline chạy tự động",
+       "Code lên thẳng server vận hành",
+       "Phải deploy thủ công"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Trước khi deploy lên vận hành cần có gì?",
+      "options": [
+       "Sao lưu toàn bộ database",
+       "Thông báo cho khách hàng",
+       "Sự phê duyệt của trưởng nhóm"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Nếu có sự cố sau khi deploy thì làm gì?",
+      "options": [
+       "Sửa trực tiếp trên server",
+       "Rollback về phiên bản trước",
+       "Đợi đến hôm sau"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn muốn nói rằng phải được trưởng nhóm duyệt trước khi deploy lên môi trường vận hành. Bạn nói:",
+    "options": [
+     "운영 환경에 배포한 후에 승인을 받아야 해요.",
+     "운영 환경에는 승인이 필요 없어요.",
+     "팀장님이 배포하기 위해 승인했어요.",
+     "운영 환경에 배포하기 전에 팀장님 승인을 받아야 해요."
+    ],
+    "answer": 3,
+    "explain_vi": "-기 전에 = trước khi, kết hợp -아/어야 해요 để nói việc bắt buộc."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn muốn giải thích lý do dựng pipeline. Bạn nói:",
+    "options": [
+     "배포 시간을 줄인 후에 파이프라인을 만들었어요.",
+     "배포 시간을 줄이기 위해 파이프라인을 만들었어요.",
+     "파이프라인을 만들기 전에 시간이 줄었어요.",
+     "배포 시간이 줄었는데 파이프라인이 없어요."
+    ],
+    "answer": 1,
+    "explain_vi": "-기 위해 diễn tả mục đích của hành động."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Giải thích cho đồng nghiệp mới",
+    "role_vi": "Bạn là kỹ sư có kinh nghiệm hướng dẫn người mới",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "신입 린",
+       "text": "배포는 어떻게 하는 거예요?",
+       "reading": "Baeponeun eotteoke haneun geoyeyo?",
+       "vi": "Deploy được thực hiện như thế nào ạ?"
+      },
+      "options": [
+       "서버를 직접 껐다 켜면 돼요.",
+       "배포는 금요일에만 해요.",
+       "머지하면 파이프라인이 자동으로 실행돼요."
+      ],
+      "answer": 2,
+      "why_vi": "Trả lời đúng quy trình: merge xong, pipeline tự chạy."
+     },
+     {
+      "partner": {
+       "speaker": "신입 린",
+       "text": "운영에 올리기 전에 뭘 확인해야 돼요?",
+       "reading": "Unyeonge olligi jeone mwol hwaginhaeya dwaeyo?",
+       "vi": "Trước khi đưa lên vận hành thì phải kiểm tra gì ạ?"
+      },
+      "options": [
+       "스테이징에서 테스트하고 승인을 받아야 해요.",
+       "아무것도 확인하지 않아도 돼요.",
+       "운영 서버는 확인할 수 없어요."
+      ],
+      "answer": 0,
+      "why_vi": "Quy trình đúng là test ở staging và xin duyệt."
+     },
+     {
+      "partner": {
+       "speaker": "신입 린",
+       "text": "배포했는데 오류가 늘었어요. 어떻게 하죠?",
+       "reading": "Baepohaenneunde oryuga neureosseoyo. Eotteoke hajyo?",
+       "vi": "Em deploy xong thì lỗi tăng lên. Làm sao đây ạ?"
+      },
+      "options": [
+       "오류가 사라질 때까지 기다릴게요.",
+       "바로 이전 버전으로 롤백하고 원인을 분석할게요.",
+       "배포한 후에 다시 확인하지 마세요."
+      ],
+      "answer": 1,
+      "why_vi": "Khi lỗi tăng sau deploy, rollback trước rồi mới phân tích."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "배포",
+    "answers": [
+     "배포",
+     "baepo"
+    ],
+    "display": "배포 (baepo)",
+    "hint_vi": "triển khai, deploy"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "배포하기 전에 스테이징에서 꼭 확인해 주세요.",
+    "reading": "Baepohagi jeone seuteijingeseo kkok hwaginhae juseyo.",
+    "vi": "Trước khi deploy, nhất định hãy kiểm tra trên staging."
+   }
+  ]
+ },
+ {
+  "title": "Cơ sở dữ liệu & API",
+  "objectives_vi": "Trao đổi về cơ sở dữ liệu và API (bảng, truy vấn, request/response) và nói về thời điểm, khả năng bằng -(으)ㄹ 때, -(으)ㄹ 수 있다/없다.",
+  "est_minutes": 14,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "데이터베이스",
+    "reading": "deiteobeiseu",
+    "meaning_vi": "cơ sở dữ liệu (DB)",
+    "pos": "danh từ",
+    "example": {
+     "text": "데이터베이스에 사용자 정보가 저장돼요.",
+     "reading": "Deiteobeiseue sayongja jeongboga jeojangdwaeyo.",
+     "vi": "Thông tin người dùng được lưu trong cơ sở dữ liệu."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "테이블",
+    "reading": "teibeul",
+    "meaning_vi": "bảng (trong DB)",
+    "pos": "danh từ",
+    "example": {
+     "text": "주문 테이블에는 주문 번호와 금액이 있어요.",
+     "reading": "Jumun teibeureneun jumun beonhowa geumaegi isseoyo.",
+     "vi": "Bảng đơn hàng có mã đơn và số tiền."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "쿼리",
+    "reading": "kwori",
+    "meaning_vi": "câu truy vấn (query)",
+    "pos": "danh từ",
+    "example": {
+     "text": "이 쿼리는 실행하는 데 10초나 걸려요.",
+     "reading": "I kworineun silhaenghaneun de sipchona geollyeoyo.",
+     "vi": "Câu truy vấn này chạy mất tận 10 giây."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "요청",
+    "reading": "yocheong",
+    "meaning_vi": "yêu cầu (request)",
+    "pos": "danh từ",
+    "example": {
+     "text": "요청을 보내면 서버가 응답해요.",
+     "reading": "Yocheongeul bonaemyeon seobeoga eungdapaeyo.",
+     "vi": "Gửi request thì server sẽ phản hồi."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "응답",
+    "reading": "eungdap",
+    "meaning_vi": "phản hồi (response)",
+    "pos": "danh từ",
+    "example": {
+     "text": "응답 시간이 평균 200밀리초예요.",
+     "reading": "Eungdap sigani pyeonggyun ibaek millichoyeyo.",
+     "vi": "Thời gian phản hồi trung bình là 200 mili giây."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "호출하다",
+    "reading": "hochulhada",
+    "meaning_vi": "gọi (API, hàm)",
+    "pos": "động từ",
+    "example": {
+     "text": "프런트엔드가 이 API를 호출해요.",
+     "reading": "Peureonteuendeuga i eipiaireul hochulhaeyo.",
+     "vi": "Frontend gọi API này."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "데이터베이스",
+    "reading": "deiteobeiseu",
+    "vi": "cơ sở dữ liệu — đọc rõ từng âm tiết de-i-teo-be-i-seu (6 âm), ㅔ và ㅣ không nuốt nhau"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "데이터베이스",
+      "right": "cơ sở dữ liệu"
+     },
+     {
+      "left": "테이블",
+      "right": "bảng"
+     },
+     {
+      "left": "쿼리",
+      "right": "câu truy vấn"
+     },
+     {
+      "left": "요청",
+      "right": "yêu cầu (request)"
+     },
+     {
+      "left": "응답",
+      "right": "phản hồi (response)"
+     },
+     {
+      "left": "호출하다",
+      "right": "gọi (API)"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "이 쿼리는 실행하는 데 10초나 걸려요.",
+    "options": [
+     "Câu truy vấn này chạy mất 1 giây.",
+     "Bảng này có 10 cột.",
+     "Tôi đã xóa truy vấn này 10 giây trước.",
+     "Câu truy vấn này chạy mất tận 10 giây."
+    ],
+    "answer": 3
+   },
+   {
+    "id": "l2",
+    "type": "listen_choose",
+    "audio_text": "응답",
+    "options": [
+     "phản hồi",
+     "yêu cầu",
+     "bảng",
+     "lỗi"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "Nghe và chọn chữ bạn nghe được",
+    "audio_text": "거리",
+    "options": [
+     "고리",
+     "거리",
+     "그리"
+    ],
+    "answer": 1,
+    "hint_vi": "ㅓ miệng mở rộng (như 'o' hở), ㅗ tròn môi (như 'ô'), ㅡ môi dẹt (như 'ư')."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄹ 때",
+    "reading": "-(eu)l ttae",
+    "usage_vi": "Khi, lúc… Nói về thời điểm xảy ra hành động hoặc trạng thái.",
+    "examples": [
+     {
+      "text": "쿼리가 느릴 때는 인덱스를 확인해 보세요.",
+      "reading": "Kworiga neuril ttaeneun indekseureul hwaginhae boseyo.",
+      "vi": "Khi truy vấn chậm, hãy kiểm tra index."
+     },
+     {
+      "text": "API를 호출할 때 인증 토큰을 같이 보내야 해요.",
+      "reading": "Eipiaireul hochulhal ttae injeung tokeuneul gachi bonaeya haeyo.",
+      "vi": "Khi gọi API phải gửi kèm token xác thực."
+     },
+     {
+      "text": "데이터를 저장할 때 오류가 났어요.",
+      "reading": "Deiteoreul jeojanghal ttae oryuga nasseoyo.",
+      "vi": "Lúc lưu dữ liệu thì phát sinh lỗi."
+     }
+    ],
+    "note_vi": "Thì của câu chính quyết định thời gian: '저장할 때' = khi (sắp) lưu, '저장했을 때' = khi đã lưu xong. Gốc có patchim thêm -을 (읽을 때). Đừng thêm 에 sau 때."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "V-(으)ㄹ 수 있다 / 없다",
+    "reading": "-(eu)l su itda / eopda",
+    "usage_vi": "Có thể / không thể… (khả năng hoặc khả thi).",
+    "examples": [
+     {
+      "text": "이 API로 사용자 목록을 조회할 수 있어요.",
+      "reading": "I eipiairo sayongja mongnogeul johoehal su isseoyo.",
+      "vi": "Có thể tra cứu danh sách người dùng bằng API này."
+     },
+     {
+      "text": "동시에 요청이 너무 많으면 처리할 수 없어요.",
+      "reading": "Dongsie yocheongi neomu maneumyeon cheorihal su eopseoyo.",
+      "vi": "Nếu quá nhiều request cùng lúc thì không xử lý nổi."
+     },
+     {
+      "text": "읽기 전용 계정으로는 데이터를 수정할 수 없어요.",
+      "reading": "Ilgi jeonyong gyejeongeuroneun deiteoreul sujeonghal su eopseoyo.",
+      "vi": "Với tài khoản chỉ đọc thì không thể sửa dữ liệu."
+     }
+    ],
+    "note_vi": "Gốc có patchim dùng -을 수 있다 (읽을 수 있다). Khẩu ngữ hay nói '조회가 안 돼요'. Với khách hoặc đồng nghiệp ngoài nhóm, -(으)ㄹ 수 없어요 nghe trang trọng hơn 못 해요."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "API를 호출",
+    "after": " 때 인증 토큰을 보내야 해요.",
+    "vi": "Khi gọi API phải gửi token xác thực.",
+    "options": [
+     "하면",
+     "하러",
+     "할"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "읽기 전용 계정으로는 데이터를 수정할 ",
+    "after": " 없어요.",
+    "vi": "Với tài khoản chỉ đọc thì không thể sửa dữ liệu.",
+    "options": [
+     "것",
+     "때",
+     "점",
+     "수"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Khi gọi API phải gửi cả token.",
+    "tokens": [
+     "토큰을",
+     "보내야",
+     "API를",
+     "해요.",
+     "때",
+     "같이",
+     "호출할"
+    ],
+    "answer": [
+     2,
+     6,
+     4,
+     0,
+     5,
+     1,
+     3
+    ],
+    "joiner": " "
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "API chậm",
+    "lines": [
+     {
+      "speaker": "한",
+      "text": "민 씨, 주문 목록 API가 요즘 느려졌어요.",
+      "reading": "Min ssi, jumun mongnok eipiaiga yojeum neuryeojyeosseoyo.",
+      "vi": "Minh, API danh sách đơn hàng dạo này chậm đi."
+     },
+     {
+      "speaker": "민",
+      "text": "응답 시간이 얼마나 걸려요?",
+      "reading": "Eungdap sigani eolmana geollyeoyo?",
+      "vi": "Thời gian phản hồi mất bao lâu?"
+     },
+     {
+      "speaker": "한",
+      "text": "데이터가 많을 때는 5초 이상 걸려요.",
+      "reading": "Deiteoga maneul ttaeneun o cho isang geollyeoyo.",
+      "vi": "Khi dữ liệu nhiều thì mất hơn 5 giây."
+     },
+     {
+      "speaker": "민",
+      "text": "쿼리를 한번 볼게요. 어떤 테이블을 조회해요?",
+      "reading": "Kworireul hanbeon bolgeyo. Eotteon teibeureul johoehaeyo?",
+      "vi": "Để tôi xem thử truy vấn. Nó tra cứu những bảng nào?"
+     },
+     {
+      "speaker": "한",
+      "text": "주문 테이블과 고객 테이블을 같이 조회해요.",
+      "reading": "Jumun teibeulgwa gogaek teibeureul gachi johoehaeyo.",
+      "vi": "Nó tra cứu cả bảng đơn hàng và bảng khách hàng."
+     },
+     {
+      "speaker": "민",
+      "text": "아, 인덱스가 없어서 그런 것 같아요. 인덱스를 추가할 수 있어요.",
+      "reading": "A, indekseuga eopseoseo geureon geot gatayo. Indekseureul chugahal su isseoyo.",
+      "vi": "À, chắc là do thiếu index. Mình có thể thêm index."
+     },
+     {
+      "speaker": "한",
+      "text": "운영 DB에 바로 추가해도 괜찮을까요?",
+      "reading": "Unyeong dibie baro chugahaedo gwaenchaneulkkayo?",
+      "vi": "Thêm thẳng vào DB vận hành có ổn không?"
+     },
+     {
+      "speaker": "민",
+      "text": "아니요, 서비스에 영향을 줄 수 있어서 새벽에 작업해야 해요.",
+      "reading": "Aniyo, seobiseue yeonghyangeul jul su isseoseo saebyeoge jageopaeya haeyo.",
+      "vi": "Không, có thể ảnh hưởng dịch vụ nên phải làm vào rạng sáng."
+     },
+     {
+      "speaker": "한",
+      "text": "그럼 오늘 밤에 제가 개발 환경에서 먼저 테스트할게요.",
+      "reading": "Geureom oneul bame jega gaebal hwangyeongeseo meonjeo teseuteuhalgeyo.",
+      "vi": "Vậy tối nay tôi sẽ test trước trên môi trường dev."
+     },
+     {
+      "speaker": "민",
+      "text": "좋아요. 결과는 아침에 공유할게요.",
+      "reading": "Joayo. Gyeolgwaneun achime gongyuhalgeyo.",
+      "vi": "Được. Sáng mai tôi sẽ chia sẻ kết quả."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Vấn đề của API là gì?",
+      "options": [
+       "Trả về dữ liệu sai",
+       "Không gọi được",
+       "Chậm khi dữ liệu nhiều"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Nguyên nhân được dự đoán là gì?",
+      "options": [
+       "Thiếu index",
+       "Server hết ổ cứng",
+       "Token hết hạn"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Vì sao phải làm vào rạng sáng?",
+      "options": [
+       "Khách hàng yêu cầu",
+       "Có thể ảnh hưởng đến dịch vụ",
+       "Ban ngày không có ai"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn muốn giải thích rằng không sửa được dữ liệu vì tài khoản chỉ đọc. Bạn nói:",
+    "options": [
+     "읽기 전용 계정이라서 데이터를 수정해야 해요.",
+     "읽기 전용 계정이니까 데이터를 수정했어요.",
+     "읽기 전용 계정으로 수정할 수 있어요.",
+     "읽기 전용 계정이라서 데이터를 수정할 수 없어요."
+    ],
+    "answer": 3,
+    "explain_vi": "-(으)ㄹ 수 없다 diễn tả việc không thể làm; ba phương án còn lại sai nghĩa."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn nhắc đồng nghiệp: khi truy vấn chậm hãy kiểm tra index. Bạn nói:",
+    "options": [
+     "쿼리가 느렸을 때 인덱스를 삭제하세요.",
+     "쿼리가 느릴 때는 인덱스를 확인해 보세요.",
+     "쿼리가 빠를 때 인덱스를 확인하세요.",
+     "인덱스를 확인할 때 쿼리가 느려요."
+    ],
+    "answer": 1,
+    "explain_vi": "-(으)ㄹ 때는 nêu tình huống, kết hợp -아/어 보세요 để gợi ý."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Điều tra API chậm",
+    "role_vi": "Bạn là Minh, kỹ sư backend",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "한",
+       "text": "응답이 느린데 원인을 알 수 있을까요?",
+       "reading": "Eungdabi neurinde wonineul al su isseulkkayo?",
+       "vi": "Phản hồi chậm, không biết có tìm được nguyên nhân không?"
+      },
+      "options": [
+       "쿼리를 분석해 보면 알 수 있을 것 같아요.",
+       "원인은 알 수 없으니까 서버를 끄세요.",
+       "원인을 알기 전에 배포하겠습니다."
+      ],
+      "answer": 0,
+      "why_vi": "Trả lời có căn cứ: phân tích truy vấn rồi mới biết nguyên nhân."
+     },
+     {
+      "partner": {
+       "speaker": "한",
+       "text": "언제 작업하면 좋을까요?",
+       "reading": "Eonje jageopamyeon joeulkkayo?",
+       "vi": "Khi nào làm thì tốt?"
+      },
+      "options": [
+       "사용자가 많을 때 바로 하는 게 좋겠어요.",
+       "작업은 하지 않아도 돼요.",
+       "사용자가 적을 때, 새벽에 하는 게 좋겠어요."
+      ],
+      "answer": 2,
+      "why_vi": "Làm lúc ít người dùng để giảm ảnh hưởng."
+     },
+     {
+      "partner": {
+       "speaker": "한",
+       "text": "작업 전에 뭘 준비해야 해요?",
+       "reading": "Jageop jeone mwol junbihaeya haeyo?",
+       "vi": "Trước khi làm cần chuẩn bị gì?"
+      },
+      "options": [
+       "준비 없이 운영 DB에 바로 실행해야 해요.",
+       "먼저 개발 환경에서 테스트하고 롤백 계획을 만들어야 해요.",
+       "작업한 후에 테스트하면 돼요."
+      ],
+      "answer": 1,
+      "why_vi": "Test trước và có kế hoạch rollback là thông lệ an toàn."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "쿼리",
+    "answers": [
+     "쿼리",
+     "kwori"
+    ],
+    "display": "쿼리 (kwori)",
+    "hint_vi": "câu truy vấn"
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "데이터가 많을 때는 응답이 느려질 수 있어요.",
+    "reading": "Deiteoga maneul ttaeneun eungdabi neuryeojil su isseoyo.",
+    "vi": "Khi dữ liệu nhiều thì phản hồi có thể chậm đi."
+   }
+  ]
+ }
+]

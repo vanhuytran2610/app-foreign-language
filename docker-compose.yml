@@ -1,0 +1,19 @@
+# Postgres cho môi trường dev. Kết nối DBeaver: localhost:5434, db/user/password = polyglot
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: polyglot-db
+    environment:
+      POSTGRES_USER: polyglot
+      POSTGRES_PASSWORD: polyglot
+      POSTGRES_DB: polyglot
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - polyglot-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U polyglot"]
+      interval: 3s
+      retries: 20
+volumes:
+  polyglot-pg:

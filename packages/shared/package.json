@@ -1,0 +1,19 @@
+{
+  "name": "@polyglot/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "@reduxjs/toolkit": "*",
+    "axios": "*",
+    "react": "*"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.7"
+  }
+}

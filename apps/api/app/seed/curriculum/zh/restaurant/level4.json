@@ -1,0 +1,1806 @@
+[
+ {
+  "title": "Xử lý phàn nàn về món ăn",
+  "objectives_vi": "Tiếp nhận lời phàn nàn về món ăn (không tươi, có dị vật, nấu sai), xin lỗi đúng mực, đưa ra giải pháp và bồi thường phù hợp.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "投诉",
+    "reading": "tóusù",
+    "meaning_vi": "khiếu nại, phàn nàn (chính thức)",
+    "pos": "động từ / danh từ",
+    "example": {
+     "text": "您的投诉我们会认真处理。",
+     "reading": "Nín de tóusù wǒmen huì rènzhēn chǔlǐ.",
+     "vi": "Khiếu nại của quý khách chúng tôi sẽ xử lý nghiêm túc."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "新鲜",
+    "reading": "xīnxiān",
+    "meaning_vi": "tươi",
+    "pos": "tính từ",
+    "example": {
+     "text": "客人说这条鱼不新鲜。",
+     "reading": "Kèrén shuō zhè tiáo yú bù xīnxiān.",
+     "vi": "Khách nói con cá này không tươi."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "异物",
+    "reading": "yìwù",
+    "meaning_vi": "dị vật (tóc, vụn nhựa… lẫn trong món)",
+    "pos": "danh từ",
+    "example": {
+     "text": "菜里发现异物，我们非常抱歉。",
+     "reading": "Cài lǐ fāxiàn yìwù, wǒmen fēicháng bàoqiàn.",
+     "vi": "Phát hiện dị vật trong món ăn, chúng tôi vô cùng xin lỗi."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "重新",
+    "reading": "chóngxīn",
+    "meaning_vi": "(làm) lại từ đầu",
+    "pos": "phó từ",
+    "example": {
+     "text": "我让厨房给您重新做一份。",
+     "reading": "Wǒ ràng chúfáng gěi nín chóngxīn zuò yí fèn.",
+     "vi": "Tôi bảo bếp làm lại cho quý khách một phần mới."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "免单",
+    "reading": "miǎndān",
+    "meaning_vi": "miễn phí món / không tính tiền",
+    "pos": "động từ",
+    "example": {
+     "text": "这道菜我们给您免单。",
+     "reading": "Zhè dào cài wǒmen gěi nín miǎndān.",
+     "vi": "Món này chúng tôi xin không tính tiền quý khách."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "打折",
+    "reading": "dǎzhé",
+    "meaning_vi": "giảm giá",
+    "pos": "động từ",
+    "example": {
+     "text": "今天的账单给您打八折。",
+     "reading": "Jīntiān de zhàngdān gěi nín dǎ bā zhé.",
+     "vi": "Hóa đơn hôm nay xin giảm cho quý khách 20%."
+    }
+   },
+   {
+    "id": "v7",
+    "type": "vocab_card",
+    "term": "带来不便",
+    "reading": "dàilái búbiàn",
+    "meaning_vi": "gây bất tiện",
+    "pos": "cụm động từ",
+    "example": {
+     "text": "给您带来不便，实在抱歉。",
+     "reading": "Gěi nín dàilái búbiàn, shízài bàoqiàn.",
+     "vi": "Đã gây bất tiện cho quý khách, thật sự xin lỗi."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "新鲜",
+    "reading": "xīnxiān",
+    "vi": "tươi"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "投诉",
+      "right": "khiếu nại"
+     },
+     {
+      "left": "新鲜",
+      "right": "tươi"
+     },
+     {
+      "left": "异物",
+      "right": "dị vật"
+     },
+     {
+      "left": "重新",
+      "right": "làm lại từ đầu"
+     },
+     {
+      "left": "免单",
+      "right": "không tính tiền"
+     },
+     {
+      "left": "打折",
+      "right": "giảm giá"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "异物",
+    "options": [
+     "giảm giá",
+     "dị vật",
+     "khiếu nại",
+     "không tươi"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "鲜",
+    "audio_text": "鲜",
+    "options": [
+     "xiān",
+     "xián",
+     "xiǎn",
+     "xiàn"
+    ],
+    "answer": 0,
+    "hint_vi": "鲜 (tươi) là thanh 1, cao và bằng. Đọc thành thanh 2 xián sẽ thành 咸 (mặn) — dễ gây hiểu lầm khi nói về món ăn."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "Động từ + bổ ngữ kết quả (好 / 错 / 掉 / 干净 / 熟)",
+    "reading": "zuò hǎo / nòng cuò / chè diào …",
+    "usage_vi": "Bổ ngữ kết quả cho biết hành động dẫn tới kết quả gì: làm xong (好), làm sai (错), bỏ đi (掉), sạch (干净), chín (熟).",
+    "examples": [
+     {
+      "text": "是我们弄错了，非常抱歉。",
+      "reading": "Shì wǒmen nòng cuò le, fēicháng bàoqiàn.",
+      "vi": "Là chúng tôi làm sai, thành thật xin lỗi."
+     },
+     {
+      "text": "这道菜我先给您撤掉。",
+      "reading": "Zhè dào cài wǒ xiān gěi nín chèdiào.",
+      "vi": "Món này tôi xin dọn đi trước."
+     },
+     {
+      "text": "牛排没煎熟，我马上拿回厨房。",
+      "reading": "Niúpái méi jiān shú, wǒ mǎshàng ná huí chúfáng.",
+      "vi": "Bít tết chưa áp chảo chín, tôi mang ngay về bếp."
+     }
+    ],
+    "note_vi": "Phủ định bổ ngữ kết quả dùng 没, không dùng 不: 没煎熟 (chưa chín), không nói 不煎熟. Người Việt hay bỏ bổ ngữ (我们弄了) làm câu mất nghĩa 'làm sai'."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "虽然 …，但是 …",
+    "reading": "suīrán …, dànshì …",
+    "usage_vi": "'Tuy… nhưng…': thừa nhận một thực tế rồi nêu thái độ/giải pháp. Dùng để xin lỗi mà không đổ lỗi.",
+    "examples": [
+     {
+      "text": "虽然今天客人很多，但是这不是理由。",
+      "reading": "Suīrán jīntiān kèrén hěn duō, dànshì zhè bú shì lǐyóu.",
+      "vi": "Tuy hôm nay khách rất đông, nhưng đó không phải là lý do."
+     },
+     {
+      "text": "虽然这道菜已经吃了一半，但是我们还是给您免单。",
+      "reading": "Suīrán zhè dào cài yǐjīng chī le yíbàn, dànshì wǒmen háishi gěi nín miǎndān.",
+      "vi": "Tuy món này đã dùng một nửa, nhưng chúng tôi vẫn không tính tiền quý khách."
+     }
+    ],
+    "note_vi": "Tiếng Trung thường dùng đủ cặp 虽然…但是 (hoặc 可是/不过). Khi xin lỗi khách, tránh câu kiểu 虽然…但是您也… (đổ lỗi cho khách)."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "是我们弄",
+    "after": "了，非常抱歉。",
+    "vi": "Là chúng tôi làm sai, thành thật xin lỗi.",
+    "options": [
+     "好",
+     "完",
+     "错"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "",
+    "after": "今天客人很多，但是这不是理由。",
+    "vi": "Tuy hôm nay khách rất đông, nhưng đó không phải là lý do.",
+    "options": [
+     "因为",
+     "虽然",
+     "如果"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Tôi lập tức bảo bếp làm lại cho quý khách một phần mới.",
+    "tokens": [
+     "重新做一份。",
+     "我马上",
+     "让厨房",
+     "给您"
+    ],
+    "answer": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Đã gây bất tiện cho quý khách, thật sự xin lỗi.",
+    "tokens": [
+     "带来不便，",
+     "给您",
+     "实在抱歉。"
+    ],
+    "answer": [
+     1,
+     0,
+     2
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Có tóc trong bát canh",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "服务员！你看，汤里有一根头发！",
+      "reading": "Fúwùyuán! Nǐ kàn, tāng lǐ yǒu yì gēn tóufa!",
+      "vi": "Phục vụ! Xem này, trong canh có một sợi tóc!"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "真的非常抱歉！我马上把这碗汤撤掉。",
+      "reading": "Zhēn de fēicháng bàoqiàn! Wǒ mǎshàng bǎ zhè wǎn tāng chèdiào.",
+      "vi": "Thật sự vô cùng xin lỗi! Tôi dọn bát canh này đi ngay."
+     },
+     {
+      "speaker": "Khách",
+      "text": "这太不卫生了，我要投诉。",
+      "reading": "Zhè tài bú wèishēng le, wǒ yào tóusù.",
+      "vi": "Thế này mất vệ sinh quá, tôi muốn khiếu nại."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "您说得对，是我们的问题。我先请经理过来，好吗？",
+      "reading": "Nín shuō de duì, shì wǒmen de wèntí. Wǒ xiān qǐng jīnglǐ guòlai, hǎo ma?",
+      "vi": "Quý khách nói đúng, là lỗi của chúng tôi. Tôi mời quản lý đến trước, được không ạ?"
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "先生您好，我是这里的经理。给您带来不便，实在抱歉。",
+      "reading": "Xiānsheng nín hǎo, wǒ shì zhèlǐ de jīnglǐ. Gěi nín dàilái búbiàn, shízài bàoqiàn.",
+      "vi": "Chào anh, tôi là quản lý ở đây. Đã gây bất tiện cho anh, thật sự xin lỗi."
+     },
+     {
+      "speaker": "Khách",
+      "text": "你们后厨到底卫生不卫生？",
+      "reading": "Nǐmen hòuchú dàodǐ wèishēng bu wèishēng?",
+      "vi": "Bếp các anh rốt cuộc có đảm bảo vệ sinh không?"
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "我们的厨师都戴帽子，这次是我们没检查好，我会马上跟后厨核实。",
+      "reading": "Wǒmen de chúshī dōu dài màozi, zhè cì shì wǒmen méi jiǎnchá hǎo, wǒ huì mǎshàng gēn hòuchú héshí.",
+      "vi": "Đầu bếp của chúng tôi đều đội mũ, lần này là chúng tôi kiểm tra chưa kỹ, tôi sẽ xác minh với bếp ngay."
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "这碗汤给您免单，另外我们重新给您做一份，您看可以吗？",
+      "reading": "Zhè wǎn tāng gěi nín miǎndān, lìngwài wǒmen chóngxīn gěi nín zuò yí fèn, nín kàn kěyǐ ma?",
+      "vi": "Bát canh này xin không tính tiền, ngoài ra chúng tôi làm lại cho anh một phần mới, anh thấy được không ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "不用了，我不想喝了。",
+      "reading": "Búyòng le, wǒ bù xiǎng hē le.",
+      "vi": "Không cần nữa, tôi không muốn ăn nữa."
+     },
+     {
+      "speaker": "Quản lý",
+      "text": "明白。那今天的账单再给您打八折，表示我们的歉意。",
+      "reading": "Míngbai. Nà jīntiān de zhàngdān zài gěi nín dǎ bā zhé, biǎoshì wǒmen de qiànyì.",
+      "vi": "Tôi hiểu. Vậy hóa đơn hôm nay xin giảm thêm 20% để bày tỏ lời xin lỗi của chúng tôi."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách phát hiện vấn đề gì?",
+      "options": [
+       "Canh bị nguội",
+       "Có tóc trong canh",
+       "Canh quá mặn"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Việc đầu tiên nhân viên làm là gì?",
+      "options": [
+       "Xin lỗi và dọn bát canh đi",
+       "Giải thích đó không phải tóc của đầu bếp",
+       "Tính tiền cho khách"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Cuối cùng khách được bồi thường thế nào?",
+      "options": [
+       "Làm lại bát canh mới",
+       "Miễn phí toàn bộ hóa đơn",
+       "Miễn tiền bát canh và giảm 20% hóa đơn"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách gọi bít tết chín vừa (medium) nhưng món lên bị chín kỹ. Khách không vui. Bạn nói:",
+    "options": [
+     "我们的牛排都是这样的。",
+     "全熟的更好吃。",
+     "您先吃吧，下次注意。",
+     "真抱歉，是我们做错了。我马上让厨房按五分熟重新做一份。"
+    ],
+    "answer": 3,
+    "explain_vi": "Nhận lỗi (做错了), đưa giải pháp cụ thể (重新做, đúng độ chín 五分熟). Không biện minh hay bắt khách chấp nhận."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Khách chê cá không tươi",
+    "role_vi": "Bạn là nhân viên phục vụ",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "这条鱼有味道，不新鲜吧？",
+       "reading": "Zhè tiáo yú yǒu wèidao, bù xīnxiān ba?",
+       "vi": "Con cá này có mùi, không tươi phải không?"
+      },
+      "options": [
+       "不会的，我们的鱼都是今天的。",
+       "真抱歉，我马上把鱼拿回后厨请厨师长检查。",
+       "您是不是不习惯这个味道？"
+      ],
+      "answer": 1,
+      "why_vi": "Không phản bác khách; xin lỗi và hành động ngay để kiểm tra."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "我朋友已经吃了几口了，没事吧？",
+       "reading": "Wǒ péngyou yǐjīng chī le jǐ kǒu le, méishì ba?",
+       "vi": "Bạn tôi đã ăn mấy miếng rồi, không sao chứ?"
+      },
+      "options": [
+       "没事，放心吃吧。",
+       "我不知道。",
+       "我们会一直关注，如果有任何不舒服，请马上告诉我们。"
+      ],
+      "answer": 2,
+      "why_vi": "Không hứa bừa 'không sao'; thể hiện trách nhiệm và theo dõi sức khỏe khách."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "那这道菜怎么办？",
+       "reading": "Nà zhè dào cài zěnme bàn?",
+       "vi": "Vậy món này tính sao?"
+      },
+      "options": [
+       "这道菜给您免单。您想换一道别的菜吗？",
+       "这道菜给您打九五折。",
+       "您吃了就要付钱。"
+      ],
+      "answer": 0,
+      "why_vi": "Món có vấn đề về chất lượng thì miễn phí và mời khách đổi món khác."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "好吧，换一个清炒虾仁。",
+       "reading": "Hǎo ba, huàn yí ge qīngchǎo xiārén.",
+       "vi": "Thôi được, đổi sang tôm bóc vỏ xào."
+      },
+      "options": [
+       "虾仁沽清了。",
+       "好的，我马上下单，给您加急。再次向您道歉。",
+       "清炒虾仁比鱼贵。"
+      ],
+      "answer": 1,
+      "why_vi": "Xác nhận, ưu tiên làm nhanh và xin lỗi lần nữa để kết thúc lịch sự."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "免单",
+    "answers": [
+     "免单",
+     "miandan",
+     "mian dan"
+    ],
+    "display": "免单 (miǎndān)",
+    "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "给您带来不便，实在抱歉。我马上让厨房给您重新做一份。",
+    "reading": "Gěi nín dàilái búbiàn, shízài bàoqiàn. Wǒ mǎshàng ràng chúfáng gěi nín chóngxīn zuò yí fèn.",
+    "vi": "Đã gây bất tiện cho quý khách, thật sự xin lỗi. Tôi lập tức bảo bếp làm lại cho quý khách một phần mới."
+   }
+  ]
+ },
+ {
+  "title": "Món ra chậm & nhầm order",
+  "objectives_vi": "Xin lỗi khi món ra chậm, kiểm tra lại order, xử lý món lên nhầm hoặc bị sót và đưa ra hình thức bù đắp hợp lý.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "久等",
+    "reading": "jiǔděng",
+    "meaning_vi": "chờ lâu",
+    "pos": "động từ",
+    "example": {
+     "text": "不好意思，让您久等了。",
+     "reading": "Bù hǎoyìsi, ràng nín jiǔděng le.",
+     "vi": "Xin lỗi, đã để quý khách chờ lâu."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "上错",
+    "reading": "shàngcuò",
+    "meaning_vi": "lên nhầm món",
+    "pos": "động từ",
+    "example": {
+     "text": "这道菜上错了，不是您这桌的。",
+     "reading": "Zhè dào cài shàngcuò le, bú shì nín zhè zhuō de.",
+     "vi": "Món này lên nhầm rồi, không phải của bàn quý khách."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "漏单",
+    "reading": "lòudān",
+    "meaning_vi": "sót order (món chưa được báo xuống bếp)",
+    "pos": "động từ",
+    "example": {
+     "text": "您的炒饭漏单了，真抱歉。",
+     "reading": "Nín de chǎofàn lòudān le, zhēn bàoqiàn.",
+     "vi": "Món cơm rang của quý khách bị sót order, thật xin lỗi."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "核对",
+    "reading": "héduì",
+    "meaning_vi": "đối chiếu, kiểm tra lại",
+    "pos": "động từ",
+    "example": {
+     "text": "我跟您核对一下点的菜。",
+     "reading": "Wǒ gēn nín héduì yíxià diǎn de cài.",
+     "vi": "Tôi xin kiểm tra lại các món quý khách đã gọi."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "赠送",
+    "reading": "zèngsòng",
+    "meaning_vi": "tặng (miễn phí)",
+    "pos": "động từ",
+    "example": {
+     "text": "这份甜品是我们赠送的。",
+     "reading": "Zhè fèn tiánpǐn shì wǒmen zèngsòng de.",
+     "vi": "Phần tráng miệng này là nhà hàng tặng ạ."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "端",
+    "reading": "duān",
+    "meaning_vi": "bưng (món, khay)",
+    "pos": "động từ",
+    "example": {
+     "text": "您的汤马上端上来。",
+     "reading": "Nín de tāng mǎshàng duān shànglai.",
+     "vi": "Canh của quý khách sẽ được bưng lên ngay."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "漏单",
+    "reading": "lòudān",
+    "vi": "sót order"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "久等",
+      "right": "chờ lâu"
+     },
+     {
+      "left": "上错",
+      "right": "lên nhầm món"
+     },
+     {
+      "left": "漏单",
+      "right": "sót order"
+     },
+     {
+      "left": "核对",
+      "right": "kiểm tra lại"
+     },
+     {
+      "left": "赠送",
+      "right": "tặng miễn phí"
+     },
+     {
+      "left": "端",
+      "right": "bưng"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "核对",
+    "options": [
+     "tặng",
+     "kiểm tra lại",
+     "lên nhầm",
+     "chờ lâu"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "错",
+    "audio_text": "错",
+    "options": [
+     "cuō",
+     "cuó",
+     "cuǒ",
+     "cuò"
+    ],
+    "answer": 3,
+    "hint_vi": "错 (sai) là thanh 4, rơi dứt khoát. Phụ âm c bật hơi mạnh như 'ts', đừng đọc thành 'cô' tiếng Việt."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "Động từ + bổ ngữ xu hướng (上来 / 回去 / 过来 / 下去)",
+    "reading": "duān shànglai / ná huíqu …",
+    "usage_vi": "Chỉ hướng di chuyển của món ăn: 来 là hướng về phía người nói/khách, 去 là rời xa.",
+    "examples": [
+     {
+      "text": "您的菜马上端上来。",
+      "reading": "Nín de cài mǎshàng duān shànglai.",
+      "vi": "Món của quý khách sẽ được bưng lên ngay."
+     },
+     {
+      "text": "这道菜不是您点的，我先拿回去。",
+      "reading": "Zhè dào cài bú shì nín diǎn de, wǒ xiān ná huíqu.",
+      "vi": "Món này không phải quý khách gọi, tôi xin mang về trước."
+     },
+     {
+      "text": "我们再给您送过来一份米饭。",
+      "reading": "Wǒmen zài gěi nín sòng guòlai yí fèn mǐfàn.",
+      "vi": "Chúng tôi sẽ mang thêm cho quý khách một phần cơm."
+     }
+    ],
+    "note_vi": "Đứng ở bàn khách nói 端上来 / 送过来 (về phía khách); mang món về bếp nói 拿回去. Đọc nhẹ phần bổ ngữ: shànglai, huíqu."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "一 + V1 + 就 + V2",
+    "reading": "yī … jiù …",
+    "usage_vi": "'Vừa… là… ngay': hứa với khách việc sẽ làm ngay khi có điều kiện.",
+    "examples": [
+     {
+      "text": "菜一做好就给您端上来。",
+      "reading": "Cài yí zuò hǎo jiù gěi nín duān shànglai.",
+      "vi": "Món vừa làm xong là chúng tôi bưng lên ngay."
+     },
+     {
+      "text": "我一核对完就告诉您。",
+      "reading": "Wǒ yí héduì wán jiù gàosu nín.",
+      "vi": "Tôi kiểm tra xong là báo quý khách ngay."
+     }
+    ],
+    "note_vi": "Không dùng 再 hay 才 thay cho 就 trong mẫu này. 一 đọc yí trước thanh 4 (一做 yí zuò), yì trước thanh 1, 2, 3."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "这道菜不是您点的，我先拿",
+    "after": "。",
+    "vi": "Món này không phải quý khách gọi, tôi xin mang về trước.",
+    "options": [
+     "上来",
+     "回去",
+     "过来"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "菜一做好",
+    "after": "给您端上来。",
+    "vi": "Món vừa làm xong là chúng tôi bưng lên ngay.",
+    "options": [
+     "再",
+     "才",
+     "就",
+     "还"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Xin lỗi, đã để quý khách chờ lâu.",
+    "tokens": [
+     "久等了。",
+     "让您",
+     "不好意思，"
+    ],
+    "answer": [
+     2,
+     1,
+     0
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Món vừa làm xong là chúng tôi bưng lên ngay.",
+    "tokens": [
+     "就给您",
+     "一做好",
+     "端上来。",
+     "菜"
+    ],
+    "answer": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Bàn khách chờ món quá lâu",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "服务员，我们的菜怎么还没上？已经等了四十分钟了。",
+      "reading": "Fúwùyuán, wǒmen de cài zěnme hái méi shàng? Yǐjīng děng le sìshí fēnzhōng le.",
+      "vi": "Phục vụ, sao món của chúng tôi vẫn chưa lên? Đã chờ bốn mươi phút rồi."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "非常抱歉，让您久等了。我跟您核对一下：您点了烤鸭、炒青菜和蛋炒饭，对吗？",
+      "reading": "Fēicháng bàoqiàn, ràng nín jiǔděng le. Wǒ gēn nín héduì yíxià: nín diǎn le kǎoyā, chǎo qīngcài hé dàn chǎofàn, duì ma?",
+      "vi": "Thành thật xin lỗi đã để quý khách chờ lâu. Tôi xin kiểm tra lại: quý khách gọi vịt quay, rau xào và cơm rang trứng, đúng không ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "对。刚才上来的那个鱼也不是我们点的。",
+      "reading": "Duì. Gāngcái shànglai de nàge yú yě bú shì wǒmen diǎn de.",
+      "vi": "Đúng. Món cá vừa mang lên lúc nãy cũng không phải chúng tôi gọi."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "那是上错了，我马上拿回去。请稍等，我去后厨问一下。",
+      "reading": "Nà shì shàngcuò le, wǒ mǎshàng ná huíqu. Qǐng shāo děng, wǒ qù hòuchú wèn yíxià.",
+      "vi": "Món đó lên nhầm rồi, tôi mang về ngay. Xin chờ một chút, tôi xuống bếp hỏi."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "先生，真对不起，是我们漏单了，您的蛋炒饭没有送到后厨。",
+      "reading": "Xiānsheng, zhēn duìbuqǐ, shì wǒmen lòudān le, nín de dàn chǎofàn méiyǒu sòng dào hòuchú.",
+      "vi": "Thưa anh, thật xin lỗi, chúng tôi bị sót order, món cơm rang trứng của anh chưa được báo xuống bếp."
+     },
+     {
+      "speaker": "Khách",
+      "text": "那烤鸭呢？",
+      "reading": "Nà kǎoyā ne?",
+      "vi": "Thế còn vịt quay?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "烤鸭正在片，五分钟以内一定端上来。炒饭已经给您加急了。",
+      "reading": "Kǎoyā zhèngzài piàn, wǔ fēnzhōng yǐnèi yídìng duān shànglai. Chǎofàn yǐjīng gěi nín jiājí le.",
+      "vi": "Vịt quay đang được lạng, trong vòng năm phút chắc chắn sẽ lên. Cơm rang đã được làm gấp cho anh rồi."
+     },
+     {
+      "speaker": "Khách",
+      "text": "好吧，快一点。",
+      "reading": "Hǎo ba, kuài yìdiǎn.",
+      "vi": "Thôi được, nhanh lên nhé."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "一定。为了表示歉意，我们给您赠送一份甜品。",
+      "reading": "Yídìng. Wèile biǎoshì qiànyì, wǒmen gěi nín zèngsòng yí fèn tiánpǐn.",
+      "vi": "Nhất định ạ. Để bày tỏ lời xin lỗi, chúng tôi xin tặng anh một phần tráng miệng."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Khách đã chờ bao lâu?",
+      "options": [
+       "Mười lăm phút",
+       "Bốn mươi phút",
+       "Một tiếng"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Món nào bị sót order?",
+      "options": [
+       "Cơm rang trứng",
+       "Vịt quay",
+       "Rau xào"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Món cá trên bàn khách là do đâu?",
+      "options": [
+       "Khách gọi thêm",
+       "Nhà hàng tặng",
+       "Lên nhầm từ bàn khác"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Nhà hàng bù đắp cho khách bằng cách nào?",
+      "options": [
+       "Giảm 50% hóa đơn",
+       "Tặng một phần tráng miệng",
+       "Miễn phí vịt quay"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Bạn phát hiện đã bưng nhầm món của bàn 7 cho bàn 9, và bàn 9 chưa động đũa. Bạn nói với bàn 9:",
+    "options": [
+     "这道菜也很好吃，您就吃吧。",
+     "不好意思，这道菜上错了，我先拿回去，您的菜马上端上来。",
+     "这是你们点的吗？",
+     "七号桌的菜被你们吃了。"
+    ],
+    "answer": 1,
+    "explain_vi": "Nhận lỗi, mang món về (拿回去) và cam kết món đúng sẽ lên ngay (端上来)."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Khách giục món lần thứ hai",
+    "role_vi": "Bạn là nhân viên phục vụ",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "我已经催了两次了，到底还要等多久？",
+       "reading": "Wǒ yǐjīng cuī le liǎng cì le, dàodǐ hái yào děng duō jiǔ?",
+       "vi": "Tôi đã giục hai lần rồi, rốt cuộc còn phải chờ bao lâu nữa?"
+      },
+      "options": [
+       "今天客人多，您再等等吧。",
+       "我也不知道。",
+       "真对不起，让您久等了。我现在就去后厨确认，两分钟内给您答复。"
+      ],
+      "answer": 2,
+      "why_vi": "Xin lỗi, hành động và đưa mốc thời gian cụ thể; không đổ cho khách đông."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "好，你快去。",
+       "reading": "Hǎo, nǐ kuài qù.",
+       "vi": "Được, đi nhanh đi."
+      },
+      "options": [
+       "先生，您的红烧排骨已经做好了，我马上给您端上来。",
+       "先生，您的菜被别的桌点了。",
+       "先生，您还要别的吗？"
+      ],
+      "answer": 0,
+      "why_vi": "Quay lại báo kết quả cụ thể và mang món lên ngay."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "下次能不能快一点？",
+       "reading": "Xiàcì néng bu néng kuài yìdiǎn?",
+       "vi": "Lần sau có thể nhanh hơn chút không?"
+      },
+      "options": [
+       "下次您早点来。",
+       "您说得对，我们一定改进。这杯饮料是我们赠送的，请慢用。",
+       "我们一直都很快。"
+      ],
+      "answer": 1,
+      "why_vi": "Ghi nhận góp ý và bù đắp nhỏ để giữ thiện cảm."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "核对",
+    "answers": [
+     "核对",
+     "hedui",
+     "he dui"
+    ],
+    "display": "核对 (héduì)",
+    "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "不好意思，让您久等了。菜一做好就给您端上来。",
+    "reading": "Bù hǎoyìsi, ràng nín jiǔděng le. Cài yí zuò hǎo jiù gěi nín duān shànglai.",
+    "vi": "Xin lỗi đã để quý khách chờ lâu. Món vừa làm xong là chúng tôi bưng lên ngay."
+   }
+  ]
+ },
+ {
+  "title": "Đặt tiệc & thực đơn đoàn",
+  "objectives_vi": "Tư vấn đặt tiệc công ty, tiệc cưới và khách đoàn: hỏi ngân sách, số bàn, mức giá bình quân, đồ uống, tiền đặt cọc và đề xuất thực đơn.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "宴会",
+    "reading": "yànhuì",
+    "meaning_vi": "tiệc, yến tiệc",
+    "pos": "danh từ",
+    "example": {
+     "text": "我们的宴会厅可以坐二十桌。",
+     "reading": "Wǒmen de yànhuìtīng kěyǐ zuò èrshí zhuō.",
+     "vi": "Sảnh tiệc của chúng tôi chứa được hai mươi bàn."
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "人均",
+    "reading": "rénjūn",
+    "meaning_vi": "bình quân mỗi người",
+    "pos": "danh từ",
+    "example": {
+     "text": "这个套餐人均两百块左右。",
+     "reading": "Zhège tàocān rénjūn liǎngbǎi kuài zuǒyòu.",
+     "vi": "Thực đơn này bình quân khoảng hai trăm tệ mỗi người."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "预算",
+    "reading": "yùsuàn",
+    "meaning_vi": "ngân sách",
+    "pos": "danh từ",
+    "example": {
+     "text": "请问您的预算大概是多少？",
+     "reading": "Qǐngwèn nín de yùsuàn dàgài shì duōshao?",
+     "vi": "Xin hỏi ngân sách của quý khách khoảng bao nhiêu ạ?"
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "定金",
+    "reading": "dìngjīn",
+    "meaning_vi": "tiền đặt cọc",
+    "pos": "danh từ",
+    "example": {
+     "text": "预订宴会需要先付百分之三十的定金。",
+     "reading": "Yùdìng yànhuì xūyào xiān fù bǎi fēn zhī sānshí de dìngjīn.",
+     "vi": "Đặt tiệc cần đặt cọc trước 30%."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "酒水",
+    "reading": "jiǔshuǐ",
+    "meaning_vi": "đồ uống (rượu, bia, nước ngọt)",
+    "pos": "danh từ",
+    "example": {
+     "text": "酒水不包含在套餐里。",
+     "reading": "Jiǔshuǐ bù bāohán zài tàocān lǐ.",
+     "vi": "Đồ uống không bao gồm trong thực đơn trọn gói."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "婚宴",
+    "reading": "hūnyàn",
+    "meaning_vi": "tiệc cưới",
+    "pos": "danh từ",
+    "example": {
+     "text": "周末的婚宴已经订到十二月了。",
+     "reading": "Zhōumò de hūnyàn yǐjīng dìng dào shí'èr yuè le.",
+     "vi": "Tiệc cưới cuối tuần đã kín lịch đến tháng mười hai."
+    }
+   },
+   {
+    "id": "v7",
+    "type": "vocab_card",
+    "term": "场地",
+    "reading": "chǎngdì",
+    "meaning_vi": "địa điểm, mặt bằng tổ chức",
+    "pos": "danh từ",
+    "example": {
+     "text": "场地布置我们可以免费提供。",
+     "reading": "Chǎngdì bùzhì wǒmen kěyǐ miǎnfèi tígōng.",
+     "vi": "Chúng tôi có thể trang trí địa điểm miễn phí."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "人均",
+    "reading": "rénjūn",
+    "vi": "bình quân mỗi người"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "宴会",
+      "right": "yến tiệc"
+     },
+     {
+      "left": "人均",
+      "right": "bình quân mỗi người"
+     },
+     {
+      "left": "预算",
+      "right": "ngân sách"
+     },
+     {
+      "left": "定金",
+      "right": "tiền đặt cọc"
+     },
+     {
+      "left": "酒水",
+      "right": "đồ uống"
+     },
+     {
+      "left": "婚宴",
+      "right": "tiệc cưới"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "定金",
+    "options": [
+     "ngân sách",
+     "đồ uống",
+     "tiền đặt cọc",
+     "giá bình quân"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "均",
+    "audio_text": "均",
+    "options": [
+     "jūn",
+     "jún",
+     "jǔn",
+     "jùn"
+    ],
+    "answer": 0,
+    "hint_vi": "均 là thanh 1. Vần ün (viết jun) tròn môi như 'uy' nhưng giữ môi tròn, không đọc thành 'giun'."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "根据 + N，…",
+    "reading": "gēnjù …",
+    "usage_vi": "'Căn cứ vào, dựa theo…': đề xuất phương án dựa trên ngân sách, số người, yêu cầu của khách.",
+    "examples": [
+     {
+      "text": "根据您的预算，我们推荐这套菜单。",
+      "reading": "Gēnjù nín de yùsuàn, wǒmen tuījiàn zhè tào càidān.",
+      "vi": "Dựa theo ngân sách của quý khách, chúng tôi đề xuất thực đơn này."
+     },
+     {
+      "text": "根据人数，我们安排五桌，每桌十位。",
+      "reading": "Gēnjù rénshù, wǒmen ānpái wǔ zhuō, měi zhuō shí wèi.",
+      "vi": "Theo số người, chúng tôi xếp năm bàn, mỗi bàn mười người."
+     },
+     {
+      "text": "菜品可以根据客人的口味调整。",
+      "reading": "Càipǐn kěyǐ gēnjù kèrén de kǒuwèi tiáozhěng.",
+      "vi": "Món ăn có thể điều chỉnh theo khẩu vị của khách."
+     }
+    ],
+    "note_vi": "根据 đi với danh từ (预算, 人数, 要求), không đi trực tiếp với cả mệnh đề dài. Tiệc Trung Quốc thường tính theo bàn (桌), mỗi bàn 10 người."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "既 + A + 又 + B",
+    "reading": "jì … yòu …",
+    "usage_vi": "'Vừa… lại vừa…' (trang trọng hơn 又…又…): nêu hai ưu điểm của thực đơn hoặc địa điểm để thuyết phục khách.",
+    "examples": [
+     {
+      "text": "这套菜单既丰富又实惠。",
+      "reading": "Zhè tào càidān jì fēngfù yòu shíhuì.",
+      "vi": "Thực đơn này vừa phong phú lại vừa hợp túi tiền."
+     },
+     {
+      "text": "这个宴会厅既安静又方便停车。",
+      "reading": "Zhège yànhuìtīng jì ānjìng yòu fāngbiàn tíngchē.",
+      "vi": "Sảnh tiệc này vừa yên tĩnh lại vừa tiện đỗ xe."
+     }
+    ],
+    "note_vi": "Hai vế sau 既 và 又 nên cùng kiểu (cùng là tính từ hoặc cùng là cụm động từ). Không dùng 和 thay cho 又."
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "",
+    "after": "您的预算，我们推荐这套菜单。",
+    "vi": "Dựa theo ngân sách của quý khách, chúng tôi đề xuất thực đơn này.",
+    "options": [
+     "虽然",
+     "根据",
+     "除了"
+    ],
+    "answer": 1
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "这套菜单既丰富",
+    "after": "实惠。",
+    "vi": "Thực đơn này vừa phong phú lại vừa hợp túi tiền.",
+    "options": [
+     "也",
+     "和",
+     "又"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Bình quân mỗi người khoảng ba trăm tệ.",
+    "tokens": [
+     "三百块",
+     "人均",
+     "左右。"
+    ],
+    "answer": [
+     1,
+     0,
+     2
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "a2",
+    "type": "arrange",
+    "vi": "Đặt tiệc cần đặt cọc 30%.",
+    "tokens": [
+     "需要付",
+     "预订宴会",
+     "的定金。",
+     "百分之三十"
+    ],
+    "answer": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Đặt tiệc tất niên công ty",
+    "lines": [
+     {
+      "speaker": "Khách",
+      "text": "你好，我们公司想在一月十八号办年会，大概五十个人。",
+      "reading": "Nǐ hǎo, wǒmen gōngsī xiǎng zài yī yuè shíbā hào bàn niánhuì, dàgài wǔshí ge rén.",
+      "vi": "Chào bạn, công ty chúng tôi muốn tổ chức tiệc tất niên ngày 18 tháng 1, khoảng năm mươi người."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "好的。根据人数，我们可以安排五桌。请问您的预算大概是多少？",
+      "reading": "Hǎo de. Gēnjù rénshù, wǒmen kěyǐ ānpái wǔ zhuō. Qǐngwèn nín de yùsuàn dàgài shì duōshao?",
+      "vi": "Vâng. Theo số người, chúng tôi có thể xếp năm bàn. Xin hỏi ngân sách của anh khoảng bao nhiêu ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "人均两百块左右，包括酒水。",
+      "reading": "Rénjūn liǎngbǎi kuài zuǒyòu, bāokuò jiǔshuǐ.",
+      "vi": "Bình quân khoảng hai trăm tệ một người, bao gồm đồ uống."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "我们有一套一千六百八十八块一桌的菜单，十二道菜，既丰富又实惠。",
+      "reading": "Wǒmen yǒu yí tào yìqiān liùbǎi bāshíbā kuài yì zhuō de càidān, shí'èr dào cài, jì fēngfù yòu shíhuì.",
+      "vi": "Chúng tôi có thực đơn 1.688 tệ một bàn, mười hai món, vừa phong phú lại hợp túi tiền."
+     },
+     {
+      "speaker": "Khách",
+      "text": "那酒水怎么算？",
+      "reading": "Nà jiǔshuǐ zěnme suàn?",
+      "vi": "Vậy đồ uống tính thế nào?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "酒水另算。啤酒和饮料可以按实际消费结账，每桌大概三百块。",
+      "reading": "Jiǔshuǐ lìng suàn. Píjiǔ hé yǐnliào kěyǐ àn shíjì xiāofèi jiézhàng, měi zhuō dàgài sānbǎi kuài.",
+      "vi": "Đồ uống tính riêng. Bia và nước ngọt tính theo thực tế sử dụng, mỗi bàn khoảng ba trăm tệ."
+     },
+     {
+      "speaker": "Khách",
+      "text": "这样差不多在预算以内。需要付定金吗？",
+      "reading": "Zhèyàng chàbuduō zài yùsuàn yǐnèi. Xūyào fù dìngjīn ma?",
+      "vi": "Như vậy gần như nằm trong ngân sách. Có cần đặt cọc không?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "需要先付百分之三十的定金，活动前三天可以免费调整人数。",
+      "reading": "Xūyào xiān fù bǎi fēn zhī sānshí de dìngjīn, huódòng qián sān tiān kěyǐ miǎnfèi tiáozhěng rénshù.",
+      "vi": "Cần đặt cọc trước 30%, trước ngày tổ chức ba ngày có thể điều chỉnh số người miễn phí."
+     },
+     {
+      "speaker": "Khách",
+      "text": "我们还要一个小舞台，可以吗？",
+      "reading": "Wǒmen hái yào yí ge xiǎo wǔtái, kěyǐ ma?",
+      "vi": "Chúng tôi cần thêm một sân khấu nhỏ, được không?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "可以，场地布置和音响我们免费提供。我把菜单和合同发到您的邮箱。",
+      "reading": "Kěyǐ, chǎngdì bùzhì hé yīnxiǎng wǒmen miǎnfèi tígōng. Wǒ bǎ càidān hé hétong fā dào nín de yóuxiāng.",
+      "vi": "Được ạ, trang trí địa điểm và âm thanh chúng tôi cung cấp miễn phí. Tôi sẽ gửi thực đơn và hợp đồng vào email của anh."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Tiệc có khoảng bao nhiêu người và xếp mấy bàn?",
+      "options": [
+       "30 người, 3 bàn",
+       "50 người, 5 bàn",
+       "50 người, 4 bàn"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Thực đơn nhà hàng đề xuất giá bao nhiêu?",
+      "options": [
+       "1.688 tệ một bàn",
+       "200 tệ một người",
+       "1.888 tệ một bàn"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Quy định về đặt cọc là gì?",
+      "options": [
+       "Không cần đặt cọc",
+       "Đặt cọc 50% khi ký hợp đồng",
+       "Đặt cọc trước 30%, được đổi số người miễn phí trước 3 ngày"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Khách muốn đặt tiệc cưới nhưng chưa nói ngân sách và số khách. Bạn nên hỏi:",
+    "options": [
+     "请问您打算请多少位客人？预算大概是多少？",
+     "您要不要订我们最贵的菜单？",
+     "婚宴很贵的。",
+     "您先付定金吧。"
+    ],
+    "answer": 0,
+    "explain_vi": "Hỏi hai thông tin nền tảng (số khách, ngân sách) trước, sau đó mới đề xuất thực đơn phù hợp."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Tư vấn tiệc cưới",
+    "role_vi": "Bạn là nhân viên tư vấn tiệc",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "我们想在你们这里办婚宴，大概二十桌。",
+       "reading": "Wǒmen xiǎng zài nǐmen zhèlǐ bàn hūnyàn, dàgài èrshí zhuō.",
+       "vi": "Chúng tôi muốn tổ chức tiệc cưới ở đây, khoảng hai mươi bàn."
+      },
+      "options": [
+       "二十桌太多了。",
+       "恭喜二位！请问日期定了吗？",
+       "您付现金还是刷卡？"
+      ],
+      "answer": 1,
+      "why_vi": "Chúc mừng trước, rồi hỏi ngày tổ chức để kiểm tra sảnh trống."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "五月二号，星期六。",
+       "reading": "Wǔ yuè èr hào, xīngqīliù.",
+       "vi": "Mùng 2 tháng 5, thứ Bảy."
+      },
+      "options": [
+       "好的，那天的宴会厅还可以订。根据二十桌，我给您介绍两套婚宴菜单。",
+       "那天没问题，您先付全款。",
+       "五月二号是节日，我们休息。"
+      ],
+      "answer": 0,
+      "why_vi": "Xác nhận còn sảnh và chuyển sang giới thiệu thực đơn theo quy mô tiệc."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "两套菜单有什么区别？",
+       "reading": "Liǎng tào càidān yǒu shénme qūbié?",
+       "vi": "Hai thực đơn khác nhau thế nào?"
+      },
+      "options": [
+       "都差不多。",
+       "贵的好。",
+       "这套有龙虾和鲍鱼，比较高档；那套既实惠又丰富，更受欢迎。"
+      ],
+      "answer": 2,
+      "why_vi": "So sánh rõ ưu điểm từng thực đơn để khách tự chọn."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "我们再商量一下，什么时候要付定金？",
+       "reading": "Wǒmen zài shāngliang yíxià, shénme shíhou yào fù dìngjīn?",
+       "vi": "Chúng tôi bàn thêm đã, khi nào phải đặt cọc?"
+      },
+      "options": [
+       "今天必须付。",
+       "签合同的时候付百分之三十。五月二号很热门，建议您一周内确定。",
+       "不用付定金。"
+      ],
+      "answer": 1,
+      "why_vi": "Trả lời rõ quy định đặt cọc và khéo léo nhắc khách quyết định sớm vì ngày đẹp dễ hết chỗ."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "定金",
+    "answers": [
+     "定金",
+     "dingjin",
+     "ding jin"
+    ],
+    "display": "定金 (dìngjīn)",
+    "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "根据您的预算，我们推荐这套菜单，既丰富又实惠。",
+    "reading": "Gēnjù nín de yùsuàn, wǒmen tuījiàn zhè tào càidān, jì fēngfù yòu shíhuì.",
+    "vi": "Dựa theo ngân sách của quý khách, chúng tôi đề xuất thực đơn này, vừa phong phú lại vừa hợp túi tiền."
+   }
+  ]
+ },
+ {
+  "title": "Tình huống đặc biệt: trẻ em, người khuyết tật, khách say",
+  "objectives_vi": "Hỗ trợ khách đi cùng trẻ nhỏ, khách dùng xe lăn và xử lý khéo léo, an toàn khi khách say rượu.",
+  "est_minutes": 16,
+  "steps": [
+   {
+    "id": "v1",
+    "type": "vocab_card",
+    "term": "儿童座椅",
+    "reading": "értóng zuòyǐ",
+    "meaning_vi": "ghế ăn trẻ em",
+    "pos": "danh từ",
+    "example": {
+     "text": "需要我给您拿一个儿童座椅吗？",
+     "reading": "Xūyào wǒ gěi nín ná yí ge értóng zuòyǐ ma?",
+     "vi": "Quý khách có cần tôi lấy một ghế ăn trẻ em không ạ?"
+    }
+   },
+   {
+    "id": "v2",
+    "type": "vocab_card",
+    "term": "轮椅",
+    "reading": "lúnyǐ",
+    "meaning_vi": "xe lăn",
+    "pos": "danh từ",
+    "example": {
+     "text": "这张桌子比较宽，轮椅可以直接推进来。",
+     "reading": "Zhè zhāng zhuōzi bǐjiào kuān, lúnyǐ kěyǐ zhíjiē tuī jìnlai.",
+     "vi": "Bàn này khá rộng, xe lăn có thể đẩy thẳng vào."
+    }
+   },
+   {
+    "id": "v3",
+    "type": "vocab_card",
+    "term": "无障碍",
+    "reading": "wúzhàng'ài",
+    "meaning_vi": "không rào cản (dành cho người khuyết tật)",
+    "pos": "tính từ",
+    "example": {
+     "text": "无障碍卫生间在一楼。",
+     "reading": "Wúzhàng'ài wèishēngjiān zài yī lóu.",
+     "vi": "Nhà vệ sinh dành cho người khuyết tật ở tầng một."
+    }
+   },
+   {
+    "id": "v4",
+    "type": "vocab_card",
+    "term": "喝醉",
+    "reading": "hēzuì",
+    "meaning_vi": "say rượu",
+    "pos": "động từ",
+    "example": {
+     "text": "那位客人好像喝醉了。",
+     "reading": "Nà wèi kèrén hǎoxiàng hēzuì le.",
+     "vi": "Vị khách kia hình như say rồi."
+    }
+   },
+   {
+    "id": "v5",
+    "type": "vocab_card",
+    "term": "代驾",
+    "reading": "dàijià",
+    "meaning_vi": "dịch vụ lái xe hộ",
+    "pos": "danh từ / động từ",
+    "example": {
+     "text": "我们可以帮您叫代驾。",
+     "reading": "Wǒmen kěyǐ bāng nín jiào dàijià.",
+     "vi": "Chúng tôi có thể gọi tài xế lái hộ cho quý khách."
+    }
+   },
+   {
+    "id": "v6",
+    "type": "vocab_card",
+    "term": "照顾",
+    "reading": "zhàogù",
+    "meaning_vi": "chăm sóc, để ý giúp",
+    "pos": "động từ",
+    "example": {
+     "text": "我们会照顾好老人家的。",
+     "reading": "Wǒmen huì zhàogù hǎo lǎorénjia de.",
+     "vi": "Chúng tôi sẽ chăm sóc chu đáo cho cụ ạ."
+    }
+   },
+   {
+    "id": "v7",
+    "type": "vocab_card",
+    "term": "蜂蜜水",
+    "reading": "fēngmìshuǐ",
+    "meaning_vi": "nước mật ong (giúp giải rượu)",
+    "pos": "danh từ",
+    "example": {
+     "text": "给您倒一杯蜂蜜水，解解酒。",
+     "reading": "Gěi nín dào yì bēi fēngmìshuǐ, jiějie jiǔ.",
+     "vi": "Tôi rót cho quý khách cốc nước mật ong cho tỉnh rượu."
+    }
+   },
+   {
+    "id": "p1",
+    "type": "pron_word",
+    "text": "轮椅",
+    "reading": "lúnyǐ",
+    "vi": "xe lăn"
+   },
+   {
+    "id": "m1",
+    "type": "match_pairs",
+    "pairs": [
+     {
+      "left": "儿童座椅",
+      "right": "ghế ăn trẻ em"
+     },
+     {
+      "left": "轮椅",
+      "right": "xe lăn"
+     },
+     {
+      "left": "无障碍",
+      "right": "không rào cản"
+     },
+     {
+      "left": "喝醉",
+      "right": "say rượu"
+     },
+     {
+      "left": "代驾",
+      "right": "lái xe hộ"
+     },
+     {
+      "left": "照顾",
+      "right": "chăm sóc"
+     }
+    ]
+   },
+   {
+    "id": "l1",
+    "type": "listen_choose",
+    "audio_text": "代驾",
+    "options": [
+     "say rượu",
+     "xe lăn",
+     "chăm sóc",
+     "lái xe hộ"
+    ],
+    "answer": 3
+   },
+   {
+    "id": "t1",
+    "type": "tone_pick",
+    "display": "醉",
+    "audio_text": "醉",
+    "options": [
+     "zuī",
+     "zuí",
+     "zuǐ",
+     "zuì"
+    ],
+    "answer": 3,
+    "hint_vi": "醉 (say) là thanh 4. Thanh 3 zuǐ là 嘴 (miệng). z đọc như 'ch' nhẹ không bật hơi, không phải 'd' tiếng Việt."
+   },
+   {
+    "id": "g1",
+    "type": "grammar_card",
+    "pattern": "一旦 …，就 …",
+    "reading": "yídàn …, jiù …",
+    "usage_vi": "'Một khi… thì…': quy tắc xử lý khi tình huống xảy ra. Hay dùng trong hướng dẫn nghiệp vụ.",
+    "examples": [
+     {
+      "text": "一旦发现客人喝醉了，就不要再给他上酒。",
+      "reading": "Yídàn fāxiàn kèrén hēzuì le, jiù bú yào zài gěi tā shàng jiǔ.",
+      "vi": "Một khi phát hiện khách đã say thì không phục vụ thêm rượu nữa."
+     },
+     {
+      "text": "一旦孩子靠近火锅，就要马上提醒家长。",
+      "reading": "Yídàn háizi kàojìn huǒguō, jiù yào mǎshàng tíxǐng jiāzhǎng.",
+      "vi": "Một khi trẻ đến gần nồi lẩu thì phải nhắc phụ huynh ngay."
+     },
+     {
+      "text": "一旦客人摔倒，就先别移动他，马上通知经理。",
+      "reading": "Yídàn kèrén shuāidǎo, jiù xiān bié yídòng tā, mǎshàng tōngzhī jīnglǐ.",
+      "vi": "Một khi khách bị ngã thì đừng di chuyển khách vội, báo quản lý ngay."
+     }
+    ],
+    "note_vi": "一旦 dùng cho tình huống chưa xảy ra nhưng có thể xảy ra (thường không mong muốn). Vế sau gần như luôn có 就."
+   },
+   {
+    "id": "g2",
+    "type": "grammar_card",
+    "pattern": "为了 + mục đích，…",
+    "reading": "wèile …",
+    "usage_vi": "'Để…, vì…': giải thích lý do của một quy định, giúp lời từ chối hoặc đề nghị nghe hợp lý, lịch sự.",
+    "examples": [
+     {
+      "text": "为了您的安全，我们帮您叫代驾吧。",
+      "reading": "Wèile nín de ānquán, wǒmen bāng nín jiào dàijià ba.",
+      "vi": "Vì sự an toàn của quý khách, chúng tôi gọi tài xế lái hộ nhé."
+     },
+     {
+      "text": "为了方便坐轮椅的客人，我们有无障碍通道。",
+      "reading": "Wèile fāngbiàn zuò lúnyǐ de kèrén, wǒmen yǒu wúzhàng'ài tōngdào.",
+      "vi": "Để thuận tiện cho khách đi xe lăn, chúng tôi có lối đi không rào cản."
+     }
+    ],
+    "note_vi": "为了 nêu mục đích (để làm gì), khác 因为 nêu nguyên nhân (vì đã xảy ra gì). Sai: 因为您的安全，…"
+   },
+   {
+    "id": "f1",
+    "type": "fill_blank",
+    "before": "",
+    "after": "您的安全，我们帮您叫代驾吧。",
+    "vi": "Vì sự an toàn của quý khách, chúng tôi gọi tài xế lái hộ nhé.",
+    "options": [
+     "因为",
+     "一旦",
+     "为了"
+    ],
+    "answer": 2
+   },
+   {
+    "id": "f2",
+    "type": "fill_blank",
+    "before": "一旦发现客人喝醉了，",
+    "after": "不要再给他上酒。",
+    "vi": "Một khi phát hiện khách đã say thì không phục vụ thêm rượu nữa.",
+    "options": [
+     "就",
+     "才",
+     "再"
+    ],
+    "answer": 0
+   },
+   {
+    "id": "a1",
+    "type": "arrange",
+    "vi": "Để thuận tiện cho khách đi xe lăn, chúng tôi có lối đi không rào cản.",
+    "tokens": [
+     "为了方便",
+     "我们有无障碍通道。",
+     "坐轮椅的客人，"
+    ],
+    "answer": [
+     0,
+     2,
+     1
+    ],
+    "joiner": ""
+   },
+   {
+    "id": "d1",
+    "type": "listen_dialogue",
+    "title": "Gia đình ba thế hệ đến ăn",
+    "lines": [
+     {
+      "speaker": "Phục vụ",
+      "text": "欢迎光临！请问几位？",
+      "reading": "Huānyíng guānglín! Qǐngwèn jǐ wèi?",
+      "vi": "Kính chào quý khách! Xin hỏi mấy vị ạ?"
+     },
+     {
+      "speaker": "Khách",
+      "text": "五个大人，一个宝宝。我妈妈坐轮椅，有方便的位子吗？",
+      "reading": "Wǔ ge dàrén, yí ge bǎobao. Wǒ māma zuò lúnyǐ, yǒu fāngbiàn de wèizi ma?",
+      "vi": "Năm người lớn, một em bé. Mẹ tôi ngồi xe lăn, có chỗ nào thuận tiện không?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "有的。门口右边有无障碍通道，我带您过去。",
+      "reading": "Yǒu de. Ménkǒu yòubian yǒu wúzhàng'ài tōngdào, wǒ dài nín guòqu.",
+      "vi": "Có ạ. Bên phải cửa ra vào có lối đi không rào cản, tôi dẫn quý khách qua."
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "这张桌子比较宽，轮椅可以直接推进来。我把这把椅子拿走。",
+      "reading": "Zhè zhāng zhuōzi bǐjiào kuān, lúnyǐ kěyǐ zhíjiē tuī jìnlai. Wǒ bǎ zhè bǎ yǐzi názǒu.",
+      "vi": "Bàn này khá rộng, xe lăn đẩy thẳng vào được. Tôi xin cất chiếc ghế này đi."
+     },
+     {
+      "speaker": "Khách",
+      "text": "太好了。宝宝一岁半，有儿童座椅吗？",
+      "reading": "Tài hǎo le. Bǎobao yí suì bàn, yǒu értóng zuòyǐ ma?",
+      "vi": "Tốt quá. Bé được một tuổi rưỡi, có ghế ăn trẻ em không?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "有，我马上拿过来，再给宝宝拿一套儿童餐具。",
+      "reading": "Yǒu, wǒ mǎshàng ná guòlai, zài gěi bǎobao ná yí tào értóng cānjù.",
+      "vi": "Có ạ, tôi mang tới ngay, và lấy thêm cho bé một bộ dụng cụ ăn trẻ em."
+     },
+     {
+      "speaker": "Khách",
+      "text": "我们想吃火锅，孩子在旁边会不会不安全？",
+      "reading": "Wǒmen xiǎng chī huǒguō, háizi zài pángbiān huì bu huì bù ānquán?",
+      "vi": "Chúng tôi muốn ăn lẩu, bé ngồi cạnh có nguy hiểm không?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "为了宝宝的安全，我建议把儿童座椅放在您和奶奶中间，离锅远一点。",
+      "reading": "Wèile bǎobao de ānquán, wǒ jiànyì bǎ értóng zuòyǐ fàng zài nín hé nǎinai zhōngjiān, lí guō yuǎn yìdiǎn.",
+      "vi": "Vì an toàn của bé, tôi đề nghị đặt ghế trẻ em giữa anh và bà, xa nồi lẩu một chút."
+     },
+     {
+      "speaker": "Khách",
+      "text": "好主意。我妈妈牙不好，有软一点的菜吗？",
+      "reading": "Hǎo zhǔyi. Wǒ māma yá bù hǎo, yǒu ruǎn yìdiǎn de cài ma?",
+      "vi": "Ý hay đấy. Mẹ tôi răng yếu, có món nào mềm một chút không?"
+     },
+     {
+      "speaker": "Phục vụ",
+      "text": "有，豆腐和蒸蛋都很软，我们会照顾好老人家和宝宝的。",
+      "reading": "Yǒu, dòufu hé zhēngdàn dōu hěn ruǎn, wǒmen huì zhàogù hǎo lǎorénjia hé bǎobao de.",
+      "vi": "Có ạ, đậu phụ và trứng hấp đều rất mềm, chúng tôi sẽ chăm sóc chu đáo cho cụ và bé."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Mẹ của khách cần hỗ trợ gì?",
+      "options": [
+       "Ghế trẻ em",
+       "Lối đi cho xe lăn và bàn rộng",
+       "Thực đơn chay"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Nhân viên đề nghị đặt ghế của bé ở đâu?",
+      "options": [
+       "Cạnh nồi lẩu",
+       "Ở bàn riêng",
+       "Giữa bố và bà, xa nồi lẩu"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Món nào được gợi ý cho người cao tuổi?",
+      "options": [
+       "Đậu phụ và trứng hấp",
+       "Lẩu cay",
+       "Thịt nướng"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "id": "s1",
+    "type": "situation_choice",
+    "prompt_vi": "Một khách đã say, cầm chìa khóa xe và nói sẽ tự lái về. Bạn nói:",
+    "options": [
+     "您慢走，开车小心。",
+     "您喝醉了，不能开车！",
+     "为了您的安全，我们帮您叫代驾吧，车可以帮您开回家。",
+     "您自己决定吧。"
+    ],
+    "answer": 2,
+    "explain_vi": "Dùng 为了您的安全 để đề nghị lịch sự, đưa giải pháp cụ thể (代驾) thay vì ra lệnh hay mặc kệ khách."
+   },
+   {
+    "id": "s2",
+    "type": "situation_choice",
+    "prompt_vi": "Một em bé chạy quanh khu vực nhân viên đang bưng nồi lẩu nóng. Bạn nói với phụ huynh:",
+    "options": [
+     "不好意思，这边有很烫的火锅，为了孩子的安全，请您照顾一下小朋友。",
+     "你们的孩子太吵了。",
+     "小朋友不能来这里！",
+     "没关系，让他玩吧。"
+    ],
+    "answer": 0,
+    "explain_vi": "Nhắc khéo phụ huynh, nêu lý do an toàn, không trách mắng trẻ hay phụ huynh."
+   },
+   {
+    "id": "c1",
+    "type": "convo_choice",
+    "title": "Khách say đòi thêm rượu",
+    "role_vi": "Bạn là nhân viên phục vụ",
+    "turns": [
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "服务员！再来两瓶白酒！",
+       "reading": "Fúwùyuán! Zài lái liǎng píng báijiǔ!",
+       "vi": "Phục vụ! Thêm hai chai rượu trắng nữa!"
+      },
+      "options": [
+       "好的，马上来！",
+       "先生，您今天已经喝了不少了，我先给您倒一杯蜂蜜水，好吗？",
+       "你喝醉了，不能再喝了！"
+      ],
+      "answer": 1,
+      "why_vi": "Khéo léo không phục vụ thêm rượu, đưa thức uống thay thế bằng giọng quan tâm, không ra lệnh."
+     },
+     {
+      "partner": {
+       "speaker": "Khách",
+       "text": "我没醉！你们是不是不想做生意？",
+       "reading": "Wǒ méi zuì! Nǐmen shì bu shì bù xiǎng zuò shēngyi?",
+       "vi": "Tôi chưa say! Các người không muốn buôn bán à?"
+      },
+      "options": [
+       "对，我们不卖了。",
+       "您喝醉了，大家都看到了。",
+       "当然不是，我们是关心您的身体。要不要先吃点东西？"
+      ],
+      "answer": 2,
+      "why_vi": "Không tranh cãi 'say hay không'; giữ bình tĩnh, nhấn mạnh sự quan tâm và gợi ý ăn chút gì."
+     },
+     {
+      "partner": {
+       "speaker": "Khách (bạn đi cùng)",
+       "text": "不好意思，他喝多了。我们准备走了。",
+       "reading": "Bù hǎoyìsi, tā hē duō le. Wǒmen zhǔnbèi zǒu le.",
+       "vi": "Xin lỗi, anh ấy uống nhiều quá. Chúng tôi chuẩn bị về đây."
+      },
+      "options": [
+       "没关系。请问你们开车来的吗？为了安全，我可以帮你们叫代驾或者出租车。",
+       "快走吧。",
+       "好的，买单的时候请付现金。"
+      ],
+      "answer": 0,
+      "why_vi": "Thông cảm với bạn đi cùng và chủ động hỏi về phương tiện để đảm bảo an toàn khi ra về."
+     }
+    ]
+   },
+   {
+    "id": "dc1",
+    "type": "dictation",
+    "audio_text": "代驾",
+    "answers": [
+     "代驾",
+     "daijia",
+     "dai jia"
+    ],
+    "display": "代驾 (dàijià)",
+    "hint_vi": "Gõ chữ Hán hoặc pinyin không dấu."
+   },
+   {
+    "id": "ps1",
+    "type": "pron_sentence",
+    "text": "为了您的安全，我们帮您叫代驾吧。",
+    "reading": "Wèile nín de ānquán, wǒmen bāng nín jiào dàijià ba.",
+    "vi": "Vì sự an toàn của quý khách, chúng tôi gọi tài xế lái hộ nhé."
+   }
+  ]
+ }
+]

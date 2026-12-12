@@ -16,7 +16,7 @@ def get_engine():
         s = get_settings()
         url, connect_args = s.async_db_url()
         kwargs: dict = {"pool_pre_ping": True}
-        if s.db_pooled:
+        if s.use_pooler:
             # PgBouncer (transaction mode) không giữ prepared statement giữa các transaction
             connect_args |= {
                 "statement_cache_size": 0,

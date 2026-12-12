@@ -19,7 +19,7 @@ def create_app() -> FastAPI:
     app = FastAPI(title="Havoy API", version="0.1.0", docs_url="/api/docs", openapi_url="/api/openapi.json", redoc_url=None)
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=[o.strip() for o in s.cors_origins.split(",") if o.strip()],
+        allow_origins=[o.strip().rstrip("/") for o in s.cors_origins.split(",") if o.strip()],
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],

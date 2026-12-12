@@ -1,6 +1,7 @@
 from functools import lru_cache
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+from pydantic import AliasChoices, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -8,7 +9,11 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     env: str = "dev"  # dev | test | prod
-    database_url: str = "postgresql+asyncpg://polyglot:polyglot@localhost:5434/polyglot"
+    # Neon/Vercel tự tạo biến có tiền tố do bạn đặt khi kết nối (ví dụ HAVOY_DATABASE_URL), nên nhận cả hai tên.
+    database_url: str = Field(
+        "postgresql+asyncpg://polyglot:polyglot@localhost:5434/polyglot",
+        validation_alias=AliasChoices("DATABASE_URL", "HAVOY_DATABASE_URL"),
+    )
     # True khi dùng endpoint pooled (PgBouncer, ví dụ Neon DATABASE_URL): tắt cache prepared statement
     db_pooled: bool = False
 
@@ -58,6 +63,11 @@ class Settings(BaseSettings):
     feedback_daily_limit: int = 10
     explain_daily_limit: int = 30
     max_audio_bytes: int = 2_000_000
+
+    @property
+    def use_pooler(self) -> bool:
+        """Endpoint pooled của Neon có "-pooler" trong host: tự bật chế độ PgBouncer."""
+        return self.db_pooled or "-pooler" in urlsplit(self.database_url).netloc
 
     @property
     def is_prod(self) -> bool:

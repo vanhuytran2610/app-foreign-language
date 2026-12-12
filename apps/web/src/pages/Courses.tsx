@@ -1,8 +1,8 @@
 import { Search01Icon } from '@hugeicons/core-free-icons'
 import { Icon } from '@polyglot/shared'
-import { Skeleton } from 'antd'
 import { useState } from 'react'
 import { useCoursesQuery } from '../api'
+import { CardGridSkeleton } from '../components/Skeletons'
 import { Chips, CourseCard, PageTitle } from '../components/ui'
 
 export default function CoursesPage() {
@@ -22,7 +22,7 @@ export default function CoursesPage() {
       <div className="mb-5">
         <Chips value={lang} onChange={setLang} options={[{ value: 'all', label: 'Tất cả' }, ...langs.map((l) => ({ value: l.code, label: l.name }))]} />
       </div>
-      {isLoading ? <Skeleton active /> : list.length ? (
+      {isLoading ? <CardGridSkeleton /> : list.length ? (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{list.map((c) => <CourseCard key={c.id} c={c} />)}</div>
       ) : <p className="py-10 text-center text-muted">Không có khóa học phù hợp.</p>}
     </div>

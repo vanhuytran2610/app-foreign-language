@@ -33,3 +33,28 @@ body { @apply bg-canvas text-ink antialiased; font-family: var(--font-sans); }
 
 /* Thanh điều hướng dưới (mobile): nền trắng mờ, đổ bóng */
 .dock { @apply bg-white/70 backdrop-blur-md shadow-[0_4px_20px_rgba(75,75,75,0.25)]; }
+
+/* ===== Chuyển động mượt ===== */
+html { scroll-behavior: smooth; }
+
+@keyframes page-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes step-in { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+
+.page-enter { animation: page-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.step-enter { animation: step-in 0.22s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+/* Khung chờ: nền xám xanh, dải sáng chạy ngang */
+.skeleton { position: relative; overflow: hidden; background: #e6eff2; }
+.skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7), transparent); animation: shimmer 1.3s infinite; }
+
+/* Phản hồi khi bấm: nút và thẻ co nhẹ */
+button:not(:disabled), a.tile, a.card, .opt, .round-btn { transition: transform 0.14s ease, background-color 0.2s ease, box-shadow 0.2s ease; }
+button:not(:disabled):active, a.tile:active, a.card:active, .opt:not(:disabled):active { transform: scale(0.97); }
+a.tile:hover, a.card:hover { box-shadow: 0 8px 24px rgba(33, 33, 33, 0.08); }
+
+/* Người dùng bật "giảm chuyển động": tắt hiệu ứng */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

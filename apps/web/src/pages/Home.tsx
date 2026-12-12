@@ -1,8 +1,8 @@
 import { ArrowRight01Icon, Fire02Icon } from '@hugeicons/core-free-icons'
 import { Icon, delta } from '@polyglot/shared'
-import { Skeleton } from 'antd'
 import { Link, useNavigate } from 'react-router-dom'
 import { useCoursesQuery, useMeQuery, useProgressQuery } from '../api'
+import { CardGridSkeleton } from '../components/Skeletons'
 import UserAvatar from '../components/UserAvatar'
 import { CourseCard, LangThumb, ProgressBar, Stat } from '../components/ui'
 
@@ -42,8 +42,8 @@ export default function HomePage() {
                 <LangThumb lang={cont.language} className="h-24 w-24 text-3xl" />
                 <div className="min-w-0">
                   <div className="chip mb-2">Học tiếp</div>
-                  <div className="line-clamp-2 text-2xl font-light leading-snug">{cont.title}</div>
-                  <div className="mt-1 text-xs text-ink/70">{cont.lessons_completed}/{cont.lessons_total} bài · {contPct}%</div>
+                  <div className="line-clamp-2 text-xl font-bold leading-snug">{cont.title}</div>
+                  <div className="mt-2 text-xs text-ink/70">{cont.lessons_completed}/{cont.lessons_total} bài · {contPct}%</div>
                 </div>
               </div>
               <ProgressBar pct={contPct} />
@@ -84,7 +84,7 @@ export default function HomePage() {
           <h2 className="text-2xl font-normal md:text-3xl">{recent?.length ? 'Khóa học của bạn' : 'Gợi ý cho bạn'}</h2>
           <Link to="/courses" className="text-sm text-brand">Tất cả khóa</Link>
         </div>
-        {isLoading ? <Skeleton active /> : (
+        {isLoading ? <CardGridSkeleton n={3} /> : (
           <div className="flex snap-x gap-4 overflow-x-auto px-5 pb-2 md:mx-0 md:grid md:grid-cols-2 md:overflow-visible md:px-0 lg:grid-cols-3 [scrollbar-width:none]">
             {list?.map((c) => <div key={c.id} className="w-[78%] shrink-0 snap-start sm:w-[55%] md:w-auto"><CourseCard c={c} /></div>)}
           </div>

@@ -3,6 +3,7 @@ import { Icon } from '@polyglot/shared'
 import { ArrowLeft01Icon } from '@hugeicons/core-free-icons'
 import type { ReactNode } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { usePrefetchRoute } from '../prefetch'
 
 /** Màu nền nhạt cho ô ngôn ngữ, lấy từ màu của ngôn ngữ đó. */
 const tint = (color: string, a = '1f') => `${color}${a}`
@@ -33,13 +34,14 @@ export function ProgressBar({ pct, className = '' }: { pct: number; className?: 
 }
 
 export function CourseCard({ c }: { c: CourseSummary }) {
+  const prefetch = usePrefetchRoute()
   const pct = c.lessons_total ? Math.round((c.lessons_completed / c.lessons_total) * 100) : 0
   return (
-    <Link to={`/courses/${c.slug}`} className="tile flex flex-col gap-3 p-3.5 transition hover:-translate-y-0.5 hover:shadow-md">
+    <Link to={`/courses/${c.slug}`} onMouseEnter={() => prefetch(`/courses/${c.slug}`)} onTouchStart={() => prefetch(`/courses/${c.slug}`)} className="tile flex flex-col gap-3 p-3.5 transition hover:-translate-y-0.5 hover:shadow-md">
       <div className="flex items-center gap-3">
         <LangThumb lang={c.language} />
         <div className="min-w-0 flex-1">
-          <div className="line-clamp-2 text-lg font-light leading-snug">{c.title}</div>
+          <div className="line-clamp-2 text-lg font-bold leading-snug text-gray-700">{c.title}</div>
           <div className="mt-1 text-[11px] text-ink/70">{c.language.name}</div>
         </div>
       </div>

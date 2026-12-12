@@ -44,6 +44,19 @@ export async function speak(opts: { text: string; lang: string; lessonId?: numbe
   if (mine === seq) browserSpeak(opts.text, opts.lang, 0.9)
 }
 
+const warmed = new Set<string>()
+
+/** Tải trước audio mẫu của một câu (server sinh và cache sẵn, lần bấm loa sau phát ngay). Lỗi thì bỏ qua. */
+export function preloadTts(opts: { text: string; lessonId?: number; tts?: boolean }) {
+  if (!opts.tts || !opts.lessonId || !opts.text) return
+  const key = `${opts.lessonId}|${opts.text}`
+  if (warmed.has(key)) return
+  warmed.add(key)
+  fetch(`/api/lessons/${opts.lessonId}/tts?text=${encodeURIComponent(opts.text)}`, { credentials: 'include' })
+    .then((r) => { if (!r.ok) warmed.delete(key) })
+    .catch(() => warmed.delete(key))
+}
+
 const TARGET_RATE = 16000
 
 async function toWav16k(blob: Blob): Promise<Uint8Array> {

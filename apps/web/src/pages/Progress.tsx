@@ -1,13 +1,14 @@
 import { SKILL_COLOR, SKILL_LABEL, delta, pct } from '@polyglot/shared'
-import { Empty, Progress as Bar, Skeleton } from 'antd'
+import { Empty, Progress as Bar } from 'antd'
 import { Link } from 'react-router-dom'
 import { useProgressQuery } from '../api'
+import { PageSkeleton } from '../components/Skeletons'
 import { PageTitle, Stat } from '../components/ui'
 import { WeekChart } from '../components/WeekChart'
 
 export default function ProgressPage() {
   const { data, isLoading } = useProgressQuery()
-  if (isLoading || !data) return <Skeleton active />
+  if (isLoading || !data) return <PageSkeleton />
   const { weekly: w } = data
   const t = w.totals
   const tone = (d: ReturnType<typeof delta>) => (d.up === null ? null : d.up ? 'up' : 'down')

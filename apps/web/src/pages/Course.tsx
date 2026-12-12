@@ -1,15 +1,18 @@
 import { CheckmarkCircle02Icon, Clock01Icon, SquareLock01Icon } from '@hugeicons/core-free-icons'
 import { Icon } from '@polyglot/shared'
-import { Empty, Result, Skeleton } from 'antd'
+import { Empty, Result } from 'antd'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useCourseQuery } from '../api'
+import { PageSkeleton } from '../components/Skeletons'
+import { usePrefetchRoute } from '../prefetch'
 import { BackHeader, LangBadge, LangThumb, ProgressBar } from '../components/ui'
 
 export default function CoursePage() {
   const { slug = '' } = useParams()
   const { data: c, isLoading, isError } = useCourseQuery(slug)
   const nav = useNavigate()
-  if (isLoading) return <Skeleton active />
+  const prefetch = usePrefetchRoute()
+  if (isLoading) return <PageSkeleton />
   if (isError || !c) return <Result status="404" title="Không tìm thấy khóa học" extra={<Link to="/courses">Về danh sách</Link>} />
   const total = c.levels.reduce((n, lv) => n + lv.lessons.length, 0)
   const done = c.levels.reduce((n, lv) => n + lv.lessons.filter((x) => x.status === 'completed').length, 0)
@@ -54,7 +57,7 @@ export default function CoursePage() {
                     {lv.lessons.map((x, k) => {
                       const ok = x.status === 'completed'
                       return (
-                        <Link key={x.id} to={`/lesson/${x.id}`} className="card flex items-center gap-3 p-3.5 transition hover:bg-brand-soft/40">
+                        <Link key={x.id} to={`/lesson/${x.id}`} onMouseEnter={() => prefetch(`/lesson/${x.id}`)} onTouchStart={() => prefetch(`/lesson/${x.id}`)} className="card flex items-center gap-3 p-3.5 transition hover:bg-brand-soft/40">
                           <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 text-base ${ok ? 'border-mint text-mint' : 'border-brand-soft'}`}>
                             {ok ? <Icon icon={CheckmarkCircle02Icon} size={22} /> : k + 1}
                           </span>

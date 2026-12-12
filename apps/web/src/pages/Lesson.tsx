@@ -1,9 +1,10 @@
 import { Cancel01Icon, CheckmarkCircle02Icon, Flag01Icon } from '@hugeicons/core-free-icons'
-import { Icon, errorText, type Step } from '@polyglot/shared'
-import { App, Button, Input, Modal, Progress, Result, Skeleton } from 'antd'
+import { Icon, errorText, preloadTts, type Step } from '@polyglot/shared'
+import { App, Button, Input, Modal, Progress, Result } from 'antd'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useAttemptMutation, useCompleteMutation, useLessonQuery, useSendFeedbackMutation } from '../api'
+import { Sk } from '../components/Skeletons'
 import type { StepCtx } from '../steps/common'
 import { ResourceCard, StepView } from '../steps/Steps'
 
@@ -27,6 +28,17 @@ export default function LessonPage() {
 
   const steps: Step[] = lesson?.content.steps ?? []
   const step = steps[i]
+  // Tải trước audio của bước hiện tại và 2 bước kế tiếp (chỉ từ/câu chính), để bấm loa là phát ngay
+  useEffect(() => {
+    if (!lesson?.tts_enabled) return
+    for (const s of steps.slice(i, i + 3)) {
+      const text = s.type === 'vocab_card' ? s.term
+        : s.type === 'listen_choose' || s.type === 'dictation' || s.type === 'tone_pick' ? s.audio_text
+        : s.type === 'pron_word' || s.type === 'pron_sentence' ? s.text : ''
+      if (text) preloadTts({ text, lessonId: lesson.id, tts: true })
+    }
+  }, [lesson, i]) // eslint-disable-line react-hooks/exhaustive-deps
+
   const answered = !!step && step.id in results
   const graded = Object.values(results).filter((r) => r.correct !== null)
   const score = graded.length ? graded.filter((r) => r.correct).length / graded.length : 1
@@ -42,7 +54,7 @@ export default function LessonPage() {
     },
   } : null, [lesson, step, answered, attempt, message])
 
-  if (isLoading) return <div className="mx-auto max-w-2xl p-4"><Skeleton active /></div>
+  if (isLoading) return <div className="mx-auto max-w-2xl space-y-4 p-4"><Sk className="h-12" /><Sk className="h-64" /><Sk className="h-14" /></div>
   if (isError || !lesson) return <Result status="404" title="Không mở được bài học" extra={<Link to="/courses">Về khóa học</Link>} />
 
   async function next() {
@@ -77,7 +89,7 @@ export default function LessonPage() {
         <span className="text-sm text-ink/70">{lesson.title}</span>
         <button type="button" onClick={() => setReport(true)} className="ml-auto flex items-center gap-1 text-xs text-muted hover:text-rose-500"><Icon icon={Flag01Icon} size={14} />Báo lỗi</button>
       </div>
-      <div className="flex-1 pb-36">{ctx && <StepView key={step.id} step={step} ctx={ctx} resources={lesson.resources} />}</div>
+      <div className="flex-1 pb-36">{ctx && <div key={step.id} className="step-enter"><StepView step={step} ctx={ctx} resources={lesson.resources} /></div>}</div>
       <div className={`fixed inset-x-0 bottom-0 z-10 rounded-t-[28px] p-5 shadow-[0_-4px_20px_rgba(75,75,75,0.12)] transition-colors ${answered ? (results[step.id].correct === false ? 'bg-rose-50' : results[step.id].correct ? 'bg-emerald-50' : 'bg-white') : 'bg-white'}`}>
         <div className="mx-auto flex max-w-2xl items-center gap-3">
           {answered && results[step.id].correct !== null && (

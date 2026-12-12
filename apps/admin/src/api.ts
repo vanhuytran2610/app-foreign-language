@@ -11,6 +11,11 @@ export const api = createApi({
     me: b.query<User, void>({ query: () => '/auth/me', providesTags: ['Me'] }),
     login: b.mutation<User, { username: string; password: string }>({ query: (data) => ({ url: '/auth/login', method: 'POST', data }), invalidatesTags: ['Me'] }),
     logout: b.mutation<void, void>({ query: () => ({ url: '/auth/logout', method: 'POST' }) }),
+    logoutAll: b.mutation<void, void>({ query: () => ({ url: '/auth/logout-all', method: 'POST' }) }),
+    updateMe: b.mutation<User, { name?: string }>({ query: (data) => ({ url: '/auth/me', method: 'PATCH', data }), invalidatesTags: ['Me'] }),
+    uploadAvatar: b.mutation<User, FormData>({ query: (data) => ({ url: '/auth/avatar', method: 'POST', data }), invalidatesTags: ['Me'] }),
+    deleteAvatar: b.mutation<User, void>({ query: () => ({ url: '/auth/avatar', method: 'DELETE' }), invalidatesTags: ['Me'] }),
+    changePassword: b.mutation<void, { current: string; new: string; confirm: string }>({ query: (data) => ({ url: '/auth/password', method: 'POST', data }) }),
 
     overview: b.query<Overview, void>({ query: () => '/admin/overview', providesTags: ['Overview'] }),
     courses: b.query<AdminCourse[], void>({ query: () => '/admin/courses', providesTags: ['Courses'] }),
@@ -67,7 +72,7 @@ export const api = createApi({
 })
 
 export const {
-  useMeQuery, useLoginMutation, useLogoutMutation, useOverviewQuery, useCoursesQuery, useCourseQuery, useUpdateCourseMutation, useUpdateLevelMutation,
+  useMeQuery, useLoginMutation, useLogoutMutation, useLogoutAllMutation, useUpdateMeMutation, useUploadAvatarMutation, useDeleteAvatarMutation, useChangePasswordMutation, useOverviewQuery, useCoursesQuery, useCourseQuery, useUpdateCourseMutation, useUpdateLevelMutation,
   useCreateLessonMutation, useLessonQuery, useSaveLessonMutation, useSetStatusMutation, useDeleteLessonMutation, useValidateMutation,
   useFlagsQuery, useUpdateFlagMutation, useResourcesQuery, useAddResourceMutation, useUpdateResourceMutation, useDeleteResourceMutation,
   useResourceQuestionsMutation, useUsersQuery, useUserQuery, useSetRoleMutation, useFeedbackQuery, useUpdateFeedbackMutation,

@@ -26,7 +26,8 @@ export const api = createApi({
 
     courses: b.query<CourseSummary[], void>({ query: () => '/courses', providesTags: ['Courses'] }),
     course: b.query<CourseDetail, string>({ query: (slug) => `/courses/${slug}`, providesTags: ['Courses'] }),
-    lesson: b.query<LessonFull, number>({ query: (id) => `/lessons/${id}`, keepUnusedDataFor: 0 }),
+    // Giữ 30 giây để tải trước (hover) dùng được; mở lại sau đó vẫn lấy bản mới
+    lesson: b.query<LessonFull, number>({ query: (id) => `/lessons/${id}`, keepUnusedDataFor: 30 }),
     attempt: b.mutation<{ is_correct: boolean | null; score: number | null; expected: unknown }, { lessonId: number; step_id: string; answer: unknown; duration_ms: number }>({
       query: ({ lessonId, ...data }) => ({ url: `/lessons/${lessonId}/attempts`, method: 'POST', data }), invalidatesTags: ['Progress'],
     }),

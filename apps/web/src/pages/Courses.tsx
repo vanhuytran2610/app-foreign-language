@@ -23,7 +23,7 @@ export default function CoursesPage() {
         <Chips value={lang} onChange={setLang} options={[{ value: 'all', label: 'Tất cả' }, ...langs.map((l) => ({ value: l.code, label: l.name }))]} />
       </div>
       {isLoading ? <CardGridSkeleton /> : list.length ? (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{list.map((c) => <CourseCard key={c.id} c={c} />)}</div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">{list.map((c) => <CourseCard key={c.id} c={c} />)}</div>
       ) : <p className="py-10 text-center text-muted">Không có khóa học phù hợp.</p>}
     </div>
   )

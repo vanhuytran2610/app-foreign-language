@@ -16,7 +16,7 @@
   --font-sans: Poppins, Inter, "Segoe UI", system-ui, -apple-system, "Noto Sans SC", "Noto Sans KR", sans-serif;
 }
 
-body { @apply bg-canvas text-ink antialiased; font-family: var(--font-sans); }
+body { @apply bg-canvas text-ink antialiased; overflow-x: clip; font-family: var(--font-sans); }
 
 /* Thẻ trắng và thẻ pastel */
 .card { @apply rounded-3xl bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04)]; }

@@ -4,7 +4,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel, Field, ValidationError
-from sqlalchemy import delete, func, or_, select
+from sqlalchemy import delete, func, or_, select, update
 from sqlalchemy.dialects.postgresql import insert
 
 from app.ai import prompts
@@ -34,7 +34,7 @@ async def overview(_: AdminDep, db: SessionDep):
     published = (await count(select(func.count()).select_from(Lesson).where(Lesson.status == "published"))).scalar_one()
     review = (await count(select(func.count()).select_from(Lesson).where(Lesson.status == "review"))).scalar_one()
     flags = (await count(select(func.count()).select_from(ContentFlag).where(ContentFlag.status == "open"))).scalar_one()
-    fb = (await count(select(func.count()).select_from(Feedback).where(Feedback.status == "new"))).scalar_one()
+    fb = (await count(select(func.count()).select_from(Feedback).where(Feedback.read_at.is_(None)))).scalar_one()
     return {"learners": users, "lessons_published": published, "lessons_in_review": review, "open_flags": flags, "new_feedback": fb,
             "platform": await stats.platform_summary(db)}
 
@@ -476,7 +476,29 @@ async def list_feedback(_: AdminDep, db: SessionDep, status: str | None = None, 
     if type:
         q = q.where(Feedback.type == type)
     counts = dict((await db.execute(select(Feedback.status, func.count()).group_by(Feedback.status))).all())
-    return {"counts": counts, "items": [feedback_out(f, u) for f, u in (await db.execute(q)).all()]}
+    unread = (await db.execute(select(func.count()).select_from(Feedback).where(Feedback.read_at.is_(None)))).scalar_one()
+    items = [{**feedback_out(f, u), "read_at": f.read_at} for f, u in (await db.execute(q)).all()]
+    return {"counts": counts, "unread": unread, "items": items}
+
+
+@router.post("/feedback/read-all")
+async def read_all_feedback(_: AdminDep, db: SessionDep):
+    """Đánh dấu mọi góp ý chưa đọc là đã đọc."""
+    res = await db.execute(update(Feedback).where(Feedback.read_at.is_(None)).values(read_at=func.now()))
+    await db.commit()
+    return {"marked": res.rowcount or 0}
+
+
+@router.post("/feedback/{fb_id}/read")
+async def read_feedback(fb_id: int, _: AdminDep, db: SessionDep):
+    """Đánh dấu một góp ý là đã đọc (gọi lại nhiều lần vẫn an toàn)."""
+    f = await db.get(Feedback, fb_id)
+    if not f:
+        raise HTTPException(404)
+    if f.read_at is None:
+        f.read_at = datetime.now(UTC)
+        await db.commit()
+    return {"id": f.id, "read_at": f.read_at}
 
 
 class FeedbackPatch(BaseModel):
@@ -490,10 +512,12 @@ async def update_feedback(fb_id: int, body: FeedbackPatch, user: AdminDep, db: S
     if not f:
         raise HTTPException(404)
     f.status, f.reply = body.status, body.reply
+    if f.read_at is None:  # xử lý nghĩa là đã đọc
+        f.read_at = datetime.now(UTC)
     f.resolved_by = user.id if body.status in ("resolved", "wont_fix") else None
     await db.commit()
     await db.refresh(f)
-    return feedback_out(f)
+    return {**feedback_out(f), "read_at": f.read_at}
 
 
 # ---------------- Tạo bài bằng AI ----------------

@@ -38,7 +38,7 @@ export function Choices({ options, answer, picked, onPick, disabled, target }: {
   options: string[]; answer: number; picked: number | null; onPick: (i: number) => void; disabled?: boolean; target?: boolean
 }) {
   return (
-    <div className="grid gap-2">
+    <div className="grid grid-cols-1 gap-2">
       {options.map((o, i) => {
         const done = picked !== null
         const cls = done && i === answer ? 'opt-ok' : done && i === picked ? 'opt-bad' : ''

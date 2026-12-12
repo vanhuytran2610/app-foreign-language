@@ -16,7 +16,7 @@ export default function FeedbackPage() {
     form.resetFields()
   }
   return (
-    <div className="grid gap-6 md:grid-cols-[1fr_1fr]">
+    <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
       <div>
         <PageTitle title="Góp ý" sub="Mọi góp ý đều được đội ngũ đọc và phản hồi." />
         <div className="card p-5 md:p-6">

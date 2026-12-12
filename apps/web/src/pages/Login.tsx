@@ -37,23 +37,7 @@ export default function LoginPage() {
     <div className="min-h-screen bg-canvas md:grid md:grid-cols-[1.1fr_1fr]">
       {/* Cột giới thiệu: chỉ hiện trên màn rộng */}
       <aside className="relative hidden overflow-hidden bg-brand-soft md:flex md:flex-col md:justify-between md:p-14">
-        <div className="flex items-center gap-12 text-6xl font-medium">
-          <span className="grid h-10 w-0 place-items-center font-semibold text-blue-600">
-            H
-          </span>
-          <span className="grid h-10 w-0 place-items-center font-semibold text-cyan-500">
-            A
-          </span>
-          <span className="grid h-10 w-0 place-items-center font-semibold text-orange-400">
-            V
-          </span>
-          <span className="grid h-10 w-0 place-items-center font-semibold text-green-400">
-            O
-          </span>
-          <span className="grid h-10 w-0 place-items-center font-semibold text-yellow-400">
-            Y
-          </span>
-        </div>
+        <Logo className="text-6xl !justify-start" />
 
         <div>
           <h1 className="text-5xl font-normal leading-[1.1]">

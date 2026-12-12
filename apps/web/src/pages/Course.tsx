@@ -20,7 +20,7 @@ export default function CoursePage() {
   return (
     <div>
       <BackHeader title="Chi tiết khóa học" to="/courses" />
-      <div className="grid gap-6 lg:grid-cols-[360px_1fr] lg:items-start">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[360px_minmax(0,1fr)] lg:items-start">
         <div className="tile flex flex-col gap-4 p-5 lg:sticky lg:top-24">
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">

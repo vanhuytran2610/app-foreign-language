@@ -34,7 +34,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      <section className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
+      <section className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
         <div className="tile flex flex-col justify-between gap-5 p-5 md:p-6">
           {cont ? (
             <>

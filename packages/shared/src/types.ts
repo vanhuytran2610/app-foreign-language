@@ -62,6 +62,7 @@ export interface Feedback {
   id: number; type: 'content_error' | 'feature' | 'bug' | 'other'; rating: number | null; message: string; course_id: number | null
   lesson_id: number | null; step_id: string | null; page: string; status: 'new' | 'in_progress' | 'resolved' | 'wont_fix'; reply: string
   created_at: string; updated_at: string; user?: { id: number; name: string; username: string }
+  read_at?: string | null // chỉ admin thấy: null = chưa đọc
 }
 
 export interface SpeechResult {

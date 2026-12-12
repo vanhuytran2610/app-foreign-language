@@ -60,7 +60,9 @@ export const api = createApi({
     user: b.query<{ user: AdminUserRow & { daily_goal_min: number }; weekly: Weekly; courses: CourseProgress[]; weak_points: WeakPoint[] }, number>({ query: (id) => `/admin/users/${id}`, providesTags: ['Users'] }),
     setRole: b.mutation<void, { id: number; role: string }>({ query: ({ id, role }) => ({ url: `/admin/users/${id}/role`, method: 'PATCH', data: { role } }), invalidatesTags: ['Users'] }),
 
-    feedback: b.query<{ counts: Record<string, number>; items: Feedback[] }, { status?: string; type?: string }>({ query: (params) => ({ url: '/admin/feedback', params }), providesTags: ['Feedback'] }),
+    feedback: b.query<{ counts: Record<string, number>; unread: number; items: Feedback[] }, { status?: string; type?: string }>({ query: (params) => ({ url: '/admin/feedback', params }), providesTags: ['Feedback'] }),
+    readFeedback: b.mutation<void, number>({ query: (id) => ({ url: `/admin/feedback/${id}/read`, method: 'POST' }), invalidatesTags: ['Feedback', 'Overview'] }),
+    readAllFeedback: b.mutation<{ marked: number }, void>({ query: () => ({ url: '/admin/feedback/read-all', method: 'POST' }), invalidatesTags: ['Feedback', 'Overview'] }),
     updateFeedback: b.mutation<Feedback, { id: number; status: string; reply: string }>({
       query: ({ id, ...data }) => ({ url: `/admin/feedback/${id}`, method: 'PATCH', data }), invalidatesTags: ['Feedback', 'Overview'],
     }),
@@ -75,6 +77,6 @@ export const {
   useMeQuery, useLoginMutation, useLogoutMutation, useLogoutAllMutation, useUpdateMeMutation, useUploadAvatarMutation, useDeleteAvatarMutation, useChangePasswordMutation, useOverviewQuery, useCoursesQuery, useCourseQuery, useUpdateCourseMutation, useUpdateLevelMutation,
   useCreateLessonMutation, useLessonQuery, useSaveLessonMutation, useSetStatusMutation, useDeleteLessonMutation, useValidateMutation,
   useFlagsQuery, useUpdateFlagMutation, useResourcesQuery, useAddResourceMutation, useUpdateResourceMutation, useDeleteResourceMutation,
-  useResourceQuestionsMutation, useUsersQuery, useUserQuery, useSetRoleMutation, useFeedbackQuery, useUpdateFeedbackMutation,
+  useResourceQuestionsMutation, useUsersQuery, useUserQuery, useSetRoleMutation, useFeedbackQuery, useReadFeedbackMutation, useReadAllFeedbackMutation, useUpdateFeedbackMutation,
   useGenerateMutation, useJobsQuery, useJobQuery,
 } = api

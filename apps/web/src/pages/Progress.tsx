@@ -30,7 +30,7 @@ export default function ProgressPage() {
       </section>
       <section>
         <h2 className="mb-3 text-lg font-normal">Theo kỹ năng</h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {w.skills.map((s) => {
             const d = delta(s.this_week.attempts, s.last_week.attempts)
             return (
@@ -49,7 +49,7 @@ export default function ProgressPage() {
           })}
         </div>
       </section>
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <section className="card p-5">
           <h2 className="mb-3 text-lg font-normal">Điểm cần luyện thêm</h2>
           {data.weak_points.length ? (

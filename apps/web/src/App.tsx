@@ -21,6 +21,7 @@ import {
 } from "react-router-dom";
 import { api, useLogoutMutation, useMeQuery } from "./api";
 import UserAvatar from "./components/UserAvatar";
+import Logo from "./components/Logo";
 import { PageSkeleton } from "./components/Skeletons";
 import LoginPage from "./pages/Login";
 import { pages } from "./pages/loaders";
@@ -129,23 +130,9 @@ export default function App() {
           <div className="mx-auto flex h-20 max-w-6xl items-center gap-8 px-6">
             <NavLink
               to="/"
-              className="flex items-center gap-7 text-4xl font-medium"
+              className="flex items-center"
             >
-              <span className="grid h-10 w-0 place-items-center font-semibold text-blue-600">
-                H
-              </span>
-              <span className="grid h-10 w-0 place-items-center font-semibold text-cyan-500">
-                A
-              </span>
-              <span className="grid h-10 w-0 place-items-center font-semibold text-orange-400">
-                V
-              </span>
-              <span className="grid h-10 w-0 place-items-center font-semibold text-green-400">
-                O
-              </span>
-              <span className="grid h-10 w-0 place-items-center font-semibold text-yellow-400">
-                Y
-              </span>
+              <Logo className="text-4xl" />
             </NavLink>
             <nav className="ml-auto -mr-2 flex gap-1.5">
               {NAV.filter((n) => n.to !== "/" && n.to !== "/profile").map(
@@ -172,23 +159,7 @@ export default function App() {
       )}
       {!inLesson && (
         <header className="sticky top-0 z-20 flex justify-center bg-canvas/90 py-4 backdrop-blur md:hidden">
-          <div className="flex items-center gap-7 text-4xl font-medium">
-            <span className="grid h-10 w-0 place-items-center font-semibold text-blue-600">
-              H
-            </span>
-            <span className="grid h-10 w-0 place-items-center font-semibold text-cyan-500">
-              A
-            </span>
-            <span className="grid h-10 w-0 place-items-center font-semibold text-orange-400">
-              V
-            </span>
-            <span className="grid h-10 w-0 place-items-center font-semibold text-green-400">
-              O
-            </span>
-            <span className="grid h-10 w-0 place-items-center font-semibold text-yellow-400">
-              Y
-            </span>
-          </div>
+          <Logo className="text-4xl" />
         </header>
       )}
       <main

@@ -97,13 +97,13 @@ function MatchPairs({ step, ctx }: { step: S<'match_pairs'>; ctx: StepCtx }) {
     <div>
       <Prompt sub="Chọn một từ bên trái rồi chọn nghĩa đúng bên phải.">Ghép cặp</Prompt>
       <div className="grid grid-cols-2 gap-3">
-        <div className="grid gap-2">
+        <div className="grid grid-cols-1 gap-2">
           {step.pairs.map((p, i) => (
             <button key={i} type="button" disabled={done.has(i)} onClick={() => setLeft(i)}
               className={`opt target text-center ${done.has(i) ? 'opt-ok opacity-60' : left === i ? 'opt-sel' : ''}`}>{p.left}</button>
           ))}
         </div>
-        <div className="grid gap-2">
+        <div className="grid grid-cols-1 gap-2">
           {rights.map((r) => (
             <button key={r} type="button" disabled={doneRights.has(r)} onClick={() => pickRight(r)}
               className={`opt text-center ${doneRights.has(r) ? 'opt-ok opacity-60' : wrong === r ? 'opt-bad' : ''}`}>{r}</button>

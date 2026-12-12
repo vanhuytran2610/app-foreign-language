@@ -5,7 +5,7 @@ export function Sk({ className = '' }: { className?: string }) {
 
 export function CardGridSkeleton({ n = 6 }: { n?: number }) {
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" role="status" aria-label="Đang tải">
+    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3" role="status" aria-label="Đang tải">
       {Array.from({ length: n }, (_, i) => <Sk key={i} className="h-44 !rounded-[20px]" />)}
     </div>
   )
